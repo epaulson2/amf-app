@@ -1,0 +1,32 @@
+{
+  "note": "Verbatim learner-facing snapshots of the CGTS curriculum (private epaulson2/AMF). Do not edit here: update upstream, re-copy and update hashes. Research records, source books and the master research plan are deliberately not vendored.",
+  "upstream_repo": "epaulson2/AMF",
+  "upstream_commit": "8f7a88e0e65c06cd1335b5d28069b0e9c6aee5c8",
+  "retrieved": "2026-12-13",
+  "files": [
+    {
+      "file": "sprint-01-teaching-guide.md",
+      "upstream_path": "04-curriculum/classical-guitar-trance/curriculum/t01/phase-01/sprint-01-teaching-guide.md",
+      "upstream_blob": "d55b4eb2078b7724470765517e0a7d623d84e4a1",
+      "version": "2.0",
+      "sha256": "1f3e1f253f75e982098a350f847caa63e1a7f9bf60621a2f940f205a7a9d5404",
+      "bytes": 125854
+    },
+    {
+      "file": "sprint-01-establish.md",
+      "upstream_path": "04-curriculum/classical-guitar-trance/curriculum/t01/phase-01/sprint-01-establish.md",
+      "upstream_blob": "b3bdeafadce684e1bad62281a97e3f8b8e1664d8",
+      "version": "1.1",
+      "sha256": "9f0d6d61a73a569d67a055a2db6207e86d6bc15ece0fa2d1779ecb5575f50a31",
+      "bytes": 20578
+    },
+    {
+      "file": "phase-01-foundations.md",
+      "upstream_path": "04-curriculum/classical-guitar-trance/curriculum/t01/phase-01-foundations.md",
+      "upstream_blob": "951c3f7e315ff5f5016428ae00abe1e064bdc45a",
+      "version": "1.2",
+      "sha256": "ee7f6fdd9185f5653c66294e3d4629904b637e944dfe4b409004b7802882b715",
+      "bytes": 17278
+    }
+  ]
+}

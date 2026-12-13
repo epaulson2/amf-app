@@ -1,0 +1,165 @@
+// Build-time loader and parser for the vendored CGTS curriculum snapshots (lib/cgts/source/*.md).
+// Every CGTS page is statically prerendered, so these files are read during `next build` only; the standalone
+// server never needs them. Each read is checked against PROVENANCE.json and the build fails on any mismatch.
+import { createHash } from 'node:crypto'
+import { readFileSync } from 'node:fs'
+import path from 'node:path'
+import provenance from './source/PROVENANCE.json'
+
+const SOURCE_DIR = path.join(/*turbopackIgnore: true*/ process.cwd(), 'lib/cgts/source')
+
+export type SourceFile = 'sprint-01-teaching-guide.md' | 'sprint-01-establish.md' | 'phase-01-foundations.md'
+
+const cache = new Map<SourceFile, string>()
+
+export function readSource(file: SourceFile): string {
+  const hit = cache.get(file)
+  if (hit !== undefined) return hit
+  const rec = provenance.files.find(f => f.file === file)
+  if (!rec) throw new Error(`CGTS source ${file} has no provenance record`)
+  const raw = readFileSync(path.join(/*turbopackIgnore: true*/ SOURCE_DIR, file), 'utf8')
+  const digest = createHash('sha256').update(raw, 'utf8').digest('hex')
+  if (digest !== rec.sha256) throw new Error(`CGTS source ${file} sha256 ${digest} != recorded ${rec.sha256}`)
+  cache.set(file, raw)
+  return raw
+}
+
+// ---------------------------------------------------------------------------------------------------------------
+// GitHub-compatible heading slugs, so upstream anchors such as #4-transform--rhythm-derived-from-the-same-pitches
+// keep working on the site.
+// ---------------------------------------------------------------------------------------------------------------
+export function slug(text: string): string {
+  return text.toLowerCase().trim().replace(/[^\p{L}\p{M}\p{N}\p{Pc}\- ]/gu, '').replace(/ /g, '-')
+}
+
+export class Slugger {
+  private seen = new Map<string, number>()
+  private prefix: string
+  constructor(prefix = '') {
+    this.prefix = prefix
+  }
+  make(text: string): string {
+    const base = this.prefix + slug(text)
+    const n = this.seen.get(base) ?? 0
+    this.seen.set(base, n + 1)
+    return n === 0 ? base : `${base}-${n}`
+  }
+}
+
+// ---------------------------------------------------------------------------------------------------------------
+// Blocks
+// ---------------------------------------------------------------------------------------------------------------
+export type Block =
+  | { kind: 'heading'; level: number; text: string; id: string }
+  | { kind: 'md'; text: string }
+  | { kind: 'details'; summary: string; id: string; blocks: Block[] }
+  | { kind: 'figure'; figure: string }
+  | { kind: 'excerpt'; label: string; id: string; blocks: Block[] }
+  | { kind: 'pointer'; figure: string; text: string }
+
+/** Split markdown into headings, plain markdown runs and native <details> readings (recursively). */
+export function parseBlocks(md: string, slugger: Slugger): Block[] {
+  const lines = md.split('\n')
+  const out: Block[] = []
+  let buf: string[] = []
+  let fence = false
+  const flush = () => {
+    const text = buf.join('\n').trim()
+    if (text) out.push({ kind: 'md', text })
+    buf = []
+  }
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i]
+    if (/^```/.test(line)) fence = !fence
+    if (!fence && line.trim() === '<details>') {
+      flush()
+      const body: string[] = []
+      let summary = ''
+      let depth = 1
+      for (i++; i < lines.length; i++) {
+        const l = lines[i]
+        if (l.trim() === '<details>') depth++
+        if (l.trim() === '</details>' && --depth === 0) break
+        const m = /^<summary>(.*)<\/summary>$/.exec(l.trim())
+        if (m && !summary && depth === 1) { summary = m[1]; continue }
+        body.push(l)
+      }
+      if (!summary) throw new Error('CGTS <details> without <summary>')
+      const id = slugger.make(`deeper ${summary}`)
+      out.push({ kind: 'details', summary, id, blocks: parseBlocks(body.join('\n'), slugger) })
+      continue
+    }
+    const h = fence ? null : /^(#{1,6}) (.+?)\s*$/.exec(line)
+    if (h) {
+      flush()
+      out.push({ kind: 'heading', level: h[1].length, text: h[2], id: slugger.make(h[2]) })
+      continue
+    }
+    buf.push(line)
+  }
+  flush()
+  return out
+}
+
+/** Count helpers used by pages, the inventory test and the reconciliation report. */
+export function walk(blocks: Block[], fn: (b: Block, inDetails: boolean) => void, inDetails = false) {
+  for (const b of blocks) {
+    fn(b, inDetails)
+    if (b.kind === 'details') walk(b.blocks, fn, true)
+    if (b.kind === 'excerpt') walk(b.blocks, fn, inDetails)
+  }
+}
+
+// ---------------------------------------------------------------------------------------------------------------
+// Teaching guide → preamble, eight chapters, source notes
+// ---------------------------------------------------------------------------------------------------------------
+export type GuideChapter = { n: number; title: string; heading: string; slug: string; body: string }
+
+export function splitGuide(raw = readSource('sprint-01-teaching-guide.md')) {
+  const lines = raw.split('\n')
+  const starts: { i: number; n: number; title: string; heading: string }[] = []
+  let notesAt = -1
+  lines.forEach((l, i) => {
+    const m = /^## (\d)\. (.+)$/.exec(l)
+    if (m) starts.push({ i, n: Number(m[1]), title: m[2], heading: `${m[1]}. ${m[2]}` })
+    if (l === '## Source notes and scope') notesAt = i
+  })
+  if (starts.length !== 8 || notesAt < 0) throw new Error(`CGTS guide: expected 8 chapters + source notes, got ${starts.length}`)
+  starts.forEach((s, k) => { if (s.n !== k + 1) throw new Error('CGTS guide chapters out of order') })
+  const chapters: GuideChapter[] = starts.map((s, k) => ({
+    n: s.n,
+    title: s.title,
+    heading: s.heading,
+    slug: `chapter-0${s.n}`,
+    body: lines.slice(s.i + 1, k + 1 < starts.length ? starts[k + 1].i : notesAt).join('\n'),
+  }))
+  // Preamble without the document's own H1/H2 title lines (rendered by the page) — everything else verbatim.
+  const pre = lines.slice(0, starts[0].i)
+  const title = pre[0].replace(/^# /, '')
+  const subtitle = pre[1].replace(/^## /, '')
+  return {
+    title,
+    subtitle,
+    preamble: pre.slice(2).join('\n'),
+    chapters,
+    sourceNotes: lines.slice(notesAt + 1).join('\n'),
+  }
+}
+
+/** A single `## ...` section of a markdown document (heading line excluded), by exact heading prefix. */
+export function section(raw: string, headingPrefix: string): string {
+  const lines = raw.split('\n')
+  const start = lines.findIndex(l => l.startsWith(`## ${headingPrefix}`))
+  if (start < 0) throw new Error(`CGTS: section "${headingPrefix}" not found`)
+  let end = lines.findIndex((l, i) => i > start && /^## /.test(l))
+  if (end < 0) end = lines.length
+  return lines.slice(start + 1, end).join('\n')
+}
+
+/** Lines from the first heading starting with `fromPrefix` (inclusive) to the end. */
+export function fromHeading(raw: string, fromPrefix: string): string {
+  const lines = raw.split('\n')
+  const start = lines.findIndex(l => l.startsWith(fromPrefix))
+  if (start < 0) throw new Error(`CGTS: heading "${fromPrefix}" not found`)
+  return lines.slice(start).join('\n')
+}

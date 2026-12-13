@@ -1,0 +1,270 @@
+{
+ "package": "CGTS-Month-01-Final-Handoff.zip",
+ "drive_file_id": "1gfVDKxuOvwvIL9UU6Cm6a8rc4dMnD97D",
+ "archive_sha256": "49ea24c404bf165054f705b7c03c61edeff121c869a576a83e7919840d1ed2cd",
+ "retrieved": "2026-12-13 via existing read-only qcr-assets-reader service account (rclone, drive.readonly)",
+ "verification": "Archive SHA-256 matched handoff; 36 entries, no traversal/symlink/executable; manifest identical to AMF visual-library/month-01/manifest.json; 18 PNG SHA-256 and dimensions matched, all with real alpha transparency; 16 SVGs free of scripts and external references.",
+ "served_policy": "SVG served where the archive has one (CG-03..CG-18); PNG for raster-only CG-01/CG-02. Archive and other PNGs are not duplicated into the repo.",
+ "assets": [
+  {
+   "id": "CG-01",
+   "archive_png": "CG-01-classical-guitar-trance-framework.png",
+   "archive_png_sha256": "6aff8ed0aadfd959fac928ff9a60a73a25d8e9c43c839fa32daf4b94e55c2804",
+   "png_size": [
+    1448,
+    1086
+   ],
+   "archive_svg": null,
+   "served_file": "CG-01-classical-guitar-trance-framework.png",
+   "served_sha256": "6aff8ed0aadfd959fac928ff9a60a73a25d8e9c43c839fa32daf4b94e55c2804",
+   "drive_id": "12NP7LY72Mih9soAWzYVs4XLQBbdrfvSO"
+  },
+  {
+   "id": "CG-02",
+   "archive_png": "CG-02-alter-five-step-guitar-cycle.png",
+   "archive_png_sha256": "e85eca3932e759c352cb36a15f594282e8aaf646a4455167b9d6e8c7496d695c",
+   "png_size": [
+    1448,
+    1086
+   ],
+   "archive_svg": null,
+   "served_file": "CG-02-alter-five-step-guitar-cycle.png",
+   "served_sha256": "e85eca3932e759c352cb36a15f594282e8aaf646a4455167b9d6e8c7496d695c",
+   "drive_id": "1fBkHCm2alGovnmMuoLQchd_WYDOo3nS4"
+  },
+  {
+   "id": "CG-03",
+   "archive_png": "CG-03-the-musical-anchor.png",
+   "archive_png_sha256": "b664321121907f0ba9a87a8d52f8b296e786cfb7250ca06fc92402c6e3e04153",
+   "png_size": [
+    2000,
+    1300
+   ],
+   "archive_svg": "CG-03-the-musical-anchor.svg",
+   "served_file": "CG-03-the-musical-anchor.svg",
+   "served_sha256": "e47679b510016d07176e90a007084a7d7f1a0587f45bcff08174b3753cf598a6",
+   "drive_id": "1bFa0l5eqxSPmQodWfCycVYnwiOnCgdxP"
+  },
+  {
+   "id": "CG-04",
+   "archive_png": "CG-04-three-independent-voices.png",
+   "archive_png_sha256": "032bab2d46bd5f777b891eb1ebb9519592f181a581a08a65a0846be6843b136d",
+   "png_size": [
+    2000,
+    1230
+   ],
+   "archive_svg": "CG-04-three-independent-voices.svg",
+   "served_file": "CG-04-three-independent-voices.svg",
+   "served_sha256": "b3b12a04fe3736717d4bc034ad51c8b4791f29ff529d71a2d1cb0ad0f9225123",
+   "drive_id": "1fpFuFI3eQpt3LYRjTnt__cS1B_K5n8gi"
+  },
+  {
+   "id": "CG-05",
+   "archive_png": "CG-05-evolve-and-return.png",
+   "archive_png_sha256": "296c1802bb761df6f65fd0f10afe7d1489c043bff70d97eb334eab4fa17d4210",
+   "png_size": [
+    2000,
+    1410
+   ],
+   "archive_svg": "CG-05-evolve-and-return.svg",
+   "served_file": "CG-05-evolve-and-return.svg",
+   "served_sha256": "180e0687bc92ee68a4c52cfd17e80081768f1516aeb831a2cb334e64f0e1367f",
+   "drive_id": "1wymELpBNRmQ4jvYdB90ndOKa3unJesRD"
+  },
+  {
+   "id": "CG-06",
+   "archive_png": "CG-06-zone-1-corrected.png",
+   "archive_png_sha256": "9118ef2c3c4a57e6d0ba3c9780ec84bd3c9df136fa5345615735d7865941c843",
+   "png_size": [
+    2000,
+    1010
+   ],
+   "archive_svg": "CG-06-zone-1-corrected.svg",
+   "served_file": "CG-06-zone-1-corrected.svg",
+   "served_sha256": "e7d2318b006d5d5313557edf9fff42cd3f646bcefafd873cc7728a37dd199f6b",
+   "drive_id": "1_BeNbCzQS0mc2uy-kHmg5kV11-UpJ1Wa"
+  },
+  {
+   "id": "CG-07",
+   "archive_png": "CG-07-e-minor-environment.png",
+   "archive_png_sha256": "6b950204a9b070cdf819d2ae37ec4f8312131f66fbe637b857930c3e29078d67",
+   "png_size": [
+    2000,
+    1050
+   ],
+   "archive_svg": "CG-07-e-minor-environment.svg",
+   "served_file": "CG-07-e-minor-environment.svg",
+   "served_sha256": "96e3b98e6e74b1bb92d8992873177b00091f62eab795ecf5eacc30f607df9630",
+   "drive_id": "1Yr-HqsU9b-9FpWKNSo4mQdsEh9Yo5cD6"
+  },
+  {
+   "id": "CG-08",
+   "archive_png": "CG-08-root-fifth-octave.png",
+   "archive_png_sha256": "351e2448eac45609f2e64bb0c4ee3daaced213ca2adae78bcaf22f09ae6fa364",
+   "png_size": [
+    2000,
+    1290
+   ],
+   "archive_svg": "CG-08-root-fifth-octave.svg",
+   "served_file": "CG-08-root-fifth-octave.svg",
+   "served_sha256": "3a769e5c28318fbd1f4e026cfeec78a7834f11fb707bc809f5edfcc1f1095a9f",
+   "drive_id": "1Jo-GFEAJN7iuFTMog8AUDflp3kERdWyk"
+  },
+  {
+   "id": "CG-09",
+   "archive_png": "CG-09-guitar-interval-palette.png",
+   "archive_png_sha256": "6c8cb78d13ce85a83198fb7a419d127bd706ccc315dba67833525ee42ff318d2",
+   "png_size": [
+    2000,
+    1650
+   ],
+   "archive_svg": "CG-09-guitar-interval-palette.svg",
+   "served_file": "CG-09-guitar-interval-palette.svg",
+   "served_sha256": "d8fb67f2b5f7b7ab6b5348972f26c105d75067c89d869d2f7360a59db9e89538",
+   "drive_id": "1nlVlrXeIvc0Vyr0WCAtaS7udN_tuCBw3"
+  },
+  {
+   "id": "CG-10",
+   "archive_png": "CG-10-same-pitch-different-places.png",
+   "archive_png_sha256": "35245b48a4aeceb12367a537941e236bb3cf1fac9d3ef3240b6bc38691e747a4",
+   "png_size": [
+    2000,
+    1200
+   ],
+   "archive_svg": "CG-10-same-pitch-different-places.svg",
+   "served_file": "CG-10-same-pitch-different-places.svg",
+   "served_sha256": "258c9a99404a65bac6c94a63e67ba547546e6c2dd6279e04c27d1101255b007a",
+   "drive_id": "1bL3YWym7hsJmTWRlE7RMB0ADrcrsjj9G"
+  },
+  {
+   "id": "CG-11",
+   "archive_png": "CG-11-pulse-subdivision.png",
+   "archive_png_sha256": "7b8f08280f3a1b24d53bed004c23dcba1f783e35d4c2f657b6d934655f7ea0de",
+   "png_size": [
+    2000,
+    900
+   ],
+   "archive_svg": "CG-11-pulse-subdivision.svg",
+   "served_file": "CG-11-pulse-subdivision.svg",
+   "served_sha256": "9fe122d45b574b237644c0977d61d622d7b2c3af7575c28fb3b176a76f083cb6",
+   "drive_id": "1k3z5OkMKDdUx_DcaJRceBtdc0izDiSWm"
+  },
+  {
+   "id": "CG-12",
+   "archive_png": "CG-12-pulse-tresillo-corrected.png",
+   "archive_png_sha256": "6b98f2fa4e6c0e283fb3d90230abd4607d247f152d4193e5d093d63a5d494ae5",
+   "png_size": [
+    2000,
+    876
+   ],
+   "archive_svg": "CG-12-pulse-tresillo-corrected.svg",
+   "served_file": "CG-12-pulse-tresillo-corrected.svg",
+   "served_sha256": "d8283aa1e814108f68ff7f72c3dbbdccf2b7f801d267a43077cefe4ab93ba913",
+   "drive_id": "1AObXlVINdml0rs3kvq6ByeeaYoYpe60J"
+  },
+  {
+   "id": "CG-13",
+   "archive_png": "CG-13-two-sides-of-clave.png",
+   "archive_png_sha256": "ae4d63195e959a4ea01e1dce0c8516bc51a9d8750d7d85147b91170eae8636d3",
+   "png_size": [
+    2000,
+    1080
+   ],
+   "archive_svg": "CG-13-two-sides-of-clave.svg",
+   "served_file": "CG-13-two-sides-of-clave.svg",
+   "served_sha256": "7fb4469aafc4fc71865fbe16dd75615646d5d2cd6fef1e06018cec0ea4de05a0",
+   "drive_id": "1eCLBCZDfO5Y9uiBeylJxBpr5GYYhGGoZ"
+  },
+  {
+   "id": "CG-14",
+   "archive_png": "CG-14-understanding-stops.png",
+   "archive_png_sha256": "567b67b42209a3afbea6f2579762f06bef11459673cdaf44407cbb027164c51c",
+   "png_size": [
+    2000,
+    1100
+   ],
+   "archive_svg": "CG-14-understanding-stops.svg",
+   "served_file": "CG-14-understanding-stops.svg",
+   "served_sha256": "600a102078c8a2cbda47d6ac7a0abaab28d658b11c1a0ecc62e415e3d990969c",
+   "drive_id": "1Vn0OLxPLIsns2ULKo7lA1Yo6Mx_-aPbz"
+  },
+  {
+   "id": "CG-15",
+   "archive_png": "CG-15-rhythmic-independence.png",
+   "archive_png_sha256": "0721c8e701e594596ffa5da0edb9bea2eba9023f71e38c637abf8e33c741bee4",
+   "png_size": [
+    2000,
+    1380
+   ],
+   "archive_svg": "CG-15-rhythmic-independence.svg",
+   "served_file": "CG-15-rhythmic-independence.svg",
+   "served_sha256": "44f688099e5dab7b6b61c260168b48eca3d1963910ca636dbde30c3ceaa3c5df",
+   "drive_id": "1KnpVRUEYOTb-LFmvC6wliASknA0jr0kZ"
+  },
+  {
+   "id": "CG-16",
+   "archive_png": "CG-16-emotional-map.png",
+   "archive_png_sha256": "89d8e9cefe5894b13befd8b672ea49fca34e8d39bda4895c042effb30087d9ef",
+   "png_size": [
+    2000,
+    1280
+   ],
+   "archive_svg": "CG-16-emotional-map.svg",
+   "served_file": "CG-16-emotional-map.svg",
+   "served_sha256": "0c8f3b79baa64d8eb35adeeca1cd1528da7d4a8a9ada9fce430f1598f8308055",
+   "drive_id": "1Wazxkkgw0ykp2BPodVMv3yvz3_NZSYWr"
+  },
+  {
+   "id": "CG-17",
+   "archive_png": "CG-17-one-motif-two-endings.png",
+   "archive_png_sha256": "8c60314206e91fd4add74c1d86d50b91509c44fdb96597cb3f44250a6f77156c",
+   "png_size": [
+    2000,
+    1300
+   ],
+   "archive_svg": "CG-17-one-motif-two-endings.svg",
+   "served_file": "CG-17-one-motif-two-endings.svg",
+   "served_sha256": "26609fb614b16728d4c67759b6f0330b7edd4680d6faafa5412917cb2d088926",
+   "drive_id": "1oK7lU_1pWYC3wKYkxex-OcZ1Bub6QZl0"
+  },
+  {
+   "id": "CG-18",
+   "archive_png": "CG-18-same-notes-different-harmony.png",
+   "archive_png_sha256": "ce8cff10ef5e3e24f9777e04aacf942ee7e639d87b5dbfa36db3880d163ca05f",
+   "png_size": [
+    2000,
+    1320
+   ],
+   "archive_svg": "CG-18-same-notes-different-harmony.svg",
+   "served_file": "CG-18-same-notes-different-harmony.svg",
+   "served_sha256": "ab6b97af7f7f9fe8147144dd4c63237eb3fd3d75e9e585813496b58027ef7786",
+   "drive_id": "1brNIH4VJ38vBf9rqgILvdATOfoKWKpOk"
+  }
+ ],
+ "corrections": [
+  {
+   "asset": "CG-14",
+   "source_file": "CG-14-understanding-stops.svg",
+   "source_sha256": "600a102078c8a2cbda47d6ac7a0abaab28d658b11c1a0ecc62e415e3d990969c",
+   "corrected_file": "CG-14-understanding-stops-s01.svg",
+   "corrected_sha256": "47cb57d107f81ae63a05a962cfed22ea46c8f23e48c445fd07fed07f982eec5d",
+   "reason": "Superseded stop definition (\"last note before a rest\"); Sprint 01 syllabus §5 / guide §5 define a stop as an attack whose next eighth slot has no new attack. Caption corrected; E on beat 4 marked as the second stop; damping distinguished from the stop."
+  },
+  {
+   "asset": "CG-08",
+   "source_file": "CG-08-root-fifth-octave.svg",
+   "source_sha256": "3a769e5c28318fbd1f4e026cfeec78a7834f11fb707bc809f5edfcc1f1095a9f",
+   "corrected_file": "CG-08-root-fifth-octave-s01.svg",
+   "corrected_sha256": "6de9935ce85afffbce91f72295f8108b7dfdecb52cdf0b07f40579cd10bb9e8a",
+   "reason": "Lower \"repeating thumb pattern\" E2-E3-B2-E3 differs from syllabus B1 (E2-B2-E3-E2). Cropped to the fretboard and root/fifth/octave legend; the exact B0/B1 table is shown beside the figure."
+  },
+  {
+   "asset": "CG-07",
+   "source_file": "CG-07-e-minor-environment.svg",
+   "source_sha256": "96e3b98e6e74b1bb92d8992873177b00091f62eab795ecf5eacc30f607df9630",
+   "corrected_file": "CG-07-e-minor-environment-s01.svg",
+   "corrected_sha256": "eb4657da52c34185e104884aa7e170124a4e27b14be4c534e3db9e29b22ac939",
+   "reason": "Lower D-sharp/harmonic-minor/B-major panel is beyond Sprint 01 core (E natural minor only). Chapter 2 uses the natural-minor portion; subtitle adjusted. The uncropped original is indexed on the reference page as supplemental future context."
+  }
+ ]
+}

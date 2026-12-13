@@ -9,6 +9,7 @@ const ON_STYLE = { color: '#6d326e', background: 'rgba(242,173,69,0.26)', boxSha
 const OFF_CLS = 'text-[#4a2f4d] hover:text-[#6d326e] hover:bg-[#6d326e]/[0.07]'
 const FOCUS = 'focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-[#e5a764]'
 const AJOURNE = '/curriculum/soundscape-path'
+const CGTS = '/curriculum/classical-guitar-trance'
 type NavLink = { href: string; label: string; match?: (p: string) => boolean }
 
 const PRIMARY: NavLink[] = [
@@ -18,7 +19,7 @@ const PRIMARY: NavLink[] = [
   { href: '/audio',            label: 'Audio Lab' },
   { href: '/arranger',         label: 'Arranger' },
   { href: '/curriculum/soundscape-path', label: 'Ajourné', match: p => p.startsWith(AJOURNE) },
-  { href: '/curriculum',       label: 'Curriculum', match: p => p.startsWith('/curriculum') && !p.startsWith(AJOURNE) },
+  { href: '/curriculum',       label: 'Curriculum', match: p => p.startsWith('/curriculum') && !p.startsWith(AJOURNE) && !p.startsWith(CGTS) },
 ]
 
 const MORE: NavLink[] = [
@@ -28,6 +29,7 @@ const MORE: NavLink[] = [
   { href: '/materials',   label: 'Materials' },
   { href: '/pedagogy',    label: 'Pedagogy' },
   { href: '/technology',  label: 'Technology' },
+  { href: CGTS,           label: 'Guitar Trance (CGTS)' },
 ]
 
 export default function Nav() {
