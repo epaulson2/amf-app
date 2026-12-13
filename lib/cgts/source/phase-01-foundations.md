@@ -1,6 +1,6 @@
 # Classical Guitar Trance Studies — T01-P01: Foundations
 
-**Version:** 1.2 | **Date:** 2026-12-12 | **Status:** Approved curriculum baseline (owner, 2026-12-12); detailed sprint exercises and physical verification pending.  
+**Version:** 1.3 | **Date:** 2026-12-13 | **Status:** Owner-approved curriculum with Callipari teaching enrichment; exact later sprint exercises and physical verification pending.  
 **Duration:** Eight weeks, four two-week sprints. First phase of the six-month Track 01.  
 **Governing plan:** [Master Research & Design Plan](../../master-research-plan.md).  
 **Musical foundations:** [R1](../../research/r1-musical-foundations.md) and [R2](../../research/r2-generative-navigation.md).
@@ -14,6 +14,8 @@ Use **ALTER — Anchor, Layer, Transform, Evolve, Return** as the working framew
 ## Governing learning principle — depth before breadth
 
 **Study fewer patterns but understand and manipulate them more deeply.** Use a small number of carefully chosen bass ostinatos, melodic seeds and rhythm cells. For each, hear its identity, understand its musical relationships, internalize its physical realization, explore meaningful changes of rhythm, pitch, harmonic support, register or presence, and use it in a complete miniature. The purpose is to generate new music from familiar material, not memorize a large catalog. Choose a few productive variations at a time; not every transformation must be explored in every practice session. Introduce new seeds when they serve a musical or technical purpose. This principle applies to all four sprints and the later phases.
+
+**Relational navigation (approved 2026-12-13):** [Callipari synthesis](../../research/callipari-two-book-integration-proposal.md). Learn structural notes and their immediate neighbors in a familiar musical seed; use small triad landmarks and compatible string groups to find nearby choices. Keep rhythm and motif identity primary. Explore a changed support or register without needing an entirely new pattern. Ground/Air describes beat/offbeat; it does not supersede the Rhythm Code. Coordinate analytical pitch, physical position and rhythm views when useful. Gradually reduce visual guidance and listen to each voice's role. Do not demand extra new patterns, all inversions, or advanced soloing.
 
 ## 1. Shared musical environment
 
@@ -54,6 +56,8 @@ Spend the first month in Zone 1, then a full month developing Zone 2 while retai
 
 **Week 2 — Transform and internalize.** Build a few related motif variants and compare the same pitches with different rhythm or accent. Introduce 3+3+2 and its rotations at a playable pace. Observe stops and their relationship to attacks; start comparing the original Rhythm Code's preferences without treating them as mandatory. Select a short middle-voice idea if compatible; compare bass+melody against a fuller texture. Use guided ALTER to make a small complete journey; create at least one personal variation.
 
+**Teaching enrichment:** Connect the existing M/M-home seed to E-minor structural notes and F-sharp as a possible color/connecting tone. Compare beat (Ground) and offbeat (Air) with the existing R0/R1 placements, then listen to bass and melody separately and together. Keep all exact exercises, optional middle and four-/twelve-bar pieces unchanged. No additional required notes or harmonic changes.
+
 **Musical focus:** identity before complexity; a small familiar pattern can sustain a piece.  
 **Readiness:** maintain a comfortable pulse, play the seed and one related variant, and recover to a familiar gesture without unnecessary tension.
 
@@ -62,6 +66,8 @@ Spend the first month in Zone 1, then a full month developing Zone 2 while retai
 **Week 3 — Deepen familiar territory.** Stay within frets 0–4; revisit the seed, root/fifth/octave bass vocabulary and a few related melodic shapes. Practice both son clave orientations as single-pitch and accessible guitar patterns. Compare the same motif with changes of rhythmic grouping, accent and placement. Develop clean independent holds and releases; select a middle-voice response only if it improves the music.
 
 **Week 4 — Make the material your own.** Retain familiar patterns and introduce a simple changed harmonic backdrop (E to C support is one option). Listen to key-relative versus chord-relative function. Identify significant pillar notes at chord changes, starts, long/repeated notes and endings. Compare anticipation and an ordinary offbeat attack. Develop a complete miniature with a personal variant, presence change and satisfying return or closure, without adding fretboard territory.
+
+**Teaching enrichment:** Use selected local triad landmarks, including the open upper G–B–E group; compare one neighbor or ending at a time. Preserve E–G–B above changed E/C support to hear Em/Cmaj7, distinguish actual ringing notes, and vary the duration of a harmonic backdrop. Common-tone neighbors are options, not required progressions. Use a minimum playable version and optional development.
 
 **Musical focus:** fluency and invention in familiar territory; keep identity while changing timing, context or expression.  
 **Outcome:** a confident local piece or substantially personalized version of Sprint 01's music.  
@@ -73,6 +79,8 @@ Spend the first month in Zone 1, then a full month developing Zone 2 while retai
 
 **Week 6 — Connect and develop independence.** Develop traveling lines, answering/oblique or simple contrary gestures, and optional middle-voice entrances across the two zones. Reuse the familiar Rhythm Code and harmonic relationships in the new register. Try complementary attacks, accents or changes in presence, keeping recognizable material as an anchor. Create a complete two-zone miniature.
 
+**Teaching enrichment:** Connect the open upper Em landmark with B3–E4–G4 on strings 3/2/1 frets 4/5/3. Compare identical pitches on different strings and a nearest useful target at a seam. Use sequential notes instead of a held grip if necessary; maintain or recover pulse.
+
 **Musical focus:** connect familiar and new territory while retaining musical identity and pulse.  
 **Outcome:** a two-zone piece with a deliberate transition and return.  
 **Readiness:** connect the zones comfortably at a slow pulse, retain a familiar motif through a change, and recover to a secure local gesture.
@@ -82,6 +90,8 @@ Spend the first month in Zone 1, then a full month developing Zone 2 while retai
 **Week 7 — Develop musical evolution.** Stay in Zones 1–2. Consolidate local and horizontal patterns, compare selected stop-map placements and both clave orientations, and try an accent pattern inside a continuous eighth-note surface if comfortable. Develop repeated material through balance, tone, articulation, layer entrances/withdrawal and register. Compare a repeated motif over two harmonic contexts and vary an emotionally significant note. Make a build without requiring more speed.
 
 **Week 8 — Phase synthesis.** Continue Zone 2 practice while integrating both zones into one complete piece. Plan a coherent beginning, development, contrast and return/closure. Vary a section or route on a second performance; use a short companion variation if the piece does not naturally visit both zones. Include deliberate preparation and recovery, rather than force travel for its own sake.
+
+**Teaching enrichment:** Compare register, spacing and inner-voice motion without changing the whole chord vocabulary. Isolate, hear and recombine voices; vary expression or harmonic duration while retaining the motif. Try a second realization with less reliance on diagrams, not a forced metronome-free test.
 
 **Musical focus:** confident use of the two zones, integrated ALTER and expressive musical choice.  
 **Outcome:** a short complete original piece (roughly 2–3 minutes is a suggestion, not a quota) and an alternate realization or section.  
@@ -120,6 +130,8 @@ By the end of Phase 01, the player should be able to demonstrate:
 - At least one complete original composition, with some deliberate variation, presence change, contrast and return or closure.
 
 Use comfortable execution, clear sound and musical understanding as readiness signals rather than arbitrary speed or volume targets. Eight weeks is a plan, not a deadline; extend any sprint where needed. Not all techniques are expected to be mastered at Phase 01 depth.
+
+**Readiness enrichment:** Identify a structural note and a meaningful neighbor or common tone, derive a small variation, and explain what remains recognizable. Listening and comfort govern. No new phase-exit mastery requirement is added.
 
 ## 7. Next deliverable
 

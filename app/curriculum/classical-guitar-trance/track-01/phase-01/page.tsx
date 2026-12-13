@@ -4,7 +4,7 @@ import { Blocks } from '@/components/cgts/Prose'
 import { BASE, CHANNEL_NAME, PHASE, SPRINT, TRACK } from '@/lib/cgts/registry'
 import { metaFor } from '@/lib/cgts/meta'
 import { fromHeading, parseBlocks, readSource, Slugger } from '@/lib/cgts/source'
-import { phase01Sprints } from '@/lib/cgts/track'
+import { phase01Sprints, SPRINT_PROGRESSION } from '@/lib/cgts/track'
 
 export const dynamic = 'force-static'
 export const metadata = metaFor(PHASE)
@@ -58,6 +58,7 @@ export default function Phase01() {
                 <p><strong>Weeks {s.weeks}</strong> · {s.zones}</p>
                 <p>{s.emphasis}</p>
                 <p><strong>Outcome:</strong> {s.outcome}</p>
+                <p className="cg-meta"><strong>Integrated emphasis:</strong> {SPRINT_PROGRESSION.find(r => r.phase === '01' && Number(r.sprint) === s.n)!.emphasis}</p>
               </div>
             ))}
           </div>
@@ -71,8 +72,8 @@ export default function Phase01() {
 
           <h2 className="cg-h cg-h2" id="outline">The approved Phase 01 outline</h2>
           <p className="cg-meta">
-            Phase 01 outline v1.2, approved curriculum baseline (2026-12-12). Detailed sprint exercises exist for Sprint 01
-            only; physical play-testing is still pending.
+            Phase 01 outline v1.3 (2026-12-13), owner-approved with the relational-navigation teaching enrichment. Detailed
+            sprint exercises exist for Sprint 01 only; physical play-testing is still pending.
           </p>
           <Blocks blocks={outline} offset={1} />
           <PrevNext prev={{ label: 'Track 01', href: TRACK }} next={{ label: 'Sprint 01 — Establish the Musical World', href: SPRINT }} />

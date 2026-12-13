@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { Breadcrumbs, Content, Masthead, PrevNext } from '@/components/cgts/Shell'
 import { BASE, CHANNEL_NAME, PHASE, SPRINT, TRACK } from '@/lib/cgts/registry'
 import { metaFor } from '@/lib/cgts/meta'
-import { MONTHS, STRANDS, ZONES } from '@/lib/cgts/track'
+import { MONTHS, SPRINT_PROGRESSION, STRANDS, ZONES } from '@/lib/cgts/track'
 
 export const dynamic = 'force-static'
 export const metadata = metaFor(`${BASE}/journey`)
@@ -49,6 +49,28 @@ export default function Journey() {
             complete musical journey. Phase 03 adds no new territory: all four of its sprints are given to integrated
             fluency, synthesis and creative freedom.
           </p>
+
+          <h2 className="cg-h cg-h2" id="sprints">Sprint by sprint</h2>
+          <p>
+            The approved progression for all twelve sprints. Each entry is a teaching emphasis that ends in a small complete
+            musical journey — not a quota of patterns. Only Phase 01 · Sprint 01 has written lessons.
+          </p>
+          <div className="cg-table" role="region" aria-label="Track 01 sprint progression" tabIndex={0}>
+            <table>
+              <thead><tr><th scope="col">Phase · sprint</th><th scope="col">Weeks</th><th scope="col">Zones</th><th scope="col">Integrated emphasis and outcome</th><th scope="col">Status</th></tr></thead>
+              <tbody>
+                {SPRINT_PROGRESSION.map(s => {
+                  const open = s.phase === '01' && s.sprint === '01'
+                  return (
+                    <tr key={s.phase + s.sprint}>
+                      <th scope="row">{`P${s.phase} · S${s.sprint}`}</th><td>{s.weeks}</td><td>{s.zones}</td><td>{s.emphasis}</td>
+                      <td>{open ? <Link href={SPRINT}>Available</Link> : 'Planned'}</td>
+                    </tr>
+                  )
+                })}
+              </tbody>
+            </table>
+          </div>
 
           <h2 className="cg-h cg-h2" id="zones">Four overlapping zones</h2>
           <div className="cg-table" role="region" aria-label="Fretboard zones" tabIndex={0}>

@@ -8,7 +8,9 @@ import provenance from './source/PROVENANCE.json'
 
 const SOURCE_DIR = path.join(/*turbopackIgnore: true*/ process.cwd(), 'lib/cgts/source')
 
-export type SourceFile = 'sprint-01-teaching-guide.md' | 'sprint-01-establish.md' | 'phase-01-foundations.md'
+export type SourceFile =
+  | 'sprint-01-teaching-guide.md' | 'sprint-01-establish.md'
+  | 'phase-01-foundations.md' | 'phase-02-expansion.md' | 'phase-03-creative-freedom.md'
 
 const cache = new Map<SourceFile, string>()
 

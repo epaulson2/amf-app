@@ -31,11 +31,30 @@ function Table(props: ComponentProps<'table'>) {
   )
 }
 
+/** Markdown images (guide v2.2 workshop figures): mapped to the locally bundled SVG, with a full-size link.
+ * Rendered inside the source paragraph, so only phrasing elements (spans) are used. */
+function SourceImage({ src = '', alt = '' }: ComponentProps<'img'>) {
+  const m = mapHref(typeof src === 'string' ? src : '')
+  if (m.kind === 'private') throw new Error(`CGTS: image source is not publishable: ${src}`)
+  return (
+    <span className="cg-inline-fig" id={/^CGX-\d\d/.test(alt) ? `fig-${alt.slice(0, 6)}` : undefined}>
+      <span className="cg-inline-fig__media" tabIndex={0} role="region" aria-label={`${alt.split(':')[0]} — scrolls sideways on narrow screens`}>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={m.href} alt={alt} loading="lazy" decoding="async" />
+      </span>
+      <span className="cg-inline-fig__meta">
+        <span className="cg-badge cg-badge--supplemental">Supplemental workshop figure</span>
+        <a href={m.href}>Open the full-size image</a>
+      </span>
+    </span>
+  )
+}
+
 export function Md({ text }: { text: string }) {
   return (
     <MDXRemote
       source={text}
-      components={{ a: SourceLink, table: Table }}
+      components={{ a: SourceLink, table: Table, img: SourceImage }}
       options={{ mdxOptions: { format: 'md', remarkPlugins: [remarkGfm] } }}
     />
   )

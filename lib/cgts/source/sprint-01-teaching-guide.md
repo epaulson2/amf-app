@@ -1,7 +1,7 @@
 # T01-P01-S01 — Establish the Musical World
 ## Teaching guide: understanding the music before playing the exercises
 
-**Version:** 2.0 · **Date:** 2026-12-12 · **Scope:** Two-week learning manual with a core reading path and optional expandable teaching chapters.  
+**Version:** 2.2 · **Date:** 2026-12-13 · **Scope:** Two-week learning manual with a core reading path and optional expandable teaching chapters.  
 **Companion:** [Sprint 01 musical syllabus and exact exercise specifications](sprint-01-establish.md).  
 **Baseline:** E natural minor, 4/4, Zone 1 (frets 0–4), one foundational bass family and one melodic motif. The music is original; proposed fingerings and nominal durations have not yet been player-tested.
 
@@ -11,6 +11,8 @@ You already have musical knowledge and guitar experience. This guide does not as
 
 
 **How to read this guide:** Read the core of each chapter first. Open its optional deeper-study sections whenever you want more explanation, worked relationships or listening comparisons. The expansion is reference material, not extra required practice. For the standalone illustrated version, [download the HTML manual](sprint-01-learning-manual.html) and open it in a browser. The musical syllabus and two-week scope are unchanged.
+
+**Optional illustrated workshops (v2.2):** Seven additional source-informed study sections (A–G) are integrated into the appropriate chapters. Each connects the existing musical ideas to a worked listening comparison, guitar realization and personal choice. They deepen understanding; they do not change the musical syllabus, add compulsory exercises or create new readiness gates. Read them when helpful, including as reference during later practice. The original 28 deeper readings remain intact.
 
 ## 1. What makes music feel like trance?
 
@@ -103,6 +105,46 @@ Do not assume silence is simply an absence of music. If a listener recognizes th
 **A composing comparison:** keep the motif and bass for four bars. On the next two bars omit the bass but maintain the internal count. Restore it on the following downbeat. Then try a second version that never removes the bass, but makes the melody softer and the bass less prominent during those two bars. Which contrast is clearer? Does the quieter version preserve the groove better? A partial withdrawal is often sufficient for a musical purpose.
 
 These are our adaptations of the underlying musical functions. We are not claiming a single formula explains all trance styles. Our aim is to develop recognizable material that can support both a steady hypnotic feel and intentional development. When you find a particular transformation that works, note what actually changed rather than inventing an elaborate explanation for it. That observed relationship is more valuable for future improvisation than another abstract label.
+
+</details>
+
+<details>
+<summary>Workshop A — From musical intention to sound</summary>
+
+**Learning purpose.** Choose a musical intention before choosing a fingering. You already know a great deal about music; the task is to translate an imagined sound into a comfortable and repeatable guitar action.
+
+#### The instrument as translator
+
+Callipari distinguishes the music we intend from the mechanism through which we express it (Illustrated Music from Scratch, pp. 23–24). The guitar has multiple locations for some pitches and physical limitations that can influence our decisions. Understanding a sound and having the motor skill to produce it are separate accomplishments. A familiar movement can be easy without expressing a clear intention; a convincing musical idea can still need a simpler physical realization.
+
+For trance, our first question is what the listener should recognize and what should feel different. An unchanging bass can be an intentional musical anchor. A recurring three-note motif need not develop continuously to be meaningful. Musical development begins when a familiar relationship makes a change perceptible. Rhythm and melody are our priorities before additional harmonic sophistication, a teaching choice for this track rather than a universal hierarchy of music.
+
+| Intended effect | Possible action using existing material | Listening question |
+|---|---|---|
+| Continuity | Repeat B0 + M/R0 unchanged | Is the pulse recognizable? |
+| Bring the melody forward | Soften the thumb without changing pitches or onsets | Is the upper line easier to hear? |
+| Open-ended phrase | Retain the final F♯ of M | Does the next E feel like continuation? |
+| Arrival | Use M-home at the same attack positions | Does returning to E change the phrase's direction? |
+
+These are hypotheses, not prescriptions for how everyone must feel. A bass can still dominate through register even if it is quieter. An E ending can feel like continuation rather than closure.
+
+#### A worked experiment: hear, realize, compare
+
+Imagine or sing the approved motif E4–G4–F♯4, then the answer E4–G4–E4. Play both alone on string 1: 0–3–2 and 0–3–0. Use R0, with attacks on beats 1, 2 and 4. The opening minor third and the attack positions remain the same. Only the last pitch changes. Listen particularly to the seam into the next E. Which version makes you want to continue? Which version sounds finished? There is no required answer.
+
+When comfortable, compare the same two choices against the existing B0 pulse. A failure to coordinate the parts is not evidence that the musical idea is wrong. Sing the upper line while tapping the pulse, or play the melody alone. If the sound is clear in your imagination but the guitar gesture is awkward, simplify the physical realization rather than abandon the intention.
+
+A pitch contour explains direction, a guitar diagram explains location, and a rhythmic grid explains time. None of them tells you exactly how expressive the performance should be. Their value is that they allow you to reproduce and then manipulate an idea you understand. Hearing the sound you want comes before collecting more diagrams.
+
+**Foundation:** choose the existing M/M-home comparison or the Chapter 1 dynamic comparison.
+
+**Development (optional):** use the original four-bar miniature. Decide before the fourth bar whether you want to reconnect the cycle or close it. Use the approved choices, not a newly memorized arrangement.
+
+**Exploration (optional):** name a musical intention in your own words and choose one variable to express it. Try it once. If the original better expresses the intention, keep the original.
+
+**Reflect:** What did you intend? What did you actually hear? Which difference was musical and which was caused by physical execution? Choose one quality to keep and one movement to simplify. This is a feedback loop, not an additional readiness gate.
+
+Source and adaptation: Callipari, Illustrated Music from Scratch, pp. 23–24, 45–50 and 114; Magic Glue for Guitar Players, pp. 17–20, 38 and 181. The musical comparisons above are original CGTS adaptations using the existing syllabus.
 
 </details>
 
@@ -237,6 +279,51 @@ The thumb and fingers can also influence perceived voice balance. A large thumb 
 
 </details>
 
+<details>
+<summary>Workshop C — Triad landmarks inside familiar territory</summary>
+
+**Learning purpose.** Find useful relationships inside Zone 1 rather than memorize the fretboard as disconnected positions. This applies Callipari's triad-centered guitar approach without replacing our four-zone framework or adding a compulsory chord-shape inventory.
+
+#### Pitch class, sounding pitch and position
+
+E is a pitch class; E2, E3 and E4 are different sounding pitches related by octaves. A sounding pitch does not specify a location. B3, for example, can be played on string 2 open or string 3 fret 4 within Zone 1. These are nominally the same pitch, with different tone, fretting-hand demands and implications for other voices.
+
+Callipari's first guitar problem is that a six-string chord grip can obscure the distinction between three pitch classes and multiple sounded pitches (Magic Glue, pp. 22–31). For our purposes, a bass E2, a middle B3 and an upper G4 can collectively supply the E-minor triad when they overlap. We do not need a six-string chord grip to think harmonically. If one layer is absent, the actual sounding collection may be smaller, even while Em remains the reference.
+
+![CGX-01: Zone 1 E natural minor map emphasizing E, G and B with sounding octave labels](../../../visual-library/sprint-01-enrichment/CGX-01-zone-1-triad-landmarks.svg)
+
+**How to read the figure.** Large circles are members of the reference Em triad; smaller circles are other E-natural-minor scale tones. The colors use the canonical interval palette relative to E as a pitch class; octave identity is shown by the pitch label. The map is for recognition, not a simultaneous chord or a requirement to memorize every note.
+
+| Landmark | Sounding notes, low to high | String/fret |
+|---|---|---|
+| Bass home | E2 | 6/0 |
+| Moving bass targets | B2, E3 | 5/2, 4/2 |
+| Open upper group | G3, B3, E4 | 3/0, 2/0, 1/0 |
+| Root-position group | E3, G3, B3 | 4/2, 3/0, 2/0 |
+| Alternate B3 | B3 | 3/4 instead of 2/0 |
+
+The open upper group alone is Em/G, because G is the lowest sounding note. Add the low E2 and the lowest note becomes E; the overall chord is then in root position. The three-note group on strings 4, 3 and 2 also has E at the bottom. These demonstrate chord identity, voicing and inversion as distinct ideas. A fretboard shape alone does not determine the inversion of the full texture.
+
+#### Learn a relationship rather than another grip
+
+Callipari's upper-string triad configurations serve as landmarks for finding chord tones (Magic Glue, pp. 40–42). Our first zone permits the open Em group. The next upper-string Em configuration requires fret 5, which is beyond Zone 1 and belongs to later work. Do not extend the reach now.
+
+Slowly spell G3, B3 and E4 one note at a time. Hear their chord-relative roles: minor third, fifth, root. Then spell E3, G3 and B3. The same pitch classes recur but their order and register change. If notes from the first comparison are still ringing, damp them before judging the second. Sequential execution is sufficient for understanding; do not force a simultaneous grip.
+
+Try B3 open and the same pitch at 3/4 in isolation if comfortable. The open string frees the fretting hand, while the fretted note provides a different physical location and possible articulation. Neither is universally preferable. A later arrangement may need one of those strings for another pitch. In the first sprint, keep the core approved locations.
+
+**Foundation:** find E2, E3, E4, B2, B3 and G4 as already specified. Hear E with G and E with B.
+
+**Development (optional):** spell one local Em group and return to M. Notice that M need not spell out all three chord tones: its F♯ is a meaningful color.
+
+**Exploration (optional):** before touching the guitar, imagine an available E, G or B from the map. Find it. Compare the same pitch in two locations or a different octave of the same pitch class. Say which kind of change occurred. Do not combine untested alternative fingerings with other layers.
+
+**Reflect:** Which note is the root of the reference chord? Which is currently lowest? Which locations are available but not sounding? Those questions matter more than speed at identifying every fret.
+
+Source and adaptation: Magic Glue, pp. 22–31, 40–42, 49–54; Illustrated Music from Scratch, pp. 26–31, 89–91. Original CGTS map, pitches and locations checked on paper in standard tuning; physical comfort not verified.
+
+</details>
+
 ## 3. Layer: melody, identity and independence
 
 ### Why a motif is more useful than a scale exercise
@@ -251,6 +338,8 @@ A **contour** is the path of pitch direction and distance. It is not the same as
 | M-home | E4 – G4 – E4 | Same opening, down a minor third to home |
 
 The final F♯ is a whole step above E, so its return to E is not a chromatic leading-tone resolution. You might prefer the unresolved color, the home ending, or alternating the two. The purpose is to notice how a single pitch changes the character of a recognizable phrase.
+
+**Structural notes and neighboring colors.** Brian Callipari's triad-centered teaching offers a useful way to hear this same seed: E–G–B are the reference triad; F♯ is a neighboring scale tone between E and G. A structural note is a note that carries an important role in a particular phrase, not automatically every chord tone. F♯ can itself become important if the phrase emphasizes it. Compare the existing M and M-home endings; hear what is recognizable in both. Do not add a new scale exercise or require an additional melody. The small local relationship is the useful knowledge.
 
 ### What makes voices independent?
 
@@ -338,6 +427,51 @@ These small expressive choices are valuable in their own right. We can build the
 
 </details>
 
+<details>
+<summary>Workshop D — Build melody from structural notes and nearby choices</summary>
+
+**Learning purpose.** Learn how a small pitch vocabulary generates meaningful melodic movement. Chord tones supply orientation, but the identity of a phrase depends on direction, duration, rhythm, context and the notes that receive emphasis.
+
+#### A skeleton and its surrounding territory
+
+Callipari introduces scale tones individually around familiar triads (Magic Glue, pp. 55–63). The E-minor reference skeleton is E–G–B. In E natural minor, the neighbors around E are D and F♯; around G, F♯ and A; around B, A and C. The advantage is not that we have memorized seven more notes; we have organized their relationships to familiar targets.
+
+Structural importance is not synonymous with chord membership. A note may carry the identity of a motif through its length, accent, repetition, melodic peak, opening or ending. Even a note outside the reference triad can be structurally important. A chord tone can merely connect other notes. We are learning to hear roles, not enforce a ban on nonchord tones.
+
+![CGX-02: Passing and neighboring gestures and the approved motif and answer, with string/fret labels](../../../visual-library/sprint-01-enrichment/CGX-02-neighbor-gestures.svg)
+
+**How to read the figure.** Each row shows pitch order and physical realization, not exact durations or metric pitch height. The first three are optional listening comparisons; the last two are our existing motif and answer.
+
+| Gesture | Role |
+|---|---|
+| E4–F♯4–G4 | F♯ connects two different structural pitches by step. |
+| G4–F♯4–G4 | F♯ is a lower neighbor that returns to G. |
+| B3–C4–B3 | C is an upper neighbor that returns to B. |
+| E4–G4–F♯4 | F♯ is the final color of M; no return to G is prescribed. |
+| E4–G4–E4 | The same opening returns to E. |
+
+A passing tone usually joins two different targets by step; a complete neighbor departs from and returns to one target. Mere adjacency to a chord tone is not enough to determine its function. In cyclic M, the G–F♯–E motion across the seam may be heard as a passing gesture. If F♯ is particularly prominent or sustained, it may be a color-bearing pillar. Do not assign a single role without attending to the phrase.
+
+#### Compare the same note in different gestures
+
+Play E–F♯–G on string 1 (0–2–3) in isolation. Then G–F♯–G (3–2–3). The pitch F♯ is unchanged, but the motion surrounding it is different. Next play M (0–3–2). This optional comparison lets you hear where F♯ leads, what precedes it and how the return changes. None of these additional gestures must be memorized or coordinated with the bass.
+
+For the actual practice material, use M and M-home with identical R0 attacks (or the same R1 for both, once learned). Notice whether F♯ or E on beat 4 changes your expectation of the next bar. If you change the rhythm as well, you will no longer be isolating the pitch decision. Compare again with the final F♯ slightly emphasized or softened; keep its nominal duration and timing. Listen to how much the perceived phrase can change without a new note.
+
+The full chromatic approach technique and modal neighbors belong to later work. Here we deliberately stay within E natural minor, with the core four pitch classes unchanged. C4 at 2/1 in the optional B–C–B example is a demonstration, not a new required note.
+
+**Foundation:** hear and play M versus M-home at the existing practice rhythm.
+
+**Development (optional):** choose one passing or neighbor gesture from the figure, play it slowly on the listed string and describe its target. Then return to M.
+
+**Exploration (optional):** imagine a three-note answer using E4, F♯4 and G4. Try it alone at a comfortable pulse. Is it related to M? What stayed recognizable? Retain the existing answer if you prefer it. Check any new combination before adding independent voices.
+
+**Reflect:** What mattered most to your ear: the pitch, direction, length, accent, ending or surrounding chord? This is more useful than merely labeling a tone.
+
+Source and adaptation: Magic Glue, pp. 47–48, 55–63, 96, 180–181; Illustrated Music from Scratch, pp. 164–165. Original CGTS examples, not transcriptions or new syllabus requirements.
+
+</details>
+
 ## 4. Rhythm: separating the reference from the gesture
 
 ### Pulse, subdivision and onset
@@ -353,6 +487,8 @@ Bodzsar uses a binary grid in *The Rhythm Code*: a mark for a note beginning, an
 | Version B: short notes | E | R | G | R | R | R | F♯ | R |
 
 Both versions have the identical attacks (slots 0, 2, 6). Version A sustains; version B stops the sound after each attacked eighth. H is hold; R is rest. The attack pattern is unchanged but the music feels different because its durations and texture changed. The shortened-note example is a listening concept first; do not require difficult damping to make it perfect.
+
+**Ground and Air.** Callipari uses these intuitive names for beat and offbeat placements. Tap the steady quarter-note reference (Ground), then speak the eighth-note subdivisions between taps (Air). R0 attacks on 1, 2 and 4; R1 moves its second attack to &2, while the bass reference remains unchanged. Hear how the upper gesture relates to the same pulse. A note that begins offbeat may ring through the following beat. Ground/Air is a metaphor for onset placement, not a rule about accents, note duration or the Rhythm Code's definition of a stop. The existing grid and clap exercises are sufficient.
 
 ### Additive grouping — why 3+3+2?
 
@@ -443,6 +579,54 @@ Compare a sparse pattern of attacks on 1, &2 and 4 to a stream of eight eighth n
 You can try the concept with spoken syllables or tapped fingers rather than on guitar. Make the three selected accents clearly audible, keeping the other syllables steady. Do you hear the grouping even though all eight pulses sound? Then compare with the sparse version. The two are related at the level of accent placement but not identical at the level of attacks, durations or texture. This distinction is useful in future layered music, where an apparently busy surface may support a simple, recognizable underlying pattern.
 
 We will not add continuous eighth-note playing to the list of mandatory technical outcomes in Sprint 01. It is a listening and exploratory idea that deepens our understanding of R1. The early goal is to feel a stable pulse while recognizing the upper pattern as something that has its own organization. If the groove disappears when you add syncopation, simplify the motor task; the concept itself may already be understood.
+
+</details>
+
+<details>
+<summary>Workshop B — Ground and Air: a reference you can move against</summary>
+
+**Learning purpose.** Make the beat/offbeat relationship intuitive before demanding independent finger coordination. The objective is to hear R0 and R1 over a reliable pulse, not accumulate more patterns.
+
+#### Ground is the reference, Air is a location
+
+Callipari introduces Ground for beat positions and Air for those between them (Illustrated Music from Scratch, pp. 54–64). In our equal eighth-note grid the Ground locations are beats 1, 2, 3 and 4 (slots 0, 2, 4, 6), and the Air locations are &1, &2, &3 and &4 (slots 1, 3, 5, 7). They are locations in time, not assertions about accent, length or quality.
+
+In conventional meter beat 1 often has structural weight; the sounded accents in a particular piece can differ. A backbeat makes beats 2 and 4 prominent. A syncopated offbeat can be the loudest, longest or most memorable event. Our thumb is an audible reference, not an obligation to play every beat loudly. Feel the quarter pulse even when no voice attacks it.
+
+![CGX-03: Ground and Air onset grid, individual placements, combined patterns and exact R0/R1](../../../visual-library/sprint-01-enrichment/CGX-03-ground-air.svg)
+
+**How to read the figure.** Each column is one equal eighth-note slot. Dark markers indicate on-beat attacks; copper markers with a plus indicate offbeat attacks. These are rhythm categories, not interval identities or required accents. Empty markers mean no new onset, not silence. Each row is a separate listening option.
+
+#### Start with one attack and keep the reference
+
+Tap a comfortable quarter pulse. Count all eight slots even when clapping only one. Clap beat 2 once per bar, then move that clap to &2. The foot or count must still mark the same four beats. If the offbeat pulls the foot away from the beat, return to counting only.
+
+Compare the all-Ground and all-Air rows if useful. Both are four equally spaced events; one is half a beat later than the other relative to the underlying reference. The offbeat row is not a new required guitar pattern. A clap, spoken syllable or one open string suffices. When comfortable, hear the second onset of the motif moving from beat 2 in R0 to &2 in R1. The bass and pitches remain the same.
+
+| Comparison | What stays fixed | What changes |
+|---|---|---|
+| Beat 2 versus &2 | Quarter reference, one attack per bar | Onset displaced by one eighth |
+| Ground-only versus Air-only | Four equally spaced attacks | Phase relative to pulse |
+| R0 versus R1 | Three attacks, note order, B0, one-bar length | Second onset; resulting duration/gap relationships |
+| R1 sustained versus shortened | Attack locations | Duration and actual silence |
+
+The last comparison can be made with spoken syllables of different lengths. On guitar, the exact syllabus gives nominal durations to the next attack; shortening is a listening experiment. Do not force difficult simultaneous damping.
+
+#### Offbeat, anticipation and stop
+
+An attack on &4 is an offbeat. If a note arrives before its expected strong-beat placement and carries through the next 1, it may act as an anticipation. Not every offbeat is an anticipation. If the sound stops before beat 1, the offbeat location is unchanged but that sustained anticipation is absent.
+
+In Bodzsar's Rhythm Code, a stop is an attack followed by an empty next attack slot, including across a seam. It is not necessarily silence or damping. In R1 (slots 0, 3, 6) all attacks are stops under that definition, even when notes ring until the next onset. The G4 that begins on &2 carries across beat 3, while the bass can attack beat 3 independently. There is no new G attack on beat 3. The son clave and its stop map remain the separate source concepts described in Chapter 5.
+
+**Foundation:** clap or speak R0 and R1 against the quarter pulse, then apply them to the existing melody as prescribed.
+
+**Development (optional):** isolate the moved second onset on one pitch or by speaking. Reintroduce the bass only when the timing is understood.
+
+**Exploration (optional):** compare a short spoken note on &4 with one carried through the next 1. Keep tapping. Hear the difference between crossing the boundary and reattacking there. Triplets and swing remain later topics; tresillo uses ordinary eighths.
+
+**Reflect:** Can you hear the pulse when the melody is not attacking it? Which variable changed: onset, duration, accent or tempo?
+
+Source and adaptation: Illustrated Music from Scratch, pp. 54–64, 73–77. Source-specific Rhythm Code semantics and exact slots are governed by the CGTS syllabus and Chapter 5. Ground/Air is a metaphor that changes neither.
 
 </details>
 
@@ -794,6 +978,52 @@ The original source encourages training the ear so these relationships can be se
 
 </details>
 
+<details>
+<summary>Workshop E — Independent roles and changing harmonic support</summary>
+
+**Learning purpose.** Hear how unchanged notes can acquire a different musical role when the lower support changes. Deepen the approved Em/Cmaj7 listening demonstration without requiring a chord progression in the first piece.
+
+#### Internal voices and upper structure
+
+Callipari distinguishes an external melody over chords from the melodic movement of the individual voices within chords (Magic Glue, pp. 19, 117–123). On one classical guitar, those roles can coexist. A bass can maintain a reference, an upper voice can convey identity, and a selectively ringing middle note can support the texture. A pedal need not be an independent tune. Each voice has an intended role.
+
+An upper structure is a familiar pitch collection supported by another bass or chord. The example of Em contained within Cmaj7 appears in both books (Illustrated Music from Scratch, p. 153; Magic Glue, p. 65). Our syllabus already provides an exact guitar realization.
+
+![CGX-05: E2 or C3 beneath unchanged E3 G3 B3, with exact fret locations and changed chord identity](../../../visual-library/sprint-01-enrichment/CGX-05-same-upper-structure.svg)
+
+**How to read the figure.** The upper notes and their locations remain identical; E2 changes to C3. Colors are referenced to E in both columns. Their constancy does not mean that chord-relative roles are constant. The vertical layout is schematic. This is the optional slow listening comparison from the syllabus, not a compulsory accompaniment.
+
+| Note | Location | In Em | In Cmaj7 |
+|---|---|---|---|
+| E3 | 4/2 | Root | Major third |
+| G3 | 3/0 | Minor third | Perfect fifth |
+| B3 | 2/0 | Perfect fifth | Major seventh |
+| Bass | E2 at 6/0 or C3 at 5/3 | Root E | Root C |
+
+B remains MI relative to the G-major reference collection. Its interval relative to E as pitch class remains a perfect fifth. Its chord-relative interval becomes a major seventh above C. B is not a member of the C major triad, but it is a member of the actual Cmaj7 voicing. Chord membership depends on the sounding support. This is why the Emotional Map's source stability axis must not be conflated with chord-relative function or perceived minor-tonic stability.
+
+#### Listen to the change without increasing physical difficulty
+
+Slowly arpeggiate E2, E3, G3 and B3 (6/0, 4/2, 3/0, 2/0) and allow compatible notes to resonate. Hear the top B. Release the low E2 before the next example. Then slowly arpeggiate C3, E3, G3 and B3 (5/3, 4/2, 3/0, 2/0). If holding C3 and E3 together feels awkward, play the collection sequentially or imagine the comparison instead; never force a stretch. Do not combine these voicings with the ongoing bass/upper R1 loop.
+
+The chord labels describe the intended collection. During an arpeggio the full voicing is present only when its notes overlap. Unwanted low E in the second example changes the actual bass. Check the strings that are sounding rather than assume the name determines the experience. Repeat or imagine the unchanged B3 over each support. Does its character seem different? When you return to E2, does E still feel like a home? One Cmaj7 does not by itself establish a modulation.
+
+#### Hear each voice's purpose
+
+For the actual B0 + M/R0 seed, play the bass alone and hear its steadiness, then the melody alone and hear its identity. Combine them. If comfortable, try the existing optional B3 response and compare thinner versus fuller texture. A layer that obscures the intended melody can be omitted. This adapts Callipari's isolation test (Magic Glue, pp. 2, 20) to solo guitar without demanding that each voice independently suggest an exact harmonic progression.
+
+**Foundation:** listen to the existing bass and melody separately, then together.
+
+**Development (optional):** compare the Em/Cmaj7 voicings slowly as specified; use a comfortable listening realization rather than force a grip.
+
+**Exploration (optional):** imagine B as a preserved upper note and ask what other supporting chord could contain it. Leave practical new chord combinations for Sprint 02. This is an idea to listen for, not a requirement to reharmonize the piece now.
+
+**Reflect:** What changed: the pitch, position, chord-relative role, supporting bass or texture? Could you retain your melody while changing its musical environment?
+
+Source and adaptation: Magic Glue, pp. 2, 19–20, 65, 117–123; Illustrated Music from Scratch, p. 153. The source Emotional Map distinctions and exact Em/Cmaj7 comparison remain as in CGTS syllabus §6. Paper-checked, not physically tested.
+
+</details>
+
 ## 7. Bring the ideas together in music
 
 ### The smallest combined pattern
@@ -809,6 +1039,10 @@ Use the bass on every quarter. Upper attacks fall on 1, &2 and 4 (R1). The middl
 On 1 and 4, upper and bass attack together. On 2 and 3 the bass moves independently of the upper note. On &2 the upper attacks without a new bass onset. The optional middle responds on &1. The three voices have different musical rhythms, not three competing tempos.
 
 First play the upper motif on the easier beat-aligned R0 (1,2,4) with B0. Then compare R1. Once you can anticipate the next event without looking at the grid, make a deliberate choice: retain the motif and change its last note, or retain its pitches and change its rhythm. The detailed [syllabus §4](sprint-01-establish.md#4-transform--rhythm-derived-from-the-same-pitches) provides string/fret, picking and release specifications.
+
+**Three coordinated views of the same music.** Use the earlier pitch contour (E4–G4–F♯4), the first-string locations (0–3–2) and the R1 timing grid above together. The contour shows pitch direction/distance, the locations specify the instrument, and the grid specifies time, including holds. The pitch sequence alone does not specify duration. The E reference color stays consistent across these views. In the actual exercise the bass is E2 on string 6 open. The optional B3 on string 2 open must retain its own attack and release; if the combination is uncomfortable, omit it as already permitted.
+
+**Listen to the parts.** Play or listen to the bass alone, then the upper motif alone, then their combination. Notice the bass's pulse and the upper voice's identity, not whether both could independently function as complete melodies. Try the optional middle only when useful. This is a listening method for the existing exercise, not an additional performance requirement.
 
 ### How a journey differs from a repeating exercise
 
@@ -900,6 +1134,54 @@ Remember that all these examples are worked out on paper. The actual sound, fing
 
 </details>
 
+<details>
+<summary>Workshop F — Controlled transformation: a small musical decision space</summary>
+
+**Learning purpose.** Make ALTER generative in practice. Begin with the approved seed and identify what remains recognizable while you vary one selected relationship. This requires no additional composition framework or software.
+
+#### One musical event, three coordinated views
+
+Consider the approved B0 + M/R1 two-voice realization. Its bass attacks E2 on every quarter. The melody pitches E4, G4 and F♯4 attack on 1, &2 and 4. Pitch contour, guitar location and time are different descriptions of the same events.
+
+![CGX-04: Metric contour, exact string/fret positions and duration-aware timeline of B0 plus M/R1](../../../visual-library/sprint-01-enrichment/CGX-04-coordinated-seed.svg)
+
+**How to read the figure.** The vertical pitch axis is semitone-scaled and the horizontal placement represents onset time. The location row specifies 1/0, 1/3 and 1/2. In the lower timeline the left edge of each bar marks the attack and its length shows nominal duration; the small white dot identifies the attack end of the bar, not a second event. The optional middle is absent.
+
+The upper nominal durations are 3, 3 and 2 eighth-note slots. The bass has four quarter-note durations, each with a new E2 attack. Use the original syllabus TAB for execution: p+m on 1 and 4, p on 2 and 3, m on &2. The G4 rings across beat 3 while p reattacks E2. At the next downbeat open E4 returns. This is an analytical and performance map of the same approved music. Small physical preparation gaps remain acceptable.
+
+#### A musical comparison is an experiment
+
+Callipari's composition app illustrates the effects of changing individual constraints (Illustrated Music from Scratch, pp. 161–168). We need no new software. The syllabus already provides a decision space. Compare each version with B0 + M/R0 as a reference, not with the preceding variation.
+
+![CGX-06: Controlled variations of B0 plus M/R0 showing pitch order, onset slots and bass support](../../../visual-library/sprint-01-enrichment/CGX-06-controlled-transformations.svg)
+
+| Choice | Preserved | Changed |
+|---|---|---|
+| R0 → R1 | Pitch order, bass, bar length, three upper attacks | Second onset and resulting duration/grouping |
+| M → M-home at R0 | Opening, attacks, bass | Last pitch and home relationship |
+| Softer thumb | Pitches, onsets, nominal duration | Balance and possibly perceived tone |
+| Withdraw bass | Upper pitches, timing, imagined pulse | Audible supporting layer |
+
+For withdrawal, prepare by damping bass at the preceding &4. If the pulse becomes difficult to maintain, use the source E2-on-beat-1 fallback. The isolated R0 texture comparison illustrates the principle; the actual withdrawal bars in Still Current use R1. Follow the exact syllabus table for that piece.
+
+Ask two questions before transforming anything: what is the recognizable identity, and what do I want to sound different? If the answers are unclear, make the choice smaller. Moving a single onset can produce development because the familiar bass persists. Changing one ending can produce contrast because the opening is retained. A deliberate choice to repeat unchanged is valid.
+
+#### Local decisions become musical form
+
+The approved four-bar miniature already connects repetition, an answering phrase and a loop or closing ending. Still Current uses six two-bar sections: establish familiar material, change timing, optionally move bass, optionally enrich presence, withdraw or reduce support, restore the familiar world. That is one realization of ALTER, not its compulsory sequence. Practice each seam at a clear cue and know how to recover. If you lose the combined pattern, return to the simple E2 pulse and optional single E4 as specified.
+
+**Foundation:** compare one approved transformation to its reference.
+
+**Development (optional):** select another row of the figure as a listening comparison, keep the other variables as stable as practical, and then return.
+
+**Exploration (optional):** decide at a familiar seam to repeat the original once more or make a different approved choice. Listen to the whole result. There is no requirement to change every repetition or to introduce new harmony.
+
+**Reflect:** Which relationship was the anchor? Which change made the most meaningful difference? Could you recover without losing the musical thread? Keep one observation for the next session rather than collect another unrelated riff.
+
+Sources and adaptation: Illustrated Music from Scratch, pp. 98, 161–168; Magic Glue, pp. 109–110, 170. Original CGTS diagrams and comparisons use the exact syllabus pitches and attack locations; no new mandatory pattern.
+
+</details>
+
 ## 8. How to study the material over two weeks
 
 Treat these as reading-and-playing modules, not a mandatory daily syllabus. Spend multiple sessions on a chapter if it is new. A 15–25 minute session is only a suggested amount; shorter, rested practice is valid. Don't read every chapter at once or add every variation to the current exercise.
@@ -912,6 +1194,8 @@ Treat these as reading-and-playing modules, not a mandatory daily syllabus. Spen
 | Week 2 early | Chs. 4–5 revisited: 3+3+2, rotations, clave timeline, stops | Hear and play R1 over a familiar pulse; explore other groupings away from guitar |
 | Week 2 middle | Chs. 3, 6, 7 revisited: independent voice, context, expressive control | Add one optional layer or change tone; compare bass withdrawal |
 | Week 2 late | Ch. 7: evolve and return; use familiar material to make two versions | Play the 12-bar study, personalize one relationship and listen back |
+
+**Adjust the difficulty without changing the musical objective.** Start with the minimum playable realization already specified in the syllabus. Develop one relationship using an existing option (a changed ending or rhythm); explore further only if useful and comfortable. Reduce one source of guidance, for example recalling the seed without the diagram, while keeping a metronome if helpful. Listen, compare and return to familiar material. These are practice choices, not new gates or a fixed sequence.
 
 **Recall and apply:** at the end of the sprint, can you explain clave as a five-attack two-bar timeline and tell it apart from tresillo and the broader Rhythm Code? Can you identify a stop even when the note is ringing? Can you hear how a changed ending affects the same motif, and distinguish key-relative identity from chord membership? Can you play the seed, vary it and recover to a stable anchor? These are understanding and musical-use checks, not a formal exam. Use the concepts immediately; retention grows through revisiting them.
 
@@ -983,9 +1267,60 @@ The final miniature is our connection between knowledge and music. Play it in a 
 
 </details>
 
+<details>
+<summary>Workshop G — From guided playing to personal musical choice</summary>
+
+**Learning purpose.** Use the textbook to become less dependent on it. Our target is an expressive small musical journey, not a high score or memorization of every example.
+
+#### Remove one support when useful
+
+Callipari describes progressing from backing tracks to a metronome and greater responsibility for pulse and harmony (Magic Glue, pp. 2, 20, 173–181). For solo classical guitar, external support may instead be the diagram, written arrangement or click. Physical ease and familiar musical anchors also support the player, but these need not disappear. Remove a form of guidance only if it helps the musical goal. A metronome remains valuable, and an unchanged bass can be a deliberate artistic choice.
+
+| Practice situation | What it teaches |
+|---|---|
+| Read the example while hearing it | Connect symbol, sound and gesture. |
+| Recall before looking | Retrieve musical material rather than merely recognize a page. |
+| Play the easier version from memory | Preserve identity while reducing physical demand. |
+| Select a familiar variation | Make a creative choice without replacing everything. |
+| Return to an anchor after losing place | Recover continuity and control. |
+
+These are useful practice modes, not levels that must be passed sequentially.
+
+#### Diagnose the obstacle before making the exercise harder
+
+Suppose B0 + M/R0 works with the diagram but R1 disrupts your pulse. Can you clap 1, &2 and 4 against a quarter tap? Can you sing the existing three pitches with those placements? If the timing relationship makes sense in isolation, the problem may be coordination rather than musical understanding. Use p on 2, m on &2, p on 3 with comfortable open strings to isolate the independent events. Return to the exact motif when the gesture is comfortable. No extra rhythm or faster tempo is needed.
+
+If you can play the seed from the page but forget it later, retrieve E–G–F♯ before checking the diagram. Recall its rhythmic placement separately. Then compare M and M-home. A note relationship may already be familiar to the ear even while movement is still developing. Recognize that progress without increasing the exercise load.
+
+#### Choose a practice depth
+
+Use the existing suggested weekly blocks, with 15–25 minutes as an example rather than a quota. The following are choices within those blocks.
+
+**Foundation:** recall the smallest comfortable version (bass alone, melody alone or the existing B0 + M/R0). Hear the reference; finish with the approved miniature or a manageable portion when comfortable.
+
+**Development (optional):** choose an existing variation, such as M-home or R1. Compare, then return. Reduce voices, locations or tempo if coordination is difficult instead of forcing a movement.
+
+**Exploration (optional):** choose an approved ending, rhythm or presence change at a seam without reading the written route. If a mistake occurs, return to the familiar open-E pulse. No free improvisation, third voice or metronome-free test is required.
+
+Listen back or record if useful. Was the pulse recognizable? Could you hear the motif? Did the change serve the musical experience? Which gesture is easy enough to recall tomorrow? If you did not prefer the variation, keep the original. A personal observation might be: "M-home felt like arrival; the offbeat in R1 floated against the thumb; I lost the pulse after withdrawing bass, so I used E2 on beat 1." That supplies a musical comparison and one manageable task to revisit.
+
+#### What is enough for the first sprint?
+
+The original readiness criteria still govern: recognize the core notes, maintain a comfortable pulse, play B0 + M/R0 and one meaningful transformation, distinguish attack/hold/rest and chord support from key-relative function, clap or vocalize both son clave orientations, and play a small complete journey with a variation and recovery. Extend the practice period where useful. Sprint 02 remains in Zone 1.
+
+Do not confuse familiarity with a page, technical endurance, completing optional reading and musical independence. They are different outcomes. The beginning of freedom is having a few useful choices that you can intentionally hear, select, realize and alter.
+
+Source and adaptation: Magic Glue, pp. 2, 20, 43–44, 104, 109–110, 170, 173–181; Illustrated Music from Scratch, pp. 23 and 50. These are original CGTS practice adaptations, not a guarantee of mastery or a prescribed practice duration.
+
+</details>
+
 ## Source notes and scope
 
 The passages on clave and stops were rechecked against the owner-provided *The Rhythm Code* (Tamas Bodzsar, 2022), pp. 33–38, 45–60 and 93–95. The Emotional Map explanation uses the owner-provided *The Emotional Map of Melody* (Tamas Bodzsar, 2026), pp. 31–39, 57–61, including the p. 58 diagram; see [R1 §2](../../../research/r1-musical-foundations.md#2-source-reconciliation--bodzsar-and-amf) for the previously checked full preference map, additional page references and qualifications. Original source text is not reproduced wholesale. The sources' qualitative models, general musical explanations and CGTS-specific guitar adaptations are distinguished above. [Butler, Turning the Beat Around (2001)](https://mtosmt.org/issues/mto.01.7.6/mto.01.7.6.butler.html) provides the connection to layered/asymmetric EDM rhythm; see the R1 source register for additional musical evidence.
 
-This expanded teaching edition retains the approved two-week scope and original core material. The new readings elaborate the musical relationships, source concepts and technique using the same seeds; deeper readings and comparisons are optional. Additional direct source checks: Rhythm Code pp. 58–64 and 93–98; Emotional Map pp. 27–30 and 91–108. The six-month plan is unchanged. No physical execution or actual listening test is claimed here.
+This expanded teaching edition retains the approved two-week scope and original core material. The new readings elaborate the musical relationships, source concepts and technique using the same seeds; deeper readings and comparisons are optional. Additional direct source checks: Rhythm Code pp. 58–64 and 93–98; Emotional Map pp. 27–30 and 91–108. The six-month geographic and temporal structure is unchanged; the approved teaching enrichments are recorded in the master plan v1.6. No physical execution or actual listening test is claimed here.
 
+
+**Callipari integration (2026-12-13):** Brian Callipari, *Illustrated Music from Scratch*, pp. 23–24, 26–31, 54–64; *Magic Glue for Guitar Players*, pp. 17–20, 55–63, 108–110, 170, 180–181. See the [combined source synthesis](../../../research/callipari-two-book-integration-proposal.md). The added explanations use original CGTS examples and do not change the original exercise specifications, required practice path, 28 optional readings or intended outcomes. No proprietary graphics or book text reproduced.
+
+**Illustrated workshop expansion (v2.2):** Workshops A–G extend the approved two-book synthesis through original explanations, optional listening/practice comparisons and six original SVGs. See the [supplemental visual library](../../../visual-library/sprint-01-enrichment/README.md). All original 28 deeper readings are retained (35 total), the eight chapter structure and syllabus v1.1 are unchanged. No physical play-test or companion media validation is claimed. The workshop letter order follows the conceptual audit, not a prescribed learning sequence.

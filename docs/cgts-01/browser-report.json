@@ -135,7 +135,7 @@
    "sideTop": "56px",
    "h1": 1,
    "tiny_text": 11,
-   "images": 5,
+   "images": 6,
    "console": [],
    "failed": [],
    "shot": "cgts_track-01_phase-01_sprint-01_chapter-02_1440.png"
@@ -149,7 +149,7 @@
    "sideTop": "56px",
    "h1": 1,
    "tiny_text": 10,
-   "images": 2,
+   "images": 3,
    "console": [],
    "failed": [],
    "shot": "cgts_track-01_phase-01_sprint-01_chapter-03_1440.png"
@@ -163,7 +163,7 @@
    "sideTop": "56px",
    "h1": 1,
    "tiny_text": 10,
-   "images": 3,
+   "images": 4,
    "console": [],
    "failed": [],
    "shot": "cgts_track-01_phase-01_sprint-01_chapter-04_1440.png"
@@ -191,7 +191,7 @@
    "sideTop": "56px",
    "h1": 1,
    "tiny_text": 10,
-   "images": 2,
+   "images": 3,
    "console": [],
    "failed": [],
    "shot": "cgts_track-01_phase-01_sprint-01_chapter-06_1440.png"
@@ -205,7 +205,7 @@
    "sideTop": "56px",
    "h1": 1,
    "tiny_text": 11,
-   "images": 1,
+   "images": 3,
    "console": [],
    "failed": [],
    "shot": "cgts_track-01_phase-01_sprint-01_chapter-07_1440.png"
@@ -247,7 +247,7 @@
    "sideTop": "56px",
    "h1": 1,
    "tiny_text": 20,
-   "images": 17,
+   "images": 23,
    "console": [],
    "failed": [],
    "shot": "cgts_track-01_phase-01_sprint-01_read-all_1440.png"
@@ -387,7 +387,7 @@
    "sideTop": null,
    "h1": 1,
    "tiny_text": 11,
-   "images": 5,
+   "images": 6,
    "console": [],
    "failed": [],
    "shot": "cgts_track-01_phase-01_sprint-01_chapter-02_1024.png"
@@ -401,7 +401,7 @@
    "sideTop": null,
    "h1": 1,
    "tiny_text": 10,
-   "images": 2,
+   "images": 3,
    "console": [],
    "failed": [],
    "shot": "cgts_track-01_phase-01_sprint-01_chapter-03_1024.png"
@@ -415,7 +415,7 @@
    "sideTop": null,
    "h1": 1,
    "tiny_text": 10,
-   "images": 3,
+   "images": 4,
    "console": [],
    "failed": [],
    "shot": "cgts_track-01_phase-01_sprint-01_chapter-04_1024.png"
@@ -443,7 +443,7 @@
    "sideTop": null,
    "h1": 1,
    "tiny_text": 10,
-   "images": 2,
+   "images": 3,
    "console": [],
    "failed": [],
    "shot": "cgts_track-01_phase-01_sprint-01_chapter-06_1024.png"
@@ -457,7 +457,7 @@
    "sideTop": null,
    "h1": 1,
    "tiny_text": 11,
-   "images": 1,
+   "images": 3,
    "console": [],
    "failed": [],
    "shot": "cgts_track-01_phase-01_sprint-01_chapter-07_1024.png"
@@ -499,7 +499,7 @@
    "sideTop": null,
    "h1": 1,
    "tiny_text": 20,
-   "images": 17,
+   "images": 23,
    "console": [],
    "failed": [],
    "shot": "cgts_track-01_phase-01_sprint-01_read-all_1024.png"
@@ -643,7 +643,7 @@
    "sideTop": null,
    "h1": 1,
    "tiny_text": 11,
-   "images": 5,
+   "images": 6,
    "console": [],
    "failed": [],
    "shot": "cgts_track-01_phase-01_sprint-01_chapter-02_390.png"
@@ -661,7 +661,7 @@
    "sideTop": null,
    "h1": 1,
    "tiny_text": 10,
-   "images": 2,
+   "images": 3,
    "console": [],
    "failed": [],
    "shot": "cgts_track-01_phase-01_sprint-01_chapter-03_390.png"
@@ -679,7 +679,7 @@
    "sideTop": null,
    "h1": 1,
    "tiny_text": 10,
-   "images": 3,
+   "images": 4,
    "console": [],
    "failed": [],
    "shot": "cgts_track-01_phase-01_sprint-01_chapter-04_390.png"
@@ -714,7 +714,7 @@
    "sideTop": null,
    "h1": 1,
    "tiny_text": 10,
-   "images": 2,
+   "images": 3,
    "console": [],
    "failed": [],
    "shot": "cgts_track-01_phase-01_sprint-01_chapter-06_390.png"
@@ -732,7 +732,7 @@
    "sideTop": null,
    "h1": 1,
    "tiny_text": 11,
-   "images": 1,
+   "images": 3,
    "console": [],
    "failed": [],
    "shot": "cgts_track-01_phase-01_sprint-01_chapter-07_390.png"
@@ -778,7 +778,7 @@
    "sideTop": null,
    "h1": 1,
    "tiny_text": 20,
-   "images": 17,
+   "images": 23,
    "console": [],
    "failed": [],
    "shot": "cgts_track-01_phase-01_sprint-01_read-all_390.png"
@@ -922,7 +922,7 @@
    "sideTop": null,
    "h1": 1,
    "tiny_text": 11,
-   "images": 5,
+   "images": 6,
    "console": [],
    "failed": [],
    "shot": "cgts_track-01_phase-01_sprint-01_chapter-02_320.png"
@@ -940,7 +940,7 @@
    "sideTop": null,
    "h1": 1,
    "tiny_text": 10,
-   "images": 2,
+   "images": 3,
    "console": [],
    "failed": [],
    "shot": "cgts_track-01_phase-01_sprint-01_chapter-03_320.png"
@@ -958,7 +958,7 @@
    "sideTop": null,
    "h1": 1,
    "tiny_text": 10,
-   "images": 3,
+   "images": 4,
    "console": [],
    "failed": [],
    "shot": "cgts_track-01_phase-01_sprint-01_chapter-04_320.png"
@@ -993,7 +993,7 @@
    "sideTop": null,
    "h1": 1,
    "tiny_text": 10,
-   "images": 2,
+   "images": 3,
    "console": [],
    "failed": [],
    "shot": "cgts_track-01_phase-01_sprint-01_chapter-06_320.png"
@@ -1011,7 +1011,7 @@
    "sideTop": null,
    "h1": 1,
    "tiny_text": 11,
-   "images": 1,
+   "images": 3,
    "console": [],
    "failed": [],
    "shot": "cgts_track-01_phase-01_sprint-01_chapter-07_320.png"
@@ -1057,7 +1057,7 @@
    "sideTop": null,
    "h1": 1,
    "tiny_text": 20,
-   "images": 17,
+   "images": 23,
    "console": [],
    "failed": [],
    "shot": "cgts_track-01_phase-01_sprint-01_read-all_320.png"
@@ -1085,22 +1085,22 @@
   "/curriculum/classical-guitar-trance/journey": {
    "status": 200,
    "readings": 0,
-   "text_chars": 3956
+   "text_chars": 6092
   },
   "/curriculum/classical-guitar-trance/track-01": {
    "status": 200,
    "readings": 0,
-   "text_chars": 3526
+   "text_chars": 4484
   },
   "/curriculum/classical-guitar-trance/track-01/phase-01": {
    "status": 200,
    "readings": 0,
-   "text_chars": 19320
+   "text_chars": 22286
   },
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01": {
    "status": 200,
    "readings": 0,
-   "text_chars": 6970
+   "text_chars": 7466
   },
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/week-1": {
    "status": 200,
@@ -1114,23 +1114,23 @@
   },
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-01": {
    "status": 200,
-   "readings": 3,
-   "text_chars": 5603
+   "readings": 4,
+   "text_chars": 5717
   },
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-02": {
    "status": 200,
-   "readings": 4,
-   "text_chars": 9670
+   "readings": 5,
+   "text_chars": 9804
   },
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-03": {
    "status": 200,
-   "readings": 3,
-   "text_chars": 7582
+   "readings": 4,
+   "text_chars": 8323
   },
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-04": {
    "status": 200,
-   "readings": 3,
-   "text_chars": 6768
+   "readings": 4,
+   "text_chars": 7515
   },
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-05": {
    "status": 200,
@@ -1139,28 +1139,28 @@
   },
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-06": {
    "status": 200,
-   "readings": 4,
-   "text_chars": 8710
+   "readings": 5,
+   "text_chars": 8856
   },
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-07": {
    "status": 200,
-   "readings": 3,
-   "text_chars": 9369
+   "readings": 4,
+   "text_chars": 10502
   },
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-08": {
    "status": 200,
-   "readings": 3,
-   "text_chars": 5466
+   "readings": 4,
+   "text_chars": 6113
   },
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/reference": {
    "status": 200,
    "readings": 0,
-   "text_chars": 33043
+   "text_chars": 35461
   },
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/read-all": {
    "status": 200,
-   "readings": 28,
-   "text_chars": 153206
+   "readings": 35,
+   "text_chars": 187406
   },
   "native_disclosure_opens": true
  },
@@ -1185,9 +1185,9 @@
  "print": {
   "globalNav": "none",
   "side": "none",
-  "openReadings": 28,
+  "openReadings": 35,
   "bg": "rgb(255, 255, 255)",
-  "pdf_bytes": 3056323
+  "pdf_bytes": 3303945
  },
  "regression": {
   "/": [

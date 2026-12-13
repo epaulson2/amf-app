@@ -12,6 +12,7 @@ import { readSource, splitGuide, walk, section, type Block } from '../lib/cgts/s
 import { chapterBlocks, chapters, routes, weekBlocks, syllabusExcerpt, mapHref } from '../lib/cgts/registry'
 import { FIGURES, ASSET_IDS, PLACEMENTS } from '../lib/cgts/figures'
 import provenance from '../lib/cgts/source/PROVENANCE.json'
+import { phase01Sprints, plannedSprints, SPRINT_PROGRESSION } from '../lib/cgts/track'
 
 const SYL = readSource('sprint-01-establish.md')
 const GUIDE = readSource('sprint-01-teaching-guide.md')
@@ -34,9 +35,13 @@ test('vendored sources match provenance hashes and the upstream blobs named in t
     const blob = createHash('sha1').update(Buffer.concat([Buffer.from(`blob ${raw.length}\0`), raw])).digest('hex')
     assert.equal(blob, f.upstream_blob, `${f.file} git blob`)
   }
+  // CGTS-01E inputs: guide v2.2, Phase 01 v1.3, Phase 02/03 v1.0 — and the syllabus v1.1 blob, unchanged since CGTS-01.
   assert.deepEqual(provenance.files.map(f => f.upstream_blob).sort(), [
-    '951c3f7e315ff5f5016428ae00abe1e064bdc45a', 'b3bdeafadce684e1bad62281a97e3f8b8e1664d8', 'd55b4eb2078b7724470765517e0a7d623d84e4a1',
+    'bbe6eded9dac84392eace6381fc28108cecab847', 'b3bdeafadce684e1bad62281a97e3f8b8e1664d8', '1a412120ed5c2041e1ccb3621ae89bdf6d92f705',
+    '4fdb09a5b0f1f82fc5606afe0176ca75184ee712', '2314f7de31d1e820dbbd278f72977931ed2ca670',
   ].sort())
+  assert.equal(createHash('sha256').update(readFileSync('lib/cgts/source/sprint-01-establish.md')).digest('hex'),
+    '9f0d6d61a73a569d67a055a2db6207e86d6bc15ece0fa2d1779ecb5575f50a31', 'syllabus v1.1 byte-unchanged')
 })
 
 test('tuning and every core string/fret position resolve to the stated sounding pitch', () => {
@@ -139,7 +144,53 @@ test('interval palette and colour mapping', () => {
   assert.deepEqual(['E4', 'F♯4', 'G4', 'B3'].map(intervalFromE), [0, 2, 3, 7])
 })
 
-test('guide splits into exactly 8 chapters with 28 deeper readings (3/4/3/3/5/4/3/3), no text lost', () => {
+const V20_READINGS = [
+  "Why a repeated sound can become a musical world",
+  "Three timescales: beat, loop and journey",
+  "Energy, expectation and the art of taking things away",
+  "Tonal home, reference triad and the actual sounding chord",
+  "Why a pedal and a moving ostinato belong to the same family",
+  "Navigating Zone 1 through landmarks rather than memorizing every fret",
+  "The classical-guitar sound: preparation, attack and release",
+  "What gives a motif identity? Pitch, contour and time",
+  "Independent voices: simultaneous, separate and sustained events",
+  "Presence, balance and complementary roles",
+  "How to read the rhythmic grid as a musician, not a sequencer",
+  "Additive grouping, maximal evenness and cyclic phase",
+  "Pulse, metrical weight, syncopation and accents",
+  "The role of clave in a musical ensemble",
+  "Build the two-bar timeline one side at a time",
+  "Bodzsar's stops: a precise way to analyze rhythmic placement",
+  "Reading the original stop-placement map without turning it into a rulebook",
+  "Anticipation, accents and hidden rhythmic layers",
+  "From note names to musical roles: three perspectives",
+  "How Bodzsar's stability axis works, especially in minor",
+  "The four regions: how chord support changes the meaning of an axis",
+  "Pillar notes, arrival and designing an emotional phrase",
+  "From separate parts to a complete musical texture",
+  "How ALTER generates a form without becoming a fixed recipe",
+  "Listening back: evaluate musical intent, not a scorecard",
+  "How to use a small musical vocabulary for two weeks",
+  "Separate knowing, hearing and doing",
+  "A personal creative notebook and meaningful readiness"
+]
+
+test('guide v2.2: 8 chapters, 35 readings (4/5/4/4/5/5/4/4) = all 28 v2.0 readings + workshops A–G in mapped chapters', () => {
+  const per = chapters().map(c => { const s: string[] = []; walk(chapterBlocks(c.slug), b => { if (b.kind === 'details') s.push(b.summary) }); return s })
+  assert.deepEqual(per.map(s => s.length), [4, 5, 4, 4, 5, 5, 4, 4])
+  const all = per.flat()
+  assert.equal(all.length, 35)
+  assert.equal(V20_READINGS.length, 28)
+  for (const r of V20_READINGS) assert.ok(all.includes(r), `v2.0 reading lost: ${r}`)
+  const where = (w: string) => per.findIndex(s => s.some(x => x.startsWith(`Workshop ${w} — `))) + 1
+  assert.deepEqual(['A', 'C', 'D', 'B', 'E', 'F', 'G'].map(where), [1, 2, 3, 4, 6, 7, 8])
+  assert.equal(all.filter(s => /^Workshop [A-G] — /.test(s)).length, 7)
+  assert.ok(!per[4].some(s => s.startsWith('Workshop')), 'chapter 5 has no workshop')
+  // Each workshop sits after the chapter's original readings (inside its deeper-study section).
+  per.forEach(s => { const k = s.findIndex(x => x.startsWith('Workshop')); if (k >= 0) assert.equal(k, s.length - 1) })
+})
+
+test('guide splits into exactly 8 chapters, no text lost', () => {
   const g = splitGuide()
   assert.equal(g.chapters.length, 8)
   const counts = g.chapters.map(c => {
@@ -147,8 +198,8 @@ test('guide splits into exactly 8 chapters with 28 deeper readings (3/4/3/3/5/4/
     walk(chapterBlocks(c.slug), b => { if (b.kind === 'details') n++ })
     return n
   })
-  assert.deepEqual(counts, [3, 4, 3, 3, 5, 4, 3, 3])
-  assert.equal(counts.reduce((a, b) => a + b), 28)
+  assert.deepEqual(counts, [4, 5, 4, 4, 5, 5, 4, 4])
+  assert.equal(counts.reduce((a, b) => a + b), 35)
   // Reassembling the pieces reproduces the source exactly.
   const re = ['# ' + g.title, '## ' + g.subtitle, g.preamble, ...g.chapters.flatMap(c => [`## ${c.heading}`, c.body]), '## Source notes and scope', g.sourceNotes].join('\n')
   assert.equal(re, GUIDE)
@@ -185,7 +236,7 @@ test('18 unique asset IDs accounted for, files and hashes match the manifest, co
   for (const c of prov.corrections) {
     assert.equal(createHash('sha256').update(readFileSync(`public/cgts/month-01/${c.corrected_file}`)).digest('hex'), c.corrected_sha256)
   }
-  for (const f of FIGURES.filter(x => x.src)) assert.ok(pub.includes(f.src!.split('/').pop()!), f.id)
+  for (const f of FIGURES.filter(x => x.src && !x.inline)) assert.ok(pub.includes(f.src!.split('/').pop()!), f.id)
   // Figures that differ from the seed must never be presented as core.
   for (const id of ['CG-04', 'CG-05', 'CG-17']) assert.equal(FIGURES.find(f => f.id === id)!.status, 'example')
   for (const id of ['CG-16', 'CG-18']) assert.equal(FIGURES.find(f => f.id === id)!.status, 'supplemental')
@@ -201,6 +252,41 @@ test('18 unique asset IDs accounted for, files and hashes match the manifest, co
   for (const f of pub.filter(p => p.endsWith('.svg'))) {
     assert.doesNotMatch(readFileSync(`public/cgts/month-01/${f}`, 'utf8'), /<script|javascript:|href="http|<foreignObject|onload=/i, f)
   }
+})
+
+test('six CGX workshop SVGs: blobs match AMF README, one Markdown image each in its workshop, safe, mapped locally', () => {
+  const prov = JSON.parse(readFileSync('lib/cgts/assets-provenance.json', 'utf8')).supplemental_sprint01
+  const blobs: Record<string, string> = {
+    'CGX-01': 'e8bf21f3a309d0abdd83034267f9dadd77f57f77', 'CGX-02': '200fbd4e8b2226eba1da7bf7478ade326fe56284',
+    'CGX-03': '7ca027fa38fd864f61d80f00ce8d03840cb222f6', 'CGX-04': 'dedf152084becc56e6a5128bc957453cbae5acec',
+    'CGX-05': 'f8afd63969b75c89e7f22a3f8c7114ead7da5b41', 'CGX-06': '338547b2e880cd8ee8c07102af7bc633c33dee63',
+  }
+  assert.equal(prov.assets.length, 6)
+  for (const a of prov.assets) {
+    const raw = readFileSync(`public/cgts/sprint-01-enrichment/${a.file}`)
+    const blob = createHash('sha1').update(Buffer.concat([Buffer.from(`blob ${raw.length}\0`), raw])).digest('hex')
+    assert.equal(blob, blobs[a.id], a.id)
+    assert.doesNotMatch(raw.toString(), /<script|javascript:|href="http|<foreignObject|onload=|<image/i, a.id)
+  }
+  const expected: Record<string, number> = { 'CGX-01': 2, 'CGX-02': 3, 'CGX-03': 4, 'CGX-04': 7, 'CGX-05': 6, 'CGX-06': 7 }
+  for (const [id, n] of Object.entries(expected)) {
+    const body = splitGuide().chapters[n - 1].body
+    assert.equal(body.split(`/${id}-`).length - 1, 1, `${id} once in chapter ${n}`)
+    const img = new RegExp(`!\\[${id}:[^\\]]+\\]\\(([^)]+)\\)`).exec(body)!
+    assert.deepEqual(mapHref(img[1]), { kind: 'internal', href: `/cgts/sprint-01-enrichment/${img[1].split('/').pop()}` })
+    assert.equal(FIGURES.find(f => f.id === id)!.status, 'workshop')
+  }
+  assert.equal(new Set([...ASSET_IDS, ...Object.keys(blobs)]).size, 24)
+  assert.equal(mapHref('../../../visual-library/sprint-01-enrichment/README.md').kind, 'private')
+})
+
+test('Phase 02/03 outlines parse to four planned sprints each; master v1.6 progression has 12 sprints, only P01 S01 open', () => {
+  const p2 = plannedSprints('phase-02-expansion.md'), p3 = plannedSprints('phase-03-creative-freedom.md')
+  assert.deepEqual(p2.map(s => s.weeks), ['9–10', '11–12', '13–14', '15–16'])
+  assert.deepEqual(p3.map(s => s.weeks), ['17–18', '19–20', '21–22', '23–24'])
+  assert.deepEqual(p2.map(s => s.zones), ['1–3', '1–3', '1–4', '1–4'])
+  assert.equal(SPRINT_PROGRESSION.length, 12)
+  assert.deepEqual(phase01Sprints().map(s => s.status), ['open', 'planned', 'planned', 'planned'])
 })
 
 test('placement map resolves and every chapter has its required figures', () => {
@@ -230,10 +316,11 @@ test('18 routes; source links map to site routes, private research records are n
   assert.equal(routes().length, 18)
   assert.equal(new Set(routes().map(r => r.path)).size, 18)
   assert.equal(chapters().length, 8)
-  const links = [...GUIDE.matchAll(/\]\(([^)]+)\)/g), ...SYL.matchAll(/\]\(([^)]+)\)/g), ...readSource('phase-01-foundations.md').matchAll(/\]\(([^)]+)\)/g)].map(m => m[1])
+  const links = [...GUIDE.matchAll(/\]\(([^)]+)\)/g), ...SYL.matchAll(/\]\(([^)]+)\)/g), ...readSource('phase-01-foundations.md').matchAll(/\]\(([^)]+)\)/g),
+    ...readSource('phase-02-expansion.md').matchAll(/\]\(([^)]+)\)/g), ...readSource('phase-03-creative-freedom.md').matchAll(/\]\(([^)]+)\)/g)].map(m => m[1])
   for (const l of links) {
     const m = mapHref(l)
-    if (/research|master-research-plan/.test(l)) assert.equal(m.kind, 'private', l)
+    if (/research|master-research-plan|visual-library\/.*\.md$/.test(l)) assert.equal(m.kind, 'private', l)
     else assert.notEqual(m.kind, 'private', l)
   }
   assert.ok(section(SYL, '4. Transform').includes('R0 — even-beat placement'))

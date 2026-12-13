@@ -63,3 +63,44 @@ Evidence: `docs/cgts-01/inventory-report.json`, `browser-report.json`, `shots/`.
 - Approved archive SVG labels keep their locked styling; small white labels on E/F♯ fills are below 4.5:1 at phone sizes (dense figures keep a legible minimum width and scroll inside the figure; full-size link and exact adjacent tables provided).
 - Chapter pages print only opened readings; use read-all for a complete printout.
 - Sprint 02–04 and Phases 02–03 are roadmap only (marked Planned, unlinked).
+
+---
+
+# CGTS-01E — textbook enrichment delta (2026-12-13)
+
+**Contract:** AMF `implementation/CGTS-01E-TEXTBOOK-ENRICHMENT.md` at AMF `281a286`. Same branch/worktree as CGTS-01; no new channel or branch.
+**Baseline state found:** CGTS-01 commit `2e226bb` was already on `origin/feat/cgts-01-learning-channel-20261213` (not pending); worktree clean, branch has no `.github/`, no repo hooks; Actions untouched (workflow 368242248 reports `deleted`).
+**Status:** implementation verified locally on a production standalone artifact = **true** · merged = **false** · live verified = **false**.
+
+## Inputs (all blob ids verified equal to the contract)
+
+| File | Version | Blob |
+|---|---|---|
+| sprint-01-teaching-guide.md | 2.2 | `bbe6ede` |
+| sprint-01-establish.md | 1.1 (byte-unchanged, sha256 `9f0d6d61…`) | `b3bdeaf` |
+| phase-01-foundations.md | 1.3 | `1a41212` |
+| phase-02-expansion.md / phase-03-creative-freedom.md | 1.0 (new, vendored) | `4fdb09a` / `2314f7d` |
+| master plan | 1.6 — §8 sprint progression restated in `lib/cgts/track.ts`; plan itself not vendored | `03ad87e` |
+| CGX-01…06 SVGs | AMF `visual-library/sprint-01-enrichment` (git) → `public/cgts/sprint-01-enrichment/` | blobs = AMF README table |
+
+v2.2 retains every v2.0 line except the version line and one expanded source-note paragraph. The 18-asset Drive archive was not re-downloaded or changed.
+
+## Changes
+
+- Content snapshot and provenance updated; same renderer, routes, native disclosures and read-all. Workshops A→1, C→2, D→3, B→4, E→6, F→7, G→8, each the last reading of its chapter; chapter 5 unchanged (5).
+- Markdown images mapped by the existing pipeline to the bundled CGX SVGs (alt preserved, rendered once, full-size link, legible-width scrolling on phones); `visual-library/*.md` and the Callipari research record render as unlinked "not published" text.
+- Journey: 12-row approved sprint progression (only P01·S01 available). Track 01: Phase 02/03 summaries from the new outlines and per-phase sprint lists parsed from them (Planned, unlinked). Phase 01: v1.3 outline (incl. teaching enrichments) and each sprint's integrated emphasis.
+- Figure index: 24 approved asset IDs (18 + CGX-01…06 as "Supplemental workshop figure (optional)") plus the 4 source-derived diagrams. No exercise, route, readiness gate or musical fact changed.
+
+## Verification (actual results)
+
+| Check | Result |
+|---|---|
+| tsc / scoped eslint / `next build` | pass / 0 problems / pass (same 2 pre-existing warnings) |
+| `tests/cgts.test.mts` | **20/20** — prior fidelity tests unchanged and passing on v2.2; new: blobs, syllabus sha, 35 = 4/5/4/4/5/5/4/4, all 28 v2.0 reading titles present, workshop→chapter map, CGX blobs/safety/one image each, Phase 02/03 parse, 12-sprint progression |
+| `npm run test:soundscape` | 38/39 — same pre-existing `visual.test.mts` #22 failure as base |
+| Inventory on standalone | 18/18 routes 200; 1254/1254 guide text units on chapters and read-all; 35/35 readings (35 open on read-all); 6/6 workshop images in mapped chapters; 332/332 syllabus units; 52 internal paths + fragments resolve |
+| Playwright | 72 route×width checks, 0 failures; JS-off 18/18; 200% zoom no overflow; print hides chrome, 35 readings open; all 7 workshops captured at 1440/1024/390/320 with no page overflow (`shots-01e/`) |
+| Regression vs live | `/`, Ajourné (+weeks 1–2), semester-1, ted-greene, systems identical main text; `/curriculum` differs only by the CGTS tile |
+
+Limitations unchanged: no physical play-testing; dense CGX/archive figures scroll inside the figure on phones (full-size link and adjacent "How to read the figure" text provided).

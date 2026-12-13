@@ -2,12 +2,17 @@ import Link from 'next/link'
 import { Breadcrumbs, Content, Masthead, PrevNext } from '@/components/cgts/Shell'
 import { BASE, CHANNEL_NAME, PHASE, SPRINT, TRACK } from '@/lib/cgts/registry'
 import { metaFor } from '@/lib/cgts/meta'
-import { PHASES, STRANDS, ZONES } from '@/lib/cgts/track'
+import { phase01Sprints, plannedSprints, PHASES, STRANDS, ZONES } from '@/lib/cgts/track'
 
 export const dynamic = 'force-static'
 export const metadata = metaFor(TRACK)
 
 export default function Track01() {
+  const sprintsByPhase: Record<string, { n: number; title: string; weeks: string; outcome: string; href?: string }[]> = {
+    '01': phase01Sprints(),
+    '02': plannedSprints('phase-02-expansion.md'),
+    '03': plannedSprints('phase-03-creative-freedom.md'),
+  }
   return (
     <>
       <Masthead current="track" />
@@ -46,12 +51,21 @@ export default function Track01() {
                 <h3>{p.href ? <Link href={p.href}>Phase {p.n} — {p.name}</Link> : <>Phase {p.n} — {p.name}</>}</h3>
                 <p><strong>Weeks {p.weeks}</strong> · {p.zones}</p>
                 <p>{p.summary}</p>
+                <ol className="cg-sprintlist">
+                  {sprintsByPhase[p.n].map(s => (
+                    <li key={s.n}>
+                      {s.href ? <Link href={s.href}>Sprint 0{s.n} — {s.title}</Link> : <>Sprint 0{s.n} — {s.title} <span className="cg-planned">Planned</span></>}
+                      <span className="cg-sprintlist__weeks"> · weeks {s.weeks}</span>
+                    </li>
+                  ))}
+                </ol>
               </div>
             ))}
           </div>
           <p>
             Each phase is eight weeks of four two-week sprints, and sprint numbering restarts in every phase. Phase 02 and
-            Phase 03 are the approved direction; their lessons have not been written and are not published.
+            Phase 03 have approved outlines; their lessons have not been written and are not published. The{' '}
+            <Link href={`${BASE}/journey#sprints`}>sprint-by-sprint progression</Link> shows the planned emphasis of every sprint.
           </p>
 
           <h2 className="cg-h cg-h2" id="zones">Four zones</h2>

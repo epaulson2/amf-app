@@ -266,5 +266,47 @@
    "corrected_sha256": "eb4657da52c34185e104884aa7e170124a4e27b14be4c534e3db9e29b22ac939",
    "reason": "Lower D-sharp/harmonic-minor/B-major panel is beyond Sprint 01 core (E natural minor only). Chapter 2 uses the natural-minor portion; subtitle adjusted. The uncropped original is indexed on the reference page as supplemental future context."
   }
- ]
+ ],
+ "supplemental_sprint01": {
+  "source": "epaulson2/AMF 281a286 visual-library/sprint-01-enrichment (git, not Drive); original CGTS diagrams, not part of the 18-asset archive",
+  "served_dir": "public/cgts/sprint-01-enrichment",
+  "assets": [
+   {
+    "id": "CGX-01",
+    "file": "CGX-01-zone-1-triad-landmarks.svg",
+    "git_blob": "e8bf21f3a309d0abdd83034267f9dadd77f57f77",
+    "sha256": "1cc8d42c474daa8fc68d2395972552e29fc8bd4ae81f781d48738e99fd62a9b7"
+   },
+   {
+    "id": "CGX-02",
+    "file": "CGX-02-neighbor-gestures.svg",
+    "git_blob": "200fbd4e8b2226eba1da7bf7478ade326fe56284",
+    "sha256": "b1f8bf9d63f5b828612399f0a5773c8c398e2dffdaff6e038731bedb56c34c25"
+   },
+   {
+    "id": "CGX-03",
+    "file": "CGX-03-ground-air.svg",
+    "git_blob": "7ca027fa38fd864f61d80f00ce8d03840cb222f6",
+    "sha256": "4ee1f460350aaf5c9ce537a71814e7de51acda5781f3945f8e1ee57818e24c23"
+   },
+   {
+    "id": "CGX-04",
+    "file": "CGX-04-coordinated-seed.svg",
+    "git_blob": "dedf152084becc56e6a5128bc957453cbae5acec",
+    "sha256": "c1025b6d47d5fc0e7e11c22e373591222dd7f53786d81b6ac0c61edf3ea1d328"
+   },
+   {
+    "id": "CGX-05",
+    "file": "CGX-05-same-upper-structure.svg",
+    "git_blob": "f8afd63969b75c89e7f22a3f8c7114ead7da5b41",
+    "sha256": "a100bd7a5f356a336ca00d4b5f3e2a6982d60e547494c1951d8a7c742961d6fe"
+   },
+   {
+    "id": "CGX-06",
+    "file": "CGX-06-controlled-transformations.svg",
+    "git_blob": "338547b2e880cd8ee8c07102af7bc633c33dee63",
+    "sha256": "4affeb11c0bcf95215ab0dc131e5ea80d2e219dc53db503b59f67dc5acdbdf4a"
+   }
+  ]
+ }
 }

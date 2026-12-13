@@ -34,6 +34,7 @@ class Page(HTMLParser):
         self.h1 = 0
         self.skip = 0
         self.plain = ''
+        self.raw = ''
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -60,6 +61,7 @@ def parse(body):
     p = Page()
     p.feed(body)
     p.plain = norm(''.join(p.text))
+    p.raw = body
     return p
 
 
@@ -72,6 +74,9 @@ def strip_md(line):
     line = re.sub(r'^#+ ', '', line)
     line = re.sub(r'^<summary>(.*)</summary>$', r'\1', line)
     # Private research-record links render as text plus an explicit note; every other link keeps its text.
+    if line.startswith('!['):
+        return ''  # Markdown images are checked separately as <img> elements
+    line = re.sub(r'\[([^\]]+)\]\(([^)]*visual-library/[^)]*\.md)\)', r'\1 (CGTS visual-library record — not published on this site)', line)
     line = re.sub(r'\[([^\]]+)\]\(([^)]*(?:research/|master-research-plan)[^)]*)\)', r'\1 (CGTS research record — not published on this site)', line)
     line = re.sub(r'\[([^\]]+)\]\((https?://[^)]+)\)', r'\1 (external site)', line)  # visually-hidden suffix
     line = re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', line)
@@ -127,7 +132,10 @@ for n, title, body in chapters():
     src_h3 = re.findall(r'^### (.+)$', body, flags=re.M)
     units = source_units(body)
     missing = [u for u in units if u not in p.plain]
-    rec = {'chapter': n, 'title': title, 'details_src': src_details, 'details_page': p.tags.get('details', 0) - 1,
+    imgs_src = re.findall(r'!\[[^\]]*\]\([^)]*/(CGX-[^)/]+\.svg)\)', body)
+    imgs_page = [s for s in imgs_src if f'/cgts/sprint-01-enrichment/{s}' in p.raw]
+    workshops = re.findall(r'<summary>(Workshop [A-G]) ', body)
+    rec = {'chapter': n, 'workshops': workshops, 'workshop_images_src': imgs_src, 'workshop_images_page': len(imgs_page), 'title': title, 'details_src': src_details, 'details_page': p.tags.get('details', 0) - 1,
            'summaries_page': p.tags.get('summary', 0) - 1, 'tables_src_guide': src_tables, 'tables_page': p.tags.get('table', 0),
            'headings_src': len(src_h3), 'headings_missing': [h for h in src_h3 if norm(h) not in p.plain],
            'text_units': len(units), 'text_missing': missing[:5], 'text_missing_count': len(missing),
@@ -135,7 +143,7 @@ for n, title, body in chapters():
     # one extra <details> on every sprint page is the compact contents disclosure
     total_details += rec['details_page']
     report['chapters'].append(rec)
-    if rec['details_page'] != src_details or rec['headings_missing'] or missing or rec['tables_page'] < src_tables:
+    if rec['details_page'] != src_details or rec['headings_missing'] or missing or rec['tables_page'] < src_tables or len(imgs_page) != len(imgs_src):
         report['failures'].append(f'chapter {n} inventory mismatch')
 
 # ---- Full manual: every chapter's units, all readings open -----------------------------------------------------
@@ -144,9 +152,9 @@ ra = pages[SP + '/read-all']
 all_units = [u for _, _, b in chapters() for u in source_units(b)]
 ra_missing = [u for u in all_units if u not in ra.plain]
 open_details = len(re.findall(r'<details[^>]*\bopen\b', ra_body))
-report['read_all'] = {'details': ra.tags.get('details', 0) - 1, 'details_open': open_details, 'text_units': len(all_units),
+report['read_all'] = {'details': ra.tags.get('details', 0) - 1, 'details_open': open_details, 'workshop_images': len(set(re.findall(r'/cgts/sprint-01-enrichment/(CGX-[^"]+\.svg)', ra_body))), 'text_units': len(all_units),
                       'text_missing_count': len(ra_missing), 'figures': ra.tags.get('figure', 0)}
-if report['read_all']['details'] != 28 or open_details < 28 or ra_missing:
+if report['read_all']['details'] != 35 or open_details < 35 or ra_missing:
     report['failures'].append('read-all inventory mismatch')
 notes = source_units(GUIDE.split('## Source notes and scope')[1])
 ref = pages[SP + '/reference']

@@ -103,6 +103,9 @@ export function mapHref(href: string): MappedLink {
   if (base === 'sprint-01-teaching-guide.md') return { kind: 'internal', href: SPRINT }
   if (base === 'sprint-01-learning-manual.html') return { kind: 'internal', href: `${SPRINT}/read-all` }
   if (base === 'phase-01-foundations.md') return { kind: 'internal', href: PHASE }
+  // Supplemental Sprint 01 SVGs (CGX-01..06) are bundled locally; other visual-library records stay private.
+  if (/visual-library\/sprint-01-enrichment\/CGX-[^/]+\.svg$/.test(file)) return { kind: 'internal', href: `/cgts/sprint-01-enrichment/${base}` }
+  if (/visual-library\//.test(file)) return { kind: 'private', note: 'CGTS visual-library record — not published on this site' }
   if (/research\/|master-research-plan\.md/.test(file)) {
     return { kind: 'private', note: 'CGTS research record — not published on this site' }
   }

@@ -71,8 +71,9 @@ export default function Reference() {
 
           <h2 className="cg-h cg-h2" id="figure-index">Figure index</h2>
           <p>
-            All 18 approved Month 01 assets are accounted for below, together with the four diagrams drawn for Sprint 01
-            from the syllabus data. Labels say whether a figure is core, optional, reference, supplemental (beyond Sprint
+            All 24 approved asset IDs are accounted for below — the 18 Month 01 assets and the six supplemental workshop
+            figures (CGX-01…06) added with guide v2.2 — together with the four diagrams drawn for Sprint 01 from the
+            syllabus data. Labels say whether a figure is core, optional, reference, supplemental (beyond Sprint
             01 core) or an additional example that uses different material from the required seed.
           </p>
           <div className="cg-table" role="region" aria-label="Figure index" tabIndex={0}>

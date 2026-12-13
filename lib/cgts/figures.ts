@@ -1,8 +1,9 @@
-// CGTS Sprint 01 figure registry: the 18 approved Month 01 assets (each accounted for) plus four deterministic
+// CGTS Sprint 01 figure registry: the 18 approved Month 01 assets and the 6 guide v2.2 workshop SVGs (24 approved
+// asset IDs, each accounted for) plus four deterministic
 // diagrams generated from lib/cgts/music.ts. Status is explicit so that a broader Month 01 illustration is never
 // presented as the required Sprint 01 exercise.
 
-export type FigureStatus = 'core' | 'overview' | 'optional' | 'reference' | 'supplemental' | 'example'
+export type FigureStatus = 'core' | 'overview' | 'optional' | 'reference' | 'supplemental' | 'example' | 'workshop'
 
 export const STATUS_LABEL: Record<FigureStatus, string> = {
   core: 'Core figure',
@@ -11,6 +12,7 @@ export const STATUS_LABEL: Record<FigureStatus, string> = {
   reference: 'Reference',
   supplemental: 'Supplemental context — beyond Sprint 01 core',
   example: 'Additional listening example (not the required seed)',
+  workshop: 'Supplemental workshop figure (optional)',
 }
 
 export type Figure = {
@@ -32,6 +34,8 @@ export type Figure = {
   correction?: string
   /** Original archive file, when the page shows a corrected derivative. */
   original?: string
+  /** Rendered inline from the guide's own Markdown image (guide v2.2 workshops), not by the placement map. */
+  inline?: { workshop: string }
 }
 
 const A = '/cgts/month-01/'
@@ -196,6 +200,49 @@ export const FIGURES: Figure[] = [
     howToRead: 'Colours stay fixed because they mark the interval above E; the labels below each note show membership in the chord. The B-major context is supplemental — Sprint 01’s optional demonstration is the Em/Cmaj7 comparison in the text.',
     chapters: ['chapter-06'],
   },
+  // ---- Guide v2.2 supplemental workshop figures (AMF visual-library/sprint-01-enrichment), rendered inline ------
+  {
+    id: 'CGX-01', title: 'Zone 1 triad landmarks', status: 'workshop', src: '/cgts/sprint-01-enrichment/CGX-01-zone-1-triad-landmarks.svg', width: 800,
+    alt: 'CGX-01: Zone 1 E natural minor map emphasizing E, G and B with sounding octave labels',
+    caption: 'Reference triad and scale map for Zone 1; pitch classes are distinguished from octaves and actual positions.',
+    howToRead: 'Read with the “How to read the figure” paragraph that follows it in Workshop C.',
+    chapters: ['chapter-02'], inline: { workshop: 'C' },
+  },
+  {
+    id: 'CGX-02', title: 'Neighbor gestures', status: 'workshop', src: '/cgts/sprint-01-enrichment/CGX-02-neighbor-gestures.svg', width: 800,
+    alt: 'CGX-02: Passing and neighboring gestures and the approved motif and answer, with string/fret labels',
+    caption: 'Three optional listening sequences beside the exact M and M-home; a note sequence, not a metric contour.',
+    howToRead: 'Read with the “How to read the figure” paragraph that follows it in Workshop D.',
+    chapters: ['chapter-03'], inline: { workshop: 'D' },
+  },
+  {
+    id: 'CGX-03', title: 'Ground and Air', status: 'workshop', src: '/cgts/sprint-01-enrichment/CGX-03-ground-air.svg', width: 800,
+    alt: 'CGX-03: Ground and Air onset grid, individual placements, combined patterns and exact R0/R1',
+    caption: 'Beat (Ground) and offbeat (Air) onset locations, with the exact R0/R1 onset coordinates.',
+    howToRead: 'Read with the “How to read the figure” paragraph that follows it in Workshop B.',
+    chapters: ['chapter-04'], inline: { workshop: 'B' },
+  },
+  {
+    id: 'CGX-04', title: 'The coordinated seed', status: 'workshop', src: '/cgts/sprint-01-enrichment/CGX-04-coordinated-seed.svg', width: 800,
+    alt: 'CGX-04: Metric contour, exact string/fret positions and duration-aware timeline of B0 plus M/R1',
+    caption: 'The same B0 + M/R1 seed shown as contour, fretboard positions and an attack/duration timeline; no middle voice.',
+    howToRead: 'Read with the “How to read the figure” paragraph that follows it in Workshop F.',
+    chapters: ['chapter-07'], inline: { workshop: 'F' },
+  },
+  {
+    id: 'CGX-05', title: 'Same upper structure, different support', status: 'workshop', src: '/cgts/sprint-01-enrichment/CGX-05-same-upper-structure.svg', width: 800,
+    alt: 'CGX-05: E2 or C3 beneath unchanged E3 G3 B3, with exact fret locations and changed chord identity',
+    caption: 'The existing optional Em/Cmaj7 comparison: unchanged E3–G3–B3 over E2 or C3.',
+    howToRead: 'Read with the “How to read the figure” paragraph that follows it in Workshop E.',
+    chapters: ['chapter-06'], inline: { workshop: 'E' },
+  },
+  {
+    id: 'CGX-06', title: 'Controlled transformations', status: 'workshop', src: '/cgts/sprint-01-enrichment/CGX-06-controlled-transformations.svg', width: 800,
+    alt: 'CGX-06: Controlled variations of B0 plus M/R0 showing pitch order, onset slots and bass support',
+    caption: 'Reference version with one-change comparisons (onset, ending, balance, withdrawal); not a replacement Still Current route.',
+    howToRead: 'Read with the “How to read the figure” paragraph that follows it in Workshop F.',
+    chapters: ['chapter-07'], inline: { workshop: 'F' },
+  },
   // ---- Deterministic Sprint 01 diagrams, drawn from lib/cgts/music.ts -------------------------------------------
   {
     id: 'S01-CONTOUR', title: 'M and M-home: the seed and its answer', status: 'core', diagram: 'contour',
@@ -233,6 +280,7 @@ export const FIGURES: Figure[] = [
 
 export const FIGURE_BY_ID = new Map(FIGURES.map(f => [f.id, f]))
 export const ASSET_IDS = FIGURES.filter(f => f.id.startsWith('CG-')).map(f => f.id)
+export const WORKSHOP_FIGURE_IDS = FIGURES.filter(f => f.inline).map(f => f.id)
 
 // -----------------------------------------------------------------------------------------------------------------
 // Placement map. `after` is a verbatim substring of a guide paragraph; the figure (or syllabus excerpt, or reference
