@@ -1,0 +1,238 @@
+{
+ "routes": {
+  "/curriculum/classical-guitar-trance": 200,
+  "/curriculum/classical-guitar-trance/how-to-study": 200,
+  "/curriculum/classical-guitar-trance/journey": 200,
+  "/curriculum/classical-guitar-trance/track-01": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/week-1": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/week-2": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-01": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-02": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-03": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-04": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-05": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-06": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-07": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-08": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/reference": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/read-all": 200
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "workshops": [
+    "Workshop A"
+   ],
+   "workshop_images_src": [],
+   "workshop_images_page": 0,
+   "title": "What makes music feel like trance?",
+   "details_src": 4,
+   "details_page": 4,
+   "summaries_page": 4,
+   "tables_src_guide": 4,
+   "tables_page": 4,
+   "headings_src": 3,
+   "headings_missing": [],
+   "text_units": 99,
+   "text_missing": [],
+   "text_missing_count": 0,
+   "figures_page": 2,
+   "img": 2,
+   "svg": 3
+  },
+  {
+   "chapter": 2,
+   "workshops": [
+    "Workshop C"
+   ],
+   "workshop_images_src": [
+    "CGX-01-zone-1-triad-landmarks.svg"
+   ],
+   "workshop_images_page": 1,
+   "title": "Anchor: how a tonal world and a bass pattern work",
+   "details_src": 5,
+   "details_page": 5,
+   "summaries_page": 5,
+   "tables_src_guide": 5,
+   "tables_page": 7,
+   "headings_src": 4,
+   "headings_missing": [],
+   "text_units": 141,
+   "text_missing": [],
+   "text_missing_count": 0,
+   "figures_page": 5,
+   "img": 6,
+   "svg": 3
+  },
+  {
+   "chapter": 3,
+   "workshops": [
+    "Workshop D"
+   ],
+   "workshop_images_src": [
+    "CGX-02-neighbor-gestures.svg"
+   ],
+   "workshop_images_page": 1,
+   "title": "Layer: melody, identity and independence",
+   "details_src": 4,
+   "details_page": 4,
+   "summaries_page": 4,
+   "tables_src_guide": 5,
+   "tables_page": 6,
+   "headings_src": 3,
+   "headings_missing": [],
+   "text_units": 120,
+   "text_missing": [],
+   "text_missing_count": 0,
+   "figures_page": 4,
+   "img": 3,
+   "svg": 5
+  },
+  {
+   "chapter": 4,
+   "workshops": [
+    "Workshop B"
+   ],
+   "workshop_images_src": [
+    "CGX-03-ground-air.svg"
+   ],
+   "workshop_images_page": 1,
+   "title": "Rhythm: separating the reference from the gesture",
+   "details_src": 4,
+   "details_page": 4,
+   "summaries_page": 4,
+   "tables_src_guide": 6,
+   "tables_page": 7,
+   "headings_src": 3,
+   "headings_missing": [],
+   "text_units": 185,
+   "text_missing": [],
+   "text_missing_count": 0,
+   "figures_page": 4,
+   "img": 4,
+   "svg": 4
+  },
+  {
+   "chapter": 5,
+   "workshops": [],
+   "workshop_images_src": [],
+   "workshop_images_page": 0,
+   "title": "Clave and the Rhythm Code",
+   "details_src": 5,
+   "details_page": 5,
+   "summaries_page": 5,
+   "tables_src_guide": 9,
+   "tables_page": 10,
+   "headings_src": 9,
+   "headings_missing": [],
+   "text_units": 278,
+   "text_missing": [],
+   "text_missing_count": 0,
+   "figures_page": 2,
+   "img": 2,
+   "svg": 3
+  },
+  {
+   "chapter": 6,
+   "workshops": [
+    "Workshop E"
+   ],
+   "workshop_images_src": [
+    "CGX-05-same-upper-structure.svg"
+   ],
+   "workshop_images_page": 1,
+   "title": "Emotional Map: what gives a melody note its meaning?",
+   "details_src": 5,
+   "details_page": 5,
+   "summaries_page": 5,
+   "tables_src_guide": 8,
+   "tables_page": 9,
+   "headings_src": 4,
+   "headings_missing": [],
+   "text_units": 178,
+   "text_missing": [],
+   "text_missing_count": 0,
+   "figures_page": 3,
+   "img": 3,
+   "svg": 4
+  },
+  {
+   "chapter": 7,
+   "workshops": [
+    "Workshop F"
+   ],
+   "workshop_images_src": [
+    "CGX-04-coordinated-seed.svg",
+    "CGX-06-controlled-transformations.svg"
+   ],
+   "workshop_images_page": 2,
+   "title": "Bring the ideas together in music",
+   "details_src": 4,
+   "details_page": 4,
+   "summaries_page": 4,
+   "tables_src_guide": 5,
+   "tables_page": 7,
+   "headings_src": 4,
+   "headings_missing": [],
+   "text_units": 153,
+   "text_missing": [],
+   "text_missing_count": 0,
+   "figures_page": 2,
+   "img": 3,
+   "svg": 4
+  },
+  {
+   "chapter": 8,
+   "workshops": [
+    "Workshop G"
+   ],
+   "workshop_images_src": [],
+   "workshop_images_page": 0,
+   "title": "How to study the material over two weeks",
+   "details_src": 4,
+   "details_page": 4,
+   "summaries_page": 4,
+   "tables_src_guide": 4,
+   "tables_page": 5,
+   "headings_src": 1,
+   "headings_missing": [],
+   "text_units": 100,
+   "text_missing": [],
+   "text_missing_count": 0,
+   "figures_page": 0,
+   "img": 0,
+   "svg": 3
+  }
+ ],
+ "read_all": {
+  "details": 35,
+  "details_open": 35,
+  "workshop_images": 6,
+  "text_units": 1254,
+  "text_missing_count": 0,
+  "figures": 22
+ },
+ "links": {
+  "internal_paths_checked": 52,
+  "external": [
+   "https://github.com/epaulson2/AMF",
+   "https://mtosmt.org/issues/mto.01.7.6/mto.01.7.6.butler.html",
+   "https://musictheory.pugetsound.edu/mt21c/ThreeTwoClave.html",
+   "https://pulse.berklee.edu/?id=4&lesson=14",
+   "https://www.americanhistory.si.edu/explore/projects/smithsonian-jazz/collections-and-archives/latin-jazz/glossary"
+  ]
+ },
+ "failures": [],
+ "syllabus_on_reference": {
+  "units": 332,
+  "missing": [],
+  "pre_blocks": 1
+ },
+ "totals": {
+  "routes_200": 18,
+  "chapters": 8,
+  "deeper_readings_on_chapter_pages": 35
+ }
+}
