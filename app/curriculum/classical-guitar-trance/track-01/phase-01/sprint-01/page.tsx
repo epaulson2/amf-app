@@ -1,9 +1,9 @@
 import Link from 'next/link'
 import { Breadcrumbs, Content, Masthead, PrevNext, SprintFrame } from '@/components/cgts/Shell'
 import { Blocks } from '@/components/cgts/Prose'
-import { BASE, chapters, CHANNEL_NAME, PHASE, SPRINT, syllabusExcerpt, TRACK } from '@/lib/cgts/registry'
+import { BASE, CHANNEL_NAME, days, PHASE, SPRINT, syllabusExcerpt, TRACK } from '@/lib/cgts/registry'
 import { metaFor } from '@/lib/cgts/meta'
-import { parseBlocks, Slugger, splitGuide } from '@/lib/cgts/source'
+import { parseBlocks, Slugger, splitDaily } from '@/lib/cgts/source'
 
 export const dynamic = 'force-static'
 export const metadata = metaFor(SPRINT)
@@ -19,10 +19,10 @@ const CORE_OPTIONAL: [string, string, string][] = [
 ]
 
 export default function Sprint01() {
-  const guide = splitGuide()
-  const pre = parseBlocks(guide.preamble, new Slugger('guide-'))
+  const daily = splitDaily()
+  const pre = parseBlocks(daily.preamble, new Slugger('manual-'))
+  const ds = days()
   const readiness = parseBlocks(syllabusExcerpt('## 10. Readiness'), new Slugger('rd-'))
-  const chs = chapters()
   return (
     <>
       <Masthead current="track" />
@@ -48,6 +48,15 @@ export default function Sprint01() {
             The whole method is present from the start — anchor, layer, transform, evolve, return — so nothing more is
             needed: no compulsory third voice, no barre, no demanding stretch, no fast tempo and no chord progression.
           </p>
+          <p>
+            The sprint is taught as <strong>fourteen integrated daily lessons</strong>. Each one introduces what it needs
+            before you use it, lets you hear it, gives the exact guitar work and ends with a small creative choice. Open the
+            next day and follow it; everything else on this page is support.
+          </p>
+          <div className="cg-actions">
+            <Link className="cg-btn cg-btn--primary" href={ds[0].href}>Start Day 1 →</Link>
+            <Link className="cg-btn" href="#sessions">See all 14 lessons</Link>
+          </div>
 
           <h2 className="cg-h cg-h2" id="outcomes">What you will be able to do</h2>
           <ul>
@@ -72,31 +81,33 @@ export default function Sprint01() {
             sheets</Link> gather every exact pattern on one printable page.
           </p>
 
-          <h2 className="cg-h cg-h2" id="contents">Contents</h2>
-          <ol>
-            {chs.map(c => <li key={c.slug}><Link href={c.href}>{`Chapter ${c.n} — ${c.title}`}</Link></li>)}
-          </ol>
-          <p>
-            Also: <Link href={`${SPRINT}/reference`}>Reference and practice sheets</Link> (the exact musical syllabus,
-            glossary, figure index and sources) and the <Link href={`${SPRINT}/read-all`}>complete learning manual</Link>{' '}
-            (all chapters with every deeper reading open, ready to print).
+          <h2 className="cg-h cg-h2" id="sessions">The fourteen lessons</h2>
+          {([1, 2] as const).map(w => (
+            <section key={w} aria-labelledby={`sessions-week-${w}`}>
+              <h3 className="cg-h cg-h3" id={`sessions-week-${w}`}>
+                <Link href={`${SPRINT}/week-${w}`}>{w === 1 ? 'Week 1 — Establish and layer (Days 1–7)' : 'Week 2 — Transform and internalize (Days 8–14)'}</Link>
+              </h3>
+              <ol className="cg-daylist">
+                {ds.filter(d => d.week === w).map(d => (
+                  <li key={d.slug}>
+                    <Link href={d.href} className="cg-daylist__title">{`Day ${d.n} — ${d.title}`}</Link>
+                    <span className="cg-daylist__obj">{d.objective}</span>
+                  </li>
+                ))}
+              </ol>
+            </section>
+          ))}
+          <p className="cg-note">
+            Suggested sessions, not deadlines: a comfortable 15–25 minutes is an example; repeat, split or rest as needed.
+            Day 7 is the first complete four-bar piece; Day 13 assembles the twelve-bar <em>Still Current</em>.
           </p>
 
-          <h2 className="cg-h cg-h2" id="weeks">Two suggested practice weeks</h2>
-          <div className="cg-grid">
-            <div className="cg-card">
-              <h3><Link href={`${SPRINT}/week-1`}>Week 1 — Establish and layer</Link></h3>
-              <p>Learn the E-minor landmarks, the bass pedal and the motif; separate attack, hold and rest; clap the additive pattern and both clave orientations. Make the first four-bar miniature.</p>
-            </div>
-            <div className="cg-card">
-              <h3><Link href={`${SPRINT}/week-2`}>Week 2 — Transform and internalize</Link></h3>
-              <p>Compare R0 and R1, explore rotations and stops, try the optional moving bass or middle voice, and play the 12-bar Still Current with one personal variation.</p>
-            </div>
-          </div>
-          <p className="cg-note">
-            The week pages are suggested reading-and-playing blocks, not mandatory calendar days. Spend more sessions
-            wherever something is new; shorter rested practice is valid.
-          </p>
+          <h2 className="cg-h cg-h2" id="tools">Reference tools</h2>
+          <ul>
+            <li><Link href={`${SPRINT}/reference#practice-sheets`}>Practice sheets</Link> and the <Link href={`${SPRINT}/reference#syllabus`}>exact musical syllabus</Link> — every pattern on one printable page.</li>
+            <li><Link href={`${SPRINT}/read-all`}>Complete manual</Link> — all fourteen lessons in order, every optional reading open, ready to print.</li>
+            <li><Link href={`${SPRINT}/reference#topic-reference`}>Topic reference</Link> — the original eight topic-organized chapters, kept for optional lookup by subject.</li>
+          </ul>
 
           <h2 className="cg-h cg-h2" id="readiness">Readiness for Sprint 02</h2>
           <p>
@@ -104,16 +115,14 @@ export default function Sprint01() {
           </p>
           <Blocks blocks={readiness} offset={1} />
 
-          <h2 className="cg-h cg-h2" id="about-the-guide">About this teaching guide</h2>
-          <p className="cg-meta">{guide.subtitle}</p>
+          <h2 className="cg-h cg-h2" id="about-the-manual">About the daily manual</h2>
           <Blocks blocks={pre} offset={1} />
 
           <div className="cg-actions">
-            <Link className="cg-btn cg-btn--primary" href={chs[0].href}>Start Chapter 1 →</Link>
-            <Link className="cg-btn" href={`${SPRINT}/week-1`}>Week 1 practice path</Link>
-            <Link className="cg-btn" href={`${SPRINT}/read-all`}>Read the whole manual</Link>
+            <Link className="cg-btn cg-btn--primary" href={ds[0].href}>Start Day 1 →</Link>
+            <Link className="cg-btn" href={`${SPRINT}/read-all`}>Read the complete manual</Link>
           </div>
-          <PrevNext prev={{ label: 'Phase 01 — Foundations', href: PHASE }} next={{ label: 'Week 1 — Establish and layer', href: `${SPRINT}/week-1` }} />
+          <PrevNext prev={{ label: 'Phase 01 — Foundations', href: PHASE }} next={{ label: `Day 1 — ${ds[0].title}`, href: ds[0].href }} />
         </Content>
       </SprintFrame>
     </>

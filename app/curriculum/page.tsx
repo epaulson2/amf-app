@@ -70,7 +70,7 @@ function CgtsTile() {
     <div className="rounded-2xl border bg-white p-6 sm:p-8 mb-12 shadow-sm" style={{ borderColor: '#d8c7ad' }}>
       <p className="text-xs font-semibold uppercase tracking-widest mb-2" style={{ color: '#874620' }}>New channel · CGTS</p>
       <h2 className="text-2xl font-bold mb-2" style={{ color: '#192333', fontFamily: 'Georgia, serif' }}>Classical Guitar Trance Studies</h2>
-      <p className="text-slate-600 text-sm mb-5">Create music that can live inside a repeating pattern — and change without losing its identity. An illustrated textbook for the nylon-string guitar: Track 01, Phase 01, Sprint 01 is available now; later sprints are planned.</p>
+      <p className="text-slate-600 text-sm mb-5">Create music that can live inside a repeating pattern — and change without losing its identity. Illustrated daily lessons for the nylon-string guitar: Track 01, Phase 01, Sprint 01 (fourteen days) is available now; later sprints are planned.</p>
       <Link
         href="/curriculum/classical-guitar-trance"
         className="inline-flex items-center gap-2 px-5 py-3 rounded-lg font-semibold text-sm transition-all hover:opacity-90"

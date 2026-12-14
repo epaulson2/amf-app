@@ -81,7 +81,7 @@ export default function CgtsLanding() {
           <h2 className="cg-h cg-h2" id="begin">Where to begin</h2>
           <p>
             Track 01 is a six-month plan in three phases. Its first two-week sprint, <em>Establish the Musical World</em>,
-            is published here as a complete illustrated textbook with two suggested practice weeks. Later sprints and
+            is published here as fourteen integrated daily lessons, each teaching an idea before you play it. Later sprints and
             phases are shown as an honest roadmap and will be published when they are written.
           </p>
           <div className="cg-actions">
@@ -90,7 +90,7 @@ export default function CgtsLanding() {
             <Link className="cg-btn" href={`${BASE}/journey`}>The six-month journey</Link>
           </div>
           <p className="cg-note">
-            Already oriented? Go straight to <Link href={SPRINT}>Sprint 01</Link>. The exercises are original music
+            Already oriented? Go straight to <Link href={`${SPRINT}/day-01`}>Day 1</Link> of Sprint 01. The exercises are original music
             checked on paper; proposed fingerings and durations have not yet been confirmed by physical play-testing, so
             treat them as starting points and simplify anything that feels uncomfortable.
           </p>

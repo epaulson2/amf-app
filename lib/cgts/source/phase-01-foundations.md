@@ -1,6 +1,6 @@
 # Classical Guitar Trance Studies — T01-P01: Foundations
 
-**Version:** 1.3 | **Date:** 2026-12-13 | **Status:** Owner-approved curriculum with Callipari teaching enrichment; exact later sprint exercises and physical verification pending.  
+**Version:** 1.4 | **Date:** 2026-12-13 | **Status:** Owner-approved curriculum with integrated daily learning architecture; exact later sprint exercises and physical verification pending.  
 **Duration:** Eight weeks, four two-week sprints. First phase of the six-month Track 01.  
 **Governing plan:** [Master Research & Design Plan](../../master-research-plan.md).  
 **Musical foundations:** [R1](../../research/r1-musical-foundations.md) and [R2](../../research/r2-generative-navigation.md).
@@ -133,6 +133,8 @@ Use comfortable execution, clear sound and musical understanding as readiness si
 
 **Readiness enrichment:** Identify a structural note and a meaningful neighbor or common tone, derive a small variation, and explain what remains recognizable. Listening and comfort govern. No new phase-exit mastery requirement is added.
 
+**Daily instruction (approved 2026-12-13):** Every two-week sprint has fourteen suggested integrated sessions, learning and practice together. Introduce new concepts and course-specific symbols before application; preserve substantive teaching, optional deeper reading at the point of relevance, and exact musical examples. Reference and print views are secondary. The daily order is flexible in elapsed time: repeat or split sessions, take rest days, and retain physical comfort. No change to musical outcomes, zone boundaries or phase readiness.
+
 ## 7. Next deliverable
 
-Use the [T01-P01-S01 expanded teaching guide](phase-01/sprint-01-teaching-guide.md) or [standalone illustrated manual](phase-01/sprint-01-learning-manual.html) alongside the [detailed syllabus](phase-01/sprint-01-establish.md): one bass family, one melodic seed and answer, related rhythmic placements, two-week practice sequence and original complete miniature. All remain inside Zone 1. The syllabus is a proposed working study; actual execution and player feedback will verify and refine it using the full instructional manual. No physical playing validation has yet occurred.
+Use the [Sprint 01 integrated daily manual v3.0](phase-01/sprint-01-daily-lessons.md) as the primary learning sequence. The [dependency audit](phase-01/sprint-01-sequencing-audit.md) maps all concepts, prior optional readings and figures to the correct day. The [exact syllabus v1.1](phase-01/sprint-01-establish.md), [topic guide v2.2](phase-01/sprint-01-teaching-guide.md) and [previous illustrated HTML reference](phase-01/sprint-01-learning-manual.html) remain available for lookup. The original bass family, motif and answer, rhythms, two complete miniatures and physical boundaries remain unchanged. Actual sequential website walkthrough and player feedback are outstanding; do not author detailed Sprint 02 exercises before learning from this work.

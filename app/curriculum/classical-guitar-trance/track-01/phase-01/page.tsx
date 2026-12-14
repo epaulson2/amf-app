@@ -63,17 +63,18 @@ export default function Phase01() {
             ))}
           </div>
           <p className="cg-note">
-            Sprints 02–04 are approved outlines only; their lessons have not been written. Eight weeks is a plan, not a
+            Each sprint is taught as fourteen daily lessons. Sprints 02–04 are approved outlines only; their lessons have not been written. Eight weeks is a plan, not a
             deadline — extend any sprint where you need to.
           </p>
           <div className="cg-actions">
             <Link className="cg-btn cg-btn--primary" href={SPRINT}>Begin Sprint 01 →</Link>
+            <Link className="cg-btn" href={`${SPRINT}/day-01`}>Go straight to Day 1</Link>
           </div>
 
           <h2 className="cg-h cg-h2" id="outline">The approved Phase 01 outline</h2>
           <p className="cg-meta">
-            Phase 01 outline v1.3 (2026-12-13), owner-approved with the relational-navigation teaching enrichment. Detailed
-            sprint exercises exist for Sprint 01 only; physical play-testing is still pending.
+            Phase 01 outline v1.4 (2026-12-13), owner-approved with the integrated daily learning architecture. Detailed
+            daily lessons exist for Sprint 01 only; physical play-testing is still pending.
           </p>
           <Blocks blocks={outline} offset={1} />
           <PrevNext prev={{ label: 'Track 01', href: TRACK }} next={{ label: 'Sprint 01 — Establish the Musical World', href: SPRINT }} />

@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { BASE, chapters, SPRINT, TRACK } from '@/lib/cgts/registry'
+import { BASE, chapters, days, SPRINT, TRACK } from '@/lib/cgts/registry'
 import { SectionSpy } from './SectionSpy'
 
 export type Crumb = { label: string; href?: string }
@@ -52,11 +52,11 @@ export function Breadcrumbs({ trail }: { trail: Crumb[] }) {
   )
 }
 
-export function PrevNext({ prev, next }: { prev?: Crumb & { href: string }; next?: Crumb & { href: string } }) {
+export function PrevNext({ prev, next, prevWord = 'Previous', nextWord = 'Next' }: { prev?: Crumb & { href: string }; next?: Crumb & { href: string }; prevWord?: string; nextWord?: string }) {
   return (
     <nav aria-label="Previous and next" className="cg-prevnext">
-      {prev ? <Link href={prev.href} rel="prev" className="cg-prevnext__prev"><span>Previous</span>{prev.label}</Link> : <span />}
-      {next ? <Link href={next.href} rel="next" className="cg-prevnext__next"><span>Next</span>{next.label}</Link> : <span />}
+      {prev ? <Link href={prev.href} rel="prev" className="cg-prevnext__prev"><span>{prevWord}</span>{prev.label}</Link> : <span />}
+      {next ? <Link href={next.href} rel="next" className="cg-prevnext__next"><span>{nextWord}</span>{next.label}</Link> : <span />}
     </nav>
   )
 }
@@ -77,23 +77,28 @@ function SprintToc({ current, sections, idSuffix }: { current: string; sections:
       </li>
     )
   }
+  const ds = days()
+  const onChapter = /^chapter-0\d$/.test(current)
   return (
     <div className="cg-toc" id={`cg-toc${idSuffix}`}>
       <p className="cg-toc__group">Sprint 01</p>
       <ul>{item('overview', 'Sprint overview', SPRINT)}</ul>
-      <p className="cg-toc__group">Practice paths</p>
-      <ul>
-        {item('week-1', 'Week 1 — Establish and layer', `${SPRINT}/week-1`)}
-        {item('week-2', 'Week 2 — Transform and internalize', `${SPRINT}/week-2`)}
-      </ul>
-      <p className="cg-toc__group">Chapters</p>
-      <ol className="cg-toc__chapters">
-        {chapters().map(c => item(c.slug, `${c.n}. ${c.title}`, c.href))}
-      </ol>
-      <p className="cg-toc__group">Reference</p>
+      {([1, 2] as const).map(w => (
+        <div key={w}>
+          <p className="cg-toc__group">{w === 1 ? 'Week 1 — Days 1–7' : 'Week 2 — Days 8–14'}</p>
+          <ol className="cg-toc__days">
+            {item(`week-${w}`, `Week ${w} overview`, `${SPRINT}/week-${w}`)}
+            {ds.filter(d => d.week === w).map(d => item(d.slug, `Day ${d.n} — ${d.title}`, d.href))}
+          </ol>
+        </div>
+      ))}
+      <p className="cg-toc__group">Reference (optional)</p>
       <ul>
         {item('reference', 'Reference and practice sheets', `${SPRINT}/reference`)}
-        {item('read-all', 'Complete learning manual', `${SPRINT}/read-all`)}
+        {item('read-all', 'Complete manual (all 14 days)', `${SPRINT}/read-all`)}
+        {onChapter
+          ? chapters().map(c => item(c.slug, `Topic ${c.n}. ${c.title}`, c.href))
+          : item('topics', 'Topic reference — 8 chapters', `${SPRINT}/reference#topic-reference`)}
       </ul>
     </div>
   )

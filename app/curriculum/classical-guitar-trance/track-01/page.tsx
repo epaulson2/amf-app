@@ -86,14 +86,14 @@ export default function Track01() {
           <p>
             You do not wait months to make music. In Sprint 01 a single low E pedal and a three-note melody already form a
             complete miniature: the bass anchors, the melody layers above it, its rhythm or ending transforms, a layer
-            withdraws and returns. Week 1 ends with a four-bar piece; Week 2 with the twelve-bar <em>Still Current</em>.
+            withdraws and returns. Day 7 completes a four-bar piece; Day 13 assembles the twelve-bar <em>Still Current</em>.
             Later sprints keep that same musical family and widen it — more zones, richer harmony, more independent
             layers, longer arcs — so that by Phase 03 the same habits support extended, partly improvised performances.
           </p>
 
           <div className="cg-actions">
             <Link className="cg-btn cg-btn--primary" href={PHASE}>Phase 01 — Foundations →</Link>
-            <Link className="cg-btn" href={SPRINT}>Go to Sprint 01</Link>
+            <Link className="cg-btn" href={`${SPRINT}/day-01`}>Start Sprint 01, Day 1</Link>
           </div>
           <PrevNext prev={{ label: 'The six-month journey', href: `${BASE}/journey` }} next={{ label: 'Phase 01 — Foundations', href: PHASE }} />
         </Content>

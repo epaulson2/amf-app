@@ -8,7 +8,7 @@ export const dynamic = 'force-static'
 export const metadata = metaFor(`${BASE}/how-to-study`)
 
 const CYCLE = [
-  ['Understand', 'Read the core of the chapter to know what to notice. One idea at a time.'],
+  ['Understand', 'Read the day’s Learn section to know what to notice. One idea at a time.'],
   ['Hear', 'Play or sing the actual sound. A concept is not learned until you can hear it.'],
   ['Try', 'Isolate the single movement or relationship it needs — one string, one hand, one bar.'],
   ['Compare', 'Change only one meaningful thing and listen to the difference before changing anything else.'],
@@ -42,8 +42,9 @@ export default function HowToStudy() {
           <p className="cg-lead">Each concept should become something you can hear, recognize, control and use at the guitar.</p>
           <hr className="cg-rule" />
           <p>
-            The chapters are a textbook, not a checklist. Don’t try to read a whole sprint or memorize every table before
-            playing. Read a short section, take it to the instrument, and come back when you want more. A good practice
+            The course is taught as <strong>daily lessons</strong>: open the next day and follow it. Each lesson teaches a
+            small idea, lets you hear it, gives the exact guitar work and ends with a creative choice — learning and practice
+            together. Don’t try to read a whole sprint or memorize every table before playing. A good practice
             sequence moves from the sound to the hands and back to music: <strong>hear → see → isolate → compare →
             integrate → create → listen back</strong>.
           </p>
@@ -63,11 +64,12 @@ export default function HowToStudy() {
 
           <h2 className="cg-h cg-h2" id="depth">Core reading and optional depth</h2>
           <p>
-            Every chapter has a <strong>core</strong> that is always shown, and several <strong>deeper study</strong>
-            readings you can open. The deeper readings explain mechanisms, worked relationships and listening
+            Every lesson has a <strong>main lesson</strong> that is always shown and complete on its own, and most days end
+            with <strong>optional deeper study</strong> readings you can open. The deeper readings explain mechanisms, worked relationships and listening
             comparisons in more detail. They are there to help you understand, not a homework quota: open them when a
             question arises, or read them later. The <Link href={`${SPRINT}/read-all`}>complete learning manual</Link>{' '}
-            shows everything open at once for continuous reading or printing.
+            shows all fourteen days with everything open, for continuous reading or printing. The original topic-organized
+            chapters remain as an optional <Link href={`${SPRINT}/reference#topic-reference`}>topic reference</Link>.
           </p>
 
           <h2 className="cg-h cg-h2" id="pacing">Pacing your practice</h2>
@@ -130,7 +132,8 @@ export default function HowToStudy() {
           </p>
 
           <div className="cg-actions">
-            <Link className="cg-btn cg-btn--primary" href={TRACK}>Continue to Track 01 →</Link>
+            <Link className="cg-btn cg-btn--primary" href={`${SPRINT}/day-01`}>Start Day 1 →</Link>
+            <Link className="cg-btn" href={TRACK}>Track 01 overview</Link>
             <Link className="cg-btn" href={`${BASE}/journey`}>See the six-month journey</Link>
           </div>
           <PrevNext prev={{ label: 'Overview', href: BASE }} next={{ label: 'The six-month journey', href: `${BASE}/journey` }} />

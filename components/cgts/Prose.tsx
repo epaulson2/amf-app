@@ -33,11 +33,11 @@ function Table(props: ComponentProps<'table'>) {
 
 /** Markdown images (guide v2.2 workshop figures): mapped to the locally bundled SVG, with a full-size link.
  * Rendered inside the source paragraph, so only phrasing elements (spans) are used. */
-function SourceImage({ src = '', alt = '' }: ComponentProps<'img'>) {
+function SourceImage({ src = '', alt = '', idPrefix = '' }: ComponentProps<'img'> & { idPrefix?: string }) {
   const m = mapHref(typeof src === 'string' ? src : '')
   if (m.kind === 'private') throw new Error(`CGTS: image source is not publishable: ${src}`)
   return (
-    <span className="cg-inline-fig" id={/^CGX-\d\d/.test(alt) ? `fig-${alt.slice(0, 6)}` : undefined}>
+    <span className="cg-inline-fig" id={/^CGX-\d\d/.test(alt) ? `${idPrefix}fig-${alt.slice(0, 6)}` : undefined}>
       <span className="cg-inline-fig__media" tabIndex={0} role="region" aria-label={`${alt.split(':')[0]} — scrolls sideways on narrow screens`}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={m.href} alt={alt} loading="lazy" decoding="async" />
@@ -50,11 +50,12 @@ function SourceImage({ src = '', alt = '' }: ComponentProps<'img'>) {
   )
 }
 
-export function Md({ text }: { text: string }) {
+export function Md({ text, idPrefix = '' }: { text: string; idPrefix?: string }) {
+  const Img = (props: ComponentProps<'img'>) => <SourceImage {...props} idPrefix={idPrefix} />
   return (
     <MDXRemote
       source={text}
-      components={{ a: SourceLink, table: Table, img: SourceImage }}
+      components={{ a: SourceLink, table: Table, img: Img }}
       options={{ mdxOptions: { format: 'md', remarkPlugins: [remarkGfm] } }}
     />
   )
@@ -70,7 +71,7 @@ function H({ level, id, children }: { level: number; id: string; children: React
  * Render blocks. `offset` maps source heading levels to page levels (source ### → page h(3 + offset)).
  * Readings and excerpts nest one or two levels deeper. `openAll` opens every reading (full manual / print).
  */
-export function Blocks({ blocks, offset, openAll = false, figurePrefix = '' }: { blocks: Block[]; offset: number; openAll?: boolean; figurePrefix?: string }) {
+export function Blocks({ blocks, offset, openAll = false, figurePrefix = '', daily = false }: { blocks: Block[]; offset: number; openAll?: boolean; figurePrefix?: string; daily?: boolean }) {
   return (
     <>
       {blocks.map((b, i) => {
@@ -78,18 +79,18 @@ export function Blocks({ blocks, offset, openAll = false, figurePrefix = '' }: {
           case 'heading':
             return <H key={i} level={b.level + offset} id={b.id}>{b.text}</H>
           case 'md':
-            return <Md key={i} text={b.text} />
+            return <Md key={i} text={b.text} idPrefix={figurePrefix} />
           case 'details':
             return (
               <details key={i} id={b.id} className="cg-deeper" open={openAll || undefined}>
                 <summary><span className="cg-deeper__kicker">Deeper study · optional</span><span className="cg-deeper__title">{b.summary}</span></summary>
                 <div className="cg-deeper__body">
-                  <Blocks blocks={b.blocks} offset={offset + 1} openAll={openAll} figurePrefix={figurePrefix} />
+                  <Blocks blocks={b.blocks} offset={offset + 1} openAll={openAll} figurePrefix={figurePrefix} daily={daily} />
                 </div>
               </details>
             )
           case 'figure':
-            return <FigureView key={i} id={b.figure} anchorPrefix={figurePrefix} />
+            return <FigureView key={i} id={b.figure} anchorPrefix={figurePrefix} daily={daily} />
           case 'pointer': {
             const f = FIGURE_BY_ID.get(b.figure)!
             return (
@@ -103,7 +104,7 @@ export function Blocks({ blocks, offset, openAll = false, figurePrefix = '' }: {
             return (
               <aside key={i} className="cg-excerpt" aria-labelledby={b.id}>
                 <p className="cg-excerpt__label" id={b.id}>{b.label}</p>
-                <Blocks blocks={b.blocks} offset={offset + 2} openAll={openAll} figurePrefix={figurePrefix} />
+                <Blocks blocks={b.blocks} offset={offset + 2} openAll={openAll} figurePrefix={figurePrefix} daily={daily} />
               </aside>
             )
         }

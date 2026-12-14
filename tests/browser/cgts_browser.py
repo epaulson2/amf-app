@@ -12,7 +12,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 CH = '/curriculum/classical-guitar-trance'
 SP = CH + '/track-01/phase-01/sprint-01'
 ROUTES = [CH, CH + '/how-to-study', CH + '/journey', CH + '/track-01', CH + '/track-01/phase-01', SP, SP + '/week-1', SP + '/week-2'] + \
-         [f'{SP}/chapter-0{i}' for i in range(1, 9)] + [SP + '/reference', SP + '/read-all']
+         [f'{SP}/day-{i:02d}' for i in range(1, 15)] + [f'{SP}/chapter-0{i}' for i in range(1, 9)] + [SP + '/reference', SP + '/read-all']
 REGRESSION = ['/', '/curriculum', '/curriculum/soundscape-path', '/curriculum/soundscape-path/week-1', '/curriculum/semester-1', '/ted-greene']
 WIDTHS = [(1440, 900), (1024, 768), (390, 844), (320, 640)]
 name = lambda r: (r.replace(CH, 'cgts').strip('/').replace('/', '_') or 'root')
@@ -53,7 +53,8 @@ with sync_playwright() as pw:
             page.wait_for_timeout(150)
             broken2 = page.evaluate("[...document.querySelectorAll('.cg-root img')].filter(i => i.complete && i.naturalWidth === 0).map(i => i.src)")
             shot = OUT / f'{name(r)}_{w}.png'
-            page.screenshot(path=str(shot), full_page=(w in (1440, 390)))
+            # The complete manual (14 days, 35 open readings) is too tall for a full-page capture; take the viewport.
+            page.screenshot(path=str(shot), full_page=(w in (1440, 390) and not r.endswith('/read-all')), timeout=90000)
             rec = {'route': r, 'width': w, 'overflow': m['scrollW'] > m['clientW'], 'wide': m['wide'], 'broken': broken2, 'sideTop': m['sideTop'],
                    'h1': m['h1'], 'tiny_text': m['tiny'], 'images': m['imgs'], 'console': list(errors), 'failed': list(failed), 'shot': shot.name}
             report['pages'].append(rec)

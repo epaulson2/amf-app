@@ -231,3 +231,17 @@
 .cg-sprintlist li { margin: .25em 0; }
 .cg-sprintlist__weeks { color: var(--cg-ink-2); }
 .cg-planned { display: inline-block; font-size: 11.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; border: 1px dashed var(--cg-ink-2); border-radius: 99px; padding: 0 6px; }
+
+/* Daily lessons (CGTS-01D) */
+.cg-lessonhead { border-left: 3px solid var(--cg-copper); background: var(--cg-card); border-radius: 0 10px 10px 0; padding: 12px 18px; margin: 4px 0 22px; max-width: 70ch; }
+.cg-lessonhead p { margin: 0 0 .4em; }
+.cg-lessonhead__recall p { display: inline; margin: 0; }
+.cg-topicnote { border: 1px dashed var(--cg-ink-2); border-radius: 10px; padding: 10px 16px; margin: 0 0 22px; max-width: 70ch; font-size: 16.5px; background: var(--cg-card); }
+.cg-topicnote p { margin: 0; }
+.cg-daylist { list-style: none; padding: 0 !important; margin: 0 0 1.4em; display: grid; gap: 10px; max-width: 74ch; }
+.cg-daylist li { background: var(--cg-card); border: 1px solid var(--cg-rule); border-radius: 10px; padding: 10px 16px; }
+.cg-daylist__title { font-family: Georgia, serif; font-weight: 700; font-size: 18.5px; }
+.cg-daylist__obj { display: block; font-size: 16px; color: var(--cg-ink-2); margin-top: 2px; }
+.cg-toc__days { list-style: none; }
+/* Long unbreakable tokens (e.g. 40-character source blob ids in the manual preamble) must wrap on phones. */
+.cg-prose p, .cg-prose li, .cg-prose dd { overflow-wrap: break-word; }

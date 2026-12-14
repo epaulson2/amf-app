@@ -1,8 +1,8 @@
-// The single ordered registry for the CGTS channel: routes, chapter composition (guide text + placed figures +
-// syllabus excerpts), week paths and source-link mapping. Pages, navigation, the full manual and the tests all
+// The single ordered registry for the CGTS channel: routes, the daily lessons (primary path), topic-reference
+// chapter composition (guide text + placed figures + syllabus excerpts) and source-link mapping. Pages, navigation, the full manual and the tests all
 // read from here.
 import { FIGURE_BY_ID, PLACEMENTS, type Placement } from './figures'
-import { parseBlocks, readSource, Slugger, splitGuide, type Block } from './source'
+import { parseBlocks, readSource, Slugger, splitDaily, splitGuide, type Block } from './source'
 
 export const BASE = '/curriculum/classical-guitar-trance'
 export const TRACK = `${BASE}/track-01`
@@ -103,6 +103,8 @@ export function mapHref(href: string): MappedLink {
   if (base === 'sprint-01-teaching-guide.md') return { kind: 'internal', href: SPRINT }
   if (base === 'sprint-01-learning-manual.html') return { kind: 'internal', href: `${SPRINT}/read-all` }
   if (base === 'phase-01-foundations.md') return { kind: 'internal', href: PHASE }
+  if (base === 'sprint-01-daily-lessons.md') return { kind: 'internal', href: SPRINT }
+  if (base === 'sprint-01-sequencing-audit.md') return { kind: 'private', note: 'CGTS sequencing audit — not published on this site' }
   // Supplemental Sprint 01 SVGs (CGX-01..06) are bundled locally; other visual-library records stay private.
   if (/visual-library\/sprint-01-enrichment\/CGX-[^/]+\.svg$/.test(file)) return { kind: 'internal', href: `/cgts/sprint-01-enrichment/${base}` }
   if (/visual-library\//.test(file)) return { kind: 'private', note: 'CGTS visual-library record — not published on this site' }
@@ -113,126 +115,89 @@ export function mapHref(href: string): MappedLink {
 }
 
 // ---------------------------------------------------------------------------------------------------------------
-// Week paths: rows come from the syllabus §9 and guide §8 tables (parsed, not retyped); links are curated here.
+// Daily lessons (primary learning path): metadata, blocks and the chapter → day relation, all from the daily source.
 // ---------------------------------------------------------------------------------------------------------------
-function tableRows(md: string): string[][] {
-  return md.split('\n').filter(l => /^\|/.test(l)).slice(2).map(l => l.split('|').slice(1, -1).map(c => c.trim()))
-}
+export type DayMeta = { n: number; slug: string; title: string; week: 1 | 2; objective: string; recall: string; href: string; readings: number }
 
-export type WeekLink = { label: string; href: string }
-export type WeekBlock = {
-  when: 'early' | 'middle' | 'late'
-  practice: string
-  music: string
-  reading: string
-  result: string
-  read: WeekLink[]
-  play: WeekLink[]
-}
-
-const ch = (n: number, hash?: string) => `${SPRINT}/chapter-0${n}${hash ? `#${hash}` : ''}`
-const ref = (hash: string) => `${SPRINT}/reference#${hash}`
-
-const WEEK_LINKS: Record<string, { read: WeekLink[]; play: WeekLink[] }> = {
-  '1 early': {
-    read: [
-      { label: 'Ch. 1 — Repetition is not a lack of musical development', href: ch(1, 'repetition-is-not-a-lack-of-musical-development') },
-      { label: 'Ch. 2 — A key is not a chord', href: ch(2, 'a-key-is-not-a-chord') },
-      { label: 'Ch. 2 — Bass notes are different relationships', href: ch(2, 'bass-notes-are-different-relationships-not-just-a-list') },
-      { label: 'Ch. 4 — Pulse, subdivision and onset (attack, hold, rest)', href: ch(4, 'pulse-subdivision-and-onset') },
-    ],
-    play: [
-      { label: 'Zone 1 map (syllabus §1)', href: ref('1-fretboard-territory-and-useful-relationships') },
-      { label: 'B0 and B1 (syllabus §2)', href: ref('2-anchor--bass-family') },
-      { label: 'M alone (syllabus §3)', href: ref('3-layer--the-upper-motif-and-its-answer') },
-    ],
-  },
-  '1 middle': {
-    read: [
-      { label: 'Ch. 3 — What makes voices independent?', href: ch(3, 'what-makes-voices-independent') },
-      { label: 'Ch. 4 — Additive grouping: why 3+3+2?', href: ch(4, 'additive-grouping--why-332') },
-      { label: 'Ch. 5 — The two sides of clave', href: ch(5, 'the-two-sides') },
-    ],
-    play: [
-      { label: 'Coordination steps (syllabus §7)', href: ref('7-guitar-technique--attached-to-the-music') },
-      { label: 'Combined anchor + melody grid and TAB', href: ref('combined-anchor--melody-paper-checked-core') },
-      { label: 'Clave orientations (syllabus §5)', href: ref('5-rhythm-code--source-and-practical-application') },
-    ],
-  },
-  '1 late': {
-    read: [
-      { label: 'Ch. 3 — Why a motif is more useful than a scale exercise', href: ch(3, 'why-a-motif-is-more-useful-than-a-scale-exercise') },
-      { label: 'Ch. 6 — Important notes rather than every note', href: ch(6, 'important-notes-rather-than-every-note') },
-      { label: 'Ch. 2 — B0 and B1 (listen and try)', href: ch(2, 'bass-notes-are-different-relationships-not-just-a-list') },
-    ],
-    play: [
-      { label: 'M and M-home (syllabus §3)', href: ref('3-layer--the-upper-motif-and-its-answer') },
-      { label: 'Week 1 four-bar miniature (syllabus §8)', href: ref('week-1-four-bar-miniature') },
-    ],
-  },
-  '2 early': {
-    read: [
-      { label: 'Ch. 4 — Additive grouping and rotations', href: ch(4, 'additive-grouping--why-332') },
-      { label: 'Ch. 5 — The Rhythm Code is not the clave', href: ch(5, 'the-rhythm-code-is-not-the-clave') },
-    ],
-    play: [
-      { label: 'R0–R3 (syllabus §4)', href: ref('4-transform--rhythm-derived-from-the-same-pitches') },
-      { label: 'Stops and the accent experiment (syllabus §5)', href: ref('5-rhythm-code--source-and-practical-application') },
-    ],
-  },
-  '2 middle': {
-    read: [
-      { label: 'Ch. 3 — Presence and the optional middle voice', href: ch(3, 'what-makes-voices-independent') },
-      { label: 'Ch. 6 — Two simultaneous relationships', href: ch(6, 'two-simultaneous-relationships') },
-      { label: 'Ch. 7 — How a journey differs from a repeating exercise', href: ch(7, 'how-a-journey-differs-from-a-repeating-exercise') },
-    ],
-    play: [
-      { label: 'Optional B1 + M/R1 and the middle voice', href: ref('combined-anchor--melody-paper-checked-core') },
-      { label: 'Emotional Map comparison (syllabus §6)', href: ref('6-emotional-map--hear-the-relationships') },
-    ],
-  },
-  '2 late': {
-    read: [
-      { label: 'Ch. 7 — Bring the ideas together in music', href: ch(7) },
-      { label: 'Ch. 8 — How to study the material over two weeks', href: ch(8) },
-    ],
-    play: [
-      { label: 'Still Current — the 12-bar route (syllabus §8)', href: ref('week-2-12-bar-miniature--still-current-working-title') },
-      { label: 'Readiness for Sprint 02 (syllabus §10)', href: ref('10-readiness-for-sprint-02') },
-    ],
-  },
-}
-
-export function weekBlocks(week: 1 | 2): WeekBlock[] {
-  const syl = tableRows(syllabusExcerpt('## 9. Two-week syllabus'))
-  const guide = tableRows(splitGuide().chapters[7].body)
-  const whens = ['early', 'middle', 'late'] as const
-  return whens.map((when, k) => {
-    const s = syl.find(r => r[0] === `${week}, ${when}`)
-    const g = guide.find(r => r[0] === `Week ${week} ${when}`)
-    if (!s || !g) throw new Error(`CGTS week ${week} ${when}: source rows not found`)
-    const links = WEEK_LINKS[`${week} ${when}`]
-    return { when: whens[k], practice: s[1], music: s[2], reading: g[1], result: g[2], ...links }
+export function days(): DayMeta[] {
+  return splitDaily().days.map(d => {
+    let readings = 0
+    walkBlocks(parseBlocks(d.body, new Slugger('')), b => { if (b.kind === 'details') readings++ })
+    return { n: d.n, slug: d.slug, title: d.title, week: d.week, objective: d.objective, recall: d.recall, href: `${SPRINT}/${d.slug}`, readings }
   })
 }
 
+export function dayBySlug(slug: string): DayMeta | undefined {
+  return days().find(d => d.slug === slug)
+}
+
+/** A day's lesson blocks, without the objective/prerequisite lines (rendered in the lesson header). */
+export function dayBlocks(slug: string, prefix = ''): Block[] {
+  const d = splitDaily().days.find(x => x.slug === slug)
+  if (!d) throw new Error(`CGTS: unknown day ${slug}`)
+  const body = d.body.split('\n').filter(l => !/^\*\*(Week [12] · Objective|Recall \/ prerequisites):\*\* /.test(l)).join('\n')
+  return parseBlocks(body, new Slugger(prefix))
+}
+
+function walkBlocks(blocks: Block[], fn: (b: Block) => void) {
+  for (const b of blocks) { fn(b); if (b.kind === 'details' || b.kind === 'excerpt') walkBlocks(b.blocks, fn) }
+}
+
+/**
+ * Days that teach each topic chapter's core material — restated from the private sequencing audit's "Coverage of
+ * former core textbook sections" table (the audit itself is not published). Chapter 8 (how to study) runs through
+ * every day; Days 8 and 14 deepen it. Tests check this includes every day that received one of the chapter's readings.
+ */
+const CHAPTER_COVERAGE: Record<string, number[]> = {
+  'chapter-01': [1, 4, 7, 12], 'chapter-02': [1, 2, 3, 10, 11], 'chapter-03': [2, 3, 4, 8, 11, 12], 'chapter-04': [1, 2, 5, 8, 9],
+  'chapter-05': [5, 6, 9], 'chapter-06': [2, 3, 4, 11], 'chapter-07': [3, 7, 8, 10, 11, 12, 13, 14], 'chapter-08': [8, 14],
+}
+
+export function chapterDays(): Record<string, DayMeta[]> {
+  const ds = days()
+  return Object.fromEntries(Object.entries(CHAPTER_COVERAGE).map(([k, ns]) => [k, ns.map(n => ds[n - 1])]))
+}
+
+/** Days on which each topic chapter's original deeper readings now appear (derived from the sources). */
+export function chapterReadingDays(): Record<string, DayMeta[]> {
+  const ds = days()
+  const daySummaries = splitDaily().days.map(d => {
+    const s: string[] = []
+    walkBlocks(parseBlocks(d.body, new Slugger('')), b => { if (b.kind === 'details') s.push(b.summary) })
+    return s
+  })
+  const out: Record<string, DayMeta[]> = {}
+  for (const c of splitGuide().chapters) {
+    const summaries: string[] = []
+    walkBlocks(parseBlocks(c.body, new Slugger('')), b => { if (b.kind === 'details') summaries.push(b.summary) })
+    const hit = ds.filter((_, k) => daySummaries[k].some(x => summaries.includes(x)))
+    out[c.slug] = hit
+  }
+  return out
+}
+
+export function weekDays(week: 1 | 2): DayMeta[] {
+  return days().filter(d => d.week === week)
+}
+
 // ---------------------------------------------------------------------------------------------------------------
-// Route inventory (18). Titles and descriptions double as page metadata.
+// Route inventory (32 = 18 original + 14 daily lessons). Titles and descriptions double as page metadata.
 // ---------------------------------------------------------------------------------------------------------------
 export type RouteMeta = { path: string; title: string; description: string }
 
 export function routes(): RouteMeta[] {
   return [
-    { path: BASE, title: CHANNEL_NAME, description: 'Create music that can live inside a repeating pattern — and change without losing its identity. A textbook channel for the nylon-string guitar.' },
-    { path: `${BASE}/how-to-study`, title: 'How to study', description: 'How to read, hear, try, compare and create with the CGTS textbook at a real guitar.' },
+    { path: BASE, title: CHANNEL_NAME, description: 'Create music that can live inside a repeating pattern — and change without losing its identity. Illustrated daily lessons for the nylon-string guitar.' },
+    { path: `${BASE}/how-to-study`, title: 'How to study', description: 'How to follow the CGTS daily lessons at a real guitar: hear, try, compare and create.' },
     { path: `${BASE}/journey`, title: 'The six-month journey', description: 'Track 01 roadmap: three phases, twelve sprints and four cumulative fretboard zones.' },
     { path: TRACK, title: 'Track 01 — Classical Guitar Trance', description: 'Six-month purpose, phases, zones and learning strands of Track 01.' },
     { path: PHASE, title: 'Phase 01 — Foundations', description: 'Eight weeks in Zones 1–2: depth before breadth, six learning strands and four sprints.' },
-    { path: SPRINT, title: 'Sprint 01 — Establish the Musical World', description: 'Two weeks in Zone 1 and E natural minor: one bass family, one melodic seed, a four-bar miniature and the 12-bar Still Current.' },
-    { path: `${SPRINT}/week-1`, title: 'Week 1 — Establish and layer', description: 'Suggested early, middle and late practice for Week 1, linked to the chapters and exact exercises.' },
-    { path: `${SPRINT}/week-2`, title: 'Week 2 — Transform and internalize', description: 'Suggested early, middle and late practice for Week 2, leading to the 12-bar Still Current and a personal variation.' },
-    ...chapters().map(c => ({ path: c.href, title: `Chapter ${c.n} — ${c.title}`, description: `Sprint 01 textbook chapter ${c.n}: ${c.title}` })),
+    { path: SPRINT, title: 'Sprint 01 — Establish the Musical World', description: 'Fourteen integrated daily lessons in Zone 1 and E natural minor: one bass family, one melodic seed, a four-bar piece and the 12-bar Still Current.' },
+    { path: `${SPRINT}/week-1`, title: 'Week 1 — Establish and layer', description: 'Days 1–7 of Sprint 01: the anchor, the melody, two voices, an answering ending, Ground and Air, son clave and the first four-bar piece.' },
+    { path: `${SPRINT}/week-2`, title: 'Week 2 — Transform and internalize', description: 'Days 8–14 of Sprint 01: transform the groove, the Rhythm Code, a moving bass, harmonic context and the 12-bar Still Current.' },
+    ...days().map(d => ({ path: d.href, title: `Day ${d.n} — ${d.title}`, description: d.objective })),
+    ...chapters().map(c => ({ path: c.href, title: `Topic reference ${c.n} — ${c.title}`, description: `Sprint 01 topic reference, chapter ${c.n}: ${c.title}. Optional lookup; the course is taught in the daily lessons.` })),
     { path: `${SPRINT}/reference`, title: 'Sprint 01 reference and practice sheets', description: 'The exact Sprint 01 musical syllabus, practice sheets, glossary, figure index and source notes.' },
-    { path: `${SPRINT}/read-all`, title: 'Sprint 01 — Complete learning manual', description: 'All eight Sprint 01 chapters with every deeper reading open, for continuous reading or printing.' },
+    { path: `${SPRINT}/read-all`, title: 'Sprint 01 — Complete learning manual', description: 'All fourteen Sprint 01 daily lessons in order, with every deeper reading open, for continuous reading or printing.' },
   ]
 }

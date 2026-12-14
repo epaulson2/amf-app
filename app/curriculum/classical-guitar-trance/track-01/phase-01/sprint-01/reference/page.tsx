@@ -2,9 +2,9 @@ import Link from 'next/link'
 import { Breadcrumbs, Content, Masthead, PrevNext, SprintFrame } from '@/components/cgts/Shell'
 import { Blocks } from '@/components/cgts/Prose'
 import { PracticeSheets } from '@/components/cgts/PracticeSheets'
-import { BASE, chapters, CHANNEL_NAME, PHASE, SPRINT, TRACK } from '@/lib/cgts/registry'
+import { BASE, chapterDays, chapters, CHANNEL_NAME, days, PHASE, SPRINT, TRACK } from '@/lib/cgts/registry'
 import { metaFor } from '@/lib/cgts/meta'
-import { parseBlocks, readSource, Slugger, splitGuide } from '@/lib/cgts/source'
+import { parseBlocks, readSource, Slugger, splitDaily, splitGuide } from '@/lib/cgts/source'
 import { FIGURES, STATUS_LABEL } from '@/lib/cgts/figures'
 import { GLOSSARY } from '@/lib/cgts/glossary'
 
@@ -16,6 +16,7 @@ const SECTIONS = [
   { id: 'syllabus', label: 'Exact musical syllabus' },
   { id: 'glossary', label: 'Glossary' },
   { id: 'figure-index', label: 'Figure index' },
+  { id: 'topic-reference', label: 'Topic reference (8 chapters)' },
   { id: 'source-notes', label: 'Source notes and references' },
 ]
 
@@ -31,6 +32,16 @@ export default function Reference() {
   const syllabus = parseBlocks(syllabusRaw.split('\n').slice(1).join('\n'), new Slugger(''))
   const notes = parseBlocks(splitGuide().sourceNotes, new Slugger('notes-'))
   const chs = chapters()
+  const ds = days()
+  const cDays = chapterDays()
+  // Where each figure is used in the daily lessons: [[figure:ID]] markers and workshop Markdown images.
+  const dayUse = new Map<string, number[]>()
+  splitDaily().days.forEach(d => {
+    for (const m of d.body.matchAll(/\[\[figure:([A-Z0-9-]+)\]\]|!\[(CGX-\d\d):/g)) {
+      const id = m[1] ?? m[2]
+      dayUse.set(id, [...(dayUse.get(id) ?? []), d.n])
+    }
+  })
   const where = (id: string, slugs: string[]) => slugs.map(s => chs.find(c => c.slug === s)!).map((c, i) => (
     <span key={c.slug}>{i ? ', ' : ''}<Link href={`${c.href}#fig-${id}`}>Ch. {c.n}</Link></span>
   ))
@@ -64,7 +75,7 @@ export default function Reference() {
             {GLOSSARY.map(t => (
               <div key={t.term} style={{ display: 'contents' }}>
                 <dt id={`term-${t.term.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-$/, '')}`}>{t.term}</dt>
-                <dd>{t.def} <Link href={`${chs[t.chapter - 1].href}#${t.anchor}`}>Chapter {t.chapter}</Link></dd>
+                <dd>{t.def} <Link href={`${ds[t.day - 1].href}#${t.dayAnchor}`}>Day {t.day}</Link> · <Link href={`${chs[t.chapter - 1].href}#${t.anchor}`}>topic {t.chapter}</Link></dd>
               </div>
             ))}
           </dl>
@@ -90,7 +101,8 @@ export default function Reference() {
                       {f.original && <><br /><a href={f.original}>Archive original</a></>}
                     </td>
                     <td>
-                      {f.chapters.length ? where(f.id, f.chapters) : 'Reference only'}
+                      {(dayUse.get(f.id) ?? []).length > 0 && <>{(dayUse.get(f.id) ?? []).map((n, i) => <span key={n}>{i ? ', ' : ''}<Link href={`${ds[n - 1].href}#fig-${f.id}`}>Day {n}</Link></span>)}<br /></>}
+                      {f.chapters.length ? <>Topic: {where(f.id, f.chapters)}</> : 'Reference only'}
                       {f.src && <><br /><a href={f.src}>Full-size image</a></>}
                     </td>
                   </tr>
@@ -102,6 +114,20 @@ export default function Reference() {
             Asset source: CGTS Month 01 final handoff archive (SHA-256 49ea24c4…d1ed2cd), verified against its manifest on
             2026-12-13. Colours use the canonical interval palette; they mark the interval above E, not emotions.
           </p>
+
+          <h2 className="cg-h cg-h2" id="topic-reference">Topic reference (8 chapters)</h2>
+          <p>
+            The original topic-organized text of the Sprint 01 teaching guide, kept complete for lookup by subject. It is
+            optional: the course is taught in the <Link href={ds[0].href}>daily lessons</Link>, which introduce each idea before it is used.
+          </p>
+          <ol>
+            {chs.map(c => (
+              <li key={c.slug}>
+                <Link href={c.href}>{c.title}</Link>
+                {(cDays[c.slug] ?? []).length > 0 && <span className="cg-meta"> — taught on {(cDays[c.slug] ?? []).map(d => `Day ${d.n}`).join(', ')}</span>}
+              </li>
+            ))}
+          </ol>
 
           <h2 className="cg-h cg-h2" id="source-notes">Source notes and references</h2>
           <Blocks blocks={notes} offset={1} />
@@ -115,7 +141,7 @@ export default function Reference() {
             References to the CGTS research records (R1, R2) and the master plan point to the curriculum’s working
             documents, which are not published on this site. Their conclusions are reflected in the chapters.
           </p>
-          <PrevNext prev={{ label: `Chapter 8 — ${chs[7].title}`, href: chs[7].href }} next={{ label: 'Complete learning manual', href: `${SPRINT}/read-all` }} />
+          <PrevNext prev={{ label: `Day 14 — ${ds[13].title}`, href: ds[13].href }} next={{ label: 'Complete learning manual', href: `${SPRINT}/read-all` }} />
         </Content>
       </SprintFrame>
     </>

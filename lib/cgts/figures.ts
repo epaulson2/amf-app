@@ -295,7 +295,7 @@ export const PLACEMENTS: Record<string, Placement[]> = {
   'chapter-01': [
     { after: 'This is why the material can be simple without making the experiment shallow.', figure: 'CG-01' },
     { after: 'The larger musical arc can be made from the same small material.', figure: 'CG-02' },
-    { after: 'They do not prove that any fixed pattern will produce a trance state.', excerpt: { heading: '### Week 1: four-bar miniature', until: '### Week 2', label: 'Preview — the Week 1 miniature (syllabus §8)' } },
+    // CGTS-01D: the premature Week 1 miniature preview was removed; the piece is taught on Day 7.
   ],
   'chapter-02': [
     { after: 'Establishing the sense of E as home is a musical task', figure: 'CG-07' },
@@ -344,4 +344,32 @@ export const PLACEMENTS: Record<string, Placement[]> = {
     { after: 'Use the concepts immediately; retention grows through revisiting them.', excerpt: { heading: '## 9. Two-week syllabus', label: 'The two-week practice path (syllabus §9)' } },
     { after: 'Use the concepts immediately; retention grows through revisiting them.', excerpt: { heading: '## 10. Readiness', label: 'Readiness for Sprint 02 (syllabus §10)' } },
   ],
+}
+
+/**
+ * Daily-lesson context for each figure marker in the v3.0 daily manual. In a daily view these replace the
+ * chapter-era "How to read" / "At the guitar" prompts, which can reference later material. The adjacent authored
+ * lesson text carries the instruction; these notes only describe what the figure is for on that day.
+ */
+export const DAILY_NOTES: Record<string, string> = {
+  'CG-11': 'Use the upper row (the four beats) and the eighth-note count. The figure also prints an index-finger offbeat line; that is not part of today — play only the beats with p.',
+  'CG-01': 'An overview of the musical ingredients you will meet. The working method is ALTER, shown next.',
+  'CG-02': 'A memory aid for the five functions. The order is flexible, as the lesson explains.',
+  'CG-07': 'The E natural minor collection, numbered from E.',
+  'CG-06': 'Every Zone 1 note, string 1 (E4) at the top — a recognition map to use with the table, not a memorization task.',
+  'CG-10': 'B3 in two places (same pitch) and E in three octaves (same pitch class).',
+  'S01-CONTOUR': 'The exact M and M-home: vertical steps are semitones; only the last note differs.',
+  'CG-03': 'Illustrative line (one note per beat) for the idea of home, departure and return — not today’s M or M-home.',
+  'CG-17': 'The same ending principle with a different motif. Practise M and M-home, not these notes.',
+  'CG-12': 'Tap the quarter pulse and clap or say the tresillo row. The figure’s thumb-plus-finger guitar line is a later combination; today stay with body, voice or one note.',
+  'CG-13': 'Clap or vocalize both orientations over a tapped pulse. The printed guitar exercise is for later; there is no combined guitar task today.',
+  'CGX-04': 'The exact two-voice B0 + M/R1 seed. The optional middle voice is not part of it; that is introduced on Day 11.',
+  'S01-RHYTHMS': 'R0 and R1 are core; R2 and R3 are for clapping or one-note exploration. Every attack here is a stop.',
+  'CG-14': 'An analysis example with its own pitches — you do not need to play it. Both B and E are stops; damping changes the sound, not the classification.',
+  'CG-15': 'Optional later enrichment: a continuous three-eighth cell. Not a pattern to learn now.',
+  'CG-08': 'The three pitch locations used by B1. The playing order E2–B2–E3–E2 is in the table.',
+  'S01-AXIS': 'The source relative-major order with LA central. The E-relative degree is a separate question.',
+  'S01-SEED': 'The exact grid including the optional middle B3 on &1. Add it only once the two voices are comfortable; it is not combined with B1.',
+  'CG-04': 'Other musical material showing independent lanes in general. Play from the exact grid above.',
+  'CG-05': 'A different melody illustrating the same principle. Play the exact Still Current route below.',
 }

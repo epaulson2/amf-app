@@ -8,6 +8,20 @@
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01": 200,
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/week-1": 200,
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/week-2": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-01": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-02": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-03": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-04": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-05": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-06": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-07": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-08": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-09": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-10": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-11": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-12": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-13": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-14": 200,
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-01": 200,
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-02": 200,
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-03": 200,
@@ -17,7 +31,12 @@
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-07": 200,
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-08": 200,
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/reference": 200,
-  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/read-all": 200
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/read-all": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-15": 404,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-00": 404,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-1": 404,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-09": 404,
+  "/curriculum/classical-guitar-trance/track-02": 404
  },
  "chapters": [
   {
@@ -210,12 +229,12 @@
   "details": 35,
   "details_open": 35,
   "workshop_images": 6,
-  "text_units": 1254,
+  "text_units": 1781,
   "text_missing_count": 0,
-  "figures": 22
+  "figures": 20
  },
  "links": {
-  "internal_paths_checked": 52,
+  "internal_paths_checked": 66,
   "external": [
    "https://github.com/epaulson2/AMF",
    "https://mtosmt.org/issues/mto.01.7.6/mto.01.7.6.butler.html",
@@ -225,14 +244,200 @@
   ]
  },
  "failures": [],
+ "days": [
+  {
+   "day": 1,
+   "title": "The sound of a musical anchor",
+   "readings_src": 0,
+   "readings_page": 0,
+   "figures_src": 3,
+   "figures_page": 3,
+   "images_src": 0,
+   "images_page": 0,
+   "text_units": 48,
+   "text_missing": [],
+   "deeper_heading": false
+  },
+  {
+   "day": 2,
+   "title": "A small melody inside E minor",
+   "readings_src": 3,
+   "readings_page": 3,
+   "figures_src": 3,
+   "figures_page": 3,
+   "images_src": 1,
+   "images_page": 1,
+   "text_units": 191,
+   "text_missing": [],
+   "deeper_heading": true
+  },
+  {
+   "day": 3,
+   "title": "Two voices, one pulse",
+   "readings_src": 2,
+   "readings_page": 2,
+   "figures_src": 0,
+   "figures_page": 0,
+   "images_src": 0,
+   "images_page": 0,
+   "text_units": 100,
+   "text_missing": [],
+   "deeper_heading": true
+  },
+  {
+   "day": 4,
+   "title": "Melodic identity and an answering ending",
+   "readings_src": 3,
+   "readings_page": 3,
+   "figures_src": 3,
+   "figures_page": 3,
+   "images_src": 1,
+   "images_page": 1,
+   "text_units": 102,
+   "text_missing": [],
+   "deeper_heading": true
+  },
+  {
+   "day": 5,
+   "title": "Ground and Air — change the timing, not the pitches",
+   "readings_src": 1,
+   "readings_page": 1,
+   "figures_src": 1,
+   "figures_page": 1,
+   "images_src": 1,
+   "images_page": 1,
+   "text_units": 103,
+   "text_missing": [],
+   "deeper_heading": true
+  },
+  {
+   "day": 6,
+   "title": "Son clave — a two-bar rhythmic relationship",
+   "readings_src": 2,
+   "readings_page": 2,
+   "figures_src": 1,
+   "figures_page": 1,
+   "images_src": 0,
+   "images_page": 0,
+   "text_units": 137,
+   "text_missing": [],
+   "deeper_heading": true
+  },
+  {
+   "day": 7,
+   "title": "Make your first complete four-bar piece",
+   "readings_src": 2,
+   "readings_page": 2,
+   "figures_src": 0,
+   "figures_page": 0,
+   "images_src": 0,
+   "images_page": 0,
+   "text_units": 97,
+   "text_missing": [],
+   "deeper_heading": true
+  },
+  {
+   "day": 8,
+   "title": "Transform the two-voice groove",
+   "readings_src": 3,
+   "readings_page": 3,
+   "figures_src": 1,
+   "figures_page": 1,
+   "images_src": 0,
+   "images_page": 0,
+   "text_units": 143,
+   "text_missing": [],
+   "deeper_heading": true
+  },
+  {
+   "day": 9,
+   "title": "Rhythm Code — stops, rotations and accents",
+   "readings_src": 5,
+   "readings_page": 5,
+   "figures_src": 3,
+   "figures_page": 3,
+   "images_src": 0,
+   "images_page": 0,
+   "text_units": 213,
+   "text_missing": [],
+   "deeper_heading": true
+  },
+  {
+   "day": 10,
+   "title": "A moving bass inside the same world",
+   "readings_src": 1,
+   "readings_page": 1,
+   "figures_src": 1,
+   "figures_page": 1,
+   "images_src": 0,
+   "images_page": 0,
+   "text_units": 91,
+   "text_missing": [],
+   "deeper_heading": true
+  },
+  {
+   "day": 11,
+   "title": "Harmonic context and a possible middle voice",
+   "readings_src": 6,
+   "readings_page": 6,
+   "figures_src": 3,
+   "figures_page": 3,
+   "images_src": 1,
+   "images_page": 1,
+   "text_units": 285,
+   "text_missing": [],
+   "deeper_heading": true
+  },
+  {
+   "day": 12,
+   "title": "Presence, space and return",
+   "readings_src": 3,
+   "readings_page": 3,
+   "figures_src": 0,
+   "figures_page": 0,
+   "images_src": 2,
+   "images_page": 2,
+   "text_units": 110,
+   "text_missing": [],
+   "deeper_heading": true
+  },
+  {
+   "day": 13,
+   "title": "Still Current — assemble the musical journey",
+   "readings_src": 1,
+   "readings_page": 1,
+   "figures_src": 1,
+   "figures_page": 1,
+   "images_src": 0,
+   "images_page": 0,
+   "text_units": 94,
+   "text_missing": [],
+   "deeper_heading": true
+  },
+  {
+   "day": 14,
+   "title": "Own the music — perform, vary and reflect",
+   "readings_src": 3,
+   "readings_page": 3,
+   "figures_src": 0,
+   "figures_page": 0,
+   "images_src": 0,
+   "images_page": 0,
+   "text_units": 67,
+   "text_missing": [],
+   "deeper_heading": true
+  }
+ ],
  "syllabus_on_reference": {
   "units": 332,
   "missing": [],
   "pre_blocks": 1
  },
  "totals": {
-  "routes_200": 18,
+  "routes_200": 32,
   "chapters": 8,
-  "deeper_readings_on_chapter_pages": 35
+  "deeper_readings_on_chapter_pages": 35,
+  "days": 14,
+  "deeper_readings_on_day_pages": 35
  }
 }

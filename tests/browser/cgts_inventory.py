@@ -13,10 +13,11 @@ BASE = sys.argv[1].rstrip('/')
 ROOT = Path(__file__).resolve().parents[2]
 GUIDE = (ROOT / 'lib/cgts/source/sprint-01-teaching-guide.md').read_text()
 SYL = (ROOT / 'lib/cgts/source/sprint-01-establish.md').read_text()
+DAILY = (ROOT / 'lib/cgts/source/sprint-01-daily-lessons.md').read_text()
 CH = '/curriculum/classical-guitar-trance'
 SP = CH + '/track-01/phase-01/sprint-01'
 ROUTES = [CH, CH + '/how-to-study', CH + '/journey', CH + '/track-01', CH + '/track-01/phase-01', SP, SP + '/week-1', SP + '/week-2'] + \
-         [f'{SP}/chapter-0{i}' for i in range(1, 9)] + [SP + '/reference', SP + '/read-all']
+         [f'{SP}/day-{i:02d}' for i in range(1, 15)] + [f'{SP}/chapter-0{i}' for i in range(1, 9)] + [SP + '/reference', SP + '/read-all']
 
 
 def get(path):
@@ -31,6 +32,7 @@ class Page(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.ids, self.links, self.text, self.tags = set(), [], [], {}
+        self.dup_ids = []
         self.h1 = 0
         self.skip = 0
         self.plain = ''
@@ -39,6 +41,8 @@ class Page(HTMLParser):
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         if 'id' in a:
+            if a['id'] in self.ids:
+                self.dup_ids.append(a['id'])
             self.ids.add(a['id'])
         if tag == 'a' and a.get('href'):
             self.links.append(a['href'])
@@ -74,8 +78,10 @@ def strip_md(line):
     line = re.sub(r'^#+ ', '', line)
     line = re.sub(r'^<summary>(.*)</summary>$', r'\1', line)
     # Private research-record links render as text plus an explicit note; every other link keeps its text.
-    if line.startswith('!['):
-        return ''  # Markdown images are checked separately as <img> elements
+    if line.startswith('![') or line.startswith('[[figure:'):
+        return ''  # Markdown images and figure markers are checked separately as <img>/<figure> elements
+    line = re.sub(r'^\*\*Week [12] · Objective:\*\* ', '', line)  # rendered in the lesson header
+    line = re.sub(r'^\*\*Recall / prerequisites:\*\* ', '', line)
     line = re.sub(r'\[([^\]]+)\]\(([^)]*visual-library/[^)]*\.md)\)', r'\1 (CGTS visual-library record — not published on this site)', line)
     line = re.sub(r'\[([^\]]+)\]\(([^)]*(?:research/|master-research-plan)[^)]*)\)', r'\1 (CGTS research record — not published on this site)', line)
     line = re.sub(r'\[([^\]]+)\]\((https?://[^)]+)\)', r'\1 (external site)', line)  # visually-hidden suffix
@@ -83,6 +89,7 @@ def strip_md(line):
     line = line.replace('**', '').replace('`', '')
     line = re.sub(r'(?<![\w*])\*([^*]+)\*(?!\w)', r'\1', line)
     line = re.sub(r'^[-*] ', '', line)
+    line = re.sub(r'^\d+\. ', '', line)  # ordered-list numbers render as list markers, not text
     return norm(line)
 
 
@@ -122,6 +129,10 @@ for r in ROUTES:
     pages[r] = parse(body)
     if pages[r].h1 != 1:
         report['failures'].append(f'{r}: {pages[r].h1} h1 elements')
+    if pages[r].dup_ids:
+        report['failures'].append(f'{r}: duplicate ids {sorted(set(pages[r].dup_ids))[:5]}')
+    if '[[' in pages[r].plain:
+        report['failures'].append(f'{r}: raw marker text visible')
 
 # ---- Chapter inventory ----------------------------------------------------------------------------------------
 total_details = 0
@@ -146,10 +157,31 @@ for n, title, body in chapters():
     if rec['details_page'] != src_details or rec['headings_missing'] or missing or rec['tables_page'] < src_tables or len(imgs_page) != len(imgs_src):
         report['failures'].append(f'chapter {n} inventory mismatch')
 
-# ---- Full manual: every chapter's units, all readings open -----------------------------------------------------
+# ---- Daily lessons: every source unit, readings, figures and images on each day page ------------------------------
+def daily_days():
+    parts = re.split(r'^## Day (\d\d) — (.+)$', DAILY.split('## Source notes and scope')[0], flags=re.M)
+    return [(int(parts[i]), parts[i + 1], parts[i + 2]) for i in range(1, len(parts), 3)]
+
+report['days'] = []
+for n, title, body in daily_days():
+    p = pages[f'{SP}/day-{n:02d}']
+    units = source_units(body)
+    missing = [u for u in units if u not in p.plain]
+    markers = re.findall(r'^\[\[figure:([A-Z0-9-]+)\]\]$', body, flags=re.M)
+    imgs = re.findall(r'!\[[^\]]*\]\([^)]*/(CGX-[^)/]+\.svg)\)', body)
+    figs_ok = all(f'id="fig-{m}"' in p.raw for m in markers)
+    rec = {'day': n, 'title': title, 'readings_src': len(re.findall(r'^<details>$', body, flags=re.M)), 'readings_page': p.tags.get('details', 0) - 1,
+           'figures_src': len(markers), 'figures_page': p.tags.get('figure', 0), 'images_src': len(imgs),
+           'images_page': sum(1 for i in imgs if f'/cgts/sprint-01-enrichment/{i}' in p.raw), 'text_units': len(units), 'text_missing': missing[:3],
+           'deeper_heading': 'Optional deeper study' in p.plain}
+    report['days'].append(rec)
+    if rec['readings_page'] != rec['readings_src'] or missing or not figs_ok or rec['images_page'] != len(imgs) or (n == 1 and rec['deeper_heading']):
+        report['failures'].append(f'day {n} inventory mismatch')
+
+# ---- Full manual: all fourteen days from the daily source, all readings open ----------------------------------------
 ra_status, ra_body = get(SP + '/read-all')
 ra = pages[SP + '/read-all']
-all_units = [u for _, _, b in chapters() for u in source_units(b)]
+all_units = [u for _, _, b in daily_days() for u in source_units(b)]
 ra_missing = [u for u in all_units if u not in ra.plain]
 open_details = len(re.findall(r'<details[^>]*\bopen\b', ra_body))
 report['read_all'] = {'details': ra.tags.get('details', 0) - 1, 'details_open': open_details, 'workshop_images': len(set(re.findall(r'/cgts/sprint-01-enrichment/(CGX-[^"]+\.svg)', ra_body))), 'text_units': len(all_units),
@@ -158,7 +190,10 @@ if report['read_all']['details'] != 35 or open_details < 35 or ra_missing:
     report['failures'].append('read-all inventory mismatch')
 notes = source_units(GUIDE.split('## Source notes and scope')[1])
 ref = pages[SP + '/reference']
-for label, pg in (('reference', ref), ('read-all', ra)):
+daily_notes = source_units(DAILY.split('## Source notes and scope')[1])
+if [u for u in daily_notes if u not in ra.plain]:
+    report['failures'].append('daily source notes missing on read-all')
+for label, pg in (('reference', ref),):
     miss = [u for u in notes if u not in pg.plain]
     if miss:
         report['failures'].append(f'source notes missing on {label}: {miss[:2]}')
@@ -192,6 +227,12 @@ for r, p in pages.items():
             report['failures'].append(f'{r}: missing anchor {href}')
 report['links'] = {'internal_paths_checked': len(checked), 'external': sorted(ext)}
 report['totals'] = {'routes_200': sum(1 for v in report['routes'].values() if v == 200), 'chapters': len(report['chapters']),
-                    'deeper_readings_on_chapter_pages': total_details}
+                    'deeper_readings_on_chapter_pages': total_details, 'days': len(report['days']),
+                    'deeper_readings_on_day_pages': sum(d['readings_page'] for d in report['days'])}
+for bad in [SP + '/day-15', SP + '/day-00', SP + '/day-1', SP + '/chapter-09', CH + '/track-02']:
+    st, _ = get(bad)
+    report['routes'][bad] = st
+    if st != 404:
+        report['failures'].append(f'{bad} -> {st} (expected 404)')
 print(json.dumps(report, indent=1, ensure_ascii=False))
 sys.exit(1 if report['failures'] else 0)

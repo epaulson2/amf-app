@@ -104,3 +104,37 @@ v2.2 retains every v2.0 line except the version line and one expanded source-not
 | Regression vs live | `/`, Ajourné (+weeks 1–2), semester-1, ted-greene, systems identical main text; `/curriculum` differs only by the CGTS tile |
 
 Limitations unchanged: no physical play-testing; dense CGX/archive figures scroll inside the figure on phones (full-size link and adjacent "How to read the figure" text provided).
+
+---
+
+# CGTS-01D — integrated fourteen-day learning path (2026-12-13)
+
+**Contract:** AMF `implementation/CGTS-01D-DAILY-LEARNING-PATH.md` at AMF `f93b99b`. Same branch/worktree.
+**Custody found:** release receipt `d16b75d` on `origin/feat/cgts-01-learning-channel-20261213`; worktree clean; temporary release clone already removed after the receipt was pushed; live `/srv/amf-site/current` = `c922155` (unchanged by this work). No `.github/`, hooks disabled; Actions untouched.
+**Status:** implementation verified locally on a production standalone artifact = **true** · merged = **false** · live = **false** (live remains `c922155` until a separately authorized release).
+
+## How the sequencing defect was eliminated
+
+The reviewed live site injected the syllabus §8 Week 1 miniature (B0, M, M-home, R0) into Chapter 1 before any of those identifiers were taught, and split learning into a chapter textbook plus a separate practice schedule. Now:
+- The **daily manual v3.0** is the primary course: 14 static day routes render its authored text in order (objective, prerequisites, Learn, Hear and explore, At the guitar, Create/Reflect, optional readings). The Sprint overview, week pages, sidebar, Prev/Next and the complete manual all derive from that one source; "Start Day 1" is the primary action everywhere.
+- The **Chapter 1 preview insertion is removed**; the piece is taught on Day 7. Chapters 1–8 remain complete as labelled *optional topic reference*, each linking to the days that teach it; their "start/next lesson" language is gone.
+- **Figures in daily context** show day-specific notes instead of inherited chapter prompts (e.g. CG-11 Day 1: beats only; CG-12/13: body/voice first; CG-03/17, CG-04, CG-05 labelled as different material; CGX-04 core on Day 8).
+- **Verified in the rendered flow:** a browser walkthrough clicks Start Day 1 → Next ×14 and reads only visible main text: first use B0 Day 1, M/R0 and R0 Day 2, M-home Day 4, R1 and clave (named) Day 5, R2/R3 and stop map Day 9, B1 Day 10, M-middle and Em/Cmaj7 Day 11 — exactly the audit; no route table before Day 7; no old textbook/practice-path language; Day 14 → Sprint review.
+
+## Inputs (blobs verified)
+
+daily manual v3.0 `bfedc2c` (vendored) · Phase 01 v1.4 `4e971ee` (vendored) · guide v2.2 `bbe6ede`, syllabus v1.1 `b3bdeaf` (sha256 `9f0d6d61…`), Phase 02/03 unchanged · sequencing audit `671fef3` and master plan v1.7 `ae7cbf0` read, **not** vendored (audit links render as "not published"; master §8 progression unchanged from v1.6).
+
+## Verification (actual results)
+
+| Check | Result |
+|---|---|
+| scoped eslint / tsc / `next build` | 0 problems / pass / pass (same 2 pre-existing warnings) |
+| `tests/cgts.test.mts` | **25/25** — all prior fidelity tests kept; new: daily split reassembles the source byte-for-byte; 14 ordered days with required sections; 35 readings = the 35 v2.2 readings once each, every original body line preserved; per-day counts 0/3/2/3/1/2/2/3/5/1/6/3/1/3; workshops A→7, B→5, C→2, D→4, E→11, F→12, G→14; 20 figure markers resolve, 21 lesson-mapped asset IDs + CG-09/16/18 reference-only + 4 diagrams; R0/R1/B0 grids, Day 7 route and Day 13 table vs syllabus; teach-before-use rules; chapter→day coverage; 32 routes |
+| `npm run test:soundscape` | 38/39 — same pre-existing `visual.test.mts` #22 failure as base |
+| Inventory (standalone) | 32/32 routes 200, 5 invalid → 404; one H1 and no duplicate DOM ids per page; no raw markers; 1781/1781 daily text units on day pages and read-all; 35/35 readings on days (Day 1: none, no empty section) and 35/35 open on read-all; 20 figures + 6 workshop images in place; topic chapters 1254/1254; syllabus 332/332; 66 internal paths + fragments |
+| Walkthrough (`tests/browser/cgts_walkthrough.py`) | 14/14 Next destinations correct, sidebar marks the active day, first use as above, 0 violations, mobile contents grouped by week, no page errors |
+| Browser suite | 128 route×width checks (1440/1024/390/320) 0 failures; JS-off 32/32; keyboard/skip link; 200% zoom; print: chrome hidden, 35 readings open |
+| Regression vs live | `/`, Ajourné (+weeks 1–2), semester-1, ted-greene, systems, musical-universe, materials identical; `/curriculum` differs only by tile wording |
+
+Fix made during verification: 40-character source blob ids in the manual preamble overflowed at 320/390 px; scoped `overflow-wrap` added. Evidence: `inventory-report.json`, `walkthrough-report.json`, `browser-report.json`, `shots-01d/`. No physical guitar validation claimed.

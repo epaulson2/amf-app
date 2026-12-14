@@ -8,9 +8,9 @@ import {
   BASS, CLAVE, cyclicGaps, EM_CMAJ7, fretted, MIDDLE, MOTIF, RHYTHMS, SEED_GRID, SOLMIZATION_AXIS, STILL_CURRENT, STOP_MAP,
   stops, TUNING, WEEK1_ROUTE, INTERVAL_COLORS, intervalFromE,
 } from '../lib/cgts/music'
-import { readSource, splitGuide, walk, section, type Block } from '../lib/cgts/source'
-import { chapterBlocks, chapters, routes, weekBlocks, syllabusExcerpt, mapHref } from '../lib/cgts/registry'
-import { FIGURES, ASSET_IDS, PLACEMENTS } from '../lib/cgts/figures'
+import { parseBlocks, readSource, Slugger, splitDaily, splitGuide, walk, section, type Block } from '../lib/cgts/source'
+import { chapterBlocks, chapterDays, chapterReadingDays, chapters, dayBlocks, days, routes, syllabusExcerpt, mapHref, weekDays } from '../lib/cgts/registry'
+import { FIGURES, ASSET_IDS, PLACEMENTS, DAILY_NOTES, FIGURE_BY_ID } from '../lib/cgts/figures'
 import provenance from '../lib/cgts/source/PROVENANCE.json'
 import { phase01Sprints, plannedSprints, SPRINT_PROGRESSION } from '../lib/cgts/track'
 
@@ -35,9 +35,10 @@ test('vendored sources match provenance hashes and the upstream blobs named in t
     const blob = createHash('sha1').update(Buffer.concat([Buffer.from(`blob ${raw.length}\0`), raw])).digest('hex')
     assert.equal(blob, f.upstream_blob, `${f.file} git blob`)
   }
-  // CGTS-01E inputs: guide v2.2, Phase 01 v1.3, Phase 02/03 v1.0 — and the syllabus v1.1 blob, unchanged since CGTS-01.
+  // CGTS-01D inputs: daily manual v3.0, Phase 01 v1.4; guide v2.2, Phase 02/03 v1.0 and syllabus v1.1 unchanged.
   assert.deepEqual(provenance.files.map(f => f.upstream_blob).sort(), [
-    'bbe6eded9dac84392eace6381fc28108cecab847', 'b3bdeafadce684e1bad62281a97e3f8b8e1664d8', '1a412120ed5c2041e1ccb3621ae89bdf6d92f705',
+    'bfedc2c0d0f03b94866b59eb6d1530d2b272dd79', '4e971ee41d341c61e9cf960f64f52a64859ac7f2',
+    'bbe6eded9dac84392eace6381fc28108cecab847', 'b3bdeafadce684e1bad62281a97e3f8b8e1664d8',
     '4fdb09a5b0f1f82fc5606afe0176ca75184ee712', '2314f7de31d1e820dbbd278f72977931ed2ca670',
   ].sort())
   assert.equal(createHash('sha256').update(readFileSync('lib/cgts/source/sprint-01-establish.md')).digest('hex'),
@@ -303,24 +304,132 @@ test('placement map resolves and every chapter has its required figures', () => 
   for (const id of ASSET_IDS) assert.ok(used.has(id) || id === 'CG-09', id)
 })
 
-test('week paths come from syllabus §9 / guide §8 rows', () => {
-  const syl = rows(syllabusExcerpt('## 9. Two-week syllabus'))
-  for (const w of [1, 2] as const) {
-    const b = weekBlocks(w)
-    assert.equal(b.length, 3)
-    b.forEach((x, i) => { assert.equal(x.practice, syl[(w - 1) * 3 + i][1]); assert.equal(x.music, syl[(w - 1) * 3 + i][2]) })
-  }
+// ---- CGTS-01D: integrated daily course --------------------------------------------------------------------------
+const DAILY = readSource('sprint-01-daily-lessons.md')
+const readingsOf = (md: string) => [...md.matchAll(/^<details>\n<summary>(.*)<\/summary>\n([\s\S]*?)\n<\/details>$/gm)].map(m => ({ summary: m[1], body: m[2] }))
+const coreOf = (md: string) => md.replace(/^<details>\n[\s\S]*?\n<\/details>$/gm, '')
+const dailyDays = splitDaily().days
+
+test('daily manual: 14 ordered days with objective and prerequisites; split reassembles the source exactly', () => {
+  const d = splitDaily()
+  assert.deepEqual(d.days.map(x => x.n), Array.from({ length: 14 }, (_, i) => i + 1))
+  assert.deepEqual(d.days.map(x => x.week), [1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2])
+  assert.equal(new Set(d.days.map(x => x.title)).size, 14)
+  const re = [d.title.replace(/^/, '# '), d.preamble, ...d.days.flatMap(x => [`## Day ${String(x.n).padStart(2, '0')} — ${x.title}`, x.body]), '## Source notes and scope', d.sourceNotes].join('\n')
+  assert.equal(re, DAILY)
+  for (const x of d.days) for (const h of ['Learn', 'Hear and explore', 'At the guitar']) assert.match(x.body, new RegExp(`^### ${h}`, 'm'), `Day ${x.n} ${h}`)
+  for (const x of d.days.slice(0, 13)) assert.match(x.body, /^### Create and reflect$/m, `Day ${x.n} create`)
+  assert.match(d.days[13].body, /^### Reflect/m)
+  assert.deepEqual(weekDays(1).map(x => x.n), [1, 2, 3, 4, 5, 6, 7])
 })
 
-test('18 routes; source links map to site routes, private research records are never linked', () => {
-  assert.equal(routes().length, 18)
-  assert.equal(new Set(routes().map(r => r.path)).size, 18)
+test('all 35 v2.2 readings appear exactly once across the days, original bodies intact (orientation additions allowed)', () => {
+  const guide = readingsOf(GUIDE)
+  const daily = readingsOf(DAILY)
+  assert.equal(guide.length, 35); assert.equal(daily.length, 35)
+  assert.deepEqual([...daily.map(r => r.summary)].sort(), [...guide.map(r => r.summary)].sort())
+  for (const g of guide) {
+    const d = daily.find(r => r.summary === g.summary)!
+    const lines = new Set(d.body.split('\n'))
+    for (const l of g.body.split('\n').filter(x => x.trim())) assert.ok(lines.has(l), `${g.summary}: lost line ${l.slice(0, 70)}`)
+  }
+  assert.deepEqual(days().map(x => x.readings), [0, 3, 2, 3, 1, 2, 2, 3, 5, 1, 6, 3, 1, 3])
+  const ws = (w: string) => dailyDays.find(x => x.body.includes(`<summary>Workshop ${w} — `))!.n
+  assert.deepEqual(['A', 'B', 'C', 'D', 'E', 'F', 'G'].map(ws), [7, 5, 2, 4, 11, 12, 14])
+  assert.equal(walkCount(dayBlocks('day-01')), 0, 'Day 1 has no optional readings')
+})
+function walkCount(b: Block[]) { let n = 0; walk(b, x => { if (x.kind === 'details') n++ }); return n }
+
+test('figure markers resolve to known figures; 21 lesson-mapped asset IDs, 3 reference-only, 4 diagrams; daily notes for every marker', () => {
+  const markers = [...DAILY.matchAll(/^\[\[figure:([A-Z0-9-]+)\]\]$/gm)].map(m => m[1])
+  assert.equal(markers.length, 20)
+  assert.equal((DAILY.match(/\[\[/g) ?? []).length, 20, 'no malformed markers')
+  for (const id of markers) { assert.ok(FIGURE_BY_ID.has(id), id); assert.ok(DAILY_NOTES[id], `daily note ${id}`) }
+  const images = [...DAILY.matchAll(/!\[(CGX-\d\d):/g)].map(m => m[1])
+  assert.deepEqual(images.sort(), ['CGX-01', 'CGX-02', 'CGX-03', 'CGX-04', 'CGX-05', 'CGX-06'])
+  const used = new Set([...markers, ...images])
+  const assets = [...ASSET_IDS, 'CGX-01', 'CGX-02', 'CGX-03', 'CGX-04', 'CGX-05', 'CGX-06']
+  assert.equal(assets.filter(id => used.has(id)).length, 21)
+  assert.deepEqual(assets.filter(id => !used.has(id)).sort(), ['CG-09', 'CG-16', 'CG-18'])
+  for (const id of ['S01-CONTOUR', 'S01-SEED', 'S01-RHYTHMS', 'S01-AXIS']) assert.ok(used.has(id), id)
+  // Day 1 shows only the pulse diagram and overviews; no early two-string offbeat drill in its note.
+  assert.match(DAILY_NOTES['CG-11'], /not part of today/)
+  for (const id of ['CG-12', 'CG-13']) assert.match(DAILY_NOTES[id], /later/)
+  // Figure placement by day (audit table).
+  const at = (id: string) => dailyDays.filter(x => x.body.includes(`[[figure:${id}]]`) || x.body.includes(`![${id}:`)).map(x => x.n)
+  assert.deepEqual(at('CG-11'), [1]); assert.deepEqual(at('CG-12'), [5]); assert.deepEqual(at('CG-13'), [6]); assert.deepEqual(at('CGX-04'), [8, 12])
+  assert.deepEqual(at('CG-15'), [9]); assert.deepEqual(at('CG-04'), [11]); assert.deepEqual(at('CG-05'), [13]); assert.deepEqual(at('S01-SEED'), [11])
+})
+
+test('daily music equals the syllabus: R0/R1 grids, B0, M, Day 7 four-bar route, Day 13 Still Current table', () => {
+  const d = (n: number) => dailyDays[n - 1].body
+  const r0 = tableAfter(d(2), '| M/R0 |'.replace('| M/R0 |', '| Count | 1 | &1 |'))
+  assert.deepEqual(r0[0].slice(1).map((c, i) => (c !== 'H' ? i : -1)).filter(i => i >= 0), [...RHYTHMS.R0.slots])
+  assert.deepEqual(r0[0].slice(1), ['E4', 'H', 'G4', 'H', 'H', 'H', 'F♯4', 'H'])
+  const b0 = tableAfter(d(1), '| Count | 1 | &1 |')
+  assert.deepEqual(b0[0].slice(1), [...SEED_GRID.bass])
+  assert.match(d(2), /M is the original upper melody, E4–G4–F♯4/); assert.match(d(4), /E4–G4–E4/)
+  assert.match(d(2), /R0 uses slots 0, 2, 6/)
+  const r1row = DAILY.split('\n').find(l => /^\| (M\/R1|R1)[^|]*\| E4 \|/.test(l))!
+  const r1 = r1row.split('|').slice(2, 10).map(c => c.trim())
+  assert.deepEqual(r1.map((c, i) => (c !== 'H' && c !== '·' && c !== '—' ? i : -1)).filter(i => i >= 0), [...RHYTHMS.R1.slots])
+  // Day 7: exact syllabus §8 Week 1 route
+  const w1 = syllabusExcerpt('### Week 1: four-bar miniature', '### Week 2')
+  const day7 = d(7)
+  for (const phrase of ['B0 throughout', 'M/R0', 'M-home/R0']) { assert.ok(w1.includes(phrase)); assert.ok(day7.includes(phrase), phrase) }
+  assert.match(day7, /bar 4/i)
+  // Day 13: exact Still Current table
+  assert.deepEqual(tableAfter(d(13), '| Bars | Bass | Melody | Middle |'), STILL_CURRENT.map(r => [r.bars, r.bass, r.melody, r.middle, r.purpose]))
+  // Stops and axis definitions carried unchanged.
+  assert.match(DAILY, /DO–SO–MI–LA–RE–TI–FA/)
+  assert.match(coreOf(d(9)), /Slot 2 is followed by empty slot 3, and slot 6 by empty slot 7; both are stops/)
+})
+
+test('teach before use: course identifiers first appear in the main lessons no earlier than the audit allows', () => {
+  const core = dailyDays.map(x => coreOf(x.body))
+  const guitar = core.map(c => /^### At the guitar\n([\s\S]*?)(?=^### )/m.exec(c)?.[1] ?? '')
+  const first = (arr: string[], rx: RegExp) => arr.findIndex(c => rx.test(c)) + 1
+  const rules: [string, RegExp, number, number][] = [
+    // id, pattern, first taught (core), first guitar application (0 = no application in core)
+    ['B0', /\bB0\b/, 1, 1], ['M/R0', /M\/R0/, 2, 2], ['R0', /\bR0\b/, 2, 2], ['M-home', /M-home/, 4, 4],
+    ['R1', /\bR1\b/, 5, 5], ['R2', /\bR2\b/, 9, 9], ['R3', /\bR3\b/, 9, 9], ['B1', /\bB1\b/, 10, 10],
+    ['M-middle', /M-middle/, 11, 0], ['Cmaj7', /Cmaj7/, 11, 11], ['Emotional Map', /Emotional Map/, 11, 0],
+  ]
+  for (const [id, rx, taught, applied] of rules) {
+    assert.equal(first(core, rx), taught, `${id} first core use`)
+    if (applied) assert.ok(first(guitar, rx) >= taught, `${id} applied before taught`)
+  }
+  assert.ok(first(core, /clave/) >= 5 && first(guitar, /clave/) >= 6, 'clave named Day 5, practised Day 6')
+  assert.ok(first(guitar, /B0 \+ M\/R1/) === 0 || first(guitar, /B0 \+ M\/R1/) >= 5)
+  // The combined B0 + M/R1 is executed first on Day 8 (Day 5 only defers it).
+  assert.match(guitar[4], /The full B0 \+ M\/R1 combination is Day 8/)
+  assert.ok(first(guitar, /Still Current/) >= 13, 'Still Current not assigned before Day 13')
+  assert.ok(core.slice(0, 6).every(c => !/^\| Bars \| Bass \| Melody/m.test(c)), 'no route table before Day 7')
+  // The old Chapter 1 preview of the Week 1 piece is gone from the topic reference.
+  const ch1: string[] = []; walk(chapterBlocks('chapter-01'), b => { if (b.kind === 'excerpt') ch1.push(b.label) })
+  assert.deepEqual(ch1, [])
+})
+
+test('topic chapters remain complete and link to the days that now teach them', () => {
+  const m = chapterDays()
+  assert.deepEqual(Object.keys(m), chapters().map(c => c.slug))
+  for (const c of chapters()) assert.ok(m[c.slug].length > 0, c.slug)
+  assert.deepEqual(m['chapter-05'].map(d => d.n), [5, 6, 9])
+  const r = chapterReadingDays()
+  for (const c of chapters()) for (const d of r[c.slug]) assert.ok(m[c.slug].some(x => x.n === d.n), `${c.slug}: reading on Day ${d.n} not in coverage`)
+})
+
+test('32 routes (18 + 14 days); source links map to site routes, private records are never linked', () => {
+  assert.equal(routes().length, 32)
+  assert.equal(new Set(routes().map(r => r.path)).size, 32)
+  assert.equal(routes().filter(r => /\/day-\d\d$/.test(r.path)).length, 14)
   assert.equal(chapters().length, 8)
   const links = [...GUIDE.matchAll(/\]\(([^)]+)\)/g), ...SYL.matchAll(/\]\(([^)]+)\)/g), ...readSource('phase-01-foundations.md').matchAll(/\]\(([^)]+)\)/g),
-    ...readSource('phase-02-expansion.md').matchAll(/\]\(([^)]+)\)/g), ...readSource('phase-03-creative-freedom.md').matchAll(/\]\(([^)]+)\)/g)].map(m => m[1])
+    ...readSource('phase-02-expansion.md').matchAll(/\]\(([^)]+)\)/g), ...readSource('phase-03-creative-freedom.md').matchAll(/\]\(([^)]+)\)/g),
+    ...readSource('sprint-01-daily-lessons.md').matchAll(/\]\(([^)]+)\)/g)].map(m => m[1])
   for (const l of links) {
     const m = mapHref(l)
-    if (/research|master-research-plan|visual-library\/.*\.md$/.test(l)) assert.equal(m.kind, 'private', l)
+    if (/research|master-research-plan|visual-library\/.*\.md$|sequencing-audit/.test(l)) assert.equal(m.kind, 'private', l)
     else assert.notEqual(m.kind, 'private', l)
   }
   assert.ok(section(SYL, '4. Transform').includes('R0 — even-beat placement'))

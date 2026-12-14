@@ -11,6 +11,7 @@ const SOURCE_DIR = path.join(/*turbopackIgnore: true*/ process.cwd(), 'lib/cgts/
 export type SourceFile =
   | 'sprint-01-teaching-guide.md' | 'sprint-01-establish.md'
   | 'phase-01-foundations.md' | 'phase-02-expansion.md' | 'phase-03-creative-freedom.md'
+  | 'sprint-01-daily-lessons.md'
 
 const cache = new Map<SourceFile, string>()
 
@@ -91,6 +92,15 @@ export function parseBlocks(md: string, slugger: Slugger): Block[] {
       out.push({ kind: 'details', summary, id, blocks: parseBlocks(body.join('\n'), slugger) })
       continue
     }
+    // Daily-manual figure markers: a standalone [[figure:ID]] line becomes a figure block; anything else with
+    // [[ is malformed and fails the build rather than leaking as literal text.
+    if (!fence && line.includes('[[')) {
+      const fm = /^\[\[figure:([A-Z0-9-]+)\]\]$/.exec(line.trim())
+      if (!fm) throw new Error(`CGTS: malformed figure marker: ${line.trim().slice(0, 80)}`)
+      flush()
+      out.push({ kind: 'figure', figure: fm[1] })
+      continue
+    }
     const h = fence ? null : /^(#{1,6}) (.+?)\s*$/.exec(line)
     if (h) {
       flush()
@@ -164,4 +174,35 @@ export function fromHeading(raw: string, fromPrefix: string): string {
   const start = lines.findIndex(l => l.startsWith(fromPrefix))
   if (start < 0) throw new Error(`CGTS: heading "${fromPrefix}" not found`)
   return lines.slice(start).join('\n')
+}
+
+// ---------------------------------------------------------------------------------------------------------------
+// Daily manual v3.0 → preamble, fourteen ordered days, source notes
+// ---------------------------------------------------------------------------------------------------------------
+export type DailyDay = { n: number; slug: string; title: string; week: 1 | 2; objective: string; recall: string; body: string }
+
+export function splitDaily(raw = readSource('sprint-01-daily-lessons.md')) {
+  const lines = raw.split('\n')
+  const starts: { i: number; n: number; title: string }[] = []
+  let notesAt = -1
+  lines.forEach((l, i) => {
+    const m = /^## Day (\d\d) — (.+)$/.exec(l)
+    if (m) starts.push({ i, n: Number(m[1]), title: m[2] })
+    if (l === '## Source notes and scope') notesAt = i
+  })
+  if (starts.length !== 14 || notesAt < 0) throw new Error(`CGTS daily manual: expected 14 days + source notes, got ${starts.length}`)
+  starts.forEach((s, k) => { if (s.n !== k + 1) throw new Error('CGTS daily manual: days out of order') })
+  const days: DailyDay[] = starts.map((s, k) => {
+    const body = lines.slice(s.i + 1, k + 1 < starts.length ? starts[k + 1].i : notesAt).join('\n')
+    const obj = /^\*\*Week ([12]) · Objective:\*\* (.+)$/m.exec(body)
+    const rec = /^\*\*Recall \/ prerequisites:\*\* (.+)$/m.exec(body)
+    if (!obj || !rec) throw new Error(`CGTS daily manual: Day ${s.n} lacks objective or prerequisites`)
+    return { n: s.n, slug: `day-${String(s.n).padStart(2, '0')}`, title: s.title, week: Number(obj[1]) as 1 | 2, objective: obj[2], recall: rec[1], body }
+  })
+  return {
+    title: lines[0].replace(/^# /, ''),
+    preamble: lines.slice(1, starts[0].i).join('\n'),
+    days,
+    sourceNotes: lines.slice(notesAt + 1).join('\n'),
+  }
 }

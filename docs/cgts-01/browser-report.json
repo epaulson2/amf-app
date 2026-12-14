@@ -113,6 +113,202 @@
    "shot": "cgts_track-01_phase-01_sprint-01_week-2_1440.png"
   },
   {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-01",
+   "width": 1440,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": "56px",
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 3,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-01_1440.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-02",
+   "width": 1440,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": "56px",
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 4,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-02_1440.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-03",
+   "width": 1440,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": "56px",
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 0,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-03_1440.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-04",
+   "width": 1440,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": "56px",
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 3,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-04_1440.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-05",
+   "width": 1440,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": "56px",
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 2,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-05_1440.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-06",
+   "width": 1440,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": "56px",
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 1,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-06_1440.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-07",
+   "width": 1440,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": "56px",
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 0,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-07_1440.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-08",
+   "width": 1440,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": "56px",
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 1,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-08_1440.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-09",
+   "width": 1440,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": "56px",
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 2,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-09_1440.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-10",
+   "width": 1440,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": "56px",
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 1,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-10_1440.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-11",
+   "width": 1440,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": "56px",
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 2,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-11_1440.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-12",
+   "width": 1440,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": "56px",
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 2,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-12_1440.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-13",
+   "width": 1440,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": "56px",
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 1,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-13_1440.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-14",
+   "width": 1440,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": "56px",
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 0,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-14_1440.png"
+  },
+  {
    "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-01",
    "width": 1440,
    "overflow": false,
@@ -120,7 +316,7 @@
    "broken": [],
    "sideTop": "56px",
    "h1": 1,
-   "tiny_text": 10,
+   "tiny_text": 9,
    "images": 2,
    "console": [],
    "failed": [],
@@ -246,8 +442,8 @@
    "broken": [],
    "sideTop": "56px",
    "h1": 1,
-   "tiny_text": 20,
-   "images": 23,
+   "tiny_text": 9,
+   "images": 22,
    "console": [],
    "failed": [],
    "shot": "cgts_track-01_phase-01_sprint-01_read-all_1440.png"
@@ -365,6 +561,202 @@
    "shot": "cgts_track-01_phase-01_sprint-01_week-2_1024.png"
   },
   {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-01",
+   "width": 1024,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 3,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-01_1024.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-02",
+   "width": 1024,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 4,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-02_1024.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-03",
+   "width": 1024,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 0,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-03_1024.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-04",
+   "width": 1024,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 3,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-04_1024.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-05",
+   "width": 1024,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 2,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-05_1024.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-06",
+   "width": 1024,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 1,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-06_1024.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-07",
+   "width": 1024,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 0,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-07_1024.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-08",
+   "width": 1024,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 1,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-08_1024.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-09",
+   "width": 1024,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 2,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-09_1024.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-10",
+   "width": 1024,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 1,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-10_1024.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-11",
+   "width": 1024,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 2,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-11_1024.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-12",
+   "width": 1024,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 2,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-12_1024.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-13",
+   "width": 1024,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 1,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-13_1024.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-14",
+   "width": 1024,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 0,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-14_1024.png"
+  },
+  {
    "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-01",
    "width": 1024,
    "overflow": false,
@@ -372,7 +764,7 @@
    "broken": [],
    "sideTop": null,
    "h1": 1,
-   "tiny_text": 10,
+   "tiny_text": 9,
    "images": 2,
    "console": [],
    "failed": [],
@@ -498,8 +890,8 @@
    "broken": [],
    "sideTop": null,
    "h1": 1,
-   "tiny_text": 20,
-   "images": 23,
+   "tiny_text": 9,
+   "images": 22,
    "console": [],
    "failed": [],
    "shot": "cgts_track-01_phase-01_sprint-01_read-all_1024.png"
@@ -617,6 +1009,234 @@
    "shot": "cgts_track-01_phase-01_sprint-01_week-2_390.png"
   },
   {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-01",
+   "width": 390,
+   "overflow": false,
+   "wide": [
+    "IMG."
+   ],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 3,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-01_390.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-02",
+   "width": 390,
+   "overflow": false,
+   "wide": [
+    "IMG.",
+    "IMG.",
+    "IMG."
+   ],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 4,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-02_390.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-03",
+   "width": 390,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 0,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-03_390.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-04",
+   "width": 390,
+   "overflow": false,
+   "wide": [
+    "svg.[object SVGAnimatedString]",
+    "g.[object SVGAnimatedString]",
+    "text.[object SVGAnimatedString]"
+   ],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 3,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-04_390.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-05",
+   "width": 390,
+   "overflow": false,
+   "wide": [
+    "IMG.",
+    "IMG."
+   ],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 2,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-05_390.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-06",
+   "width": 390,
+   "overflow": false,
+   "wide": [
+    "IMG."
+   ],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 1,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-06_390.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-07",
+   "width": 390,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 0,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-07_390.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-08",
+   "width": 390,
+   "overflow": false,
+   "wide": [
+    "IMG."
+   ],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 1,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-08_390.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-09",
+   "width": 390,
+   "overflow": false,
+   "wide": [
+    "svg.[object SVGAnimatedString]",
+    "g.[object SVGAnimatedString]",
+    "text.[object SVGAnimatedString]"
+   ],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 2,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-09_390.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-10",
+   "width": 390,
+   "overflow": false,
+   "wide": [
+    "IMG."
+   ],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 1,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-10_390.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-11",
+   "width": 390,
+   "overflow": false,
+   "wide": [
+    "svg.[object SVGAnimatedString]",
+    "text.[object SVGAnimatedString]",
+    "line.[object SVGAnimatedString]"
+   ],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 2,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-11_390.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-12",
+   "width": 390,
+   "overflow": false,
+   "wide": [
+    "IMG.",
+    "IMG."
+   ],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 2,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-12_390.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-13",
+   "width": 390,
+   "overflow": false,
+   "wide": [
+    "IMG."
+   ],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 1,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-13_390.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-14",
+   "width": 390,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 0,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-14_390.png"
+  },
+  {
    "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-01",
    "width": 390,
    "overflow": false,
@@ -624,7 +1244,7 @@
    "broken": [],
    "sideTop": null,
    "h1": 1,
-   "tiny_text": 10,
+   "tiny_text": 9,
    "images": 2,
    "console": [],
    "failed": [],
@@ -777,8 +1397,8 @@
    "broken": [],
    "sideTop": null,
    "h1": 1,
-   "tiny_text": 20,
-   "images": 23,
+   "tiny_text": 9,
+   "images": 22,
    "console": [],
    "failed": [],
    "shot": "cgts_track-01_phase-01_sprint-01_read-all_390.png"
@@ -896,6 +1516,234 @@
    "shot": "cgts_track-01_phase-01_sprint-01_week-2_320.png"
   },
   {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-01",
+   "width": 320,
+   "overflow": false,
+   "wide": [
+    "IMG."
+   ],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 3,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-01_320.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-02",
+   "width": 320,
+   "overflow": false,
+   "wide": [
+    "IMG.",
+    "IMG.",
+    "IMG."
+   ],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 4,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-02_320.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-03",
+   "width": 320,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 0,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-03_320.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-04",
+   "width": 320,
+   "overflow": false,
+   "wide": [
+    "svg.[object SVGAnimatedString]",
+    "g.[object SVGAnimatedString]",
+    "text.[object SVGAnimatedString]"
+   ],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 3,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-04_320.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-05",
+   "width": 320,
+   "overflow": false,
+   "wide": [
+    "IMG.",
+    "IMG."
+   ],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 2,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-05_320.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-06",
+   "width": 320,
+   "overflow": false,
+   "wide": [
+    "IMG."
+   ],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 1,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-06_320.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-07",
+   "width": 320,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 0,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-07_320.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-08",
+   "width": 320,
+   "overflow": false,
+   "wide": [
+    "IMG."
+   ],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 1,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-08_320.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-09",
+   "width": 320,
+   "overflow": false,
+   "wide": [
+    "svg.[object SVGAnimatedString]",
+    "g.[object SVGAnimatedString]",
+    "text.[object SVGAnimatedString]"
+   ],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 2,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-09_320.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-10",
+   "width": 320,
+   "overflow": false,
+   "wide": [
+    "IMG."
+   ],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 1,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-10_320.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-11",
+   "width": 320,
+   "overflow": false,
+   "wide": [
+    "svg.[object SVGAnimatedString]",
+    "text.[object SVGAnimatedString]",
+    "line.[object SVGAnimatedString]"
+   ],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 2,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-11_320.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-12",
+   "width": 320,
+   "overflow": false,
+   "wide": [
+    "IMG.",
+    "IMG."
+   ],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 2,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-12_320.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-13",
+   "width": 320,
+   "overflow": false,
+   "wide": [
+    "IMG."
+   ],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 1,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-13_320.png"
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-14",
+   "width": 320,
+   "overflow": false,
+   "wide": [],
+   "broken": [],
+   "sideTop": null,
+   "h1": 1,
+   "tiny_text": 9,
+   "images": 0,
+   "console": [],
+   "failed": [],
+   "shot": "cgts_track-01_phase-01_sprint-01_day-14_320.png"
+  },
+  {
    "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-01",
    "width": 320,
    "overflow": false,
@@ -903,7 +1751,7 @@
    "broken": [],
    "sideTop": null,
    "h1": 1,
-   "tiny_text": 10,
+   "tiny_text": 9,
    "images": 2,
    "console": [],
    "failed": [],
@@ -1056,8 +1904,8 @@
    "broken": [],
    "sideTop": null,
    "h1": 1,
-   "tiny_text": 20,
-   "images": 23,
+   "tiny_text": 9,
+   "images": 22,
    "console": [],
    "failed": [],
    "shot": "cgts_track-01_phase-01_sprint-01_read-all_320.png"
@@ -1075,12 +1923,12 @@
   "/curriculum/classical-guitar-trance": {
    "status": 200,
    "readings": 0,
-   "text_chars": 4965
+   "text_chars": 4984
   },
   "/curriculum/classical-guitar-trance/how-to-study": {
    "status": 200,
    "readings": 0,
-   "text_chars": 5404
+   "text_chars": 5646
   },
   "/curriculum/classical-guitar-trance/journey": {
    "status": 200,
@@ -1090,77 +1938,147 @@
   "/curriculum/classical-guitar-trance/track-01": {
    "status": 200,
    "readings": 0,
-   "text_chars": 4484
+   "text_chars": 4495
   },
   "/curriculum/classical-guitar-trance/track-01/phase-01": {
    "status": 200,
    "readings": 0,
-   "text_chars": 22286
+   "text_chars": 23043
   },
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01": {
    "status": 200,
    "readings": 0,
-   "text_chars": 7466
+   "text_chars": 8770
   },
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/week-1": {
    "status": 200,
    "readings": 0,
-   "text_chars": 3202
+   "text_chars": 1924
   },
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/week-2": {
    "status": 200,
    "readings": 0,
-   "text_chars": 4003
+   "text_chars": 1920
+  },
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-01": {
+   "status": 200,
+   "readings": 0,
+   "text_chars": 5435
+  },
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-02": {
+   "status": 200,
+   "readings": 3,
+   "text_chars": 6288
+  },
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-03": {
+   "status": 200,
+   "readings": 2,
+   "text_chars": 4507
+  },
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-04": {
+   "status": 200,
+   "readings": 3,
+   "text_chars": 5239
+  },
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-05": {
+   "status": 200,
+   "readings": 1,
+   "text_chars": 4769
+  },
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-06": {
+   "status": 200,
+   "readings": 2,
+   "text_chars": 4148
+  },
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-07": {
+   "status": 200,
+   "readings": 2,
+   "text_chars": 4436
+  },
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-08": {
+   "status": 200,
+   "readings": 3,
+   "text_chars": 4264
+  },
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-09": {
+   "status": 200,
+   "readings": 5,
+   "text_chars": 6665
+  },
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-10": {
+   "status": 200,
+   "readings": 1,
+   "text_chars": 4387
+  },
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-11": {
+   "status": 200,
+   "readings": 6,
+   "text_chars": 7904
+  },
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-12": {
+   "status": 200,
+   "readings": 3,
+   "text_chars": 4600
+  },
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-13": {
+   "status": 200,
+   "readings": 1,
+   "text_chars": 4942
+  },
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-14": {
+   "status": 200,
+   "readings": 3,
+   "text_chars": 4611
   },
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-01": {
    "status": 200,
    "readings": 4,
-   "text_chars": 5717
+   "text_chars": 5367
   },
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-02": {
    "status": 200,
    "readings": 5,
-   "text_chars": 9804
+   "text_chars": 9982
   },
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-03": {
    "status": 200,
    "readings": 4,
-   "text_chars": 8323
+   "text_chars": 8508
   },
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-04": {
    "status": 200,
    "readings": 4,
-   "text_chars": 7515
+   "text_chars": 7691
   },
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-05": {
    "status": 200,
    "readings": 5,
-   "text_chars": 11028
+   "text_chars": 11190
   },
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-06": {
    "status": 200,
    "readings": 5,
-   "text_chars": 8856
+   "text_chars": 9026
   },
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-07": {
    "status": 200,
    "readings": 4,
-   "text_chars": 10502
+   "text_chars": 10704
   },
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-08": {
    "status": 200,
    "readings": 4,
-   "text_chars": 6113
+   "text_chars": 6189
   },
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/reference": {
    "status": 200,
    "readings": 0,
-   "text_chars": 35461
+   "text_chars": 36924
   },
   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/read-all": {
    "status": 200,
    "readings": 35,
-   "text_chars": 187406
+   "text_chars": 196414
   },
   "native_disclosure_opens": true
  },
@@ -1187,7 +2105,7 @@
   "side": "none",
   "openReadings": 35,
   "bg": "rgb(255, 255, 255)",
-  "pdf_bytes": 3303945
+  "pdf_bytes": 3285995
  },
  "regression": {
   "/": [

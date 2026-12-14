@@ -1,8 +1,8 @@
 {
   "note": "Verbatim learner-facing snapshots of the CGTS curriculum (private epaulson2/AMF). Do not edit here: update upstream, re-copy and update hashes. Research records, source books and the master research plan are deliberately not vendored.",
   "upstream_repo": "epaulson2/AMF",
-  "upstream_commit": "281a28602d2e33abaac99ee0fa271731748c04d2",
-  "retrieved": "2026-12-13 (CGTS-01E: guide v2.2, Phase 01 v1.3, Phase 02/03 v1.0; syllabus v1.1 unchanged)",
+  "upstream_commit": "f93b99b214aadbc6088fd7b3f661b98dd2d42337",
+  "retrieved": "2026-12-13 (CGTS-01D: daily manual v3.0, Phase 01 v1.4; guide v2.2 and syllabus v1.1 unchanged; sequencing audit and master plan v1.7 not vendored)",
   "files": [
     {
       "file": "sprint-01-teaching-guide.md",
@@ -23,10 +23,10 @@
     {
       "file": "phase-01-foundations.md",
       "upstream_path": "04-curriculum/classical-guitar-trance/curriculum/t01/phase-01-foundations.md",
-      "upstream_blob": "1a412120ed5c2041e1ccb3621ae89bdf6d92f705",
-      "version": "1.3",
-      "sha256": "41db7d856fe6c4759c72cbd9200ed8d4ba3acdbf4280925a8c1004b93b692458",
-      "bytes": 19631
+      "upstream_blob": "4e971ee41d341c61e9cf960f64f52a64859ac7f2",
+      "version": "1.4",
+      "sha256": "d75121309a35881c8207523d4849507c3ac227588241e4072a59196c51a946eb",
+      "bytes": 20365
     },
     {
       "file": "phase-02-expansion.md",
@@ -43,6 +43,14 @@
       "version": "1.0",
       "sha256": "465065f7539ec9f146e0b5c32aafc7c12ec6f670c08893a77104f39ba899a265",
       "bytes": 5996
+    },
+    {
+      "file": "sprint-01-daily-lessons.md",
+      "upstream_path": "04-curriculum/classical-guitar-trance/curriculum/t01/phase-01/sprint-01-daily-lessons.md",
+      "upstream_blob": "bfedc2c0d0f03b94866b59eb6d1530d2b272dd79",
+      "version": "3.0",
+      "sha256": "2147ddb647e0052783f178349b9a1926d58a14f9dff0b1f6a4b58e24b7e9a499",
+      "bytes": 195365
     }
   ]
 }
