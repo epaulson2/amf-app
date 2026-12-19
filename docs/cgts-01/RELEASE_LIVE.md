@@ -41,3 +41,27 @@
 - Navigation: More → Guitar Trance (CGTS), /curriculum tile → Track → Phase → Sprint → Start Day 1, back, Week 2 → Start Day 8, mobile menu — all reach expected URLs, no page errors.
 - Regression vs pre-cutover live snapshot: `/`, soundscape path + weeks 1–2, semester-1, ted-greene, systems, musical-universe, materials identical; `/curriculum` differs only by the CGTS tile sentence.
 - Reports: `docs/cgts-01/live-01d/`.
+
+---
+
+# Dec 18 revision — live release (revised first two weeks + CGN notation graphics)
+
+**Released:** 2026-12-18 23:37 EST · **Live SHA:** `234ca92632ae69f052e1c7e3a0ba55feb5c4df80` (branch `feat/cgts-01-learning-channel-20261213`) · owner request slk-C0CEW04C30V-1797653507.897749; authority AMF `739ec7c`.
+**Sprint:** https://amf.queencityredline.com/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01 · **Day 1:** https://amf.queencityredline.com/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-01
+**Previous live / rollback target:** `4e8e30200e4df5594eee53ec8949b552c6cd12dc` (`sudo ln -sfn /srv/amf-site/releases/4e8e30200e4df5594eee53ec8949b552c6cd12dc /srv/amf-site/current && sudo systemctl restart amf-site.service`). Not needed.
+**Source merge status:** not merged (no stale-main merge). **Physical guitar validation:** outstanding.
+
+## Preflight
+- Branch head was `9d66584` (= remote), worktree clean; live was `4e8e302`, an ancestor of the candidate. Candidate diff vs live touches only CGTS paths, tests and docs; no dependency, deploy, config, `.github/` or hook change; Actions not touched.
+- `deploy/release.sh` run from a fresh clean clone of the remote at the exact SHA (`core.hooksPath=/dev/null`). No production data or infrastructure change.
+
+## Live acceptance (public URL)
+- Service active, NRestarts 0, no warning-level journal entries after cutover.
+- Inventory: 32/32 routes 200, invalid routes 404; 14 days, 35/35 readings on day pages and on chapter pages; read-all 1859/1859 daily text units, 35 readings open, 6 CGN (`d1/d2/d5/d6/d9/d12-fig-CGN-NN`) + 6 CGX; syllabus 334/334; 72 internal paths + anchors; failures [].
+- Walkthrough Start Day 1 → Day 14 → Sprint `#readiness`: first use B0, Lap Map, ta ka D1; M/R0, R0, ta ki ta, half note D2; M-home, m8M/M4m, C/G D4; R1, clave, dotted, tie D5; R2/R3, stop map D9; B1 D10; M-middle, Cmaj7 D11 — 0 violations. Image sequence: CGN-01 D1, CGN-02 D2, CGN-03 D5, CGN-04 D6, CGN-05 D9, CGN-06 D12, each loaded, in the main lesson before the guitar application; CGX remain inside optional readings.
+- Day 7 four-bar table and Day 13 Still Current identifier/route tables render as the syllabus.
+- Assets: 33/33 served `/cgts/` files byte-identical to the repo (30 asset IDs incl. 3 corrected derivatives); 4 generated diagrams render; publication holds 55/55 → 403, absent from release.
+- Browser: 128 route×width checks (1440/1024/390/320) 0 failures — no broken images, overflow or console errors; keyboard/skip link, JS-off, 200% zoom, print (35 readings, chrome hidden).
+- Navigation: More → CGTS, /curriculum tile → Track → Phase → Sprint → Start Day 1, back, Week 2 → Start Day 8, mobile menu — all as expected.
+- Regression vs pre-cutover snapshot: `/`, `/curriculum`, soundscape path + weeks 1–2, semester-1, ted-greene, systems, musical-universe, materials identical.
+- Reports: `docs/cgts-01/live-dec18/`.
