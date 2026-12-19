@@ -11,7 +11,7 @@ const SOURCE_DIR = path.join(/*turbopackIgnore: true*/ process.cwd(), 'lib/cgts/
 export type SourceFile =
   | 'sprint-01-teaching-guide.md' | 'sprint-01-establish.md'
   | 'phase-01-foundations.md' | 'phase-02-expansion.md' | 'phase-03-creative-freedom.md'
-  | 'sprint-01-daily-lessons.md'
+  | 'sprint-01-daily-lessons.md' | 'sprint-01-overviews.md'
 
 const cache = new Map<SourceFile, string>()
 
@@ -205,4 +205,11 @@ export function splitDaily(raw = readSource('sprint-01-daily-lessons.md')) {
     days,
     sourceNotes: lines.slice(notesAt + 1).join('\n'),
   }
+}
+
+/** Shared learner-facing orientation, used by the individual overview pages and continuous manual. */
+export type OrientationSection = 'Sprint overview' | 'Week 1 overview' | 'Week 1 review' | 'Week 2 overview' | 'Week 2 review'
+
+export function orientationBlocks(title: OrientationSection, prefix: string): Block[] {
+  return parseBlocks(section(readSource('sprint-01-overviews.md'), title), new Slugger(prefix))
 }
