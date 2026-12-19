@@ -1,18 +1,10 @@
 import Link from 'next/link'
 import { Breadcrumbs, Content, Masthead, PrevNext, SprintFrame } from './Shell'
-import { Md } from './Prose'
+import { Blocks } from './Prose'
 import { BASE, CHANNEL_NAME, PHASE, SPRINT, TRACK, weekDays } from '@/lib/cgts/registry'
-import { readSource, section } from '@/lib/cgts/source'
+import { orientationBlocks } from '@/lib/cgts/source'
 
-/** The approved Phase 01 outline's paragraph for this week (one source, not rewritten). */
-function weekIntro(week: 1 | 2): string {
-  const md = section(readSource('phase-01-foundations.md'), '3. Phase map')
-  const para = md.split('\n\n').find(p => p.startsWith(`**Week ${week} — `))
-  if (!para) throw new Error(`CGTS: Phase 01 Week ${week} paragraph not found`)
-  return para
-}
-
-/** A seven-day lesson index. The lessons themselves carry all teaching and practice. */
+/** The week prospectus, ordered daily lessons and milestone review share the canonical curriculum source. */
 export function WeekPage({ week }: { week: 1 | 2 }) {
   const ds = weekDays(week)
   const title = week === 1 ? 'Week 1 — Establish and layer' : 'Week 2 — Transform and internalize'
@@ -24,10 +16,11 @@ export function WeekPage({ week }: { week: 1 | 2 }) {
         <Content className="cg-prose">
           <p className="cg-kicker">Sprint 01 · Days {ds[0].n}–{ds[ds.length - 1].n}</p>
           <h1>{title}</h1>
-          <Md text={weekIntro(week)} />
+          <p className="cg-lead">{week === 1 ? 'Build a musical identity from a pulse, a home pitch and a melody.' : 'Change the familiar material without losing its identity.'}</p>
           <div className="cg-actions">
             <Link className="cg-btn cg-btn--primary" href={ds[0].href}>{`Start Day ${ds[0].n} →`}</Link>
           </div>
+          <Blocks blocks={orientationBlocks(week === 1 ? 'Week 1 overview' : 'Week 2 overview', 'week-orientation-')} offset={-1} />
           <h2 className="cg-h cg-h2" id="days">The seven lessons</h2>
           <p>
             Each lesson teaches, lets you hear, gives the exact guitar work and ends with a small creative choice. Follow them in
@@ -41,6 +34,8 @@ export function WeekPage({ week }: { week: 1 | 2 }) {
               </li>
             ))}
           </ol>
+          <Blocks blocks={orientationBlocks(week === 1 ? 'Week 1 review' : 'Week 2 review', 'week-review-')} offset={-1} />
+          <p><Link href={`${SPRINT}#readiness`}>Sprint-wide readiness criteria</Link></p>
           <PrevNext
             prev={week === 1 ? { label: 'Sprint 01 overview', href: SPRINT } : { label: 'Week 1 — Establish and layer', href: `${SPRINT}/week-1` }}
             next={{ label: `Day ${ds[0].n} — ${ds[0].title}`, href: ds[0].href }}
