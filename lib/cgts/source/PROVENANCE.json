@@ -1,7 +1,7 @@
 {
   "note": "Verbatim learner-facing snapshots of the CGTS curriculum (private epaulson2/AMF). Do not edit here: update upstream, re-copy and update hashes. Research records, source books and the master research plan are deliberately not vendored.",
   "upstream_repo": "epaulson2/AMF",
-  "upstream_commit": "cdd9c1ec312b3be79def94aa7851c42076ed9264",
+  "upstream_commit": "05ed5dc9a1e49a26b7bf8dd9c266926b3f386cee",
   "retrieved": "2026-12-19 (Dec 19 orientation expansion: overview v1.0; six previous source snapshots unchanged)",
   "files": [
     {
@@ -55,10 +55,10 @@
     {
       "file": "sprint-01-overviews.md",
       "upstream_path": "04-curriculum/classical-guitar-trance/curriculum/t01/phase-01/sprint-01-overviews.md",
-      "upstream_blob": "c1da9370d781e859bf3207168803af90bf3b597f",
+      "upstream_blob": "654faa70cc7f95c1a22c1ac20721468672cc519b",
       "version": "1.0",
-      "sha256": "a84e1a1863598160a0049f7c95dbf71312b6f05faf78ecd96006310b151dee44",
-      "bytes": 19641
+      "sha256": "24fefda0c5474d7c1d409c1a34058249bc3613119fe9556f04affa80d2acd30b",
+      "bytes": 20642
     }
   ]
 }
