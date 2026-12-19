@@ -3,13 +3,13 @@ import { Breadcrumbs, Content, Masthead, PrevNext, SprintFrame } from '@/compone
 import { Blocks } from '@/components/cgts/Prose'
 import { BASE, CHANNEL_NAME, days, PHASE, SPRINT, syllabusExcerpt, TRACK } from '@/lib/cgts/registry'
 import { metaFor } from '@/lib/cgts/meta'
-import { parseBlocks, Slugger, splitDaily } from '@/lib/cgts/source'
+import { orientationBlocks, parseBlocks, Slugger, splitDaily } from '@/lib/cgts/source'
 
 export const dynamic = 'force-static'
 export const metadata = metaFor(SPRINT)
 
 const CORE_OPTIONAL: [string, string, string][] = [
-  ['Bass', 'B0 — open E2 on every beat (p)', 'B1 — E2, B2, E3, E2; B1 combined with the melody'],
+  ['Bass', 'B0 — open E2 on every beat (p); hear and explore B1 (E2, B2, E3, E2) separately', 'B1 combined with the melody'],
   ['Melody', 'M (E4–G4–F♯4) and M-home (E4–G4–E4) on string 1 (m)', 'a instead of m; m/a alternation as a separate exercise'],
   ['Rhythm', 'R0 (1, 2, 4) and R1 (1, &2, 4)', 'R2 and R3 rotations — clap or play on one note; mixed subdivisions'],
   ['Rhythm reading', '4/4 Lap Map and spoken groups (ta / ta ka / ta ki ta / ta ka di mi); quarter, eighth, half and dotted-quarter values, simple rests and ties; fresh reading and short echo drills', 'Further companion explorations away from the guitar'],
@@ -37,27 +37,12 @@ export default function Sprint01() {
             one three-note melody.
           </p>
           <hr className="cg-rule" />
-          <p>
-            For two weeks you work in standard tuning, in <strong>Zone 1</strong> (open strings to fret 4), with{' '}
-            <strong>E natural minor</strong> as the intended home, in 4/4 with quarter and eighth notes. Try quarter = 60 or
-            slower, as an experiment rather than a target, and go faster only if the pulse, sound and relaxation stay
-            comfortable. The material is deliberately small: one bass family (a pedal and a moving variant), one melodic
-            seed with an answering ending, a few rhythmic placements of the same three pitches, and one optional open-string
-            response. From it you make a four-bar miniature in Week 1 and the twelve-bar <em>Still Current</em> in Week 2.
-          </p>
-          <p>
-            The whole method is present from the start — anchor, layer, transform, evolve, return — so nothing more is
-            needed: no compulsory third voice, no barre, no demanding stretch, no fast tempo and no chord progression.
-          </p>
-          <p>
-            The sprint is taught as <strong>fourteen integrated daily lessons</strong>. Each one introduces what it needs
-            before you use it, lets you hear it, gives the exact guitar work and ends with a small creative choice. Open the
-            next day and follow it; everything else on this page is support.
-          </p>
           <div className="cg-actions">
             <Link className="cg-btn cg-btn--primary" href={ds[0].href}>Start Day 1 →</Link>
             <Link className="cg-btn" href="#sessions">See all 14 lessons</Link>
           </div>
+
+          <Blocks blocks={orientationBlocks('Sprint overview', 'sprint-orientation-')} offset={-1} />
 
           <h2 className="cg-h cg-h2" id="outcomes">What you will be able to do</h2>
           <ul>
