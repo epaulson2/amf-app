@@ -65,3 +65,27 @@
 - Navigation: More → CGTS, /curriculum tile → Track → Phase → Sprint → Start Day 1, back, Week 2 → Start Day 8, mobile menu — all as expected.
 - Regression vs pre-cutover snapshot: `/`, `/curriculum`, soundscape path + weeks 1–2, semester-1, ted-greene, systems, musical-universe, materials identical.
 - Reports: `docs/cgts-01/live-dec18/`.
+
+---
+
+# CGTS-01F — live release (separate Learning / Practice streams, Learning · Lesson 1)
+
+**Released:** 2026-12-19 11:30 EST · **Live SHA:** `0949752a6c98e669f4b2c5ee166466e377592cbc` (exact reviewed candidate; `feat/cgts-01f-learning-practice`, fast-forwarded into `feat/cgts-01-learning-channel-20261213` from `3a75748`) · owner approval slk-C0CEW04C30V-1797697558.885629.
+**Canonical source merge:** AMF `main` fast-forwarded `d9c3e5a → c639d0fd12676fbd4553a6c6fd685c5fa3699aad` (only `day-01-textbook/lesson.md` + `REVIEW.md`); the lesson blob on main `dab52dc` = the vendored snapshot; PROVENANCE `upstream_commit` = AMF main.
+**Previous live / rollback target:** `234ca92632ae69f052e1c7e3a0ba55feb5c4df80` (`sudo ln -sfn /srv/amf-site/releases/234ca92632ae69f052e1c7e3a0ba55feb5c4df80 /srv/amf-site/current && sudo systemctl restart amf-site.service`). Not needed.
+**App main:** not merged (stale; not a deployment base). **Physical guitar validation:** outstanding.
+
+## Preflight
+- AMF main `d9c3e5a` and source `c639d0f` exactly as approved; fast-forward pushed with a lease on `d9c3e5a`.
+- App candidate remote = `0949752`; live was `234ca92` (ancestor); release branch `3a75748` (ancestor) fast-forwarded with a lease. Candidate scope: CGTS paths, tests and docs only; no dependency, config, deploy, `.github/` or hook change; Actions untouched.
+- `deploy/release.sh` from a fresh clean clone of the remote at the exact SHA (`core.hooksPath=/dev/null`). No production data or infrastructure change.
+
+## Live acceptance (https://amf.queencityredline.com)
+- Service active, NRestarts 0, no warning-level journal entries.
+- Inventory: 50/50 routes 200; 10 invalid paths 404 (day-15/00/1, chapter-09, track-02, learn/lesson-02 and -14, practice/lesson-15 and -00, practice/day-01). Sprint overview and both week overviews/reviews complete on their pages and in the manual (19/12/9/11/9 units). Learning · Lesson 1 192/192 units, 11 figures, 3 listening stations, 8 checks, Practice link above §1; Learning index: only Lesson 1 linked, 13 "Not yet published". Practice 1–14 complete, each former Day address identical; combined manual 35 readings + 8 Lesson 1 checks open, 0 missing; practice-only view without Learning, 0 missing. 86 internal paths + anchors resolve; failures [].
+- Walkthrough: Practice 1→14→readiness, first-use 0 violations; Sprint → Learning 1 → Practice 1 → back → forward → Learning 1 → concept↔exercise anchors; Practice index → 3 → 4 → back; direct Learning URL; keyboard stream switch; 14/14 Day aliases 200 with canonical Practice URL; 320 px week-grouped Learning/Practice lists (14 Practice links), no overflow; 11/11 Lesson 1 images loaded; 0 page errors.
+- Audio: Lesson 1 stations enabled with JS, "Quieter third bar" plays (status and bar/beat position update) and stops; JS-off: disabled with note.
+- Browser: 200 route×width checks (1440/1024/390/320) 0 failures; JS-off 50/50; 200% zoom no overflow (8 pages); print: Lesson 1 without nav/switch/audio, 11 figures; combined manual 43 open, practice-only 35 open; skip link/focus unchanged.
+- Assets: 43/43 served `/cgts/` files byte-identical (incl. 10 Lesson 1 figures); publication holds 55/55 → 403, absent from release.
+- Regression vs pre-cutover snapshot: home, /curriculum, soundscape path + weeks 1–2, semester-1, ted-greene, systems, musical-universe, materials identical.
+- Reports: `docs/cgts-01/live-01f/`.
