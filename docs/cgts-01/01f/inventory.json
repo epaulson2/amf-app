@@ -1,0 +1,692 @@
+{
+ "routes": {
+  "/curriculum/classical-guitar-trance": 200,
+  "/curriculum/classical-guitar-trance/how-to-study": 200,
+  "/curriculum/classical-guitar-trance/journey": 200,
+  "/curriculum/classical-guitar-trance/track-01": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/week-1": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/week-2": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-01": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-02": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-03": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-04": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-05": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-06": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-07": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-08": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-09": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-10": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-11": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-12": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-13": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-14": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-01": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-02": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-03": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-04": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-05": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-06": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-07": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-08": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/reference": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/read-all": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/learn": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/learn/lesson-01": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/practice": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/practice/read-all": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/practice/lesson-01": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/practice/lesson-02": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/practice/lesson-03": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/practice/lesson-04": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/practice/lesson-05": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/practice/lesson-06": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/practice/lesson-07": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/practice/lesson-08": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/practice/lesson-09": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/practice/lesson-10": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/practice/lesson-11": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/practice/lesson-12": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/practice/lesson-13": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/practice/lesson-14": 200,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-15": 404,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-00": 404,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-1": 404,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-09": 404,
+  "/curriculum/classical-guitar-trance/track-02": 404,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/learn/lesson-02": 404,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/learn/lesson-14": 404,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/practice/lesson-15": 404,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/practice/lesson-00": 404,
+  "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/practice/day-01": 404
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "workshops": [
+    "Workshop A"
+   ],
+   "workshop_images_src": [],
+   "workshop_images_page": 0,
+   "title": "What makes music feel like trance?",
+   "details_src": 4,
+   "details_page": 4,
+   "summaries_page": 4,
+   "tables_src_guide": 4,
+   "tables_page": 4,
+   "headings_src": 3,
+   "headings_missing": [],
+   "text_units": 99,
+   "text_missing": [],
+   "text_missing_count": 0,
+   "figures_page": 2,
+   "img": 2,
+   "svg": 3
+  },
+  {
+   "chapter": 2,
+   "workshops": [
+    "Workshop C"
+   ],
+   "workshop_images_src": [
+    "CGX-01-zone-1-triad-landmarks.svg"
+   ],
+   "workshop_images_page": 1,
+   "title": "Anchor: how a tonal world and a bass pattern work",
+   "details_src": 5,
+   "details_page": 5,
+   "summaries_page": 5,
+   "tables_src_guide": 5,
+   "tables_page": 7,
+   "headings_src": 4,
+   "headings_missing": [],
+   "text_units": 141,
+   "text_missing": [],
+   "text_missing_count": 0,
+   "figures_page": 5,
+   "img": 6,
+   "svg": 3
+  },
+  {
+   "chapter": 3,
+   "workshops": [
+    "Workshop D"
+   ],
+   "workshop_images_src": [
+    "CGX-02-neighbor-gestures.svg"
+   ],
+   "workshop_images_page": 1,
+   "title": "Layer: melody, identity and independence",
+   "details_src": 4,
+   "details_page": 4,
+   "summaries_page": 4,
+   "tables_src_guide": 5,
+   "tables_page": 6,
+   "headings_src": 3,
+   "headings_missing": [],
+   "text_units": 120,
+   "text_missing": [],
+   "text_missing_count": 0,
+   "figures_page": 4,
+   "img": 3,
+   "svg": 5
+  },
+  {
+   "chapter": 4,
+   "workshops": [
+    "Workshop B"
+   ],
+   "workshop_images_src": [
+    "CGX-03-ground-air.svg"
+   ],
+   "workshop_images_page": 1,
+   "title": "Rhythm: separating the reference from the gesture",
+   "details_src": 4,
+   "details_page": 4,
+   "summaries_page": 4,
+   "tables_src_guide": 6,
+   "tables_page": 7,
+   "headings_src": 3,
+   "headings_missing": [],
+   "text_units": 185,
+   "text_missing": [],
+   "text_missing_count": 0,
+   "figures_page": 4,
+   "img": 4,
+   "svg": 4
+  },
+  {
+   "chapter": 5,
+   "workshops": [],
+   "workshop_images_src": [],
+   "workshop_images_page": 0,
+   "title": "Clave and the Rhythm Code",
+   "details_src": 5,
+   "details_page": 5,
+   "summaries_page": 5,
+   "tables_src_guide": 9,
+   "tables_page": 10,
+   "headings_src": 9,
+   "headings_missing": [],
+   "text_units": 278,
+   "text_missing": [],
+   "text_missing_count": 0,
+   "figures_page": 2,
+   "img": 2,
+   "svg": 3
+  },
+  {
+   "chapter": 6,
+   "workshops": [
+    "Workshop E"
+   ],
+   "workshop_images_src": [
+    "CGX-05-same-upper-structure.svg"
+   ],
+   "workshop_images_page": 1,
+   "title": "Emotional Map: what gives a melody note its meaning?",
+   "details_src": 5,
+   "details_page": 5,
+   "summaries_page": 5,
+   "tables_src_guide": 8,
+   "tables_page": 9,
+   "headings_src": 4,
+   "headings_missing": [],
+   "text_units": 178,
+   "text_missing": [],
+   "text_missing_count": 0,
+   "figures_page": 3,
+   "img": 3,
+   "svg": 4
+  },
+  {
+   "chapter": 7,
+   "workshops": [
+    "Workshop F"
+   ],
+   "workshop_images_src": [
+    "CGX-04-coordinated-seed.svg",
+    "CGX-06-controlled-transformations.svg"
+   ],
+   "workshop_images_page": 2,
+   "title": "Bring the ideas together in music",
+   "details_src": 4,
+   "details_page": 4,
+   "summaries_page": 4,
+   "tables_src_guide": 5,
+   "tables_page": 7,
+   "headings_src": 4,
+   "headings_missing": [],
+   "text_units": 153,
+   "text_missing": [],
+   "text_missing_count": 0,
+   "figures_page": 2,
+   "img": 3,
+   "svg": 4
+  },
+  {
+   "chapter": 8,
+   "workshops": [
+    "Workshop G"
+   ],
+   "workshop_images_src": [],
+   "workshop_images_page": 0,
+   "title": "How to study the material over two weeks",
+   "details_src": 4,
+   "details_page": 4,
+   "summaries_page": 4,
+   "tables_src_guide": 4,
+   "tables_page": 5,
+   "headings_src": 1,
+   "headings_missing": [],
+   "text_units": 100,
+   "text_missing": [],
+   "text_missing_count": 0,
+   "figures_page": 0,
+   "img": 0,
+   "svg": 3
+  }
+ ],
+ "read_all": {
+  "details": 43,
+  "details_open": 43,
+  "workshop_images": 6,
+  "notation_images": 6,
+  "notation_anchors": [
+   "d1-fig-CGN-01",
+   "d12-fig-CGN-06",
+   "d2-fig-CGN-02",
+   "d5-fig-CGN-03",
+   "d6-fig-CGN-04",
+   "d9-fig-CGN-05"
+  ],
+  "text_units": 1859,
+  "text_missing_count": 0,
+  "figures": 31,
+  "daily_readings": 35,
+  "lesson_checks": 8
+ },
+ "links": {
+  "internal_paths_checked": 86,
+  "external": [
+   "https://github.com/epaulson2/AMF",
+   "https://mtosmt.org/issues/mto.01.7.6/mto.01.7.6.butler.html",
+   "https://musictheory.pugetsound.edu/mt21c/ThreeTwoClave.html",
+   "https://pulse.berklee.edu/?id=4&lesson=14",
+   "https://www.americanhistory.si.edu/explore/projects/smithsonian-jazz/collections-and-archives/latin-jazz/glossary",
+   "https://www.takadimi.net/documents/Takadimi%20short%20guide%20for%20Web.pdf",
+   "https://www.wesleyan.edu/music/ensembles/south_indian_percussion.html",
+   "https://www.weslpress.org/9780819575234/solkattu-manual/"
+  ]
+ },
+ "failures": [],
+ "days": [
+  {
+   "day": 1,
+   "title": "The sound of a musical anchor",
+   "readings_src": 0,
+   "readings_page": 0,
+   "figures_src": 3,
+   "figures_page": 3,
+   "images_src": 1,
+   "images_page": 1,
+   "notation": [
+    "CGN-01"
+   ],
+   "notation_ok": true,
+   "text_units": 55,
+   "text_missing": [],
+   "deeper_heading": false
+  },
+  {
+   "day": 2,
+   "title": "A small melody inside E minor",
+   "readings_src": 3,
+   "readings_page": 3,
+   "figures_src": 3,
+   "figures_page": 3,
+   "images_src": 2,
+   "images_page": 2,
+   "notation": [
+    "CGN-02"
+   ],
+   "notation_ok": true,
+   "text_units": 196,
+   "text_missing": [],
+   "deeper_heading": true
+  },
+  {
+   "day": 3,
+   "title": "Two voices, one pulse",
+   "readings_src": 2,
+   "readings_page": 2,
+   "figures_src": 0,
+   "figures_page": 0,
+   "images_src": 0,
+   "images_page": 0,
+   "notation": [],
+   "notation_ok": true,
+   "text_units": 105,
+   "text_missing": [],
+   "deeper_heading": true
+  },
+  {
+   "day": 4,
+   "title": "Melodic identity and an answering ending",
+   "readings_src": 3,
+   "readings_page": 3,
+   "figures_src": 3,
+   "figures_page": 3,
+   "images_src": 1,
+   "images_page": 1,
+   "notation": [],
+   "notation_ok": true,
+   "text_units": 121,
+   "text_missing": [],
+   "deeper_heading": true
+  },
+  {
+   "day": 5,
+   "title": "Ground and Air — change the timing, not the pitches",
+   "readings_src": 1,
+   "readings_page": 1,
+   "figures_src": 1,
+   "figures_page": 1,
+   "images_src": 2,
+   "images_page": 2,
+   "notation": [
+    "CGN-03"
+   ],
+   "notation_ok": true,
+   "text_units": 108,
+   "text_missing": [],
+   "deeper_heading": true
+  },
+  {
+   "day": 6,
+   "title": "Son clave — a two-bar rhythmic relationship",
+   "readings_src": 2,
+   "readings_page": 2,
+   "figures_src": 1,
+   "figures_page": 1,
+   "images_src": 1,
+   "images_page": 1,
+   "notation": [
+    "CGN-04"
+   ],
+   "notation_ok": true,
+   "text_units": 141,
+   "text_missing": [],
+   "deeper_heading": true
+  },
+  {
+   "day": 7,
+   "title": "Make your first complete four-bar piece",
+   "readings_src": 2,
+   "readings_page": 2,
+   "figures_src": 0,
+   "figures_page": 0,
+   "images_src": 0,
+   "images_page": 0,
+   "notation": [],
+   "notation_ok": true,
+   "text_units": 101,
+   "text_missing": [],
+   "deeper_heading": true
+  },
+  {
+   "day": 8,
+   "title": "Transform the two-voice groove",
+   "readings_src": 3,
+   "readings_page": 3,
+   "figures_src": 1,
+   "figures_page": 1,
+   "images_src": 0,
+   "images_page": 0,
+   "notation": [],
+   "notation_ok": true,
+   "text_units": 147,
+   "text_missing": [],
+   "deeper_heading": true
+  },
+  {
+   "day": 9,
+   "title": "Rhythm Code — stops, rotations and accents",
+   "readings_src": 5,
+   "readings_page": 5,
+   "figures_src": 3,
+   "figures_page": 3,
+   "images_src": 1,
+   "images_page": 1,
+   "notation": [
+    "CGN-05"
+   ],
+   "notation_ok": true,
+   "text_units": 217,
+   "text_missing": [],
+   "deeper_heading": true
+  },
+  {
+   "day": 10,
+   "title": "A moving bass inside the same world",
+   "readings_src": 1,
+   "readings_page": 1,
+   "figures_src": 1,
+   "figures_page": 1,
+   "images_src": 0,
+   "images_page": 0,
+   "notation": [],
+   "notation_ok": true,
+   "text_units": 95,
+   "text_missing": [],
+   "deeper_heading": true
+  },
+  {
+   "day": 11,
+   "title": "Harmonic context and a possible middle voice",
+   "readings_src": 6,
+   "readings_page": 6,
+   "figures_src": 3,
+   "figures_page": 3,
+   "images_src": 1,
+   "images_page": 1,
+   "notation": [],
+   "notation_ok": true,
+   "text_units": 290,
+   "text_missing": [],
+   "deeper_heading": true
+  },
+  {
+   "day": 12,
+   "title": "Presence, space and return",
+   "readings_src": 3,
+   "readings_page": 3,
+   "figures_src": 0,
+   "figures_page": 0,
+   "images_src": 3,
+   "images_page": 3,
+   "notation": [
+    "CGN-06"
+   ],
+   "notation_ok": true,
+   "text_units": 114,
+   "text_missing": [],
+   "deeper_heading": true
+  },
+  {
+   "day": 13,
+   "title": "Still Current — assemble the musical journey",
+   "readings_src": 1,
+   "readings_page": 1,
+   "figures_src": 1,
+   "figures_page": 1,
+   "images_src": 0,
+   "images_page": 0,
+   "notation": [],
+   "notation_ok": true,
+   "text_units": 98,
+   "text_missing": [],
+   "deeper_heading": true
+  },
+  {
+   "day": 14,
+   "title": "Own the music — perform, vary and reflect",
+   "readings_src": 3,
+   "readings_page": 3,
+   "figures_src": 0,
+   "figures_page": 0,
+   "images_src": 0,
+   "images_page": 0,
+   "notation": [],
+   "notation_ok": true,
+   "text_units": 71,
+   "text_missing": [],
+   "deeper_heading": true
+  }
+ ],
+ "syllabus_on_reference": {
+  "units": 334,
+  "missing": [],
+  "pre_blocks": 1
+ },
+ "orientation": {
+  "Sprint overview": {
+   "units": 19,
+   "page_missing": [],
+   "manual_missing": []
+  },
+  "Week 1 overview": {
+   "units": 12,
+   "page_missing": [],
+   "manual_missing": []
+  },
+  "Week 1 review": {
+   "units": 9,
+   "page_missing": [],
+   "manual_missing": []
+  },
+  "Week 2 overview": {
+   "units": 11,
+   "page_missing": [],
+   "manual_missing": []
+  },
+  "Week 2 review": {
+   "units": 9,
+   "page_missing": [],
+   "manual_missing": []
+  }
+ },
+ "practice": [
+  {
+   "n": 1,
+   "units": 55,
+   "missing": [],
+   "h1": true,
+   "readings": 0,
+   "legacy_same_main": true,
+   "learning_link": true
+  },
+  {
+   "n": 2,
+   "units": 196,
+   "missing": [],
+   "h1": true,
+   "readings": 3,
+   "legacy_same_main": true,
+   "learning_link": true
+  },
+  {
+   "n": 3,
+   "units": 105,
+   "missing": [],
+   "h1": true,
+   "readings": 2,
+   "legacy_same_main": true,
+   "learning_link": true
+  },
+  {
+   "n": 4,
+   "units": 121,
+   "missing": [],
+   "h1": true,
+   "readings": 3,
+   "legacy_same_main": true,
+   "learning_link": true
+  },
+  {
+   "n": 5,
+   "units": 108,
+   "missing": [],
+   "h1": true,
+   "readings": 1,
+   "legacy_same_main": true,
+   "learning_link": true
+  },
+  {
+   "n": 6,
+   "units": 141,
+   "missing": [],
+   "h1": true,
+   "readings": 2,
+   "legacy_same_main": true,
+   "learning_link": true
+  },
+  {
+   "n": 7,
+   "units": 101,
+   "missing": [],
+   "h1": true,
+   "readings": 2,
+   "legacy_same_main": true,
+   "learning_link": true
+  },
+  {
+   "n": 8,
+   "units": 147,
+   "missing": [],
+   "h1": true,
+   "readings": 3,
+   "legacy_same_main": true,
+   "learning_link": true
+  },
+  {
+   "n": 9,
+   "units": 217,
+   "missing": [],
+   "h1": true,
+   "readings": 5,
+   "legacy_same_main": true,
+   "learning_link": true
+  },
+  {
+   "n": 10,
+   "units": 95,
+   "missing": [],
+   "h1": true,
+   "readings": 1,
+   "legacy_same_main": true,
+   "learning_link": true
+  },
+  {
+   "n": 11,
+   "units": 290,
+   "missing": [],
+   "h1": true,
+   "readings": 6,
+   "legacy_same_main": true,
+   "learning_link": true
+  },
+  {
+   "n": 12,
+   "units": 114,
+   "missing": [],
+   "h1": true,
+   "readings": 3,
+   "legacy_same_main": true,
+   "learning_link": true
+  },
+  {
+   "n": 13,
+   "units": 98,
+   "missing": [],
+   "h1": true,
+   "readings": 1,
+   "legacy_same_main": true,
+   "learning_link": true
+  },
+  {
+   "n": 14,
+   "units": 71,
+   "missing": [],
+   "h1": true,
+   "readings": 3,
+   "legacy_same_main": true,
+   "learning_link": true
+  }
+ ],
+ "learning_1": {
+  "units": 192,
+  "missing": [],
+  "manual_missing": [],
+  "figures": 11,
+  "stations": 3,
+  "checks": 8,
+  "practice_link_top": true,
+  "practice_read_all_has_no_learning": true,
+  "practice_read_all_units_missing": 0
+ },
+ "learning_index": {
+  "lesson_links": [
+   "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/learn/lesson-01"
+  ],
+  "not_yet_published": 13
+ },
+ "totals": {
+  "routes_200": 50,
+  "chapters": 8,
+  "deeper_readings_on_chapter_pages": 35,
+  "days": 14,
+  "deeper_readings_on_day_pages": 35
+ }
+}

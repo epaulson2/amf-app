@@ -2,11 +2,12 @@ import Link from 'next/link'
 import { Breadcrumbs, Content, Masthead, PrevNext, SprintFrame } from '@/components/cgts/Shell'
 import { Blocks } from '@/components/cgts/Prose'
 import { PracticeSheets } from '@/components/cgts/PracticeSheets'
-import { BASE, chapterDays, chapters, CHANNEL_NAME, days, PHASE, SPRINT, TRACK } from '@/lib/cgts/registry'
+import { BASE, chapterDays, chapters, CHANNEL_NAME, days, learnHref, PHASE, SPRINT, TRACK } from '@/lib/cgts/registry'
 import { metaFor } from '@/lib/cgts/meta'
 import { parseBlocks, readSource, Slugger, splitDaily, splitGuide } from '@/lib/cgts/source'
 import { FIGURES, inlineFigureId, STATUS_LABEL } from '@/lib/cgts/figures'
 import { GLOSSARY } from '@/lib/cgts/glossary'
+import { LESSON1_FIGURES } from '@/lib/cgts/learning'
 
 export const dynamic = 'force-static'
 export const metadata = metaFor(`${SPRINT}/reference`)
@@ -76,7 +77,7 @@ export default function Reference() {
             {GLOSSARY.map(t => (
               <div key={t.term} style={{ display: 'contents' }}>
                 <dt id={`term-${t.term.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-$/, '')}`}>{t.term}</dt>
-                <dd>{t.def} <Link href={`${ds[t.day - 1].href}#${t.dayAnchor}`}>Day {t.day}</Link> · <Link href={`${chs[t.chapter - 1].href}#${t.anchor}`}>topic {t.chapter}</Link></dd>
+                <dd>{t.def} <Link href={`${ds[t.day - 1].href}#${t.dayAnchor}`}>Practice {t.day}</Link> · <Link href={`${chs[t.chapter - 1].href}#${t.anchor}`}>topic {t.chapter}</Link></dd>
               </div>
             ))}
           </dl>
@@ -103,8 +104,8 @@ export default function Reference() {
                       {f.original && <><br /><a href={f.original}>Archive original</a></>}
                     </td>
                     <td>
-                      {(dayUse.get(f.id) ?? []).length > 0 && <>{(dayUse.get(f.id) ?? []).map((n, i) => <span key={n}>{i ? ', ' : ''}<Link href={`${ds[n - 1].href}#fig-${f.id}`}>Day {n}</Link></span>)}
-                        {f.inline?.followUp && <> (follow-up: <Link href={ds[f.inline.followUp - 1].href}>Day {f.inline.followUp}</Link>)</>}<br /></>}
+                      {(dayUse.get(f.id) ?? []).length > 0 && <>{(dayUse.get(f.id) ?? []).map((n, i) => <span key={n}>{i ? ', ' : ''}<Link href={`${ds[n - 1].href}#fig-${f.id}`}>Practice {n}</Link></span>)}
+                        {f.inline?.followUp && <> (follow-up: <Link href={ds[f.inline.followUp - 1].href}>Practice {f.inline.followUp}</Link>)</>}<br /></>}
                       {f.chapters.length ? <>Topic: {where(f.id, f.chapters)}</> : (dayUse.get(f.id) ?? []).length ? null : 'Reference only'}
                       {f.src && <><br /><a href={f.src}>Full-size image</a></>}
                     </td>
@@ -113,6 +114,19 @@ export default function Reference() {
               </tbody>
             </table>
           </div>
+          <h3 className="cg-h cg-h3" id="learning-figures">Learning · Lesson 1 figures</h3>
+          <p>
+            Ten original diagrams drawn for the first textbook lesson, plus the existing CGN-01 rhythm staff, which the lesson
+            reuses unchanged.
+          </p>
+          <ul>
+            {Object.entries(LESSON1_FIGURES).map(([key, f]) => (
+              <li key={key}>
+                <Link href={`${learnHref(1)}#${key}`}>{f.title}</Link> — {f.caption}
+                {f.file && <> <a href={`/cgts/learning-01/${f.file}`}>Full-size image</a></>}
+              </li>
+            ))}
+          </ul>
           <p className="cg-meta">
             Asset source: CGTS Month 01 final handoff archive (SHA-256 49ea24c4…d1ed2cd), verified against its manifest on
             2026-12-13. Colours use the canonical interval palette; they mark the interval above E, not emotions.
@@ -121,13 +135,13 @@ export default function Reference() {
           <h2 className="cg-h cg-h2" id="topic-reference">Topic reference (8 chapters)</h2>
           <p>
             The original topic-organized text of the Sprint 01 teaching guide, kept complete for lookup by subject. It is
-            optional: the course is taught in the <Link href={ds[0].href}>daily lessons</Link>, which introduce each idea before it is used.
+            optional: the course is taught in the <Link href={`${SPRINT}/learn`}>Learning</Link> and <Link href={`${SPRINT}/practice`}>Practice</Link> lessons, which introduce each idea before it is used.
           </p>
           <ol>
             {chs.map(c => (
               <li key={c.slug}>
                 <Link href={c.href}>{c.title}</Link>
-                {(cDays[c.slug] ?? []).length > 0 && <span className="cg-meta"> — taught on {(cDays[c.slug] ?? []).map(d => `Day ${d.n}`).join(', ')}</span>}
+                {(cDays[c.slug] ?? []).length > 0 && <span className="cg-meta"> — practised in {(cDays[c.slug] ?? []).map(d => `Practice ${d.n}`).join(', ')}</span>}
               </li>
             ))}
           </ol>
@@ -144,7 +158,7 @@ export default function Reference() {
             References to the CGTS research records (R1, R2) and the master plan point to the curriculum’s working
             documents, which are not published on this site. Their conclusions are reflected in the chapters.
           </p>
-          <PrevNext prev={{ label: `Day 14 — ${ds[13].title}`, href: ds[13].href }} next={{ label: 'Complete learning manual', href: `${SPRINT}/read-all` }} />
+          <PrevNext prev={{ label: `Practice 14 — ${ds[13].title}`, href: ds[13].href }} next={{ label: 'Complete learning manual', href: `${SPRINT}/read-all` }} />
         </Content>
       </SprintFrame>
     </>

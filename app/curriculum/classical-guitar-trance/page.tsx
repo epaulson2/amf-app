@@ -90,7 +90,7 @@ export default function CgtsLanding() {
             <Link className="cg-btn" href={`${BASE}/journey`}>The six-month journey</Link>
           </div>
           <p className="cg-note">
-            Already oriented? Go straight to <Link href={`${SPRINT}/day-01`}>Day 1</Link> of Sprint 01. The exercises are original music
+            Already oriented? Go straight to <Link href={`${SPRINT}/learn/lesson-01`}>Learning · Lesson 1</Link> or <Link href={`${SPRINT}/practice/lesson-01`}>Practice 1</Link> of Sprint 01. The exercises are original music
             checked on paper; proposed fingerings and durations have not yet been confirmed by physical play-testing, so
             treat them as starting points and simplify anything that feels uncomfortable.
           </p>

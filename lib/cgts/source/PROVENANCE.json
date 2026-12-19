@@ -1,8 +1,8 @@
 {
   "note": "Verbatim learner-facing snapshots of the CGTS curriculum (private epaulson2/AMF). Do not edit here: update upstream, re-copy and update hashes. Research records, source books and the master research plan are deliberately not vendored.",
   "upstream_repo": "epaulson2/AMF",
-  "upstream_commit": "05ed5dc9a1e49a26b7bf8dd9c266926b3f386cee",
-  "retrieved": "2026-12-19 (Dec 19 orientation expansion: overview v1.0; six previous source snapshots unchanged)",
+  "upstream_commit": "c639d0fd12676fbd4553a6c6fd685c5fa3699aad",
+  "retrieved": "2026-12-19 (CGTS-01F: Learning Lesson 1 textbook from AMF branch docs/cgts-01f-lesson-01-source c639d0f = main d9c3e5a + §3 source deepening; orientation v1.0 654faa7; six earlier snapshots unchanged; master plan v2.5, architecture v1.2, frameworks, research and companions not vendored)",
   "files": [
     {
       "file": "sprint-01-teaching-guide.md",
@@ -59,6 +59,14 @@
       "version": "1.0",
       "sha256": "24fefda0c5474d7c1d409c1a34058249bc3613119fe9556f04affa80d2acd30b",
       "bytes": 20642
+    },
+    {
+      "file": "learning-01.md",
+      "upstream_path": "04-curriculum/classical-guitar-trance/curriculum/t01/phase-01/day-01-textbook/lesson.md",
+      "upstream_blob": "dab52dcd385bdd087d63cc5ff2c0d252ca8edd50",
+      "version": "Lesson 1 textbook exemplar (CGTS-01F revision)",
+      "sha256": "98dd9b109481adb149afce9768030cab52496f158f269ec6ded038061c8851f6",
+      "bytes": 39473
     }
   ]
 }

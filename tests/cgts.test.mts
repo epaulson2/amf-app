@@ -8,8 +8,9 @@ import {
   BASS, CLAVE, cyclicGaps, EM_CMAJ7, fretted, MIDDLE, MOTIF, RHYTHMS, SEED_GRID, SOLMIZATION_AXIS, STILL_CURRENT, STOP_MAP,
   stops, TUNING, WEEK1_ROUTE, INTERVAL_COLORS, intervalFromE,
 } from '../lib/cgts/music'
-import { parseBlocks, readSource, Slugger, splitDaily, splitGuide, walk, section, type Block } from '../lib/cgts/source'
-import { chapterBlocks, chapterDays, chapterReadingDays, chapters, dayBlocks, days, routes, syllabusExcerpt, mapHref, weekDays } from '../lib/cgts/registry'
+import { parseBlocks, readSource, Slugger, splitDaily, splitGuide, splitLesson, orientationBlocks, walk, section, type Block } from '../lib/cgts/source'
+import { chapterBlocks, chapterDays, chapterReadingDays, chapters, dayBlocks, days, routes, syllabusExcerpt, mapHref, weekDays, learnHref, practiceHref, isLearningPublished } from '../lib/cgts/registry'
+import { LESSON1_FIGURES, LESSON1_LINKS, lessonFigureSrc, STATIONS } from '../lib/cgts/learning'
 import { FIGURES, ASSET_IDS, PLACEMENTS, DAILY_NOTES, FIGURE_BY_ID } from '../lib/cgts/figures'
 import provenance from '../lib/cgts/source/PROVENANCE.json'
 import { phase01Sprints, plannedSprints, sprintProgression } from '../lib/cgts/track'
@@ -36,12 +37,14 @@ test('vendored sources match provenance hashes and the upstream blobs named in t
     assert.equal(blob, f.upstream_blob, `${f.file} git blob`)
   }
   // Dec 18 revision (AMF 739ec7c): daily manual v3.1, syllabus v1.2, Phase 01 v1.9, Phase 02/03 v1.5; guide v2.2 unchanged.
+  // CGTS-01F (AMF c639d0f): orientation v1.0 (654faa7, authored at 05ed5dc) and Learning · Lesson 1 (dab52dc).
   assert.deepEqual(provenance.files.map(f => f.upstream_blob).sort(), [
     'c68bacb8c31e93965f8ed34f0fff852ad98c940a', '89cd5fd2b11941f07b75e7fd2f7372b4de068875',
     'bbe6eded9dac84392eace6381fc28108cecab847', '6e0c4caf8f26b8a9b7e6ae6e96dab6fd5a40468d',
     '4a96cce0abe0c558c80a8ac09caa87f5317874b5', 'b6c676e443021e8d611d8394cd61c89e9e1b2e8c',
+    '654faa70cc7f95c1a22c1ac20721468672cc519b', 'dab52dcd385bdd087d63cc5ff2c0d252ca8edd50',
   ].sort())
-  assert.equal(provenance.upstream_commit, '739ec7c8f4aa5c38c9873bc9dd6a75d7dda311e4')
+  assert.equal(provenance.upstream_commit, 'c639d0fd12676fbd4553a6c6fd685c5fa3699aad')
   // Syllabus v1.2 changes prose only: every score table row and fenced grid is byte-identical to v1.1.
   const grid = (t: string) => { const out: string[] = []; let f = false; for (const l of t.split('\n')) { if (l.startsWith('```')) { f = !f; out.push(l); continue } if (f || l.startsWith('|')) out.push(l) } return out }
   const g = grid(readFileSync('lib/cgts/source/sprint-01-establish.md', 'utf8'))
@@ -429,17 +432,20 @@ test('topic chapters remain complete and link to the days that now teach them', 
   for (const c of chapters()) for (const d of r[c.slug]) assert.ok(m[c.slug].some(x => x.n === d.n), `${c.slug}: reading on Day ${d.n} not in coverage`)
 })
 
-test('32 routes (18 + 14 days); source links map to site routes, private records are never linked', () => {
-  assert.equal(routes().length, 32)
-  assert.equal(new Set(routes().map(r => r.path)).size, 32)
-  assert.equal(routes().filter(r => /\/day-\d\d$/.test(r.path)).length, 14)
+test('50 routes (18 original + 14 former day aliases + Learning/Practice); source links map to site routes, private records are never linked', () => {
+  assert.equal(routes().length, 50)
+  assert.equal(new Set(routes().map(r => r.path)).size, 50)
+  assert.equal(routes().filter(r => /\/day-\d\d$/.test(r.path)).length, 14, 'former Day 1–14 addresses kept')
+  assert.equal(routes().filter(r => /\/practice\/lesson-\d\d$/.test(r.path)).length, 14)
+  assert.deepEqual(routes().filter(r => /\/learn\/lesson-\d\d$/.test(r.path)).map(r => r.path), [learnHref(1)], 'only published Learning lessons are routes')
   assert.equal(chapters().length, 8)
   const links = [...GUIDE.matchAll(/\]\(([^)]+)\)/g), ...SYL.matchAll(/\]\(([^)]+)\)/g), ...readSource('phase-01-foundations.md').matchAll(/\]\(([^)]+)\)/g),
     ...readSource('phase-02-expansion.md').matchAll(/\]\(([^)]+)\)/g), ...readSource('phase-03-creative-freedom.md').matchAll(/\]\(([^)]+)\)/g),
-    ...readSource('sprint-01-daily-lessons.md').matchAll(/\]\(([^)]+)\)/g)].map(m => m[1])
+    ...readSource('sprint-01-daily-lessons.md').matchAll(/\]\(([^)]+)\)/g), ...readSource('learning-01.md').matchAll(/\]\(([^)#][^)]*)\)/g),
+    ...readSource('sprint-01-overviews.md').matchAll(/\]\(([^)]+)\)/g)].map(m => m[1]).filter(l => !/^figures\//.test(l))
   for (const l of links) {
     const m = mapHref(l)
-    if (/research|master-research-plan|visual-library\/.*\.md$|sequencing-audit|framework\/|rhythm-companion|creative-excursions/.test(l)) assert.equal(m.kind, 'private', l)
+    if (/research|master-research-plan|visual-library\/.*\.md$|sequencing-audit|framework\/|rhythm-companion|creative-excursions|drive\.google\.com|github\.com\/epaulson2\//.test(l)) assert.equal(m.kind, 'private', l)
     else assert.notEqual(m.kind, 'private', l)
   }
   assert.ok(section(SYL, '4. Transform').includes('R0 — even-beat placement'))
@@ -485,4 +491,84 @@ test('six CGN notation SVGs: blobs match AMF, core, one image each in the author
   const served = ['month-01', 'sprint-01-enrichment', 'sprint-01-notation'].flatMap(d => readdirSync(`public/cgts/${d}`))
   assert.equal(served.length, 33)
   assert.equal(mapHref('../../../visual-library/sprint-01-notation/README.md').kind, 'private')
+})
+
+// ---- CGTS-01F: orientation, Learning · Lesson 1 and independent Learning / Practice streams ----------------------
+test('orientation: sprint overview, both week overviews and both week reviews parse in full', () => {
+  const raw = readSource('sprint-01-overviews.md')
+  for (const t of ['Sprint overview', 'Week 1 overview', 'Week 1 review', 'Week 2 overview', 'Week 2 review'] as const) {
+    const blocks = orientationBlocks(t, 'x-')
+    const text = blocks.map(b => (b.kind === 'md' ? b.text : b.kind === 'heading' ? b.text : '')).join('\n')
+    // every non-empty source line of the section is rendered (no abridgement)
+    for (const l of section(raw, t).split('\n').filter(x => x.trim() && !x.startsWith('#'))) assert.ok(text.includes(l), `${t}: ${l.slice(0, 60)}`)
+  }
+  assert.match(section(raw, 'Sprint overview'), /Six connected learning strands/)
+})
+
+const LESSON = splitLesson()
+const LB = parseBlocks(LESSON.body, new Slugger(''))
+const lessonText = (bs: Block[]): string => bs.map(b => (b.kind === 'md' ? b.text : b.kind === 'heading' ? b.text : b.kind === 'details' ? b.summary + '\n' + lessonText(b.blocks) : '')).join('\n')
+
+test('Learning · Lesson 1: complete source renders — sections, figures, stations, checks; nothing unparsed', () => {
+  assert.equal(LESSON.title, 'The sound of a musical anchor'); assert.equal(LESSON.title, days()[0].title)
+  assert.match(LESSON.kicker, /Learning · Lesson 1/)
+  const h2 = LB.filter(b => b.kind === 'heading' && b.level === 2).map(b => (b as { id: string }).id)
+  assert.deepEqual(h2, ['anchor', 'time', 'lap-map', 'spoken', 'notation', 'guitar', 'alter', 'practice', 'sources'])
+  const figs = LB.filter(b => b.kind === 'lfig') as { key: string; src: string; alt: string }[]
+  assert.equal(figs.length, 11)
+  for (const f of figs) {
+    assert.ok(LESSON1_FIGURES[f.key], f.key); assert.ok(f.alt.length > 40, `${f.key} alt`)
+    const url = lessonFigureSrc(f.src)
+    assert.ok(readFileSync(`public${url}`).length > 500, url)
+  }
+  assert.equal(lessonFigureSrc(figs.find(f => f.key === 'fig-reading')!.src), '/cgts/sprint-01-notation/CGN-01.svg')
+  assert.deepEqual(LB.filter(b => b.kind === 'listen').map(b => (b as { example: string }).example), ['anchor', 'reading', 'b0'])
+  for (const k of Object.keys(STATIONS)) assert.ok(STATIONS[k].patterns.length > 0)
+  let checks = 0; walk(LB, b => { if (b.kind === 'details') checks++ })
+  assert.equal(checks, 8, '1 reading check + 1 deeper study + 6 understanding checks')
+  const text = lessonText(LB)
+  assert.doesNotMatch(text, /<\/?(p|em|details|summary)>|:::|\{#|&amp;/, 'no raw Pandoc/HTML left')
+  // every non-empty source line survives (HTML paragraphs as their Markdown equivalent)
+  const norm = (t: string) => t.replace(/<\/?p>/g, '').replace(/<\/?em>/g, '*').replace(/&amp;/g, '&').replace(/\s*\{#[a-z0-9-]+\}$/, '').trim()
+  for (const l of LESSON.body.split('\n').map(norm).filter(x => x && !/^(#|!\[|:::|<\/?details>|<summary>)/.test(x))) assert.ok(text.includes(l), `lost: ${l.slice(0, 70)}`)
+})
+
+test('Lesson 1 teaches the contract concepts before Practice 1 uses them, with no early assignments', () => {
+  const text = lessonText(LB)
+  for (const rx of [/\*\*pulse\*\*/, /\*\*Meter\*\*/, /\*\*Subdivision\*\*/, /\*\*attack\*\*/, /\*\*hold\*\*/, /\*\*rest\*\*/, /\*\*quarter note\*\*/, /\*\*eighth note\*\*/,
+    /Marianne Ploger/, /Starer/, /left leg and weak beats on the right|Strong beats are tapped on the left leg/, /solkattu/, /[Kk]onnakol/, /Takadimi/, /\*\*ta ka\*\*/,
+    /\*\*6\/0\*\*/, /E2/, /thumb free stroke/, /\*\*B0\*\*/, /\| Anchor \|/, /\| Layer \|/, /\| Transform \|/, /\| Evolve \|/, /\| Return \|/]) assert.match(text, rx)
+  // B0 exactly as the syllabus: E2 attacks on 1, 2, 3, 4 with holds between, thumb only.
+  const t = tableAfter(LESSON.body, '| Count | 1 | & | 2 | & | 3 | & | 4 | & |')
+  assert.deepEqual(t[0].slice(1), ['E2', 'hold', 'E2', 'hold', 'E2', 'hold', 'E2', 'hold'])
+  assert.deepEqual(t[1].slice(1), ['p', '—', 'p', '—', 'p', '—', 'p', '—'])
+  assert.deepEqual(SEED_GRID.bass.filter((x: string) => x !== 'H'), ['E2', 'E2', 'E2', 'E2'])
+  // Later identifiers and values are not taught or assigned in Lesson 1.
+  for (const rx of [/\bR[0-3]\b/, /M-home/, /M\/R/, /\bB1\b/, /half note/i, /\btie[sd]?\b/i, /triplet/i, /dotted/i, /clave/i, /ta ki ta/, /ta ka di mi/, /Cmaj7/]) assert.doesNotMatch(text, rx, String(rx))
+  // Practice 1 is linked as the same lesson; private records are citations only.
+  assert.deepEqual(mapHref('../sprint-01-daily-lessons.md#day-01--the-sound-of-a-musical-anchor'), { kind: 'internal', href: practiceHref(1) })
+  assert.equal(mapHref('https://drive.google.com/drive/u/0/folders/x').kind, 'private')
+  assert.equal(mapHref('https://github.com/epaulson2/amf-app/blob/main/app/plogger/page.tsx#L502-L642').kind, 'private')
+})
+
+test('reciprocal Learning 1 ↔ Practice 1 deep links resolve to real anchors', () => {
+  const ids = (bs: Block[]) => { const out: string[] = []; walk(bs, b => { if (b.kind === 'heading' || b.kind === 'details' || b.kind === 'lfig') out.push(b.id) }); return out }
+  const practice = ids(dayBlocks('day-01')), learning = ids(LB)
+  for (const l of LESSON1_LINKS.toPractice) assert.ok(practice.includes(l.anchor), l.anchor)
+  for (const l of LESSON1_LINKS.toLearning) assert.ok(learning.includes(l.anchor), l.anchor)
+  assert.equal(new Set(learning).size, learning.length, 'unique ids in Lesson 1')
+})
+
+test('independent streams: Practice 1–14 real and ordered, Learning published honestly, legacy addresses kept', () => {
+  assert.deepEqual(days().map(d => d.href), days().map(d => practiceHref(d.n)))
+  assert.deepEqual(days().map(d => d.legacy), days().map(d => `/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/day-${String(d.n).padStart(2, '0')}`))
+  assert.deepEqual(days().map(d => d.n).filter(isLearningPublished), [1])
+  const prov = JSON.parse(readFileSync('lib/cgts/assets-provenance.json', 'utf8')).learning_lesson_01
+  assert.equal(prov.assets.length, 10)
+  for (const a of prov.assets) {
+    const raw = readFileSync(`public/cgts/learning-01/${a.file}`)
+    assert.equal(createHash('sha256').update(raw).digest('hex'), a.sha256, a.file)
+    assert.doesNotMatch(raw.toString(), /<script|javascript:|href="http|<foreignObject|onload=|<image/i, a.file)
+  }
+  for (const f of Object.values(LESSON1_FIGURES)) if (f.file) assert.ok(prov.assets.some((a: { file: string }) => a.file === f.file), f.file)
 })

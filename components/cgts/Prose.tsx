@@ -9,6 +9,8 @@ import { mapHref } from '@/lib/cgts/registry'
 import type { Block } from '@/lib/cgts/source'
 import { FIGURE_BY_ID, inlineFigureId, STATUS_LABEL } from '@/lib/cgts/figures'
 import { FigureView } from './Figure'
+import { ListenStation } from './Listen'
+import { LESSON1_FIGURES, lessonFigureSrc, STATIONS } from '@/lib/cgts/learning'
 
 function SourceLink({ href = '', children }: ComponentProps<'a'>) {
   const m = mapHref(href)
@@ -57,10 +59,12 @@ function SourceImage({ src = '', alt = '', idPrefix = '' }: ComponentProps<'img'
 
 export function Md({ text, idPrefix = '' }: { text: string; idPrefix?: string }) {
   const Img = (props: ComponentProps<'img'>) => <SourceImage {...props} idPrefix={idPrefix} />
+  // In-page anchors follow the page's id namespace (e.g. the lesson inside the complete manual uses l1-).
+  const A = (props: ComponentProps<'a'>) => <SourceLink {...props} href={props.href?.startsWith('#') ? `#${idPrefix}${props.href.slice(1)}` : props.href} />
   return (
     <MDXRemote
       source={text}
-      components={{ a: SourceLink, table: Table, img: Img }}
+      components={{ a: A, table: Table, img: Img }}
       options={{ mdxOptions: { format: 'md', remarkPlugins: [remarkGfm] } }}
     />
   )
@@ -103,6 +107,28 @@ export function Blocks({ blocks, offset, openAll = false, figurePrefix = '', dai
                 <span className="cg-pointer__label">See also</span>{' '}
                 <Link href={pointerHref(b.figure, f.chapters)}>{`${f.id} — ${f.title}`}</Link>. {b.text}
               </p>
+            )
+          }
+          case 'listen': {
+            const st = STATIONS[b.example]
+            if (!st) throw new Error(`CGTS: unknown listening station ${b.example}`)
+            return <ListenStation key={i} id={`${figurePrefix}listen-${b.example}`} station={st} />
+          }
+          case 'lfig': {
+            const f = LESSON1_FIGURES[b.key]
+            if (!f) throw new Error(`CGTS: unknown lesson figure ${b.key}`)
+            const src = lessonFigureSrc(b.src)
+            return (
+              <figure key={i} id={b.id} className="cg-lfig">
+                <div className="cg-lfig__media" tabIndex={0} role="region" aria-label={`${f.title} — scrolls sideways on narrow screens`}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={src} alt={b.alt} width={f.width} height={f.height} loading="lazy" decoding="async" />
+                </div>
+                <figcaption>
+                  <span className="cg-lfig__title">{f.title}.</span> {f.caption}{' '}
+                  <a href={src} className="cg-lfig__full">Open the full-size image</a>
+                </figcaption>
+              </figure>
             )
           }
           case 'excerpt':

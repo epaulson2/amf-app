@@ -172,3 +172,102 @@ PROVENANCE.json and `assets-provenance.json` (`notation_sprint01`: git blob, sha
 - Walkthrough Day 1→14: first use B0 D1; Lap Map, ta ka D1; M/R0, R0, ta ki ta, half note D2; M-home, m8M/M4m, C/G D4; R1, clave, dotted, tie D5; R2/R3, stop map D9; B1 D10; M-middle, Cmaj7 D11 — 0 violations; notation sequence exact, all images loaded, none optional.
 - Browser: 128 route×width checks 0 failures; keyboard/skip link, JS-off, print (35 readings), 200% zoom no overflow (journey evidence list fixed to stack). Visual inspection of all six CGN at 1440 and 320 (`docs/cgts-01/dec18/`).
 - Regression vs live: home, soundscape path + weeks 1–2, semester-1, ted-greene, systems, musical-universe, materials and `/curriculum` identical.
+
+---
+
+# CGTS-01F — Sprint 01 orientation and the first matched Learning / Practice exemplar (2026-12-19)
+
+**Contract:** AMF `implementation/CGTS-01F-LEARNING-PRACTICE-EXEMPLAR.md` at AMF `d9c3e5a` (master v2.5, architecture v1.2 §§2, 5–8). Owner request slk-C0CEW04C30V-1797695931.452059.
+**Custody found:** release branch `feat/cgts-01-learning-channel-20261213` at `3a75748` (= remote); live `/srv/amf-site/current` = `234ca92` (unchanged by this work). Staged orientation candidate `feat/cgts-sprint-01-curriculum-orientation` at `00ca465` (descends from `3a75748`, seven files, not built) integrated as-is: this branch, `feat/cgts-01f-learning-practice`, starts from `00ca465`. No `.github/`, `core.hooksPath=/dev/null`, Actions untouched, no stale-main merge.
+**Status:** verified on a local production standalone build = **true** · merged = **false** · live = **false** (awaits the exact-candidate release authorization).
+
+## Sources (vendored verbatim, hash-checked at build)
+
+| Snapshot | Upstream | Blob |
+|---|---|---|
+| `learning-01.md` — Learning · Lesson 1 textbook | AMF `docs/cgts-01f-lesson-01-source` @ `c639d0f` (= main `d9c3e5a` + one commit), `curriculum/t01/phase-01/day-01-textbook/lesson.md` | `dab52dc` |
+| `sprint-01-overviews.md` — sprint orientation, both week overviews and reviews | authored at AMF `05ed5dc` (staged as-is) | `654faa7` |
+| daily manual v3.1, syllabus v1.2, guide v2.2, Phase 01–03 | unchanged | as before |
+| 10 Lesson 1 figures (`public/cgts/learning-01/`) | `day-01-textbook/figures/*.svg` @ `c639d0f` | recorded in `assets-provenance.json` `learning_lesson_01` |
+
+**Lesson 1 already existed** (AMF `6818d5e`, 11 figures, 3 listening stations, traceability in `REVIEW.md`), so it was audited against contract §3 and reused, not duplicated. Source gaps fixed in the canonical source (AMF commit `c639d0f`, branch `docs/cgts-01f-lesson-01-source`, for owner merge):
+- §3 now teaches the original Lap Map method as recorded in AMF's Plogger Ch.4–5 summary (amf-app `app/plogger/page.tsx` L502–642): Marianne Ploger and the Starer (1969) lineage given as the source's account; left leg = strong / right leg = weak, with stronger beats nearer the hip; speaking, tapping and imagining at the same time; Ex. 5-1…5-11 groupings; the three-stage sequence; the brisk-tempo recommendation; the method as a permanent tool.
+- The evidence limits are stated: the printed edition was not rechecked, the original diagrams are uncertain, and the two AMF records differ (Longy/Lange chart). The section also says what CGTS keeps and changes: 4/4 only, CGTS syllables, and a slow guitar tempo as a deliberate departure.
+- "Plogger" → Marianne Ploger in the prose, "Day 01" → Learning · Lesson 1 / Practice 1. No musical change. `REVIEW.md` traceability row updated.
+
+## Traceability (Lesson 1 → Practice 1)
+
+| Concept (first taught) | Source / locator | Learning § | Practice 1 application |
+|---|---|---|---|
+| Anchor, loop, ostinato; repetition vs stasis; ALTER (all five; A/T/R used) | CGTS master §4 (original synthesis) | §1, §7 | Hear and explore; Create and reflect (quieter third bar) |
+| Pulse, tempo, 4/4, landmarks 1/3, subdivision; attack/hold/rest, decay | standard literacy | §2 | B0 holds; counting 1 & 2 & |
+| Lap Map (original method, limits, CGTS adaptation) | Ploger via AMF Ch.4–5 summary; supplied PDF pp. 23–32 / framework pp. 25–32 | §3 | Lap Map before B0; imagined while playing |
+| Spoken groups ta / ta ka; solkattu/konnakol context; Takadimi distinction | Nelson (public descriptions), founder-supplied *Ultimate Rhythm Mastery* S01/S03 (private citation), Takadimi short guide p. 1 | §4 | Speak eight units over four B0 attacks |
+| Quarter/eighth notation; fresh reading with answer; A/B cell preview (not assigned) | standard literacy; CGN-01 unchanged | §5 | Read the three CGN-01 rows |
+| Standard tuning, 6/0, sounding E2, p free stroke, damping, presence | standard technique; syllabus v1.2 | §6 | Four relaxed p attacks; dynamic comparison |
+| B0 exact (E2 on 1–4, holds on &, p) | syllabus v1.2 §2 | §6 (table checked against `SEED_GRID`) | At the guitar |
+
+Not introduced in Lesson 1 (test-enforced): R0–R3, M/M-home, B1, half notes, ties, dotted values, triplets, clave, ta ki ta / ta ka di mi, Cmaj7.
+
+## Implementation
+
+- **Routes (+18, total 50):**
+  - `…/sprint-01/learn` is the Learning index, grouped by week. Lesson 1 is linked; Lessons 2–14 are shown as "Not yet published" with no link to an empty page, each pointing to its Practice session.
+  - `…/learn/lesson-01` is the complete textbook. Unpublished lesson numbers return 404.
+  - `…/practice` is the Practice index, grouped by week, with each lesson's Learning status.
+  - `…/practice/lesson-01…14` are the fourteen existing sessions, unabridged.
+  - `…/practice/read-all` is the Practice continuous view.
+- **Former Day URLs:** the former `…/day-01…14` addresses still render the same Practice session (bookmarks and `#anchors` resolve), say that they are the earlier Day address, and declare `rel=canonical` to `/practice/lesson-NN`. No redirects or config changes.
+- **Navigation:**
+  - The sidebar and the phone contents list show the Sprint orientation, then separate labelled **Learning** and **Practice** lists grouped by week, with the current page marked (`aria-current`) and the Reference section.
+  - The Learning ↔ Practice switch on lesson pages keeps the lesson number.
+  - Each paired lesson has a reciprocal link near the top, plus deep links between concepts and exercises.
+  - Prev/next stays within each stream: Practice 1→14→readiness; Learning 1 → back to the index.
+- **Sprint and week pages:** Learning and Practice entry points sit side by side. A "How Learning and Practice work together" section explains the pairing, and lists label each lesson with both streams. Public labels are "Lesson N" / "Practice N".
+- **Complete manual (`read-all`):** orientation, then Learning · Lesson 1 before Practice 1, all 14 Practice sessions and both week reviews (namespaced `l1-` / `dN-` ids). The Practice-only view leaves Learning out.
+- **Rendering of Lesson 1:**
+  - Pandoc `{#id}` headings and figures, `::: {.listen}` stations and one-line HTML answers are parsed; any other attribute or div syntax fails the build.
+  - The lesson figures are numbered `<figure>`s with the author's captions and full alt text, and they scroll sideways on phones.
+  - Listening stations are a client Web Audio port of the review export. Without JavaScript they render with disabled buttons and a plain note, and they are hidden in print.
+- **Private links:** founder Drive folders and links into the private `github.com/epaulson2/*` repositories render as unlinked private citations.
+
+## Verification (local production standalone, port 3391)
+
+- `tsc` clean; production build OK, with the same 2 pre-existing warnings.
+- `tests/cgts.test.mts`: 31/31 pass. Fixtures were updated for the two new snapshots and the 50 routes. New tests cover:
+  - orientation completeness;
+  - Lesson 1 parse and every source line surviving;
+  - the concept checks;
+  - the exact B0 table and no early identifiers;
+  - reciprocal anchors;
+  - stream and legacy-address rules;
+  - figure provenance.
+- **Inventory:**
+  - 50/50 routes return 200; 10 invalid routes return 404, including Learning 2/14 and Practice 0/15.
+  - Lesson 1: 192/192 source units on the page and in the combined manual; 11 figures, 3 stations and 8 checks; the Practice link sits before §1.
+  - Practice 1–14: every source unit is present; each page's Learning status is correct; each former Day address is identical.
+  - Combined manual: 35 daily readings plus 8 Lesson 1 checks, all open, with orientation in order.
+  - Practice-only view: no Learning content, every unit present.
+  - 86 internal paths and anchors resolve; failures [].
+- **Walkthrough:**
+  - Practice 1→14 shows the Practice stream as current, keeps the first-use order (B0 L1 … Cmaj7 L11) with 0 violations, and the notation-image sequence is exact.
+  - Learning: Sprint → Learning 1 → Practice 1 → back → forward → Learning 1 → concept/exercise anchors in both directions.
+  - Practice index → 3 → 4 → back; direct Learning URL; keyboard Enter on the stream switch.
+  - All 14 former Day URLs return 200 with a canonical Practice URL.
+  - At 320 px: both stream lists, "not yet published" groups, 14 Practice links, current lesson marked, no overflow; 0 page errors.
+- **Browser:**
+  - 200 route×width checks (1440/1024/390/320), 0 failures.
+  - JS-off 50/50; Lesson 1 with JS off has 11 figures, 8 native checks, and stations disabled with a note.
+  - No overflow at 200% zoom on 8 pages, including Learning 1, Practice 1 and both indexes.
+  - Print: the Lesson 1 PDF has no navigation, switch or audio, and all 11 figures show; the combined manual opens all 43 disclosures; the Practice-only view opens 35.
+  - Keyboard and skip link unchanged.
+- **Visual review** (desktop and 320 px; `docs/cgts-01/01f/`): Lesson 1 top and §3/§5, Sprint entry cards, Practice 1 pairing box, Learning index, phone contents.
+- **Regression vs live:** home, `/curriculum`, soundscape path + weeks 1–2, semester-1, ted-greene, systems, musical-universe and materials are identical. `visual.test.mts` "visual copy" fails identically on the untouched live base `3a75748` (pre-existing).
+
+## Open limitations
+
+- The Plogger PDF and Starer were not rechecked in this pass; the claims rest on the AMF records and are labelled as such in the lesson.
+- Audio is a synthesized illustration.
+- Physical guitar validation is still outstanding.
+- Learning · Lessons 2–14 are deliberately not authored (owner review of this exemplar comes first).
+- The AMF source branch `docs/cgts-01f-lesson-01-source` still needs owner merge into AMF main.

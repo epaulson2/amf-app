@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { BASE, chapters, days, SPRINT, TRACK } from '@/lib/cgts/registry'
+import { BASE, chapters, days, isLearningPublished, LEARN, learnHref, PRACTICE, practiceHref, SPRINT, TRACK } from '@/lib/cgts/registry'
 import { SectionSpy } from './SectionSpy'
 
 export type Crumb = { label: string; href?: string }
@@ -79,28 +79,74 @@ function SprintToc({ current, sections, idSuffix }: { current: string; sections:
   }
   const ds = days()
   const onChapter = /^chapter-0\d$/.test(current)
+  const weekLabel = (w: 1 | 2) => (w === 1 ? 'Week 1 · Lessons 1–7' : 'Week 2 · Lessons 8–14')
   return (
     <div className="cg-toc" id={`cg-toc${idSuffix}`}>
       <p className="cg-toc__group">Sprint 01</p>
-      <ul>{item('overview', 'Sprint overview', SPRINT)}</ul>
+      <ul>
+        {item('overview', 'Sprint overview', SPRINT)}
+        {item('week-1', 'Week 1 overview and review', `${SPRINT}/week-1`)}
+        {item('week-2', 'Week 2 overview and review', `${SPRINT}/week-2`)}
+      </ul>
+      <p className="cg-toc__stream" id={`toc-learning${idSuffix}`}>Learning <span>textbook</span></p>
+      <ul aria-labelledby={`toc-learning${idSuffix}`}>
+        {item('learn', 'Learning index', LEARN)}
+      </ul>
+      {([1, 2] as const).map(w => {
+        const wk = ds.filter(d => d.week === w)
+        const pub = wk.filter(d => isLearningPublished(d.n))
+        const rest = wk.filter(d => !isLearningPublished(d.n))
+        return (
+          <div key={`l${w}`}>
+            <p className="cg-toc__group">{weekLabel(w)}</p>
+            <ol className="cg-toc__days">
+              {pub.map(d => item(`learn-${d.n}`, `Lesson ${d.n} — ${d.title}`, learnHref(d.n)))}
+              {rest.length > 0 && (
+                <li className="cg-toc__pending">{`Lessons ${rest[0].n}–${rest[rest.length - 1].n}: not yet published`}</li>
+              )}
+            </ol>
+          </div>
+        )
+      })}
+      <p className="cg-toc__stream" id={`toc-practice${idSuffix}`}>Practice <span>workbook</span></p>
+      <ul aria-labelledby={`toc-practice${idSuffix}`}>
+        {item('practice', 'Practice index', PRACTICE)}
+      </ul>
       {([1, 2] as const).map(w => (
-        <div key={w}>
-          <p className="cg-toc__group">{w === 1 ? 'Week 1 — Days 1–7' : 'Week 2 — Days 8–14'}</p>
+        <div key={`p${w}`}>
+          <p className="cg-toc__group">{weekLabel(w)}</p>
           <ol className="cg-toc__days">
-            {item(`week-${w}`, `Week ${w} overview`, `${SPRINT}/week-${w}`)}
-            {ds.filter(d => d.week === w).map(d => item(d.slug, `Day ${d.n} — ${d.title}`, d.href))}
+            {ds.filter(d => d.week === w).map(d => item(`practice-${d.n}`, `Practice ${d.n} — ${d.title}`, practiceHref(d.n)))}
           </ol>
         </div>
       ))}
       <p className="cg-toc__group">Reference (optional)</p>
       <ul>
         {item('reference', 'Reference and practice sheets', `${SPRINT}/reference`)}
-        {item('read-all', 'Complete manual (all 14 days)', `${SPRINT}/read-all`)}
+        {item('read-all', 'Complete manual (Learning 1 + all 14 Practice)', `${SPRINT}/read-all`)}
+        {item('practice-read-all', 'All Practice sessions on one page', `${PRACTICE}/read-all`)}
         {onChapter
           ? chapters().map(c => item(c.slug, `Topic ${c.n}. ${c.title}`, c.href))
           : item('topics', 'Topic reference — 8 chapters', `${SPRINT}/reference#topic-reference`)}
       </ul>
     </div>
+  )
+}
+
+/** Learning ↔ Practice switch for one lesson number: the other stream's page for the same lesson where it exists. */
+export function StreamSwitch({ n, stream }: { n: number; stream: 'learning' | 'practice' }) {
+  const learning = isLearningPublished(n) ? learnHref(n) : `${LEARN}#lesson-${n}`
+  return (
+    <nav className="cg-stream" aria-label={`Lesson ${n}: Learning or Practice`}>
+      <Link href={learning} aria-current={stream === 'learning' ? 'page' : undefined} className={stream === 'learning' ? 'is-on' : undefined}>
+        <span className="cg-stream__k">Learning</span>
+        <span className="cg-stream__v">{isLearningPublished(n) ? `Lesson ${n} textbook` : 'Not yet published'}</span>
+      </Link>
+      <Link href={practiceHref(n)} aria-current={stream === 'practice' ? 'page' : undefined} className={stream === 'practice' ? 'is-on' : undefined}>
+        <span className="cg-stream__k">Practice</span>
+        <span className="cg-stream__v">{`Practice ${n} workbook`}</span>
+      </Link>
+    </nav>
   )
 }
 

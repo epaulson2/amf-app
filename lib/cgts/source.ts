@@ -11,7 +11,7 @@ const SOURCE_DIR = path.join(/*turbopackIgnore: true*/ process.cwd(), 'lib/cgts/
 export type SourceFile =
   | 'sprint-01-teaching-guide.md' | 'sprint-01-establish.md'
   | 'phase-01-foundations.md' | 'phase-02-expansion.md' | 'phase-03-creative-freedom.md'
-  | 'sprint-01-daily-lessons.md' | 'sprint-01-overviews.md'
+  | 'sprint-01-daily-lessons.md' | 'sprint-01-overviews.md' | 'learning-01.md'
 
 const cache = new Map<SourceFile, string>()
 
@@ -41,6 +41,13 @@ export class Slugger {
   constructor(prefix = '') {
     this.prefix = prefix
   }
+  /** An author-fixed id (Pandoc `{#id}`), namespaced like generated ids; duplicates fail the build. */
+  fixed(id: string): string {
+    const v = this.prefix + id
+    if (this.seen.has(v)) throw new Error(`CGTS: duplicate fixed id ${v}`)
+    this.seen.set(v, 1)
+    return v
+  }
   make(text: string): string {
     const base = this.prefix + slug(text)
     const n = this.seen.get(base) ?? 0
@@ -59,6 +66,20 @@ export type Block =
   | { kind: 'figure'; figure: string }
   | { kind: 'excerpt'; label: string; id: string; blocks: Block[] }
   | { kind: 'pointer'; figure: string; text: string }
+  /** Learning-lesson listening station (Pandoc `::: {.listen data-example="…"}` div). */
+  | { kind: 'listen'; example: string }
+  /** Learning-lesson standalone figure (`![alt](src){#fig-…}`). */
+  | { kind: 'lfig'; id: string; key: string; alt: string; src: string }
+
+const ENTITIES: Record<string, string> = { '&amp;': '&', '&lt;': '<', '&gt;': '>', '&quot;': '"', '&#39;': "'" }
+const decode = (t: string) => t.replace(/&(amp|lt|gt|quot|#39);/g, m => ENTITIES[m])
+/** A reading body line written as one HTML paragraph (`<p>…</p>`) becomes the equivalent Markdown paragraph. */
+function htmlParagraph(line: string): string | null {
+  const m = /^<p>(.*)<\/p>$/.exec(line.trim())
+  if (!m) return null
+  if (/<(?!\/?em>)[a-z/]/i.test(m[1])) throw new Error(`CGTS: unsupported HTML in reading: ${line.slice(0, 80)}`)
+  return decode(m[1].replace(/<\/?em>/g, '*')) + '\n'
+}
 
 /** Split markdown into headings, plain markdown runs and native <details> readings (recursively). */
 export function parseBlocks(md: string, slugger: Slugger): Block[] {
@@ -84,8 +105,8 @@ export function parseBlocks(md: string, slugger: Slugger): Block[] {
         if (l.trim() === '<details>') depth++
         if (l.trim() === '</details>' && --depth === 0) break
         const m = /^<summary>(.*)<\/summary>$/.exec(l.trim())
-        if (m && !summary && depth === 1) { summary = m[1]; continue }
-        body.push(l)
+        if (m && !summary && depth === 1) { summary = decode(m[1]); continue }
+        body.push(htmlParagraph(l) ?? l)
       }
       if (!summary) throw new Error('CGTS <details> without <summary>')
       const id = slugger.make(`deeper ${summary}`)
@@ -101,12 +122,32 @@ export function parseBlocks(md: string, slugger: Slugger): Block[] {
       out.push({ kind: 'figure', figure: fm[1] })
       continue
     }
+    // Pandoc fenced div: only the listening station is supported; anything else fails the build.
+    if (!fence && line.startsWith(':::')) {
+      const lm = /^::: \{\.listen data-example="([a-z0-9-]+)"\}$/.exec(line.trim())
+      if (!lm || lines[i + 1]?.trim() !== ':::') throw new Error(`CGTS: unsupported fenced div: ${line.slice(0, 80)}`)
+      flush()
+      out.push({ kind: 'listen', example: lm[1] })
+      i++
+      continue
+    }
+    // Standalone image with a Pandoc id attribute: a numbered lesson figure.
+    const im = fence ? null : /^!\[([^\]]+)\]\(([^)\s]+)\)\{#(fig-[a-z0-9-]+)\}$/.exec(line.trim())
+    if (im) {
+      flush()
+      out.push({ kind: 'lfig', id: slugger.fixed(im[3]), key: im[3], alt: im[1], src: im[2] })
+      continue
+    }
     const h = fence ? null : /^(#{1,6}) (.+?)\s*$/.exec(line)
     if (h) {
       flush()
-      out.push({ kind: 'heading', level: h[1].length, text: h[2], id: slugger.make(h[2]) })
+      const attr = /^(.*?)\s*\{#([a-z0-9-]+)\}$/.exec(h[2])
+      out.push(attr
+        ? { kind: 'heading', level: h[1].length, text: attr[1], id: slugger.fixed(attr[2]) }
+        : { kind: 'heading', level: h[1].length, text: h[2], id: slugger.make(h[2]) })
       continue
     }
+    if (!fence && /\{#[a-z]/.test(line)) throw new Error(`CGTS: unsupported attribute syntax: ${line.slice(0, 80)}`)
     buf.push(line)
   }
   flush()
@@ -212,4 +253,16 @@ export type OrientationSection = 'Sprint overview' | 'Week 1 overview' | 'Week 1
 
 export function orientationBlocks(title: OrientationSection, prefix: string): Block[] {
   return parseBlocks(section(readSource('sprint-01-overviews.md'), title), new Slugger(prefix))
+}
+
+// ---------------------------------------------------------------------------------------------------------------
+// Learning lessons (textbook). Lesson 1 is the authored exemplar; the title is its H1, the italic second line is
+// the volume/sprint kicker; the rest is the lesson body.
+// ---------------------------------------------------------------------------------------------------------------
+export function splitLesson(raw = readSource('learning-01.md')) {
+  const lines = raw.split('\n')
+  if (!lines[0].startsWith('# ')) throw new Error('CGTS: learning lesson has no H1')
+  const kicker = /^\*(.+)\*$/.exec(lines[2] ?? '')?.[1]
+  if (!kicker) throw new Error('CGTS: learning lesson has no kicker line')
+  return { title: lines[0].slice(2).trim(), kicker, body: lines.slice(3).join('\n') }
 }

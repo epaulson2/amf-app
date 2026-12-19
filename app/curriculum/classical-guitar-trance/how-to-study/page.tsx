@@ -132,7 +132,7 @@ export default function HowToStudy() {
           </p>
 
           <div className="cg-actions">
-            <Link className="cg-btn cg-btn--primary" href={`${SPRINT}/day-01`}>Start Day 1 →</Link>
+            <Link className="cg-btn cg-btn--primary" href={`${SPRINT}/learn/lesson-01`}>Start with Learning · Lesson 1 →</Link>
             <Link className="cg-btn" href={TRACK}>Track 01 overview</Link>
             <Link className="cg-btn" href={`${BASE}/journey`}>See the six-month journey</Link>
           </div>

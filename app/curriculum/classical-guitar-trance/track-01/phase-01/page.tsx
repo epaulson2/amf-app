@@ -73,7 +73,7 @@ export default function Phase01() {
           </p>
           <div className="cg-actions">
             <Link className="cg-btn cg-btn--primary" href={SPRINT}>Begin Sprint 01 →</Link>
-            <Link className="cg-btn" href={`${SPRINT}/day-01`}>Go straight to Day 1</Link>
+            <Link className="cg-btn" href={`${SPRINT}/learn/lesson-01`}>Go straight to Lesson 1</Link>
           </div>
 
           <h2 className="cg-h cg-h2" id="outline">The approved Phase 01 outline</h2>

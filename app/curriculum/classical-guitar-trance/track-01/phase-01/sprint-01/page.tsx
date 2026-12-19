@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { Breadcrumbs, Content, Masthead, PrevNext, SprintFrame } from '@/components/cgts/Shell'
 import { Blocks } from '@/components/cgts/Prose'
-import { BASE, CHANNEL_NAME, days, PHASE, SPRINT, syllabusExcerpt, TRACK } from '@/lib/cgts/registry'
+import { BASE, CHANNEL_NAME, days, isLearningPublished, LEARN, learnHref, PHASE, PRACTICE, practiceHref, SPRINT, syllabusExcerpt, TRACK } from '@/lib/cgts/registry'
 import { metaFor } from '@/lib/cgts/meta'
 import { orientationBlocks, parseBlocks, Slugger, splitDaily } from '@/lib/cgts/source'
 
@@ -37,10 +37,21 @@ export default function Sprint01() {
             one three-note melody.
           </p>
           <hr className="cg-rule" />
-          <div className="cg-actions">
-            <Link className="cg-btn cg-btn--primary" href={ds[0].href}>Start Day 1 →</Link>
-            <Link className="cg-btn" href="#sessions">See all 14 lessons</Link>
+          <div className="cg-entry" role="group" aria-label="Start Sprint 01">
+            <div className="cg-entry__card">
+              <p className="cg-entry__k">Learning · textbook</p>
+              <p className="cg-entry__t"><Link href={learnHref(1)}>{`Lesson 1 — ${ds[0].title}`}</Link></p>
+              <p>The ideas, sources, worked examples and listening behind the first session. Lessons 2–14 of the textbook are not yet published.</p>
+              <p><Link href={LEARN}>Learning index</Link></p>
+            </div>
+            <div className="cg-entry__card">
+              <p className="cg-entry__k">Practice · workbook</p>
+              <p className="cg-entry__t"><Link href={practiceHref(1)}>{`Practice 1 — ${ds[0].title}`}</Link></p>
+              <p>All fourteen practice sessions with the exact music, guitar steps and a creative choice — each with its own short explanation.</p>
+              <p><Link href={PRACTICE}>Practice index</Link></p>
+            </div>
           </div>
+          <p><Link href="#sessions">See all 14 lessons</Link> · <Link href="#how-to-use">How Learning and Practice work together</Link></p>
 
           <Blocks blocks={orientationBlocks('Sprint overview', 'sprint-orientation-')} offset={-1} />
 
@@ -68,17 +79,34 @@ export default function Sprint01() {
             sheets</Link> gather every exact pattern on one printable page.
           </p>
 
+          <h2 className="cg-h cg-h2" id="how-to-use">How Learning and Practice work together</h2>
+          <p>
+            Each lesson number has two sides. <strong>Learning</strong> is the textbook: it explains the musical
+            relationships, the source methods and how this course adapts them, with worked examples, diagrams and
+            listening. <strong>Practice</strong> is the workbook: the exact music, the steps at the guitar and a creative
+            choice. They are separate pages with their own lists, so you can look an idea up again without going through
+            the practice, or return to an exercise without re-reading the lesson; each links to its partner near the top.
+          </p>
+          <p>
+            A lesson number is a learning session, not a calendar day. Read first and then play, alternate, or split a
+            lesson across several sittings. Learning · Lesson 1 is published; the textbook for Lessons 2–14 is still being
+            written, and until each appears, its Practice session keeps the explanation it has always had.
+          </p>
           <h2 className="cg-h cg-h2" id="sessions">The fourteen lessons</h2>
           {([1, 2] as const).map(w => (
             <section key={w} aria-labelledby={`sessions-week-${w}`}>
               <h3 className="cg-h cg-h3" id={`sessions-week-${w}`}>
-                <Link href={`${SPRINT}/week-${w}`}>{w === 1 ? 'Week 1 — Establish and layer (Days 1–7)' : 'Week 2 — Transform and internalize (Days 8–14)'}</Link>
+                <Link href={`${SPRINT}/week-${w}`}>{w === 1 ? 'Week 1 — Establish and layer (Lessons 1–7)' : 'Week 2 — Transform and internalize (Lessons 8–14)'}</Link>
               </h3>
               <ol className="cg-daylist">
                 {ds.filter(d => d.week === w).map(d => (
                   <li key={d.slug}>
-                    <Link href={d.href} className="cg-daylist__title">{`Day ${d.n} — ${d.title}`}</Link>
+                    <span className="cg-daylist__title">{`Lesson ${d.n} — ${d.title}`}</span>
                     <span className="cg-daylist__obj">{d.objective}</span>
+                    <span className="cg-daylist__pair">
+                      {isLearningPublished(d.n) ? <Link href={learnHref(d.n)}>{`Learning · Lesson ${d.n}`}</Link> : <span>Learning: not yet published</span>}
+                      {' · '}<Link href={practiceHref(d.n)}>{`Practice ${d.n}`}</Link>
+                    </span>
                   </li>
                 ))}
               </ol>
@@ -86,13 +114,14 @@ export default function Sprint01() {
           ))}
           <p className="cg-note">
             Suggested sessions, not deadlines: a comfortable 15–25 minutes is an example; repeat, split or rest as needed.
-            Day 7 is the first complete four-bar piece; Day 13 assembles the twelve-bar <em>Still Current</em>.
+            Lesson 7 is the first complete four-bar piece; Lesson 13 assembles the twelve-bar <em>Still Current</em>.
           </p>
 
           <h2 className="cg-h cg-h2" id="tools">Reference tools</h2>
           <ul>
             <li><Link href={`${SPRINT}/reference#practice-sheets`}>Practice sheets</Link> and the <Link href={`${SPRINT}/reference#syllabus`}>exact musical syllabus</Link> — every pattern on one printable page.</li>
-            <li><Link href={`${SPRINT}/read-all`}>Complete manual</Link> — all fourteen lessons in order, every optional reading open, ready to print.</li>
+            <li><Link href={`${SPRINT}/read-all`}>Complete manual</Link> — orientation, Learning · Lesson 1 and all fourteen Practice sessions in order, every optional reading open, ready to print.</li>
+            <li><Link href={`${PRACTICE}/read-all`}>All Practice sessions on one page</Link> — the workbook alone, for continuous practice or printing.</li>
             <li><Link href={`${SPRINT}/reference#topic-reference`}>Topic reference</Link> — the original eight topic-organized chapters, kept for optional lookup by subject.</li>
           </ul>
 
@@ -106,10 +135,11 @@ export default function Sprint01() {
           <Blocks blocks={pre} offset={1} />
 
           <div className="cg-actions">
-            <Link className="cg-btn cg-btn--primary" href={ds[0].href}>Start Day 1 →</Link>
+            <Link className="cg-btn cg-btn--primary" href={learnHref(1)}>Learning · Lesson 1 →</Link>
+            <Link className="cg-btn cg-btn--primary" href={practiceHref(1)}>Practice 1 →</Link>
             <Link className="cg-btn" href={`${SPRINT}/read-all`}>Read the complete manual</Link>
           </div>
-          <PrevNext prev={{ label: 'Phase 01 — Foundations', href: PHASE }} next={{ label: `Day 1 — ${ds[0].title}`, href: ds[0].href }} />
+          <PrevNext prev={{ label: 'Phase 01 — Foundations', href: PHASE }} next={{ label: `Learning · Lesson 1 — ${ds[0].title}`, href: learnHref(1) }} />
         </Content>
       </SprintFrame>
     </>

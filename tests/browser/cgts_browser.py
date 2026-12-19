@@ -12,7 +12,8 @@ OUT.mkdir(parents=True, exist_ok=True)
 CH = '/curriculum/classical-guitar-trance'
 SP = CH + '/track-01/phase-01/sprint-01'
 ROUTES = [CH, CH + '/how-to-study', CH + '/journey', CH + '/track-01', CH + '/track-01/phase-01', SP, SP + '/week-1', SP + '/week-2'] + \
-         [f'{SP}/day-{i:02d}' for i in range(1, 15)] + [f'{SP}/chapter-0{i}' for i in range(1, 9)] + [SP + '/reference', SP + '/read-all']
+         [f'{SP}/day-{i:02d}' for i in range(1, 15)] + [f'{SP}/chapter-0{i}' for i in range(1, 9)] + [SP + '/reference', SP + '/read-all'] + \
+    [SP + '/learn', SP + '/learn/lesson-01', SP + '/practice', SP + '/practice/read-all'] + [f'{SP}/practice/lesson-{i:02d}' for i in range(1, 15)]
 REGRESSION = ['/', '/curriculum', '/curriculum/soundscape-path', '/curriculum/soundscape-path/week-1', '/curriculum/semester-1', '/ted-greene']
 WIDTHS = [(1440, 900), (1024, 768), (390, 844), (320, 640)]
 name = lambda r: (r.replace(CH, 'cgts').strip('/').replace('/', '_') or 'root')
@@ -108,6 +109,16 @@ with sync_playwright() as pw:
         report['js_off'][r] = {'status': resp.status, 'readings': d, 'text_chars': text}
         if resp.status != 200 or text < 1500:
             report['failures'].append({'js_off': r})
+    # Learning lesson without JavaScript: full text, figures, native checks; audio buttons disabled with a plain note.
+    page.goto(BASE + SP + '/learn/lesson-01')
+    report['js_off']['learning_01'] = {
+        'figures': len(page.query_selector_all('.cg-lfig img')), 'stations': len(page.query_selector_all('.cg-listen')),
+        'buttons_disabled': all(b.is_disabled() for b in page.query_selector_all('.cg-listen button')),
+        'note': 'Audio needs JavaScript' in page.inner_text('.cg-listen'), 'checks': len(page.query_selector_all('.cg-deeper')),
+        'switch_links': len(page.query_selector_all('.cg-stream a'))}
+    J = report['js_off']['learning_01']
+    if J['figures'] != 11 or J['stations'] != 3 or not J['buttons_disabled'] or not J['note'] or J['checks'] != 8 or J['switch_links'] != 2:
+        report['failures'].append({'js_off': 'learning_01'})
     page.goto(BASE + SP + '/chapter-05')
     page.click('.cg-deeper summary')
     report['js_off']['native_disclosure_opens'] = page.evaluate("document.querySelector('.cg-deeper').open") if False else page.get_attribute('.cg-deeper', 'open') is not None
@@ -116,7 +127,7 @@ with sync_playwright() as pw:
     # 200% zoom approximated as a 720 CSS-px viewport at device scale 2 (same layout a 1440 screen shows at 200%).
     ctx = br.new_context(viewport={'width': 720, 'height': 450}, device_scale_factor=2)
     page = ctx.new_page()
-    for r in [SP, SP + '/chapter-05', SP + '/reference', CH + '/journey']:
+    for r in [SP, SP + '/chapter-05', SP + '/reference', CH + '/journey', SP + '/learn', SP + '/learn/lesson-01', SP + '/practice', SP + '/practice/lesson-01']:
         page.goto(BASE + r, wait_until='networkidle')
         o = page.evaluate("document.documentElement.scrollWidth > document.documentElement.clientWidth")
         page.screenshot(path=str(OUT / f'zoom200_{name(r)}.png'))
@@ -144,12 +155,34 @@ with sync_playwright() as pw:
     page.goto(BASE + SP + '/reference', wait_until='networkidle')
     page.emulate_media(media='print')
     page.pdf(path=str(OUT / 'reference-print.pdf'), format='A4')
+    # Learning · Lesson 1 printed on its own: lesson text and figures, no navigation, switch or audio controls.
+    page.emulate_media(media='screen')
+    page.goto(BASE + SP + '/learn/lesson-01', wait_until='networkidle')
+    page.evaluate("document.querySelectorAll('img').forEach(i => i.loading = 'eager')")
+    page.evaluate("window.scrollTo(0, document.body.scrollHeight)"); page.wait_for_timeout(800)
+    page.emulate_media(media='print')
+    lp = page.evaluate("""() => ({ side: getComputedStyle(document.querySelector('.cg-frame__side')).display,
+        stream: getComputedStyle(document.querySelector('.cg-stream')).display, listen: getComputedStyle(document.querySelector('.cg-listen')).display,
+        figuresShown: [...document.querySelectorAll('.cg-lfig img')].filter(i => i.getBoundingClientRect().height > 50 && i.naturalWidth > 0).length })""")
+    lpdf = OUT / 'learning-01-print.pdf'
+    page.pdf(path=str(lpdf), format='A4', margin={'top': '16mm', 'bottom': '16mm', 'left': '14mm', 'right': '14mm'})
+    page.screenshot(path=str(OUT / 'print_learning01_top.png'))
+    report['print_learning_01'] = {**lp, 'pdf_bytes': lpdf.stat().st_size}
+    if lp['side'] != 'none' or lp['stream'] != 'none' or lp['listen'] != 'none' or lp['figuresShown'] != 11:
+        report['failures'].append({'print': 'learning_01'})
+    page.emulate_media(media='screen')
+    page.goto(BASE + SP + '/practice/read-all', wait_until='networkidle')
+    page.emulate_media(media='print')
+    report['print_practice_all'] = page.evaluate("[...document.querySelectorAll('.cg-deeper')].filter(d => d.open).length")
+    if report['print_practice_all'] != 35:
+        report['failures'].append({'print': 'practice_read_all'})
     ctx.close()
     br.close()
 
 (OUT / 'report.json').write_text(json.dumps(report, indent=1))
 summary = {'pages_checked': len(report['pages']), 'failures': len(report['failures']), 'keyboard': report['keyboard'], 'print': report['print'],
-           'zoom200': report['zoom200'], 'js_off_ok': all(v.get('status') == 200 for k, v in report['js_off'].items() if isinstance(v, dict)),
-           'js_off_disclosure': report['js_off'].get('native_disclosure_opens')}
+           'zoom200': report['zoom200'], 'js_off_ok': all(v.get('status') == 200 for k, v in report['js_off'].items() if isinstance(v, dict) and k.startswith('/')),
+           'js_off_disclosure': report['js_off'].get('native_disclosure_opens'), 'js_off_learning_01': report['js_off'].get('learning_01'),
+           'print_learning_01': report.get('print_learning_01'), 'print_practice_all_open': report.get('print_practice_all'), 'failure_list': report['failures'][:10]}
 print(json.dumps(summary, indent=1))
 sys.exit(1 if report['failures'] else 0)

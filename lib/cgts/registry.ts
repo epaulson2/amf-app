@@ -11,6 +11,16 @@ export const SPRINT = `${PHASE}/sprint-01`
 
 export const CHANNEL_NAME = 'Classical Guitar Trance Studies'
 
+// Independent Learning (textbook) and Practice (workbook) streams. Lesson N = the existing Day N session.
+export const LEARN = `${SPRINT}/learn`
+export const PRACTICE = `${SPRINT}/practice`
+const two = (n: number) => String(n).padStart(2, '0')
+export const learnHref = (n: number) => `${LEARN}/lesson-${two(n)}`
+export const practiceHref = (n: number) => `${PRACTICE}/lesson-${two(n)}`
+/** Learning lessons with an authored, published textbook page. Later lessons are shown as not yet published. */
+export const PUBLISHED_LEARNING = [1] as const
+export const isLearningPublished = (n: number) => (PUBLISHED_LEARNING as readonly number[]).includes(n)
+
 // ---------------------------------------------------------------------------------------------------------------
 // Chapters
 // ---------------------------------------------------------------------------------------------------------------
@@ -95,6 +105,9 @@ export function chapterBlocks(slug: string, prefix = ''): Block[] {
 export type MappedLink = { kind: 'internal' | 'external'; href: string } | { kind: 'private'; note: string }
 
 export function mapHref(href: string): MappedLink {
+  // Private records: the founder's Drive folders and the private AMF/amf-app repositories are cited, never linked.
+  if (/^https:\/\/(drive\.google\.com|docs\.google\.com)\//.test(href)) return { kind: 'private', note: 'founder-supplied course material — not published on this site' }
+  if (/^https:\/\/github\.com\/epaulson2\//.test(href)) return { kind: 'private', note: 'AMF project record — not published on this site' }
   if (/^https?:\/\//.test(href)) return { kind: 'external', href }
   if (href.startsWith('#')) return { kind: 'internal', href }
   const [file, hash] = href.split('#')
@@ -103,7 +116,10 @@ export function mapHref(href: string): MappedLink {
   if (base === 'sprint-01-teaching-guide.md') return { kind: 'internal', href: SPRINT }
   if (base === 'sprint-01-learning-manual.html') return { kind: 'internal', href: `${SPRINT}/read-all` }
   if (base === 'phase-01-foundations.md') return { kind: 'internal', href: PHASE }
-  if (base === 'sprint-01-daily-lessons.md') return { kind: 'internal', href: SPRINT }
+  if (base === 'sprint-01-daily-lessons.md') {
+    const d = /^day-(\d\d)--/.exec(hash ?? '')
+    return { kind: 'internal', href: d ? practiceHref(Number(d[1])) : SPRINT }
+  }
   if (base === 'sprint-01-sequencing-audit.md') return { kind: 'private', note: 'CGTS sequencing audit — not published on this site' }
   // Supplemental Sprint 01 SVGs (CGX-01..06) are bundled locally; other visual-library records stay private.
   if (/visual-library\/sprint-01-enrichment\/CGX-[^/]+\.svg$/.test(file)) return { kind: 'internal', href: `/cgts/sprint-01-enrichment/${base}` }
@@ -123,13 +139,14 @@ export function mapHref(href: string): MappedLink {
 // ---------------------------------------------------------------------------------------------------------------
 // Daily lessons (primary learning path): metadata, blocks and the chapter → day relation, all from the daily source.
 // ---------------------------------------------------------------------------------------------------------------
-export type DayMeta = { n: number; slug: string; title: string; week: 1 | 2; objective: string; recall: string; href: string; readings: number }
+export type DayMeta = { n: number; slug: string; title: string; week: 1 | 2; objective: string; recall: string; href: string; legacy: string; readings: number }
 
 export function days(): DayMeta[] {
   return splitDaily().days.map(d => {
     let readings = 0
     walkBlocks(parseBlocks(d.body, new Slugger('')), b => { if (b.kind === 'details') readings++ })
-    return { n: d.n, slug: d.slug, title: d.title, week: d.week, objective: d.objective, recall: d.recall, href: `${SPRINT}/${d.slug}`, readings }
+    // href = the canonical Practice page; the former /day-NN address stays as a compatibility alias (`legacy`).
+    return { n: d.n, slug: d.slug, title: d.title, week: d.week, objective: d.objective, recall: d.recall, href: practiceHref(d.n), legacy: `${SPRINT}/${d.slug}`, readings }
   })
 }
 
@@ -201,9 +218,14 @@ export function routes(): RouteMeta[] {
     { path: SPRINT, title: 'Sprint 01 — Establish the Musical World', description: 'Fourteen integrated daily lessons in Zone 1 and E natural minor: one bass family, one melodic seed, a four-bar piece and the 12-bar Still Current.' },
     { path: `${SPRINT}/week-1`, title: 'Week 1 — Establish and layer', description: 'Days 1–7 of Sprint 01: the anchor, the melody, two voices, an answering ending, Ground and Air, son clave and the first four-bar piece.' },
     { path: `${SPRINT}/week-2`, title: 'Week 2 — Transform and internalize', description: 'Days 8–14 of Sprint 01: transform the groove, the Rhythm Code, a moving bass, harmonic context and the 12-bar Still Current.' },
-    ...days().map(d => ({ path: d.href, title: `Day ${d.n} — ${d.title}`, description: d.objective })),
+    ...days().map(d => ({ path: d.legacy, title: `Practice · Lesson ${d.n} — ${d.title} (former Day ${d.n} address)`, description: d.objective })),
+    { path: LEARN, title: 'Learning — Sprint 01 textbook', description: 'The Learning stream of Sprint 01: the complete textbook Lesson 1 and the publication status of Lessons 2–14.' },
+    ...PUBLISHED_LEARNING.map(n => ({ path: learnHref(n), title: `Learning · Lesson ${n} — ${days()[n - 1].title}`, description: `Textbook lesson ${n}: the concepts, sources, worked examples and listening behind Practice ${n}.` })),
+    { path: PRACTICE, title: 'Practice — Sprint 01 workbook', description: 'The Practice stream of Sprint 01: all fourteen practice sessions with exact music, exercises and creative reflection.' },
+    { path: `${PRACTICE}/read-all`, title: 'Practice — all fourteen sessions on one page', description: 'Sprint and week orientation, the fourteen Sprint 01 practice sessions and both week reviews, every optional reading open.' },
+    ...days().map(d => ({ path: practiceHref(d.n), title: `Practice · Lesson ${d.n} — ${d.title}`, description: d.objective })),
     ...chapters().map(c => ({ path: c.href, title: `Topic reference ${c.n} — ${c.title}`, description: `Sprint 01 topic reference, chapter ${c.n}: ${c.title}. Optional lookup; the course is taught in the daily lessons.` })),
     { path: `${SPRINT}/reference`, title: 'Sprint 01 reference and practice sheets', description: 'The exact Sprint 01 musical syllabus, practice sheets, glossary, figure index and source notes.' },
-    { path: `${SPRINT}/read-all`, title: 'Sprint 01 — Complete learning manual', description: 'All fourteen Sprint 01 daily lessons in order, with every deeper reading open, for continuous reading or printing.' },
+    { path: `${SPRINT}/read-all`, title: 'Sprint 01 — Complete learning manual', description: 'Sprint and week orientation, Learning · Lesson 1, all fourteen Practice sessions and both week reviews, every deeper reading open, for continuous reading or printing.' },
   ]
 }
