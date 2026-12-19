@@ -12,7 +12,7 @@ import { parseBlocks, readSource, Slugger, splitDaily, splitGuide, walk, section
 import { chapterBlocks, chapterDays, chapterReadingDays, chapters, dayBlocks, days, routes, syllabusExcerpt, mapHref, weekDays } from '../lib/cgts/registry'
 import { FIGURES, ASSET_IDS, PLACEMENTS, DAILY_NOTES, FIGURE_BY_ID } from '../lib/cgts/figures'
 import provenance from '../lib/cgts/source/PROVENANCE.json'
-import { phase01Sprints, plannedSprints, SPRINT_PROGRESSION } from '../lib/cgts/track'
+import { phase01Sprints, plannedSprints, sprintProgression } from '../lib/cgts/track'
 
 const SYL = readSource('sprint-01-establish.md')
 const GUIDE = readSource('sprint-01-teaching-guide.md')
@@ -35,14 +35,18 @@ test('vendored sources match provenance hashes and the upstream blobs named in t
     const blob = createHash('sha1').update(Buffer.concat([Buffer.from(`blob ${raw.length}\0`), raw])).digest('hex')
     assert.equal(blob, f.upstream_blob, `${f.file} git blob`)
   }
-  // CGTS-01D inputs: daily manual v3.0, Phase 01 v1.4; guide v2.2, Phase 02/03 v1.0 and syllabus v1.1 unchanged.
+  // Dec 18 revision (AMF 739ec7c): daily manual v3.1, syllabus v1.2, Phase 01 v1.9, Phase 02/03 v1.5; guide v2.2 unchanged.
   assert.deepEqual(provenance.files.map(f => f.upstream_blob).sort(), [
-    'bfedc2c0d0f03b94866b59eb6d1530d2b272dd79', '4e971ee41d341c61e9cf960f64f52a64859ac7f2',
-    'bbe6eded9dac84392eace6381fc28108cecab847', 'b3bdeafadce684e1bad62281a97e3f8b8e1664d8',
-    '4fdb09a5b0f1f82fc5606afe0176ca75184ee712', '2314f7de31d1e820dbbd278f72977931ed2ca670',
+    'c68bacb8c31e93965f8ed34f0fff852ad98c940a', '89cd5fd2b11941f07b75e7fd2f7372b4de068875',
+    'bbe6eded9dac84392eace6381fc28108cecab847', '6e0c4caf8f26b8a9b7e6ae6e96dab6fd5a40468d',
+    '4a96cce0abe0c558c80a8ac09caa87f5317874b5', 'b6c676e443021e8d611d8394cd61c89e9e1b2e8c',
   ].sort())
-  assert.equal(createHash('sha256').update(readFileSync('lib/cgts/source/sprint-01-establish.md')).digest('hex'),
-    '9f0d6d61a73a569d67a055a2db6207e86d6bc15ece0fa2d1779ecb5575f50a31', 'syllabus v1.1 byte-unchanged')
+  assert.equal(provenance.upstream_commit, '739ec7c8f4aa5c38c9873bc9dd6a75d7dda311e4')
+  // Syllabus v1.2 changes prose only: every score table row and fenced grid is byte-identical to v1.1.
+  const grid = (t: string) => { const out: string[] = []; let f = false; for (const l of t.split('\n')) { if (l.startsWith('```')) { f = !f; out.push(l); continue } if (f || l.startsWith('|')) out.push(l) } return out }
+  const g = grid(readFileSync('lib/cgts/source/sprint-01-establish.md', 'utf8'))
+  assert.equal(g.length, 64)
+  assert.equal(createHash('sha256').update(g.join('\n')).digest('hex'), '415fe17380c2ada91fafe7921cb63230afb3f87137fc439d73f25a2b50ba1b45', 'syllabus v1.1 score tables unchanged')
 })
 
 test('tuning and every core string/fret position resolve to the stated sounding pitch', () => {
@@ -281,12 +285,18 @@ test('six CGX workshop SVGs: blobs match AMF README, one Markdown image each in 
   assert.equal(mapHref('../../../visual-library/sprint-01-enrichment/README.md').kind, 'private')
 })
 
-test('Phase 02/03 outlines parse to four planned sprints each; master v1.6 progression has 12 sprints, only P01 S01 open', () => {
+test('12 revised sprint outlines parse with core harmony/rhythm, evidence and optional depth; only P01 S01 open', () => {
   const p2 = plannedSprints('phase-02-expansion.md'), p3 = plannedSprints('phase-03-creative-freedom.md')
   assert.deepEqual(p2.map(s => s.weeks), ['9–10', '11–12', '13–14', '15–16'])
   assert.deepEqual(p3.map(s => s.weeks), ['17–18', '19–20', '21–22', '23–24'])
   assert.deepEqual(p2.map(s => s.zones), ['1–3', '1–3', '1–4', '1–4'])
-  assert.equal(SPRINT_PROGRESSION.length, 12)
+  const prog = sprintProgression()
+  assert.deepEqual(prog.map(r => r.track), Array.from({ length: 12 }, (_, i) => `S${String(i + 1).padStart(2, '0')}`))
+  assert.deepEqual(prog.map(r => r.zones), ['1', '1', '1–2', '1–2', '1–3', '1–3', '1–4', '1–4', '1–4', '1–4', '1–4', '1–4'])
+  for (const r of prog) for (const k of ['harmony', 'rhythm', 'evidence', 'optional'] as const) assert.ok(r[k].length > 20, `${r.track} ${k}`)
+  // Sprint 01 core = what the revised daily lessons teach; triplets (S05), 6/8 vs 3/4 (S07), inverse harmonization (S09).
+  assert.match(prog[0].harmony, /Em→C \(m8M\) and C→Em \(M4m\)/); assert.match(prog[0].rhythm, /4\/4 Lap Map/)
+  assert.match(prog[4].rhythm, /triplets/); assert.match(prog[6].rhythm, /6\/8/); assert.match(prog[8].harmony, /inverse harmonization/)
   assert.deepEqual(phase01Sprints().map(s => s.status), ['open', 'planned', 'planned', 'planned'])
 })
 
@@ -429,8 +439,50 @@ test('32 routes (18 + 14 days); source links map to site routes, private records
     ...readSource('sprint-01-daily-lessons.md').matchAll(/\]\(([^)]+)\)/g)].map(m => m[1])
   for (const l of links) {
     const m = mapHref(l)
-    if (/research|master-research-plan|visual-library\/.*\.md$|sequencing-audit/.test(l)) assert.equal(m.kind, 'private', l)
+    if (/research|master-research-plan|visual-library\/.*\.md$|sequencing-audit|framework\/|rhythm-companion|creative-excursions/.test(l)) assert.equal(m.kind, 'private', l)
     else assert.notEqual(m.kind, 'private', l)
   }
   assert.ok(section(SYL, '4. Transform').includes('R0 — even-beat placement'))
+})
+
+// ---- Dec 18 revision: core rhythm-notation illustrations CGN-01..06 ---------------------------------------------
+test('six CGN notation SVGs: blobs match AMF, core, one image each in the authored main lesson before practice, mapped locally', () => {
+  const prov = JSON.parse(readFileSync('lib/cgts/assets-provenance.json', 'utf8')).notation_sprint01
+  const blobs: Record<string, string> = {
+    'CGN-01': '099980d119de29ed95e6461ed499471430df961d', 'CGN-02': '0494ec3063e5f699f893123b5153378547e893c3',
+    'CGN-03': 'ad7c751979be6193b571f345ff061f4519e236fc', 'CGN-04': 'be85756361d721e610e3d18a9fb1d7719de6efa6',
+    'CGN-05': '609bce4210d6398556da2a5075c1d126129447bd', 'CGN-06': '5fe849b9af6b26ea2f90f968bd9dcb20454948ca',
+  }
+  assert.equal(prov.assets.length, 6)
+  for (const a of prov.assets) {
+    const raw = readFileSync(`public/cgts/sprint-01-notation/${a.file}`)
+    const blob = createHash('sha1').update(Buffer.concat([Buffer.from(`blob ${raw.length}\0`), raw])).digest('hex')
+    assert.equal(blob, blobs[a.id], a.id); assert.equal(a.git_blob, blob, a.id)
+    assert.equal(createHash('sha256').update(raw).digest('hex'), a.sha256, a.id)
+    assert.doesNotMatch(raw.toString(), /<script|javascript:|href="http|<foreignObject|onload=|<image/i, a.id)
+  }
+  const day: Record<string, number> = { 'CGN-01': 1, 'CGN-02': 2, 'CGN-03': 5, 'CGN-04': 6, 'CGN-05': 9, 'CGN-06': 12 }
+  for (const [id, n] of Object.entries(day)) {
+    assert.equal(DAILY.split(`/${id}.svg`).length - 1, 1, `${id} exactly once in the manual`)
+    const host = dailyDays.filter(x => x.body.includes(`/${id}.svg`)).map(x => x.n)
+    assert.deepEqual(host, [n], id)
+    const body = dailyDays[n - 1].body
+    assert.ok(coreOf(body).includes(`/${id}.svg`), `${id} outside optional readings`)
+    const at = body.indexOf(`/${id}.svg`), learn = body.search(/^### Learn/m), guitar = body.search(/^### At the guitar/m)
+    assert.ok(learn < at && at < guitar, `${id} shown in the Learn section, before the guitar application`)
+    const img = new RegExp(`!\\[([^\\]]+)\\]\\(([^)]*\\/${id}\\.svg)\\)`).exec(body)!
+    assert.ok(img[1].length > 30, `${id} alt text`)
+    assert.deepEqual(mapHref(img[2]), { kind: 'internal', href: `/cgts/sprint-01-notation/${id}.svg` })
+    const f = FIGURE_BY_ID.get(id)!
+    assert.equal(f.status, 'notation'); assert.equal(f.inline?.day, n); assert.equal(f.src, `/cgts/sprint-01-notation/${id}.svg`)
+  }
+  assert.equal(FIGURE_BY_ID.get('CGN-02')!.inline?.followUp, 3)
+  assert.match(coreOf(dailyDays[2].body), /Return to the third row of the Day 2 rhythm staff/)
+  // 30 approved asset IDs (18 CG + 6 CGX + 6 CGN) + 4 generated diagrams; 33 served files incl. 3 corrected derivatives.
+  const ids = FIGURES.filter(f => /^CG[XN]?-\d\d$/.test(f.id)).map(f => f.id)
+  assert.equal(new Set(ids).size, 30)
+  assert.equal(FIGURES.filter(f => f.diagram).length, 4)
+  const served = ['month-01', 'sprint-01-enrichment', 'sprint-01-notation'].flatMap(d => readdirSync(`public/cgts/${d}`))
+  assert.equal(served.length, 33)
+  assert.equal(mapHref('../../../visual-library/sprint-01-notation/README.md').kind, 'private')
 })

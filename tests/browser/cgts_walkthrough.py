@@ -20,7 +20,12 @@ FIRST = {
     'B0': (r'\bB0\b', 1), 'M/R0': (r'M/R0', 2), 'R0': (r'\bR0\b', 2), 'M-home': (r'M-home', 4), 'R1': (r'\bR1\b', 5),
     'son clave': (r'clave', 5), 'R2/R3': (r'\bR[23]\b', 9), 'B1': (r'\bB1\b', 10), 'M-middle': (r'M-middle', 11),
     'Em/Cmaj7': (r'Cmaj7', 11), 'stop map': (r'stop-placement map|stop map', 9),
+    # Daily manual v3.1 (Dec 18): rhythm literacy and the Em↔C comparison, each defined before use.
+    'Lap Map': (r'Lap Map', 1), 'ta ka': (r'\bta ka\b', 1), 'ta ki ta': (r'ta ki ta', 2), 'half note': (r'half note', 2),
+    'dotted value': (r'\bdotted\b', 5), 'tie': (r'\bties?\b|\btied\b', 5), 'm8M/M4m': (r'm8M|M4m', 4), 'C/G': (r'\bC/G\b', 4),
 }
+# Core notation illustrations: day → figure ids expected in the main lesson, in this order.
+NOTATION = {1: ['CGN-01'], 2: ['CGN-02'], 5: ['CGN-03'], 6: ['CGN-04'], 9: ['CGN-05'], 12: ['CGN-06']}
 OLD_PATH = [r'Start Chapter 1', r'Week 1 practice path', r'Reading focus', r'Play — exact exercises', r'Two suggested practice weeks']
 
 report = {'path': [], 'first_use': {}, 'violations': [], 'old_path_hits': [], 'mobile': {}}
@@ -50,6 +55,26 @@ with sync_playwright() as pw:
           document.body.appendChild(c); const t = c.innerText; c.remove(); return t
         }""")
         report.setdefault('main_chars', {})[n] = len(main)
+        # Inline images in reading order: id, inside an optional reading?, loaded?, before the guitar heading?
+        imgs = page.evaluate("""async () => {
+          const out = []
+          const g = [...document.querySelectorAll('#cg-content h2, #cg-content h3, #cg-content h4')].find(h => h.textContent.trim() === 'At the guitar')
+          for (const f of document.querySelectorAll('#cg-content .cg-inline-fig')) {
+            const i = f.querySelector('img'); i.loading = 'eager'; f.scrollIntoView()
+            if (!i.complete) await new Promise(r => { i.onload = i.onerror = r; setTimeout(r, 5000) })
+            out.push({ id: f.id, optional: !!f.closest('details'), loaded: i.naturalWidth > 0,
+                       beforeGuitar: !!g && !!(f.compareDocumentPosition(g) & Node.DOCUMENT_POSITION_FOLLOWING), alt: i.alt.length })
+          }
+          return out
+        }""")
+        report.setdefault('images', {})[n] = imgs
+        cgn = [x['id'].replace('fig-', '') for x in imgs if 'CGN' in x['id']]
+        if cgn != NOTATION.get(n, []):
+            report['violations'].append(f'Day {n}: notation sequence {cgn} != {NOTATION.get(n, [])}')
+        for x in imgs:
+            if not x['loaded'] or x['alt'] < 20: report['violations'].append(f'Day {n}: image {x["id"]} not loaded or no alt')
+            if 'CGN' in x['id'] and (x['optional'] or not x['beforeGuitar']):
+                report['violations'].append(f'Day {n}: {x["id"]} optional or after the guitar application')
         for ident, (rx, day) in FIRST.items():
             if re.search(rx, main) and ident not in report['first_use']:
                 report['first_use'][ident] = n

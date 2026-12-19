@@ -1,8 +1,8 @@
 {
   "note": "Verbatim learner-facing snapshots of the CGTS curriculum (private epaulson2/AMF). Do not edit here: update upstream, re-copy and update hashes. Research records, source books and the master research plan are deliberately not vendored.",
   "upstream_repo": "epaulson2/AMF",
-  "upstream_commit": "f93b99b214aadbc6088fd7b3f661b98dd2d42337",
-  "retrieved": "2026-12-13 (CGTS-01D: daily manual v3.0, Phase 01 v1.4; guide v2.2 and syllabus v1.1 unchanged; sequencing audit and master plan v1.7 not vendored)",
+  "upstream_commit": "739ec7c8f4aa5c38c9873bc9dd6a75d7dda311e4",
+  "retrieved": "2026-12-18 (Dec 18 revision: daily manual v3.1, syllabus v1.2, Phase 01 v1.9, Phase 02/03 v1.5; guide v2.2 unchanged; master plan v2.2, sequencing audit, frameworks, research and companions not vendored)",
   "files": [
     {
       "file": "sprint-01-teaching-guide.md",
@@ -15,42 +15,42 @@
     {
       "file": "sprint-01-establish.md",
       "upstream_path": "04-curriculum/classical-guitar-trance/curriculum/t01/phase-01/sprint-01-establish.md",
-      "upstream_blob": "b3bdeafadce684e1bad62281a97e3f8b8e1664d8",
-      "version": "1.1",
-      "sha256": "9f0d6d61a73a569d67a055a2db6207e86d6bc15ece0fa2d1779ecb5575f50a31",
-      "bytes": 20578
+      "upstream_blob": "6e0c4caf8f26b8a9b7e6ae6e96dab6fd5a40468d",
+      "version": "1.2",
+      "sha256": "be17302ef884d3c00713d2f3f5e79919d37340c0a7b3d78d1741c9c7c9083ec1",
+      "bytes": 21924
     },
     {
       "file": "phase-01-foundations.md",
       "upstream_path": "04-curriculum/classical-guitar-trance/curriculum/t01/phase-01-foundations.md",
-      "upstream_blob": "4e971ee41d341c61e9cf960f64f52a64859ac7f2",
-      "version": "1.4",
-      "sha256": "d75121309a35881c8207523d4849507c3ac227588241e4072a59196c51a946eb",
-      "bytes": 20365
+      "upstream_blob": "89cd5fd2b11941f07b75e7fd2f7372b4de068875",
+      "version": "1.9",
+      "sha256": "3a0358d63299132f182d7fd8e206653c88cabd5bc4cb000dd3fbeb9e421ba461",
+      "bytes": 29345
     },
     {
       "file": "phase-02-expansion.md",
       "upstream_path": "04-curriculum/classical-guitar-trance/curriculum/t01/phase-02-expansion.md",
-      "upstream_blob": "4fdb09a5b0f1f82fc5606afe0176ca75184ee712",
-      "version": "1.0",
-      "sha256": "545f36db76250f981a21b7b15bfe4aa09c8b559a561d40f2ea27a6bb3f2f3851",
-      "bytes": 6645
+      "upstream_blob": "4a96cce0abe0c558c80a8ac09caa87f5317874b5",
+      "version": "1.5",
+      "sha256": "3b35fe8d66b52ef53910ceb54d32ec96d4982f2ee73dc9f23b4a055f69020d66",
+      "bytes": 14312
     },
     {
       "file": "phase-03-creative-freedom.md",
       "upstream_path": "04-curriculum/classical-guitar-trance/curriculum/t01/phase-03-creative-freedom.md",
-      "upstream_blob": "2314f7de31d1e820dbbd278f72977931ed2ca670",
-      "version": "1.0",
-      "sha256": "465065f7539ec9f146e0b5c32aafc7c12ec6f670c08893a77104f39ba899a265",
-      "bytes": 5996
+      "upstream_blob": "b6c676e443021e8d611d8394cd61c89e9e1b2e8c",
+      "version": "1.5",
+      "sha256": "d946b6c84df904cc13b25ae186cabb7def7b744511645ec535ba61dd0ff5a9de",
+      "bytes": 13760
     },
     {
       "file": "sprint-01-daily-lessons.md",
       "upstream_path": "04-curriculum/classical-guitar-trance/curriculum/t01/phase-01/sprint-01-daily-lessons.md",
-      "upstream_blob": "bfedc2c0d0f03b94866b59eb6d1530d2b272dd79",
-      "version": "3.0",
-      "sha256": "2147ddb647e0052783f178349b9a1926d58a14f9dff0b1f6a4b58e24b7e9a499",
-      "bytes": 195365
+      "upstream_blob": "c68bacb8c31e93965f8ed34f0fff852ad98c940a",
+      "version": "3.1",
+      "sha256": "41d82d600b584698147d520d417220922556ff6c62271b651eca696f7a2ee121",
+      "bytes": 220267
     }
   ]
 }

@@ -107,7 +107,13 @@ export function mapHref(href: string): MappedLink {
   if (base === 'sprint-01-sequencing-audit.md') return { kind: 'private', note: 'CGTS sequencing audit — not published on this site' }
   // Supplemental Sprint 01 SVGs (CGX-01..06) are bundled locally; other visual-library records stay private.
   if (/visual-library\/sprint-01-enrichment\/CGX-[^/]+\.svg$/.test(file)) return { kind: 'internal', href: `/cgts/sprint-01-enrichment/${base}` }
+  // Sprint 01 rhythm-notation illustrations (CGN-01..06) are core lesson images, bundled locally.
+  if (/visual-library\/sprint-01-notation\/CGN-\d\d\.svg$/.test(file)) return { kind: 'internal', href: `/cgts/sprint-01-notation/${base}` }
   if (/visual-library\//.test(file)) return { kind: 'private', note: 'CGTS visual-library record — not published on this site' }
+  if (/framework\//.test(file)) return { kind: 'private', note: 'CGTS framework record — not published on this site' }
+  if (base === 'sprint-01-rhythm-companion.md' || base === 'sprint-01-creative-excursions.md') {
+    return { kind: 'private', note: 'CGTS optional companion — not published on this site' }
+  }
   if (/research\/|master-research-plan\.md/.test(file)) {
     return { kind: 'private', note: 'CGTS research record — not published on this site' }
   }

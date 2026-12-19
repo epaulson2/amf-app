@@ -308,5 +308,53 @@
     "sha256": "4affeb11c0bcf95215ab0dc131e5ea80d2e219dc53db503b59f67dc5acdbdf4a"
    }
   ]
+ },
+ "notation_sprint01": {
+  "source": "epaulson2/AMF 739ec7c visual-library/sprint-01-notation (git, v1.0); original CGTS conventional rhythm-notation teaching diagrams (rest glyphs: Noto Music, SIL OFL), core illustrations of daily manual v3.1",
+  "served_dir": "public/cgts/sprint-01-notation",
+  "assets": [
+   {
+    "id": "CGN-01",
+    "file": "CGN-01.svg",
+    "git_blob": "099980d119de29ed95e6461ed499471430df961d",
+    "sha256": "65c67cf669fb7d9790f696540b49ee048f6c086c5e1108a1b7cbab5123ea07fa",
+    "bytes": 8581
+   },
+   {
+    "id": "CGN-02",
+    "file": "CGN-02.svg",
+    "git_blob": "0494ec3063e5f699f893123b5153378547e893c3",
+    "sha256": "fcbdcf67064ce9dd4a0c2413a8c871d9fae24ea0e18f81921ae77e8d735557d3",
+    "bytes": 7068
+   },
+   {
+    "id": "CGN-03",
+    "file": "CGN-03.svg",
+    "git_blob": "ad7c751979be6193b571f345ff061f4519e236fc",
+    "sha256": "b764a34c72d92e213e1aea600f911aea858809e6d99053a62ebf1cd54efccff3",
+    "bytes": 7124
+   },
+   {
+    "id": "CGN-04",
+    "file": "CGN-04.svg",
+    "git_blob": "be85756361d721e610e3d18a9fb1d7719de6efa6",
+    "sha256": "082caababefa09be163831c64133fa6d437cbedeb3f049929cb4b2786021804d",
+    "bytes": 14946
+   },
+   {
+    "id": "CGN-05",
+    "file": "CGN-05.svg",
+    "git_blob": "609bce4210d6398556da2a5075c1d126129447bd",
+    "sha256": "a854d28943adf3599ab9400c5f839b94e9b8d6dfd82f883012b0e667d5a71767",
+    "bytes": 6407
+   },
+   {
+    "id": "CGN-06",
+    "file": "CGN-06.svg",
+    "git_blob": "5fe849b9af6b26ea2f90f968bd9dcb20454948ca",
+    "sha256": "0c74c77205c8dd919f713c7f442c2be4fa2c1b17c72e77a2b0d0f5282b9fe69a",
+    "bytes": 6259
+   }
+  ]
  }
 }

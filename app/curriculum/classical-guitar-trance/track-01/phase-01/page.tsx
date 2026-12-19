@@ -4,13 +4,14 @@ import { Blocks } from '@/components/cgts/Prose'
 import { BASE, CHANNEL_NAME, PHASE, SPRINT, TRACK } from '@/lib/cgts/registry'
 import { metaFor } from '@/lib/cgts/meta'
 import { fromHeading, parseBlocks, readSource, Slugger } from '@/lib/cgts/source'
-import { phase01Sprints, SPRINT_PROGRESSION } from '@/lib/cgts/track'
+import { phase01Sprints, sprintProgression } from '@/lib/cgts/track'
 
 export const dynamic = 'force-static'
 export const metadata = metaFor(PHASE)
 
 export default function Phase01() {
   const sprints = phase01Sprints()
+  const core = sprintProgression().filter(r => r.phase === '01')
   const outline = parseBlocks(fromHeading(readSource('phase-01-foundations.md'), '## Purpose'), new Slugger('outline-'))
   return (
     <>
@@ -35,9 +36,11 @@ export default function Phase01() {
             — but E has to be established as home by what you play, not by the pitch collection alone. A simple anchor (an E
             pedal and a recurring bass) and one recognizable motif carry the whole first month. Classical technique is
             learned in service of that music: relaxed thumb and fingers, prepared left-hand fingers, coordinated and
-            independent attacks, holds, releases and balance. Rhythm grows from a felt pulse and additive cells such as
+            independent attacks, holds, releases and balance. Rhythm grows from a felt pulse, the 4/4 Lap Map, spoken
+            groups and written note values (read and echoed fresh, not only memorized) through additive cells such as
             3+3+2 to both orientations of son clave; harmony and emotion grow from hearing a note’s key-relative role and
-            its chord support. Every sprint ends in composition: a short complete piece with a beginning, a change and a
+            its chord support, beginning with the Em↔C common-tone comparison, and widen to all seven Aeolian triads by
+            Sprint 04. Each concept is explained before it is practised; excursions stay optional. Every sprint ends in composition: a short complete piece with a beginning, a change and a
             return or intentional ending.
           </p>
           <p>
@@ -58,7 +61,9 @@ export default function Phase01() {
                 <p><strong>Weeks {s.weeks}</strong> · {s.zones}</p>
                 <p>{s.emphasis}</p>
                 <p><strong>Outcome:</strong> {s.outcome}</p>
-                <p className="cg-meta"><strong>Integrated emphasis:</strong> {SPRINT_PROGRESSION.find(r => r.phase === '01' && Number(r.sprint) === s.n)!.emphasis}</p>
+                <p className="cg-meta"><strong>Core harmony:</strong> {core[s.n - 1].harmony}</p>
+                <p className="cg-meta"><strong>Core rhythm:</strong> {core[s.n - 1].rhythm}</p>
+                <p className="cg-meta"><strong>Optional or later depth:</strong> {core[s.n - 1].optional}</p>
               </div>
             ))}
           </div>

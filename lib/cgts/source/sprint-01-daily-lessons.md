@@ -1,16 +1,16 @@
 # T01-P01-S01 — Establish the Musical World: integrated daily learning manual
 
-**Version:** 3.0 · **Date:** 2026-12-13 · **Status:** Owner-approved integrated learning-path revision; musical source unchanged; physical player feedback and website adaptation pending.
+**Version:** 3.1 · **Date:** 2026-12-18 · **Status:** Owner-approved integrated harmony/rhythm curriculum revision; original pieces unchanged; physical player feedback and website adaptation pending.
 
-**Source authority:** [Exact syllabus v1.1](sprint-01-establish.md) (blob b3bdeafadce684e1bad62281a97e3f8b8e1664d8); [topic-organized teaching guide v2.2](sprint-01-teaching-guide.md) (blob bbe6eded9dac84392eace6381fc28108cecab847), retained as a reference and archival source. [Daily sequencing audit](sprint-01-sequencing-audit.md).
+**Source authority:** [Syllabus v1.2](sprint-01-establish.md) (original v1.1 music retained); [topic-organized teaching guide v2.2](sprint-01-teaching-guide.md) (blob bbe6eded9dac84392eace6381fc28108cecab847), retained as a reference and archival source. [Daily sequencing audit](sprint-01-sequencing-audit.md).
 
-Open the next day's lesson. The main lesson contains the concepts, listening questions, executable guitar practice and creative application in dependency order. Read the optional deeper-study passages after the main lesson, only when useful; they are not required homework. Repeat or split a day across sessions, take rest days, and proceed at a comfortable pace. The fourteen days are suggested learning sessions across two weeks, not fixed deadlines. Standard tuning, Zone 1 (open strings through fret 4), E natural minor, 4/4 quarter/eighths. All pitches are sounding pitches, and fingerings are proposals to test comfortably.
+Open the next day's lesson. The main lesson contains substantive explanations, worked notation or pitch examples, listening/speech, progressive guitar practice and creative application in dependency order. The added rhythm-only and harmony comparisons replace or enrich warmup/review passes; they do not add a second curriculum or change the exact two pieces. If a session is long, split it or revisit its new concept tomorrow. Learn the idea by ear and voice before increasing guitar coordination. Read the optional deeper-study passages after the main lesson, only when useful; they are not required homework. Repeat or split a day across sessions, take rest days, and proceed at a comfortable pace. The fourteen days are suggested learning sessions across two weeks, not fixed deadlines. Standard tuning, Zone 1 (open strings through fret 4), E natural minor, 4/4 quarter/eighths. All pitches are sounding pitches, and fingerings are proposals to test comfortably.
 
 The seven workshops and all 28 earlier deeper readings are incorporated below, retaining their original text with local orientation notes. Their references to chapters refer to the preserved topic-organized source, not a separate required reading track. Any later concept in optional source prose is identified as context only, not a required current exercise. Original examples and cited sources remain attributed. Figure markers identify the existing approved instructional assets and deterministic diagrams; the website resolves them in place, and workshop images retain their original source references. The same exact musical syllabus remains the final execution authority. No proprietary book artwork, new required repertoire, new zone or physical validation claim.
 
 ## Day 01 — The sound of a musical anchor
 
-**Week 1 · Objective:** Hear how a single repeated bass note creates a recognizable musical world. Learn the first course pattern.
+**Week 1 · Objective:** Feel a repeating E anchor, read quarter/eighth values and embody the 4/4 beat hierarchy.
 
 **Recall / prerequisites:** No CGTS-specific vocabulary is assumed.
 
@@ -42,11 +42,27 @@ Anchor gives recognition; Layer adds a musical strand; Transform changes a relat
 [[figure:CG-01]]
 [[figure:CG-02]]
 
+#### Feel the meter, then read it
+
+Pulse is the steady succession of beats; meter organizes those beats into a recurring hierarchy. In 4/4 the first 4 indicates four beats per bar, and the lower 4 means the quarter note supplies the beat unit. Beat 1 is the main landmark and beat 3 is a secondary landmark. They can be felt even when a musician plays quietly or leaves them silent. The audible B0 bass is one way to keep our place.
+
+We adapt Ploger's Lap Map to make this hierarchy physical. Away from the guitar, rest your hands comfortably over your thighs. Tap four even quarter beats **left, right, left, right**. Give the first left tap a slightly distinct location (or quietly say “ONE”) and feel the second left tap on 3 as an intermediate landmark. The side of the body identifies group position; it does not prescribe force or loudness. Count 1, 2, 3, 4 through the taps. Then speak 1 & 2 & 3 & 4 & with the same four taps. Imagine the next beat before it comes. Once you hold the guitar, imagine this map, tap a comfortable foot if helpful, or use a metronome; keep both hands available to play.
+
+Conventional rhythm notation lets us communicate the time value of a note independently of its pitch. In the simple single-line rhythm staff below, a **quarter note** has a filled head and stem and lasts one beat in 4/4. An **eighth note** has a filled head, stem and flag; two adjacent eighths may share a beam instead of flags. Each eighth lasts half a quarter beat. A barline separates bars. These rhythm-only marks do not prescribe guitar pitches. Count one numbered beat per quarter and two equal counts (the number and &) per pair of eighths.
+
+![4/4 with four quarters, eight beamed eighths, and a new bar of quarter, two eighths, quarter, two eighths](../../../visual-library/sprint-01-notation/CGN-01.svg)
+
+Our spoken rhythm language helps the eye, ear and body agree. We borrow group syllables from South Indian rhythmic practice, using a consistent simplified CGTS convention. Say **ta** for one unit; **ta ka** for two equal units. A group word tells us how many equal units occupy it. Today those units are straight eighths when counting subdivisions: one quarter beat contains ta ka. Say only “ta” on each numbered beat if practicing B0 attacks, keeping the & subdivisions mentally present. In this exercise, the even eighths are the underlying grid; saying two syllables does not require two guitar attacks.
+
+**Worked comparison:** keep the four lap taps. Read the first row, clapping once per beat. Read the second, saying ta ka once per beat and clapping every syllable. Read the third row without copying a recording: clap one sound on beat 1, two on beat 2, one on beat 3, two on beat 4 (check this after trying). On the guitar, keep B0 as four quarters. The spoken grid prepares your timing without changing the composition.
+
 ### Hear and explore
 
 Tap the pulse first. Listen to four repeated E attacks. Compare four bars at the same gentle volume with four bars in which the last two become softer. The pitch and attack locations are unchanged. Notice how the repetition makes the changed presence perceptible. Presence here means how prominent a sound is in the texture. A return need not be a new pitch.
 
 ### At the guitar
+
+**Recall and transfer before the existing guitar steps:** Before the first bass repetition, try the first two rows of the rhythm staff through the Lap Map and then the fresh mixed bar. Say the subdivided pulse once while playing B0 as already written.
 
 1. Find 6/0. Play four relaxed quarter-note attacks with p. Count aloud if helpful.
 2. Repeat a few bars. Let the string ring between attacks. Keep the motion small; if you tense up, stop and simplify.
@@ -61,7 +77,7 @@ Choose a four-bar bass-only gesture: establish two bars, make the third quieter,
 
 ## Day 02 — A small melody inside E minor
 
-**Week 1 · Objective:** Find the core pitches in Zone 1 and learn the original melody and its first rhythm separately from the bass.
+**Week 1 · Objective:** Locate the melody, hear its triadic roles and read/speak its quarter–half–quarter rhythm.
 
 **Recall / prerequisites:** B0, p, string/fret, attack, hold, eighth-note count.
 
@@ -116,11 +132,23 @@ M specifies pitches in order, not timing. R0 specifies three attacks at beats 1,
 
 The G continues across beat 3; there is no new G attack there. The next bar starts a new E. In a timing diagram A means attack, H hold, R rest, and a dot or dash in onset-only notation means no new attack (not necessarily silence). A note can stop ringing without creating a new onset.
 
+#### Read the space between melody attacks
+
+A **half note** has an open head and stem and lasts two quarter beats in 4/4. That gives us exactly the duration of G4 in R0: it begins on beat 2, continues through &2, 3 and &3, and is replaced on beat 4. The three note values of R0 are quarter, half, quarter. The elapsed gaps between successive starts are two, four and two eighths.
+
+![R0 with quarter half quarter, a fresh half quarter quarter bar, and a rest exercise for Day 3](../../../visual-library/sprint-01-notation/CGN-02.svg)
+
+Extend our group language to **ta ki ta** (three equal units) and **ta ka di mi** (four equal units). The number of equal units is different from the speed of the pulse. For R0 say the eight underlying eighth syllables as **TA ka · TA ka di mi · TA ka**, aligning the capitalized group beginnings with beats 1, 2 and 4. Keep your quarter reference. This describes the spans between melody attacks, not eight melody attacks. Clap only the capitalized starts while speaking the whole line, or speak first and clap afterwards.
+
+Try the second staff row as a fresh rhythm. Read before looking at the answer: a two-beat sound starts on 1, followed by new quarter attacks on 3 and 4. Row 3 is a preview for tomorrow's lesson on rests; leave it for then. Now play M/R0 alone exactly as written. Notice how written duration, spoken spacing and the familiar attack/hold grid describe the same event.
+
 ### Hear and explore
 
 Sing or imagine E–G–F♯ before playing. Compare E with G and E with B as simple listening relationships. Play the three-note motif alone, then tap the R0 attacks and notice the space between 2 and 4.
 
 ### At the guitar
+
+**Recall and transfer before the existing guitar steps:** Recall the quarter map and speak the R0 groups, then clap only their starts. Read the R0 staff and one fresh row before the solo melody; leave the rest row for tomorrow.
 
 1. Recall B0 alone.
 2. Locate M's three first-string pitches. Play m on each, with LH3 and LH2 as suggested.
@@ -239,7 +267,7 @@ Our onset grids and the extra duration-aware grids serve different purposes. Use
 
 ## Day 03 — Two voices, one pulse
 
-**Week 1 · Objective:** Combine the known bass and melody without losing the independence of their sound.
+**Week 1 · Objective:** Distinguish counted silence from sustain and coordinate the two known voices.
 
 **Recall / prerequisites:** B0, M, R0, p/m, attack/hold/rest, E-minor reference triad.
 
@@ -278,11 +306,21 @@ This R0 TAB is an original derived illustration of the syllabus's B0 and M/R0 sp
 
 The low E reinforces the intended home. The upper G supplies the minor third. A single sounding E2 and G4 dyad does not contain every Em chord member; the musical context can still imply Em. The upper F♯ adds a second/ninth relationship relative to E. We distinguish what is physically sounding from the harmony serving as our reference.
 
+#### A rest has length too
+
+A **quarter rest** occupies one quarter beat of silence in that particular voice; an **eighth rest** occupies half a beat. A rest is counted, even when there is no audible sound. In notation the rest symbol contributes time just as a note does; the other voice may still sound. A sustained half note crossing beat 3 and a quarter rest at beat 3 therefore create different textures even if neither has an attack on beat 3.
+
+Return to the third row of the Day 2 rhythm staff. It contains a quarter rest on beat 1, two eighth attacks on beat 2, a quarter note on 3 and a quarter rest on 4. Keep the lap map and count all four beats. Clap only the notes; let both rests remain silent. Then speak the bar and play it on a single open high E with a gentle release during each rest. Do this in place of one open-string warmup pass if time is limited. No new two-voice pattern is assigned. Hear the difference between a continued note and a genuinely silent voice.
+
+In the first two-voice piece, either line may draw attention. The repeating low sound can create continuity, while the melody creates a question; on another pass the familiar recurring melody can be the most recognizable element while a change below attracts attention.
+
 ### Hear and explore
 
 Pluck open strings 6 and 1 together. While the high E rings, reattack the low E. Hear whether the high note remains sounding. If it disappears, identify whether a finger touched its string. Learn to damp a string deliberately by touching it gently; do not confuse that physical release with rhythmic analysis. Compare a clear upper note over a quieter bass with a louder bass and a softer treble; listen to which voice is prominent.
 
 ### At the guitar
+
+**Recall and transfer before the existing guitar steps:** Use the Day 2 rest bar as a brief isolated reading and listening drill, then use the original open-string coordination steps. Keep the two tasks separate.
 
 1. On open E strings, make a relaxed p+m attack. Reattack p alone while high E continues. Separate preparation from release; no forced planting.
 2. Using only those open strings, play coincident attacks on 1, 2 and 4 and bass alone on 3. If you lose pulse, practice one two-event pair.
@@ -349,7 +387,7 @@ The thumb and fingers can also influence perceived voice balance. A large thumb 
 
 ## Day 04 — Melodic identity and an answering ending
 
-**Week 1 · Objective:** Hear why changing one pitch can change the direction of a familiar phrase.
+**Week 1 · Objective:** Hear a one-note melodic change and the Em↔C common-tone relationship; learn the directed chord code.
 
 **Recall / prerequisites:** B0, M, R0, M/R0 and combined two-voice practice.
 
@@ -380,11 +418,30 @@ The opening interval and all attack positions remain. M descends one semitone at
 
 CG-03 and CG-17 illustrate the general home/ending principle with different note sequences or timing; do not substitute those for today's three-note M or M-home.
 
+#### A first chord journey: Move · Color · Connect
+
+Harmony gives us more than a set of shapes. A **triad** is built from a root, third and fifth. Its root is the pitch by which we name the chord, even when a different member is lowest. Em contains E–G–B (minor third and perfect fifth above E); C major contains C–E–G (major third and perfect fifth above C). E Aeolian is the name for our E natural minor collection, heard with E as home. Both triads belong to it. We can change the chord and still feel at home in E minor.
+
+Try these two upper triads, one pitch at a time first. These are separate listening gestures; leave the low E silent for the comparison.
+
+| Chord | String 3 (G) | String 2 (B) | String 1 (high E) |
+|---|---|---|---|
+| Em/G | G3, open | B3, open | E4, open |
+| C/G | G3, open | C4, fret 1 | E4, open |
+
+The /G indicates that G is the lowest sounded chord pitch. The **root** changes E→C; the lowest of these three notes stays G. Keep E and G ringing when comfortable and move only B3 to C4 (one semitone upward). Release the old second-string note when replacing it. A small change in one voice creates a changed harmony. That is an early example of **voice leading**, which means treating each note as part of a line from one harmony to the next. Sing the B–C line and then return C–B.
+
+Our portable chord-pair formula records **starting quality + ascending root interval in semitones + destination quality**. Uppercase M means major, lowercase m minor; these are chord symbols here, separate from our capital M motif identifier and right-hand m finger. Starting E and moving up eight semitones within the octave reaches C (even if your guitar sounds a lower C instead). So Em→C is **m8M**. C up four semitones reaches E, giving **M4m** for C→Em. Do not count frets on a single moving voice to derive this code; use the named roots. Listen for the opening or color of the first movement and the return of the second while E remains your tonal reference. Those are experiments, not universal emotion labels.
+
+Three navigation questions follow naturally. **Move** chooses where the harmony goes; **Color** asks how its atmosphere changes; **Connect** asks what pitches/voices we keep or redirect. This single example does all three. Compare before playing your assigned M and M-home endings. You can sound the triads as separate arpeggios; no new chord progression or simultaneous grip is needed for the original miniature.
+
 ### Hear and explore
 
 First sing the two endings separately. If useful, hear the same bass in your mind. Compare on guitar with the exact same R0 placement. Then compare a slightly stronger final F♯ to a softer one; pitch and timing stay the same. This begins separating the prominence of a note from its membership in a chord.
 
 ### At the guitar
+
+**Recall and transfer before the existing guitar steps:** Hear the two upper triads and their reverse as sequential notes; name m8M and M4m with E as home. Then return to the exact M/M-home comparison, holding R0 fixed.
 
 1. Play M/R0 alone, then M-home/R0 alone.
 2. If comfortable, repeat each against B0. Both use the Day 3 coordination; the last upper attack changes from fret 2 to open.
@@ -489,7 +546,7 @@ Source and adaptation: Magic Glue, pp. 47–48, 55–63, 96, 180–181; Illustra
 
 ## Day 05 — Ground and Air — change the timing, not the pitches
 
-**Week 1 · Objective:** Understand beat and offbeat placement and hear the first additive rhythm before coordinating it with bass.
+**Week 1 · Objective:** Read, speak and hear the additive R1 placements, dotted values and a tie before coordinating them.
 
 **Recall / prerequisites:** B0, M, M-home, R0, eighth-note grid, seam, attack versus hold.
 
@@ -524,11 +581,23 @@ An offbeat begins between numbered beats. A note that arrives early relative to 
 
 The Rhythm Code is Bodzsar's framework for understanding rhythmic placement. Its special term stop means an attack whose immediate next eighth-slot has no new attack in that voice, even if the sound continues. All three R1 attacks are stops. This is an introductory definition for today's workshop; on Day 9 we will analyze the source map and the bar seam more carefully. A physical damp and a Rhythm Code stop are not the same thing.
 
+#### Read R1 as a duration and as a spoken grouping
+
+A dot after a note increases its written duration by half its original value. A dotted quarter therefore lasts one quarter plus one eighth, or three eighth slots. A **tie** is a curved connector between two notes of the same pitch: sound the first once and hold through the written length of the second. In a rhythm-only staff the tied noteheads stand for the same pitch. The tie prevents a new onset and can reveal the underlying beat boundary. For our melody, R1 starts E4 on beat 1, G4 on &2 and F♯4 on beat 4. E4 occupies three eighths; G4 occupies the next three; F♯4 occupies the last two. We can write the G as an eighth on &2 tied to a quarter on 3, making the third beat visible.
+
+![R0 quarter half quarter; R1 dotted quarter then eighth tied to quarter then quarter; variation removes tie and adds beat 3 attack](../../../visual-library/sprint-01-notation/CGN-03.svg)
+
+Keep the Lap Map on the four quarters. Say R1 as **TA ki ta · TA ki ta · TA ka**. Each syllable is one straight eighth. The first TA is on 1, the second on &2, the third on 4. The three-unit group extends across beat boundaries: those units are not triplets. A triplet divides a given span (such as a beat) into three equal parts, which we will explore later. Today's whole bar still contains eight equal eighths.
+
+Read the two rows of the figure while counting. Sing or clap the starts only. Try reading the third row, which removes the tie: now there is a fresh attack on beat 3. That is a separate rhythm-only exercise; restore the tie and use the original held G when playing M/R1. Hear how keeping or removing that attack changes the flow. This comparison is a practical example of **Shape**, our term for choosing the placement, grouping and duration of a gesture.
+
 ### Hear and explore
 
 Tap the quarter pulse. Clap R0 for one bar, R1 for another. If that is hard, clap only the second attack at 2 and &2 in separate passes. Count all slots even when not clapping. Speak a long syllable and a short syllable at the same offbeat; hear the difference in sustain without changing its onset.
 
 ### At the guitar
+
+**Recall and transfer before the existing guitar steps:** Speak the R1 groups with the quarter map; read the tied rhythm and clap its three attacks before the existing single-string practice. Contrast the untied row only off guitar or on one note.
 
 1. Play B0 alone, then speak/clap R1 against a foot tap.
 2. Play a single open upper E with RH m on R1 positions if helpful. You can stop with body/voice work if that suffices.
@@ -595,7 +664,7 @@ Source and adaptation: Illustrated Music from Scratch, pp. 54–64, 73–77. Sou
 
 ## Day 06 — Son clave — a two-bar rhythmic relationship
 
-**Week 1 · Objective:** Understand and hear the two sides and both orientations of the son clave without turning them into a difficult guitar pattern.
+**Week 1 · Objective:** Read, hear and clap both son clave orientations over a shared 4/4 reference.
 
 **Recall / prerequisites:** Quarter/eighth reference, R1 tresillo, beat/offbeat, two-bar counting.
 
@@ -625,11 +694,21 @@ Orientation tells which side the musical phrase starts on. In a continuous 3–2
 
 The three-side considered in isolation has cyclic gaps 3+3+2. The full two-bar 3–2 son clave has gaps 3,3,4,2,4 over sixteen slots. It is not merely R1 repeated twice. It is also not a three-against-two polyrhythm: both measures use the same quarter pulse. The source discussion of stop-placement preferences will come on Day 9.
 
+#### Read the clave as a timeline
+
+A short percussion-style transcription can represent each clave strike as an eighth note and fill the other time with rests. This specifies a convenient short articulation for our clap/single-note drill; the timeline itself is defined by the strike positions, and ringing guitar notes need not use these exact releases.
+
+![3–2 and 2–3 son clave transcribed with short eighth attacks and rests on a two-bar 4/4 staff](../../../visual-library/sprint-01-notation/CGN-04.svg)
+
+Follow each bar with the Lap Map, keeping the bar's primary beat 1 distinct. The three-side's spacing, heard alone as a repeating bar, can be spoken ta ki ta · ta ki ta · ta ka. The two-side begins with space and attacks on beats 2 and 3. For the complete two-bar pattern count every beat through the change of side. Clap the written attacks, and imagine the missing subdivisions. As a call-and-response drill, listen to one orientation (or ask a partner to clap it), then echo it and identify which side came first. Use the row of dots from today's earlier example to check your answer. Do not force the melody to play the clave literally; it gives us an organizing reference.
+
 ### Hear and explore
 
 Clap the three-side several times. Clap the two-side separately, giving the first and fourth beats space. Then alternate three-side and two-side over four or more bars. Count every beat, even when no clap happens. Repeat starting from the two-side. Hear whether the starting side changes your sense of the phrase.
 
 ### At the guitar
+
+**Recall and transfer before the existing guitar steps:** Read and clap both clave orientations using the new staff and the original grid; switch the whole two-bar orientation without stopping the quarter reference.
 
 1. Tap/clap or vocalize both orientations. This is the main rhythmic task.
 2. If comfortable, play the complete two-bar timeline on one open string with one finger or the thumb. Do not combine with another voice unless the single-note rhythm is easy; full guitar clave independence is a later topic.
@@ -705,7 +784,7 @@ Crossing the clave is another distinction in the source (pp. 58–59). The autho
 
 ## Day 07 — Make your first complete four-bar piece
 
-**Week 1 · Objective:** Use only the now-familiar ingredients to create a short intentional musical journey.
+**Week 1 · Objective:** Retrieve the familiar harmonic and rhythmic relationships and create the first four-bar piece.
 
 **Recall / prerequisites:** B0, M, M-home, R0, combined seed, presence, seam, ALTER. R1 and clave have been heard but are not required in the piece.
 
@@ -734,11 +813,19 @@ All upper notes are on string 1: E open, G fret 3 with LH3, F♯ fret 2 with LH2
 
 The original instruction is: at a relaxed tempo, B0 throughout; bars 1–2 M/R0, bar 3 M-home/R0, bar 4 choose M/R0 if looping or M-home/R0 if closing. Play bass alone first, then add melody; make one presence change between repetitions. A return can be as small as recognizing the opening gesture again.
 
+#### Recall before rehearsing
+
+A transferable skill lets you read a rhythm you have never seen in exactly this order. Before starting today's four-bar miniature, choose the second line of Day 1's staff or the new line on Day 2. Hide its answer, count and speak it over your 4/4 map, then clap. Repeat your chosen rhythm once on a single open string. If you stumble, slow down and locate the next numbered beat rather than rush. Use the known M/R0 for the piece.
+
+Recall the chord comparison from Day 4 by singing B–C–B with E and G imagined as common tones. Name what changed, and which chord returns to our E home. A tonal return and a phrase ending can support one another even when there is no new full chord. Today our actual miniature chooses F♯ or E for the ending; that is the original melodic choice.
+
 ### Hear and explore
 
 Imagine the four bars before playing. Does the third bar feel like a response to the opening? If you choose a closing E, listen whether it feels final. If you loop, hear the F♯ lead back to the next open E. There is no required emotion. A later 12-bar miniature called Still Current will use the same seed in longer sections; you do not need to know its arrangement yet.
 
 ### At the guitar
+
+**Recall and transfer before the existing guitar steps:** Use a fresh reading bar and a quick chord-pair recall in place of one warmup repetition, then play the assigned four-bar form.
 
 1. Play the bass for four bars. Keep or recover the pulse.
 2. Play the upper four-bar route alone. Choose the fourth-bar ending.
@@ -824,7 +911,7 @@ Source and adaptation: Callipari, Illustrated Music from Scratch, pp. 23–24, 4
 
 ## Day 08 — Transform the two-voice groove
 
-**Week 2 · Objective:** Move the melody's middle attack to the offbeat while keeping the bass pulse.
+**Week 2 · Objective:** Compare expected and changed placements in both orders while combining the R1 groove.
 
 **Recall / prerequisites:** B0 + M/R0, R1 heard and practiced separately, Day 7 miniature.
 
@@ -859,11 +946,19 @@ RH     p+m     p   m   p       p+m
 
 This is the source syllabus's two-voice R1 TAB. LH3 frets G4, LH2 frets F♯4. E4 and E2 are open. The optional additional middle voice will be taught on Day 11 and is not needed now.
 
+#### Hold a prediction while changing a rhythm
+
+As you repeat R0, your ear learns to expect G on beat 2. Keep the same melody and quarter reference, then replace R0 with R1. G now arrives at &2, an eighth later; you may notice waiting or a feeling of moving through the beat. Repeat R1 until it becomes expected, then return to R0. Now G arrives earlier than the recently learned pattern. The same pair of rhythms is heard in two different orders. The effect depends partly on what you expected. This is a first practical rhythm-emotion comparison.
+
+Away from the guitar, speak TA ka · TA ka di mi · TA ka, then TA ki ta · TA ki ta · TA ka while maintaining the quarter map. Choose the next one in advance and rejoin on 1. Let the familiar pitch contour carry the connection during a timing variation. Combining a stable reference and a distinct phrase is our first **Weave** operation. **Ground** is feeling the reference itself (not only the on-beat locations called Ground in the earlier Ground/Air lesson). Keep the assigned guitar attacks, holds and slow coordination work.
+
 ### Hear and explore
 
 Listen to R0 versus R1 with the bass unchanged. On 2 in R1, the old E4 can continue while p reattacks E2. On &2, m plays G4 without a new bass attack. On 3, p attacks while G4 continues. When you can hear this three-event span, the full bar is not an entirely new movement.
 
 ### At the guitar
+
+**Recall and transfer before the existing guitar steps:** Establish one spoken rhythm, swap to the other and swap back; listen to whether the earlier/later G changes expectation. Use the original R1 coordination sequence.
 
 1. Isolate p on beat 2, m on &2 using open high E, p on beat 3. Keep the quarter pulse; simplify to a two-event pair if needed.
 2. Add the simultaneous open E attacks on 1 and 4, keeping the same placement.
@@ -963,7 +1058,7 @@ The teaching material should help you identify musical relationships without req
 
 ## Day 09 — Rhythm Code — stops, rotations and accents
 
-**Week 2 · Objective:** Analyze the rhythms you already know, using Bodzsar's precise onset-based terminology.
+**Week 2 · Objective:** Understand stops, related placements and accents; read unfamiliar rhythms and preview a tiny systematic family.
 
 **Recall / prerequisites:** R0, R1, son clave orientations, attack/hold/rest, introductory stop and anticipation.
 
@@ -1009,11 +1104,21 @@ Accent is another variable. If you attack on every eighth slot, none is a stop i
 
 [[figure:CG-15]]
 
+#### Generate a nearby written rhythm
+
+A **rhythm family** consists of related patterns we can derive from known elements. Today's R1–R3 retain the same three gaps in a different order. A separate kind of family, which we will develop systematically in Sprint 02, changes what happens inside each beat: let A mean one quarter note and B mean two eighths. Both occupy one beat. For two beats there are four choices, AA, AB, BA and BB. You have already read A and B in several bars. As a preview, say A B as ta | ta ka, then B A as ta ka | ta, keeping the quarter tap unchanged. This syllable use describes attacks per beat; in Day 5 the same words described equal eighth units between selected attacks. The pulse and the declared unit tell you which interpretation is intended. Save exhaustive practice for later.
+
+![Three new 4/4 bars built from quarter half and eighth notes and quarter or eighth rests](../../../visual-library/sprint-01-notation/CGN-05.svg)
+
+Pick one of the new bars before reading its answer. Breathe through the rests and keep all four beats. If the attacks stop you need not stop counting. Echo by voice, then clap or play one pitch. To check after the attempt: A attacks 1, 2, &2, 3 (last sound is held through beat 4); B attacks 1, &1, 3, 4, &4 (beat 2 silent); C attacks 1, &2, 3, 4 (first half of beat 2 silent). Now return to the original clave/stop study. The fresh bar is reading practice, not a new repertoire pattern.
+
 ### Hear and explore
 
 Mark R1's stops with your finger on the grid. Compare a spoken long and short articulation on the same attacks. Clap R2 and R3 if interested; keep the quarter pulse. Hear a continuous stream of eight equal spoken syllables, emphasizing 1, &2 and 4; compare it with only three spoken syllables. Same accent pattern can coexist with a different onset pattern.
 
 ### At the guitar
+
+**Recall and transfer before the existing guitar steps:** Read one new bar on a single note; keep the A/B family a small preview. Return to the selected original rotation or stop comparison.
 
 1. Revisit B0 + M/R0 or R1 at a comfortable pulse.
 2. Optional: speak or play R2/R3 on one open string, and return to the core rhythm. No requirement to coordinate them with bass.
@@ -1186,7 +1291,7 @@ For the remainder of this sprint keep the core playing task modest: B0 with the 
 
 ## Day 10 — A moving bass inside the same world
 
-**Week 2 · Objective:** Hear root, fifth and octave movement while retaining the familiar pulse and return.
+**Week 2 · Objective:** Hear moving root/fifth/octave support without mistaking every bass note for a new chord.
 
 **Recall / prerequisites:** B0, M/R1, Zone 1 landmarks, independent attack and sustain.
 
@@ -1211,11 +1316,19 @@ The order is important: E2–B2–E3–E2, not an alternative root/octave/fifth 
 
 The perfect fifth need not sound more tense than the root; it can supply motion through changed position and phrase role. The octave E3 retains pitch class but changes register. The listener may hear the original world even with the bass moving.
 
+#### Bass movement versus change of chord
+
+The original B1 bass travels among E and B. The root, fifth and octave refer to E, so a moving bass can still support the same tonal world. Compare the upper triads from Day 4 to hear the difference: Em/G→C/G changes the harmonic root and upper content even though its lowest pitch stays G. The B1 bass moves in register and pitch while retaining the E-centered reference. We do not infer a new chord solely from each new bass attack; attend to all the sounding notes and their context.
+
+Tap the Lap Map, vocalize a steady ta on each beat, then sing E–B–E–E through the four beats (use any comfortable octave). Compare repeated E with the moving version. The upper line can be the familiar source of continuity while the low line becomes the singing question. Today's actual B1 is learned alone; the written two-voice extension remains optional.
+
 ### Hear and explore
 
 Alternate B0 and B1 alone. Does the bass movement change momentum or distract from the pulse? Compare the intentional low-E resonance with a shorter, simpler bass realization. No fixed emotional answer is expected. If desired, the optional deeper reading derives a one-note-changed intermediate bass (E2–B2–E2–E2); it is not required or prescribed for a combined texture.
 
 ### At the guitar
+
+**Recall and transfer before the existing guitar steps:** Sing the bass with quarters before fretting it. Compare its unchanged tonal root with the changed root of Em/C.
 
 1. Play B0, then locate B2 and E3 with LH1 sequentially. Do not fret them together.
 2. Try B1 alone, one attack per beat. Release B2 as you move to E3; release E3 at beat 4. Keep the sound comfortable.
@@ -1262,7 +1375,7 @@ A bass pattern can be recognized by more than its pitch sequence. Regular spacin
 
 ## Day 11 — Harmonic context and a possible middle voice
 
-**Week 2 · Objective:** Distinguish the role of a pitch in the tonal collection from its membership in a supporting chord; hear a third strand only if useful.
+**Week 2 · Objective:** Hear tonic-relative and chord-relative meaning; compare the same pitch over Em and C, with Cmaj7 and a third voice optional.
 
 **Recall / prerequisites:** E minor, triad landmarks, M/M-home, both core rhythms, B0/B1, independent voices.
 
@@ -1327,11 +1440,21 @@ R means intended rest in that voice. On &1, i attacks B3 without a new bass or u
 
 CG-04 demonstrates independent voice lanes with other musical material. Use it conceptually, not as a substitute for the exact three-voice grid. The B-major examples CG-16 and CG-18 remain indexed supplemental context for later; no B-major playing is required.
 
+#### One melody pitch, two harmonic meanings
+
+Recall the Em/G and C/G comparison (m8M and M4m). Sing or play E4 above each as a held musical point. E is degree 1 of the E-centered collection both times, but E is the root of Em and the major third of C. Two independent questions tell us much more than a chord name alone: where is the pitch relative to tonic, and what role does it have relative to the current chord? This is **Connect** in practice, alongside Bodzsar's original two-coordinate comparison above.
+
+The optional Em/Cmaj7 illustration uses a different way of changing the harmony: E–G–B can remain the upper structure while the bass moves from E to C. Over C, B is a major seventh and belongs to the actual Cmaj7 chord. Compare with the pure C triad from Day 4 (which contains C, E, G and not B). A directed major/minor code such as m8M describes the pure triad move; it does not fully describe the four-note Cmaj7 color. Keeping or releasing B changes the sonority. Listen first with the easy sequential upper-triad comparison as core; the bass-and-upper voicing remains a separate optional trial. This distinction helps us later when a singing line continues while several possible harmonies pass underneath.
+
+Try a short spoken or hummed phrase on yesterday's stable rhythm, as a question and then an answer, before choosing E or F♯ as the ending. Note how duration and emphasis can make a pitch important independent of whether it belongs to the chord.
+
 ### Hear and explore
 
 First hear E4 versus F♯4 endings over B0 using the same rhythm. Identify the E-relative degrees and triad membership. Then, if interested, hear B3 over the optional Em/Cmaj7 support. Listen to bass and melody separately, then together. The pedal does not need to be a self-contained melody; its musical role is a reference.
 
 ### At the guitar
+
+**Recall and transfer before the existing guitar steps:** Sound the core upper-triad comparison while holding or singing E; describe the changed role. Keep the Cmaj7 grip and third voice optional.
 
 1. Compare M/M-home with B0, using R0 or R1 consistently.
 2. Optional: slowly sound the Em and Cmaj7 collections, release the former bass before the new one; use sequential notes if needed.
@@ -1342,7 +1465,7 @@ First hear E4 versus F♯4 endings over B0 using the same rhythm. Identify the E
 
 Choose either the ending comparison or the added-color comparison. Describe what changed — pitch, context, voice presence or movement — without assigning a prescribed emotion. Can you distinguish membership in a reference triad from an extended sounding chord?
 
-**Ready to continue:** hear one meaningful difference between endings or contexts. The optional voicings and middle voice are not prerequisites.
+**Ready to continue:** hear one meaningful difference between endings or contexts. Hear the core Em/C upper-triad relationship (sequential or sung is sufficient); the Cmaj7 bass voicing and middle voice remain optional.
 
 ### Optional deeper study
 
@@ -1528,7 +1651,7 @@ When the loop returns to beat 1, you know E2 and E4 are available on open string
 
 ## Day 12 — Presence, space and return
 
-**Week 2 · Objective:** Shape a musical arc through balance, density and the withdrawal of a familiar layer.
+**Week 2 · Objective:** Distinguish resonance from silence and hear interchangeable voice responsibilities through withdrawal/return.
 
 **Recall / prerequisites:** B0 + M/R0 or R1, M-home, optional B1 and middle voice, controlled release.
 
@@ -1557,11 +1680,21 @@ Compare each change with the reference, not with the preceding row. The withdraw
 
 Use the exact syllabus transition: before a new bass-free bar, touch string 6 gently with p on the previous bar's &4; do not make a new bass attack. Continue the upper motif with the same timing. If a middle B is ringing and simultaneous damping is difficult, omit that optional layer. To return, prepare at the last &4 of the contrasting section and reattack open E2 and E4 at the next certain beat 1. If an entirely absent bass disrupts your pulse, use E2 on beat 1 of each contrast bar. This residual reference is a valid alternative.
 
+#### Space, sustain and the jobs of the voices
+
+A longer note and a rest can both create a gap between attacks, yet a held note carries resonance through the gap whereas a rest leaves actual silence in that line. Read the two rows below. Both start on 1, &2 and 4. In row A continue sounding through the gaps as in R1; in row B release after beat 1 and after the eighth on &2, leaving an eighth rest at 2 and a quarter rest at 3. Say the attack positions with the steady map and compare the resulting sound on a single open note. Row B is an isolated articulation comparison, not an alteration to the written Still Current score.
+
+![R1 sustained and a separate stopped version with the same three onsets, showing actual rests](../../../visual-library/sprint-01-notation/CGN-06.svg)
+
+**Trance** is the continuity the listener can recognize and inhabit. **Color** is the shade of the experience; it can arise from pitch, harmony, duration, tone or texture. **Engagement** is the question, response or surprise the ear wants to follow. These responsibilities belong to any line, and one line may do several at once. With bass and upper motif familiar, listen to the upper repetition as a source of Trance; briefly change low-voice presence as Engagement. Then reverse your listening focus. During the assigned bass withdrawal the upper motif can sustain continuity, with the missing bass remembered internally. When the bass returns, the listener has a reason to recognize it again. Keep the written attacks and holds.
+
 ### Hear and explore
 
 Compare a short phrase with a softer thumb to the same phrase with bass absent. Maintain the same internal count. When the bass returns, hear whether the result sounds like relief, a renewed anchor, greater presence or something else. An unchanged repetition may be musically more effective than constant development.
 
 ### At the guitar
+
+**Recall and transfer before the existing guitar steps:** Read or clap the two space variants on a single note, then compare which line contributes continuity in the assigned withdrawal. Restore the written duration grid for the piece.
 
 1. Play the familiar two-voice seed. Change just thumb balance.
 2. Practice releasing the low E on &4 by itself, then returning at a clear beat 1.
@@ -1683,7 +1816,7 @@ Sources and adaptation: Illustrated Music from Scratch, pp. 98, 161–168; Magic
 
 ## Day 13 — Still Current — assemble the musical journey
 
-**Week 2 · Objective:** Learn the exact twelve-bar route in small sections, using already introduced relationships.
+**Week 2 · Objective:** Assemble the exact twelve-bar study; listen for recognition, shade, attention and return.
 
 **Recall / prerequisites:** All core pattern IDs, optional B1 and middle, withdrawal/fallback, endings and form.
 
@@ -1724,11 +1857,19 @@ The core realization omits the middle and uses B0 instead of B1 when the moving 
 
 The move from bar 2 to 3 shifts only the second upper attack. Practice one R0 bar followed by R1, returning if necessary. At bar 4–5 you can simply retain B0; if using B1, use only the previously taught combination. At 6–7 return to B0. At the last &4 of bar 8, prepare to withdraw E2, and handle or omit any ringing middle. At the last &4 of bar 10, prepare the return. On bar 11 beat 1, reattack E2/E4 and use R0. Choose the final bar ending according to whether you want to loop or close. For closure release other notes as appropriate and allow the final E to resonate.
 
+#### Listen for roles and the arrival, before the run-through
+
+Read the study as a series of known comparisons. In bars 1–2 identify the remembered cycle; in 3–4 hear the new rhythmic placement against it. In 5–6 if B1 is used, the low line may draw attention while the upper recurring figure sustains Trance. In 7–8 the optional B3 or a small tone change can create Color. During 9–10, the upper figure and imagined pulse may carry continuity while the audible bass withdraws. On 11, hear both the tonal and rhythmic return. No responsibility is permanently attached to a register, and these observations describe possible hearing rather than a fixed expressive law.
+
+Before combining the six sections, speak the groups of R0 and R1 with the quarter map and point to the common beat-4 attack. Trace one chosen transition in the written score and sing the return. This prepares both expectations without adding extra guitar attacks.
+
 ### Hear and explore
 
 Read through the six sections and imagine them. Which material stays recognizable when the bass or rhythm changes? Hear the difference between restored rhythm and restored bass. If the piece feels rushed, repeat a familiar section during practice, but keep the original twelve-bar route as our reference.
 
 ### At the guitar
+
+**Recall and transfer before the existing guitar steps:** Speak the rhythmic seam and choose one local role to follow before rehearsing the original sections. Do not add attacks or chord changes.
 
 1. Rehearse sections 1–2 and 3–4 separately; isolate the R0→R1 seam.
 2. Rehearse the easy version of 5–8 using B0 and no middle. If desired, select one optional extension only after checking comfort.
@@ -1775,7 +1916,7 @@ A prepared arrangement is useful at the beginning. Knowing what happens in bars 
 
 ## Day 14 — Own the music — perform, vary and reflect
 
-**Week 2 · Objective:** Develop the ability to choose and recover within the small musical world rather than depend on a written route.
+**Week 2 · Objective:** Retrieve and transfer both harmonic and rhythmic knowledge while creating and recovering in the familiar piece.
 
 **Recall / prerequisites:** The Sprint 01 pieces and all previous core concepts.
 
@@ -1789,11 +1930,19 @@ Callipari encourages gradually removing external guidance so musical intention, 
 
 A practical method is to compare a reference performance with one controlled variation. Keep the pulse, notes and identity where useful. Change only a chosen variable: timing at a familiar seam, the final note, the number of repetitions, the relative volume or the presence of a voice. If you lose the route, return to the known anchor rather than force a new idea. An intentional simpler realization is still music.
 
+#### Retrieval that survives a new situation
+
+Practice ownership in a short comparison before or after playing your existing piece. Pick one of the unfamiliar examples from Day 9 (or invent a familiar-value bar). Read it aloud over the map, clap it, and transfer it to one open note. For an ear example, have someone clap four beats of a rhythm using quarter/eighth values and familiar rests, or record your own short bar and revisit it after a break. Echo it, locate the starts, distinguish durations from silence, and write the time values; check against the sounding pattern. Use a small example and revisit any difficult beat. Hearing, reading, speaking and playing are related skills, and each deserves a little repeated practice.
+
+Now recall Em→C and its reverse without a chart. Sing the one changing note B3–C4 or locate it on string 2 while imagining the two shared notes. Explain what the root-gap number describes and why E can remain home. Compare the opening or returning feeling you actually hear. Play your original E-centered piece with a chosen ending or placement change. If you lose the cue, keep or recover the E anchor (or the familiar upper gesture) and rejoin at a clear landmark. We want a musician who can remember, hear, choose and return, even while the guitar technique is still developing.
+
 ### Hear and explore
 
 Listen to a performance or imagine the whole arc. Ask whether you hear the low reference, the upper motif and a change that matters. Evaluate harmonic color, density and intensity separately. Notice an expressive choice you want to retain and one technical movement you want to simplify. If a variant is less convincing than the original, choose the original.
 
 ### At the guitar
+
+**Recall and transfer before the existing guitar steps:** Read or echo one fresh bar and recall the Em/C relationship, then perform and vary Still Current using the original score/fallbacks.
 
 1. Start with a comfortable B0 or B0 + M/R0. Revisit the four-bar miniature if helpful.
 2. Play Still Current using the learned arrangement or its source fallback. Keep optional parts optional.
@@ -1801,9 +1950,9 @@ Listen to a performance or imagine the whole arc. Ask whether you hear the low r
 4. Recover to E2 and optionally E4 after any lost cue. Do not force a third voice, difficult stretch or unsupported tempo.
 5. Record/listen if useful, then write a brief musical observation. For example: “The &2 attack floats when my thumb stays quiet; the beat-1 bass fallback helps me hear the return.”
 
-### Reflect — original Sprint 01 readiness
+### Reflect — Sprint 01 learning and musical readiness
 
-The original readiness criteria are unchanged. At a comfortable tempo, recognize the core pitches in Zone 1, maintain a recognizable pulse, play B0 + M/R0 and one meaningful transformation, hear and describe a difference in rhythm/context/ending/presence, distinguish attack from hold/rest and key-relative role from chord support, clap or vocalize both son clave orientations, and play a complete short journey with one personal choice and a recovery cue. Optional B1+melody, middle voice, extensive maps, fixed speed and perfect metronome-free playing are not requirements.
+The original performance and comfort criteria remain. In addition, revisit the new foundational reading, speech and harmonic comparison in today’s retrieval exercise; no extra score or simultaneous grip is required. At a comfortable tempo, recognize the core pitches in Zone 1, maintain a recognizable pulse, play B0 + M/R0 and one meaningful transformation, hear and describe a difference in rhythm/context/ending/presence, distinguish attack from hold/rest and key-relative role from chord support, clap or vocalize both son clave orientations, and play a complete short journey with one personal choice and a recovery cue. Optional B1+melody, middle voice, extensive maps, fixed speed and perfect metronome-free playing are not requirements.
 
 You do not need to finish all deeper readings in fourteen calendar days. Repeat any session, take rest days and revisit useful material. Sprint 02 stays in Zone 1 and deepens familiar relationships rather than racing to new territory. The goal is to own a small musical vocabulary.
 
@@ -1912,3 +2061,6 @@ This expanded teaching edition retains the approved two-week scope and original 
 
 **Illustrated workshop expansion (v2.2):** Workshops A–G extend the approved two-book synthesis through original explanations, optional listening/practice comparisons and six original SVGs. See the [supplemental visual library](../../../visual-library/sprint-01-enrichment/README.md). All original 28 deeper readings are retained (35 total), the eight chapter structure and syllabus v1.1 are unchanged. No physical play-test or companion media validation is claimed. The workshop letter order follows the conceptual audit, not a prescribed learning sequence.
 
+
+
+**Integrated curriculum revision (2026-12-18):** All fourteen original daily learning sequences and optional deeper readings remain. Core teaching now includes the simplified Ploger Lap Map, CGTS spoken groups, conventional single-line rhythm notation and duration reading, fresh examples and short echo checks, Em↔C directed chord-pair comparison, prediction and expectation, and register-independent musical roles. The six original notation plates are in [the Sprint 01 notation library](../../../visual-library/sprint-01-notation/README.md). The exact four-/twelve-bar pieces, motif and bass patterns, attacks and holds, optional guitar combinations and geography remain as specified in the syllabus. Revisit rather than rush; paper checks are not evidence of physical playability or a deployed website.

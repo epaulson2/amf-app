@@ -7,7 +7,7 @@ import remarkGfm from 'remark-gfm'
 import type { ComponentProps } from 'react'
 import { mapHref } from '@/lib/cgts/registry'
 import type { Block } from '@/lib/cgts/source'
-import { FIGURE_BY_ID } from '@/lib/cgts/figures'
+import { FIGURE_BY_ID, inlineFigureId, STATUS_LABEL } from '@/lib/cgts/figures'
 import { FigureView } from './Figure'
 
 function SourceLink({ href = '', children }: ComponentProps<'a'>) {
@@ -31,19 +31,24 @@ function Table(props: ComponentProps<'table'>) {
   )
 }
 
-/** Markdown images (guide v2.2 workshop figures): mapped to the locally bundled SVG, with a full-size link.
- * Rendered inside the source paragraph, so only phrasing elements (spans) are used. */
+/** Markdown images (guide v2.2 workshop figures CGX; daily manual v3.1 notation CGN): mapped to the locally bundled
+ * SVG, with a full-size link. Rendered inside the source paragraph, so only phrasing elements (spans) are used. */
 function SourceImage({ src = '', alt = '', idPrefix = '' }: ComponentProps<'img'> & { idPrefix?: string }) {
   const m = mapHref(typeof src === 'string' ? src : '')
   if (m.kind === 'private') throw new Error(`CGTS: image source is not publishable: ${src}`)
+  const id = inlineFigureId(m.href)
+  const f = id ? FIGURE_BY_ID.get(id) : undefined
+  if (!f) throw new Error(`CGTS: inline image is not a registered figure: ${src}`)
+  const notation = f.status === 'notation'
   return (
-    <span className="cg-inline-fig" id={/^CGX-\d\d/.test(alt) ? `${idPrefix}fig-${alt.slice(0, 6)}` : undefined}>
-      <span className="cg-inline-fig__media" tabIndex={0} role="region" aria-label={`${alt.split(':')[0]} — scrolls sideways on narrow screens`}>
+    <span className={`cg-inline-fig${notation ? ' cg-inline-fig--notation' : ''}`} id={`${idPrefix}fig-${f.id}`}>
+      <span className="cg-inline-fig__media" tabIndex={0} role="region" aria-label={`${f.id}: ${f.title} — scrolls sideways on narrow screens`}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={m.href} alt={alt} loading="lazy" decoding="async" />
+        <img src={m.href} alt={alt} width={f.width} height={f.height} loading="lazy" decoding="async" />
       </span>
       <span className="cg-inline-fig__meta">
-        <span className="cg-badge cg-badge--supplemental">Supplemental workshop figure</span>
+        <span className={`cg-badge ${notation ? 'cg-badge--core' : 'cg-badge--supplemental'}`}>{notation ? `${STATUS_LABEL.notation} · ${f.id}` : STATUS_LABEL.workshop.replace(' (optional)', '')}</span>
+        {notation && <span className="cg-inline-fig__title">{f.title}</span>}
         <a href={m.href}>Open the full-size image</a>
       </span>
     </span>

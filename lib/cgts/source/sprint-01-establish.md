@@ -1,9 +1,9 @@
 # T01-P01-S01 — Establish the Musical World
-**Version:** 1.1 | **Date:** 2026-12-12 | **Status:** Detailed proposed sprint syllabus, original music designed and checked on paper; not physically tested.  
+**Version:** 1.2 | **Date:** 2026-12-18 | **Status:** Owner-approved teaching alignment; original music and combinations retained from v1.1, checked on paper; not physically tested.  
 **Duration:** Two weeks (Track 01, Phase 01, Weeks 1–2).  
 **Authority:** [Approved Phase 01 outline](../phase-01-foundations.md) · [Master plan](../../../master-research-plan.md) · [R1 source reconciliation](../../../research/r1-musical-foundations.md).
 
-**Read first:** [Teaching guide — understanding the music before playing the exercises](sprint-01-teaching-guide.md). This syllabus specifies the musical material and execution; it is not the teaching text by itself. Learn new concepts through the teaching guide before attempting their application here.
+**Primary learning path:** [Integrated daily manual v3.1](sprint-01-daily-lessons.md). Each session explains and applies its concepts before practice. This syllabus specifies exact musical material. The [topic-organized guide v2.2](sprint-01-teaching-guide.md) is a secondary historical reference; the revised daily path controls teaching order.
 
 ## Aim and learning boundary
 
@@ -12,6 +12,8 @@ Play a small, complete piece that has a recognizable identity, develops and retu
 Working musical setting: standard tuning, E natural minor as the intended home, 4/4, quarter/eighth notes. Try quarter = 60 BPM or slower; increase only if pulse, sound and relaxation remain comfortable. All pitches below are **sounding** pitches; string 1 is the highest E string. Fingerings are proposals to verify at the guitar, not proven player-specific solutions.
 
 The core material is one bass family (pedal and moving variant), one three-note melody seed, an answer ending, a small family of rhythmic placements and one optional open-string response. The variants are derived from this material; they are not separate exercises to memorize. Make one meaningful change at a time initially, and keep the sound you like.
+
+**Core learning enrichment (2026-12-18):** The fourteen main lessons now teach the 4/4 Lap Map, spoken group language, conventional rhythm notation and fresh reading/echo, and the Em↔C common-tone navigation formula through a separate sequential listening/playing comparison. Learn quarter/eighth/half durations, rests, dots and ties before practicing the assigned rhythms; keep the original two pieces, pattern IDs, holds, attacks, instrument limits and optional combinations exactly as below. First visit the actual daily lesson. These additional listening, reading and choice exercises develop literacy and musical understanding inside the original lesson time.
 
 ## 1. Fretboard territory and useful relationships
 
@@ -192,3 +194,5 @@ At a comfortable tempo, demonstrate:
 - Retain comfort and clear musical intent. The optional moving-bass combination and middle voice are extensions, not readiness gates.
 
 Sprint 02 stays in Zone 1. It deepens the same pattern family, clave, contextual harmony and musical independence; no need to learn another fretboard zone yet. More detail is not more depth: the first player feedback should tell us which material is worth keeping and which physical choices to simplify.
+
+**Learning evidence after the revised daily path:** Describe the Lap Map's primary/secondary landmarks and speak familiar R0/R1 groupings over an even pulse. Read/echo one unfamiliar simple rhythm using the written values already taught; differentiate a held note, rest and tie. Hear Em/G↔C/G, retain E and G, sing or move B↔C, and explain m8M/M4m and E as home. Name the role change of a retained pitch and listen for role allocation/expectation in the original miniature. These are revisit signals in addition to the original music outcomes; no new mandatory progression, difficult chord grip or speed gate.

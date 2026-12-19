@@ -1,0 +1,38 @@
+{
+ "pages_checked": 128,
+ "failures": 0,
+ "keyboard": {
+  "tabs_to_skip_link": 10,
+  "skip_link_visible_outline": "solid 3px",
+  "focus_after_skip": "cg-content",
+  "summary_enter_opens": true,
+  "link_focus_outline": "solid 3px"
+ },
+ "print": {
+  "globalNav": "none",
+  "side": "none",
+  "openReadings": 35,
+  "bg": "rgb(255, 255, 255)",
+  "pdf_bytes": 3413742
+ },
+ "zoom200": [
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01",
+   "overflow": false
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/chapter-05",
+   "overflow": false
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/track-01/phase-01/sprint-01/reference",
+   "overflow": false
+  },
+  {
+   "route": "/curriculum/classical-guitar-trance/journey",
+   "overflow": false
+  }
+ ],
+ "js_off_ok": true,
+ "js_off_disclosure": true
+}

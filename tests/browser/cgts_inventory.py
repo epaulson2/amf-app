@@ -168,14 +168,20 @@ for n, title, body in daily_days():
     units = source_units(body)
     missing = [u for u in units if u not in p.plain]
     markers = re.findall(r'^\[\[figure:([A-Z0-9-]+)\]\]$', body, flags=re.M)
-    imgs = re.findall(r'!\[[^\]]*\]\([^)]*/(CGX-[^)/]+\.svg)\)', body)
+    imgs = re.findall(r'!\[[^\]]*\]\([^)]*/(sprint-01-(?:enrichment|notation)/CG[XN]-[^)/]+\.svg)\)', body)
+    cgn = re.findall(r'/(CGN-\d\d)\.svg\)', body)
+    # Core notation images: exactly one <img> each, own fig anchor, shown before the guitar application heading.
+    hm = re.search(r'<h[2-4][^>]*>At the guitar</h[2-4]>', p.raw)  # the lesson heading, not the contents-box link
+    at_guitar = hm.start() if hm else -1
+    cgn_ok = all(p.raw.count(f'/cgts/sprint-01-notation/{c}.svg"') == 2 and f'id="fig-{c}"' in p.raw  # <img src> + full-size link
+                 and 0 < p.raw.find(f'id="fig-{c}"') < at_guitar for c in cgn)
     figs_ok = all(f'id="fig-{m}"' in p.raw for m in markers)
     rec = {'day': n, 'title': title, 'readings_src': len(re.findall(r'^<details>$', body, flags=re.M)), 'readings_page': p.tags.get('details', 0) - 1,
            'figures_src': len(markers), 'figures_page': p.tags.get('figure', 0), 'images_src': len(imgs),
-           'images_page': sum(1 for i in imgs if f'/cgts/sprint-01-enrichment/{i}' in p.raw), 'text_units': len(units), 'text_missing': missing[:3],
+           'images_page': sum(1 for i in imgs if f'/cgts/{i}' in p.raw), 'notation': cgn, 'notation_ok': cgn_ok, 'text_units': len(units), 'text_missing': missing[:3],
            'deeper_heading': 'Optional deeper study' in p.plain}
     report['days'].append(rec)
-    if rec['readings_page'] != rec['readings_src'] or missing or not figs_ok or rec['images_page'] != len(imgs) or (n == 1 and rec['deeper_heading']):
+    if rec['readings_page'] != rec['readings_src'] or missing or not figs_ok or not cgn_ok or rec['images_page'] != len(imgs) or (n == 1 and rec['deeper_heading']):
         report['failures'].append(f'day {n} inventory mismatch')
 
 # ---- Full manual: all fourteen days from the daily source, all readings open ----------------------------------------
@@ -184,9 +190,11 @@ ra = pages[SP + '/read-all']
 all_units = [u for _, _, b in daily_days() for u in source_units(b)]
 ra_missing = [u for u in all_units if u not in ra.plain]
 open_details = len(re.findall(r'<details[^>]*\bopen\b', ra_body))
-report['read_all'] = {'details': ra.tags.get('details', 0) - 1, 'details_open': open_details, 'workshop_images': len(set(re.findall(r'/cgts/sprint-01-enrichment/(CGX-[^"]+\.svg)', ra_body))), 'text_units': len(all_units),
+report['read_all'] = {'details': ra.tags.get('details', 0) - 1, 'details_open': open_details, 'workshop_images': len(set(re.findall(r'/cgts/sprint-01-enrichment/(CGX-[^"]+\.svg)', ra_body))),
+                      'notation_images': len(set(re.findall(r'/cgts/sprint-01-notation/(CGN-\d\d\.svg)', ra_body))),
+                      'notation_anchors': sorted(re.findall(r'id="(d\d+-fig-CGN-\d\d)"', ra_body)), 'text_units': len(all_units),
                       'text_missing_count': len(ra_missing), 'figures': ra.tags.get('figure', 0)}
-if report['read_all']['details'] != 35 or open_details < 35 or ra_missing:
+if report['read_all']['details'] != 35 or open_details < 35 or ra_missing or report['read_all']['notation_anchors'] != ['d1-fig-CGN-01', 'd12-fig-CGN-06', 'd2-fig-CGN-02', 'd5-fig-CGN-03', 'd6-fig-CGN-04', 'd9-fig-CGN-05']:
     report['failures'].append('read-all inventory mismatch')
 notes = source_units(GUIDE.split('## Source notes and scope')[1])
 ref = pages[SP + '/reference']

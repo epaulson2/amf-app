@@ -1,9 +1,9 @@
-// CGTS Sprint 01 figure registry: the 18 approved Month 01 assets and the 6 guide v2.2 workshop SVGs (24 approved
-// asset IDs, each accounted for) plus four deterministic
+// CGTS Sprint 01 figure registry: the 18 approved Month 01 assets, the 6 guide v2.2 workshop SVGs (CGX) and the 6
+// daily-manual v3.1 rhythm-notation illustrations (CGN) — 30 approved asset IDs, each accounted for — plus four deterministic
 // diagrams generated from lib/cgts/music.ts. Status is explicit so that a broader Month 01 illustration is never
 // presented as the required Sprint 01 exercise.
 
-export type FigureStatus = 'core' | 'overview' | 'optional' | 'reference' | 'supplemental' | 'example' | 'workshop'
+export type FigureStatus = 'core' | 'overview' | 'optional' | 'reference' | 'supplemental' | 'example' | 'workshop' | 'notation'
 
 export const STATUS_LABEL: Record<FigureStatus, string> = {
   core: 'Core figure',
@@ -13,6 +13,7 @@ export const STATUS_LABEL: Record<FigureStatus, string> = {
   supplemental: 'Supplemental context — beyond Sprint 01 core',
   example: 'Additional listening example (not the required seed)',
   workshop: 'Supplemental workshop figure (optional)',
+  notation: 'Core notation illustration',
 }
 
 export type Figure = {
@@ -34,8 +35,9 @@ export type Figure = {
   correction?: string
   /** Original archive file, when the page shows a corrected derivative. */
   original?: string
-  /** Rendered inline from the guide's own Markdown image (guide v2.2 workshops), not by the placement map. */
-  inline?: { workshop: string }
+  /** Rendered inline from the source's own Markdown image (guide v2.2 workshops; daily manual v3.1 notation),
+   * not by the placement map. `day` is the main lesson that shows it; `followUp` a later lesson that returns to it. */
+  inline?: { workshop?: string; day?: number; followUp?: number }
 }
 
 const A = '/cgts/month-01/'
@@ -243,6 +245,49 @@ export const FIGURES: Figure[] = [
     howToRead: 'Read with the “How to read the figure” paragraph that follows it in Workshop F.',
     chapters: ['chapter-07'], inline: { workshop: 'F' },
   },
+  // ---- Daily manual v3.1 core rhythm-notation illustrations (AMF visual-library/sprint-01-notation v1.0), inline ----
+  {
+    id: 'CGN-01', title: 'Read the pulse and the subdivision', status: 'notation', src: '/cgts/sprint-01-notation/CGN-01.svg', width: 720, height: 470,
+    alt: '', // the daily manual's own Markdown alt text is used where the image is shown
+    caption: 'Four quarters and eight beamed eighths in 4/4 with the count row, then a fresh bar (quarter, two eighths, quarter, two eighths) without counts.',
+    howToRead: 'Single-line rhythm staff: no pitch or dynamic is assigned. Read with the explanation that precedes it in the Day 1 lesson.',
+    chapters: [], inline: { day: 1 },
+  },
+  {
+    id: 'CGN-02', title: 'Count duration through the beat', status: 'notation', src: '/cgts/sprint-01-notation/CGN-02.svg', width: 720, height: 470,
+    alt: '', // the daily manual's own Markdown alt text is used where the image is shown
+    caption: 'R0 as quarter–half–quarter, a fresh half–quarter–quarter bar, and a rest bar that Day 3 uses after rests are explained.',
+    howToRead: 'Single-line rhythm staff: no pitch or dynamic is assigned. Read with the explanation that precedes it in the Day 2 lesson.',
+    chapters: [], inline: { day: 2, followUp: 3 },
+  },
+  {
+    id: 'CGN-03', title: 'The same three attacks, different durations', status: 'notation', src: '/cgts/sprint-01-notation/CGN-03.svg', width: 720, height: 470,
+    alt: '', // the daily manual's own Markdown alt text is used where the image is shown
+    caption: 'R0 and R1 compared: dotted quarter, eighth tied to quarter and quarter give attacks on 1, &2 and 4; an untied comparison row.',
+    howToRead: 'Single-line rhythm staff: no pitch or dynamic is assigned. Read with the explanation that precedes it in the Day 5 lesson.',
+    chapters: [], inline: { day: 5 },
+  },
+  {
+    id: 'CGN-04', title: 'Son clave in two orientations', status: 'notation', src: '/cgts/sprint-01-notation/CGN-04.svg', width: 720, height: 348,
+    alt: '', // the daily manual's own Markdown alt text is used where the image is shown
+    caption: '3–2 and 2–3 son clave written as short eighth-note strikes with rests, for the clapping/single-note drill.',
+    howToRead: 'Single-line rhythm staff: no pitch or dynamic is assigned. Read with the explanation that precedes it in the Day 6 lesson.',
+    chapters: [], inline: { day: 6 },
+  },
+  {
+    id: 'CGN-05', title: 'New bars with familiar durations', status: 'notation', src: '/cgts/sprint-01-notation/CGN-05.svg', width: 720, height: 470,
+    alt: '', // the daily manual's own Markdown alt text is used where the image is shown
+    caption: 'Three fresh reading bars (A, B, C) using quarters, halves, eighths and quarter/eighth rests; no count row, so the learner reads.',
+    howToRead: 'Single-line rhythm staff: no pitch or dynamic is assigned. Read with the explanation that precedes it in the Day 9 lesson.',
+    chapters: [], inline: { day: 9 },
+  },
+  {
+    id: 'CGN-06', title: 'One timing grid, two kinds of space', status: 'notation', src: '/cgts/sprint-01-notation/CGN-06.svg', width: 720, height: 348,
+    alt: '', // the daily manual's own Markdown alt text is used where the image is shown
+    caption: 'The same R1 attacks written sustained (A) and with real silences (B).',
+    howToRead: 'Single-line rhythm staff: no pitch or dynamic is assigned. Read with the explanation that precedes it in the Day 12 lesson.',
+    chapters: [], inline: { day: 12 },
+  },
   // ---- Deterministic Sprint 01 diagrams, drawn from lib/cgts/music.ts -------------------------------------------
   {
     id: 'S01-CONTOUR', title: 'M and M-home: the seed and its answer', status: 'core', diagram: 'contour',
@@ -280,7 +325,12 @@ export const FIGURES: Figure[] = [
 
 export const FIGURE_BY_ID = new Map(FIGURES.map(f => [f.id, f]))
 export const ASSET_IDS = FIGURES.filter(f => f.id.startsWith('CG-')).map(f => f.id)
-export const WORKSHOP_FIGURE_IDS = FIGURES.filter(f => f.inline).map(f => f.id)
+export const WORKSHOP_FIGURE_IDS = FIGURES.filter(f => f.inline?.workshop).map(f => f.id)
+export const NOTATION_FIGURE_IDS = FIGURES.filter(f => f.status === 'notation').map(f => f.id)
+/** Figure id for a bundled inline image path (CGX/CGN), e.g. /cgts/sprint-01-notation/CGN-01.svg → CGN-01. */
+export function inlineFigureId(src: string): string | undefined {
+  return src.match(/\/(CG[XN]-\d\d)[^/]*\.svg$/)?.[1]
+}
 
 // -----------------------------------------------------------------------------------------------------------------
 // Placement map. `after` is a verbatim substring of a guide paragraph; the figure (or syllabus excerpt, or reference

@@ -5,7 +5,7 @@ import { PracticeSheets } from '@/components/cgts/PracticeSheets'
 import { BASE, chapterDays, chapters, CHANNEL_NAME, days, PHASE, SPRINT, TRACK } from '@/lib/cgts/registry'
 import { metaFor } from '@/lib/cgts/meta'
 import { parseBlocks, readSource, Slugger, splitDaily, splitGuide } from '@/lib/cgts/source'
-import { FIGURES, STATUS_LABEL } from '@/lib/cgts/figures'
+import { FIGURES, inlineFigureId, STATUS_LABEL } from '@/lib/cgts/figures'
 import { GLOSSARY } from '@/lib/cgts/glossary'
 
 export const dynamic = 'force-static'
@@ -37,8 +37,9 @@ export default function Reference() {
   // Where each figure is used in the daily lessons: [[figure:ID]] markers and workshop Markdown images.
   const dayUse = new Map<string, number[]>()
   splitDaily().days.forEach(d => {
-    for (const m of d.body.matchAll(/\[\[figure:([A-Z0-9-]+)\]\]|!\[(CGX-\d\d):/g)) {
-      const id = m[1] ?? m[2]
+    for (const m of d.body.matchAll(/\[\[figure:([A-Z0-9-]+)\]\]|!\[[^\]]*\]\(([^)\s]+)\)/g)) {
+      const id = m[1] ?? inlineFigureId(m[2])
+      if (!id) throw new Error(`CGTS: unregistered daily image ${m[2]}`)
       dayUse.set(id, [...(dayUse.get(id) ?? []), d.n])
     }
   })
@@ -82,10 +83,11 @@ export default function Reference() {
 
           <h2 className="cg-h cg-h2" id="figure-index">Figure index</h2>
           <p>
-            All 24 approved asset IDs are accounted for below — the 18 Month 01 assets and the six supplemental workshop
-            figures (CGX-01…06) added with guide v2.2 — together with the four diagrams drawn for Sprint 01 from the
-            syllabus data. Labels say whether a figure is core, optional, reference, supplemental (beyond Sprint
-            01 core) or an additional example that uses different material from the required seed.
+            All 30 approved asset IDs are accounted for below — the 18 Month 01 assets, the six supplemental workshop
+            figures (CGX-01…06) added with guide v2.2 and the six core rhythm-notation illustrations (CGN-01…06) of the
+            daily lessons — together with the four diagrams drawn for Sprint 01 from the syllabus data. Labels say
+            whether a figure is core, a core notation illustration, optional, reference, supplemental (beyond Sprint 01
+            core) or an additional example that uses different material from the required seed.
           </p>
           <div className="cg-table" role="region" aria-label="Figure index" tabIndex={0}>
             <table>
@@ -101,8 +103,9 @@ export default function Reference() {
                       {f.original && <><br /><a href={f.original}>Archive original</a></>}
                     </td>
                     <td>
-                      {(dayUse.get(f.id) ?? []).length > 0 && <>{(dayUse.get(f.id) ?? []).map((n, i) => <span key={n}>{i ? ', ' : ''}<Link href={`${ds[n - 1].href}#fig-${f.id}`}>Day {n}</Link></span>)}<br /></>}
-                      {f.chapters.length ? <>Topic: {where(f.id, f.chapters)}</> : 'Reference only'}
+                      {(dayUse.get(f.id) ?? []).length > 0 && <>{(dayUse.get(f.id) ?? []).map((n, i) => <span key={n}>{i ? ', ' : ''}<Link href={`${ds[n - 1].href}#fig-${f.id}`}>Day {n}</Link></span>)}
+                        {f.inline?.followUp && <> (follow-up: <Link href={ds[f.inline.followUp - 1].href}>Day {f.inline.followUp}</Link>)</>}<br /></>}
+                      {f.chapters.length ? <>Topic: {where(f.id, f.chapters)}</> : (dayUse.get(f.id) ?? []).length ? null : 'Reference only'}
                       {f.src && <><br /><a href={f.src}>Full-size image</a></>}
                     </td>
                   </tr>

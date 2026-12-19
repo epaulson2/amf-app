@@ -1,8 +1,9 @@
 # Classical Guitar Trance Studies — T01-P01: Foundations
 
-**Version:** 1.4 | **Date:** 2026-12-13 | **Status:** Owner-approved curriculum with integrated daily learning architecture; exact later sprint exercises and physical verification pending.  
+**Version:** 1.9 | **Date:** 2026-12-18 | **Status:** Owner-approved curriculum with integrated daily architecture and tonal-first harmony, expressive rhythm and interchangeable voice roles; exact later sprint exercises and physical verification pending.  
 **Duration:** Eight weeks, four two-week sprints. First phase of the six-month Track 01.  
 **Governing plan:** [Master Research & Design Plan](../../master-research-plan.md).  
+**Pitch/harmony orientation:** [Pitch & Harmony Navigation Framework](../../framework/pitch-and-harmony-navigation.md).  
 **Musical foundations:** [R1](../../research/r1-musical-foundations.md) and [R2](../../research/r2-generative-navigation.md).
 
 ## Purpose
@@ -17,14 +18,35 @@ Use **ALTER — Anchor, Layer, Transform, Evolve, Return** as the working framew
 
 **Relational navigation (approved 2026-12-13):** [Callipari synthesis](../../research/callipari-two-book-integration-proposal.md). Learn structural notes and their immediate neighbors in a familiar musical seed; use small triad landmarks and compatible string groups to find nearby choices. Keep rhythm and motif identity primary. Explore a changed support or register without needing an entirely new pattern. Ground/Air describes beat/offbeat; it does not supersede the Rhythm Code. Coordinate analytical pitch, physical position and rhythm views when useful. Gradually reduce visual guidance and listen to each voice's role. Do not demand extra new patterns, all inversions, or advanced soloing.
 
+**Harmonic spiral (2026-12-18).** This phase's main world is Ring 1, E Aeolian (E F♯ G A B C D), with E heard as home. Learn a few diatonic triad choices deeply, as the learner is ready, using the transferable Move · Color · Connect formulas nested inside ALTER. The current chord and tonal home are separate coordinates; e.g. Em→G is m3M, Em→Am is m5m, Em→C is m8M, and C→Em is M4m. Hear different meanings when the same pair occurs under a different tonic. Teach major/minor triads and their relationships as the core, with selected partial/inverted voicings; F♯ diminished and other chord depths may be previews. The existing Cmaj7 option remains exactly that, not a seventh-chord syllabus. Do not introduce a compulsory entire atlas, formal neo-Riemannian analysis, modal interplay or atonality.
+
+**Core/revisit/excursion:** Spend most practice in the current small environment and zone, retrieve earlier familiar relationships, and offer a couple of brief optional experiments in a sprint when useful. Any ring can be sampled, including chromatic or post-tonal worlds, without mastery or a new technique/rhythm burden. Return to E and the repeated seed after comparison. Keep teaching definitions before use; exposure is not readiness. See the [Sprint 01 optional companion](phase-01/sprint-01-creative-excursions.md), separate from the approved daily manual. Ionian is the substantial second Track 01 focus, not a concurrent mandatory study in Phase 01.
+
+**Rhythm spiral (2026-12-18).** [Rhythm Navigation Framework](../../framework/rhythm-navigation.md). Keep the existing straight-eighth 4/4 core, pulse, R0/R1, additive grouping and both clave orientations at planned depth. Introduce the simplified Lap Map as an off-guitar/imagined hierarchy (left group anchor/right continuation), then overlay the Konnakol-inspired spoken cell, keeping the quarter pulse distinct. Use the existing clap/voice activity rather than a second mandatory lesson. Choose a small number of familiar cells and transfer them to guitar after the lesson has taught them. Optional 2/3, groups of 5 and 7, compound or cross-bar voice-only play may preview later rings. See [Sprint 01 rhythm companion](phase-01/sprint-01-rhythm-companion.md); exact syllabus and daily lessons are unchanged. No mandatory faster tempo, odd meter, exhaustive chart or new pitch/voice.
+
+**Concrete rhythm foundation.** Build short notation/counting, spoken-syllable, pulse/map, imitation and progressive rhythm-only drills into the existing rhythm work. Use single-note reading before adding other voices. Preserve quarter/eighth values, holds versus rests, familiar syncopation and both clave orientations at the planned level; teach simple ties and additional values when musically relevant. Author later daily examples in standard rhythm notation with matching grids when helpful. Include fresh reading examples and small creative transfers. The approved first-two-week sequence and pitches/attacks/durations remain unchanged. See [concrete rhythm teaching](../../framework/rhythm-navigation.md#the-concrete-teaching-method).
+
+## Hear a role move
+
+[Voice roles](../../framework/voice-roles.md) · [Rhythm Emotional Map](../../framework/rhythm-emotional-map.md) · [Vocal phrasing](../../framework/vocal-phrasing.md)
+
+Listen for Trance (what keeps going), Color (what changes the shade) and Engagement (what draws attention). Any part can carry or share any role. Use a prompt in place of an existing comparison when useful. Keep the current zone, technique, lesson time and musical outcome. These are choices for the author and player, with no extra exercises or advancement gates.
+
+| Sprint | A choice inside the existing music |
+|---|---|
+| 01 | Use the role listening in the revised Day 12–13 lessons; the [rhythm companion](phase-01/sprint-01-rhythm-companion.md) is a reference and optional extension. Where does *Still Current* keep going when the low sound disappears? |
+| 02 | Keep the upper contour familiar while following a change below. Say a three-sound question, then an answer with the same timing. Did the shade change before any pitch moved? |
+| 03 | Carry a recurring figure into another location. Listen for recognition, then give the answer to the other voice. Isolate shifts from changes in responsibility. |
+| 04 | Try an inner singing line or imagine one over a repeating high gesture. Compare the result with the same phrase led from below. Keep two parts if a third crowds the sound. |
+
 ## 1. Shared musical environment
 
 | Dimension | Phase 01 approach |
 |---|---|
-| Tonal world | E natural minor as the initial home environment; open E, B and G are especially useful resonant material when compatible. Establish the heard tonic by listening, not by pitch collection alone. |
+| Tonal world | E natural minor (Aeolian) as the initial home environment; open E, B and G are especially useful resonant material when compatible. Establish the heard tonic by listening, not by pitch collection alone. |
 | Harmonic vocabulary | Begin on an E pedal and implied/explicit Em. Introduce related backdrops when the gesture is comfortable, e.g. C or a Cmaj7 voicing, G and eventually D. These are available colors, not a mandatory progression. An example may use fixed harmony throughout. Specify actual sounding pitches when naming extended chords. |
 | Meter and tempo | 4/4; begin with quarter/eighth-note material at a relaxed personal tempo (roughly 60–72 BPM as a suggested starting experiment, not a requirement). Rhythm grows through placement, grouping, sustain and accent before density or speed. |
-| Voices | Bass and a recognizable upper motif first; middle voice added selectively. Layers can be explicit or implied through accent/register. No requirement that three voices sound constantly. |
+| Voices | First learn a low part and a recognizable upper motif, then add a middle part selectively. These locations specify the entry study only. Layers can be explicit or implied through accent/register. No requirement that three voices sound constantly. |
 | Physical geography | Standard tuning. Phase 01 uses Zone 1 (frets 0–4) in Weeks 1–4, then Zones 1–2 (Zone 2 frets 3–7) in Weeks 5–8. Shared frets 3–4 connect the zones. Open strings are available throughout. Zones 3–4 (frets 5–9 and 8–12) are deferred to Phase 02; Phase 03 integrates all four. |
 | Music-making | Small modular bass/upper/middle pattern families, with compatible variations and prepared transitions; short complete musical arcs from the beginning. |
 
@@ -52,20 +74,36 @@ Spend the first month in Zone 1, then a full month developing Zone 2 while retai
 
 ### Sprint 01 — Establish the musical world
 
+**Approved core harmony teaching:** E Aeolian home, root/third/fifth, chord versus bass and melody role. Hear Em→C (m8M) and C→Em (M4m) as a common-tone comparison after learning chord roots and the code. Keep original pieces in the E world.
+
+**Approved core rhythm teaching:** Quarter/eighth literacy, half and dotted-quarter durations, simple rests and ties; 4/4 Lap Map, ta / ta ka / ta ki ta / ta ka di mi, R0/R1, both son clave orientations, stop/hold/rest, reading and short echo drills. Transfer to the assigned motif and bass.
+
+**Musical learning evidence:** Hear the shared E/G and changed B/C; trace a new written rhythm and describe a chosen ending or placement. No additional required chord change in the score.
+
+**Optional excursions or later depth:** Mixed subdivisions, R2/R3 guitar extensions, other modes/rings and three-voice execution.
+
 **Week 1 — Establish and layer.** Learn the useful E-minor notes, open-string landmarks, local bass root/octave/fifth options, simple thumb pulse and a short upper motif. Practice clean note starts/ends and sustain. Learn a quarter/eighth grid, distinguishing attack, hold and rest. Hear/clap additive groupings and both son clave orientations without requiring full guitar coordination yet. Listen for which melody notes establish home or create color. Make an immediate miniature: repeat the seed, make one audible change, return.
 
 **Week 2 — Transform and internalize.** Build a few related motif variants and compare the same pitches with different rhythm or accent. Introduce 3+3+2 and its rotations at a playable pace. Observe stops and their relationship to attacks; start comparing the original Rhythm Code's preferences without treating them as mandatory. Select a short middle-voice idea if compatible; compare bass+melody against a fuller texture. Use guided ALTER to make a small complete journey; create at least one personal variation.
 
-**Teaching enrichment:** Connect the existing M/M-home seed to E-minor structural notes and F-sharp as a possible color/connecting tone. Compare beat (Ground) and offbeat (Air) with the existing R0/R1 placements, then listen to bass and melody separately and together. Keep all exact exercises, optional middle and four-/twelve-bar pieces unchanged. No additional required notes or harmonic changes.
+**Teaching enrichment:** Connect the existing M/M-home seed to E-minor structural notes and F-sharp as a possible color/connecting tone. Compare beat (Ground) and offbeat (Air) with the existing R0/R1 placements, then listen to bass and melody separately and together. Keep all exact exercises, optional middle and four-/twelve-bar pieces unchanged. Keep the miniature scores exactly as written. The revised main path teaches the in-world Em/C comparison in isolation and integrates notation, Lap Map and speech; the separate cross-ring excursions remain optional. All teaching fits the existing 14 suggested sessions.
 
 **Musical focus:** identity before complexity; a small familiar pattern can sustain a piece.  
 **Readiness:** maintain a comfortable pulse, play the seed and one related variant, and recover to a familiar gesture without unnecessary tension.
 
 ### Sprint 02 — Internalize and vary Zone 1
 
+**Approved core harmony teaching:** Build small Aeolian neighborhoods from Em→C and Am (m8M, m5m) and their returns (M4m, m7m); compare C triad with Cmaj7 actual sustain. Identify pillars and chord-relative roles.
+
+**Approved core rhythm teaching:** Two-beat A/B family: A=quarter, B=two eighths, AA AB BA BB. Read, speak, echo and alter one beat over Lap Map; revisit literal clave; teach harmonic rhythm as chord duration and anticipation versus offbeat.
+
+**Musical learning evidence:** Choose an in-mode move from memory and play/sing one common or moving tone. Read an unfamiliar two-beat example; vary one bar and reuse it in a local miniature.
+
+**Optional excursions or later depth:** Full simultaneous chord grips, exhaustive pattern study, systematic seventh chords.
+
 **Week 3 — Deepen familiar territory.** Stay within frets 0–4; revisit the seed, root/fifth/octave bass vocabulary and a few related melodic shapes. Practice both son clave orientations as single-pitch and accessible guitar patterns. Compare the same motif with changes of rhythmic grouping, accent and placement. Develop clean independent holds and releases; select a middle-voice response only if it improves the music.
 
-**Week 4 — Make the material your own.** Retain familiar patterns and introduce a simple changed harmonic backdrop (E to C support is one option). Listen to key-relative versus chord-relative function. Identify significant pillar notes at chord changes, starts, long/repeated notes and endings. Compare anticipation and an ordinary offbeat attack. Develop a complete miniature with a personal variant, presence change and satisfying return or closure, without adding fretboard territory.
+**Week 4 — Make the material your own.** Retain familiar patterns and introduce a simple changed harmonic backdrop (E to C support is one option). Listen to key-relative versus chord-relative function; identify the directed triad code when a pure triad pair is actually heard and contrast the Cmaj7 sonority when B continues ringing. Identify significant pillar notes at chord changes, starts, long/repeated notes and endings. Compare anticipation and an ordinary offbeat attack. Develop a complete miniature with a personal variant, presence change and satisfying return or closure, without adding fretboard territory.
 
 **Teaching enrichment:** Use selected local triad landmarks, including the open upper G–B–E group; compare one neighbor or ending at a time. Preserve E–G–B above changed E/C support to hear Em/Cmaj7, distinguish actual ringing notes, and vary the duration of a harmonic backdrop. Common-tone neighbors are options, not required progressions. Use a minimum playable version and optional development.
 
@@ -74,6 +112,14 @@ Spend the first month in Zone 1, then a full month developing Zone 2 while retai
 **Readiness:** recall a few useful local patterns, maintain pulse, make a deliberate variation and recover to familiar material.
 
 ### Sprint 03 — Introduce Zone 2 and connect
+
+**Approved core harmony teaching:** Map G, Am, Bm, C, D from Em (m3M, m5m, m7m, m8M, m10M). Hear and practice selected reversals. Introduce oblique, contrary and similar motion with two singing lines; compare selected inversions in the new zone.
+
+**Approved core rhythm teaching:** Three-beat A/B family (eight possibilities, choose a few). Distinguish three straight eighth units from three equal subdivisions of one beat through speech/tap listening; transfer familiar cells and complementary attacks while moving positions.
+
+**Musical learning evidence:** Hear a common tone, select a reachable in-mode destination, sing either line; generate a neighboring three-beat rhythm and preserve/recover the pulse.
+
+**Optional excursions or later depth:** Complex triplet guitar coordination, full three-voice counterpoint, remote routes.
 
 **Week 5 — Explore the new neighborhood.** Introduce frets 3–7 and shared frets 3–4. Locate useful melodic and harmonic landmarks, find alternate realizations of familiar motifs, and practice prepared shifts between Zones 1 and 2. Distinguish relocating a phrase from transposing its pitches. Maintain an open or local bass/reference when compatible; do not force simultaneous notes or awkward reaches.
 
@@ -86,6 +132,14 @@ Spend the first month in Zone 1, then a full month developing Zone 2 while retai
 **Readiness:** connect the zones comfortably at a slow pulse, retain a familiar motif through a change, and recover to a secure local gesture.
 
 ### Sprint 04 — Consolidate both zones and synthesize
+
+**Approved core harmony teaching:** Encounter all seven Aeolian triads (i Em, ii° F♯dim, ♭III G, iv Am, v Bm, ♭VI C, ♭VII D). Explain diminished-triad identity at listening depth; deepen selected movements, inversions and modal returns. Compare Em–Am–Em and Em–C–Em with fixed timing; keep a personal affect cue.
+
+**Approved core rhythm teaching:** Four-beat A/B family (16 possibilities, selected examples); quarter/eighth rests, ties and new written bars, short dictation, accent vs onset, both claves and role exchange.
+
+**Musical learning evidence:** Play an original two-zone journey and alternate section. Demonstrate one intentional harmonic route and one rhythm variation, with the upper or combined pattern carrying continuity when appropriate.
+
+**Optional excursions or later depth:** Systematic diminished/seventh harmony, exhaustive 16-bar drills and advanced ring explorations.
 
 **Week 7 — Develop musical evolution.** Stay in Zones 1–2. Consolidate local and horizontal patterns, compare selected stop-map placements and both clave orientations, and try an accent pattern inside a continuous eighth-note surface if comfortable. Develop repeated material through balance, tone, articulation, layer entrances/withdrawal and register. Compare a repeated motif over two harmonic contexts and vary an emotionally significant note. Make a build without requiring more speed.
 
@@ -131,10 +185,10 @@ By the end of Phase 01, the player should be able to demonstrate:
 
 Use comfortable execution, clear sound and musical understanding as readiness signals rather than arbitrary speed or volume targets. Eight weeks is a plan, not a deadline; extend any sprint where needed. Not all techniques are expected to be mastered at Phase 01 depth.
 
-**Readiness enrichment:** Identify a structural note and a meaningful neighbor or common tone, derive a small variation, and explain what remains recognizable. Listening and comfort govern. No new phase-exit mastery requirement is added.
+**Readiness enrichment:** Identify a structural note and a meaningful neighbor or common tone, derive a small variation, and explain what remains recognizable. Where a new harmonic backdrop is explored, name or demonstrate one familiar directional formula, hear home versus destination, and compare what the same melodic note means over the two chords. This is a contextual fluency indicator, not an additional compulsory outcome. Listening and comfort govern. No new phase-exit mastery requirement is added.
 
 **Daily instruction (approved 2026-12-13):** Every two-week sprint has fourteen suggested integrated sessions, learning and practice together. Introduce new concepts and course-specific symbols before application; preserve substantive teaching, optional deeper reading at the point of relevance, and exact musical examples. Reference and print views are secondary. The daily order is flexible in elapsed time: repeat or split sessions, take rest days, and retain physical comfort. No change to musical outcomes, zone boundaries or phase readiness.
 
 ## 7. Next deliverable
 
-Use the [Sprint 01 integrated daily manual v3.0](phase-01/sprint-01-daily-lessons.md) as the primary learning sequence. The [dependency audit](phase-01/sprint-01-sequencing-audit.md) maps all concepts, prior optional readings and figures to the correct day. The [exact syllabus v1.1](phase-01/sprint-01-establish.md), [topic guide v2.2](phase-01/sprint-01-teaching-guide.md) and [previous illustrated HTML reference](phase-01/sprint-01-learning-manual.html) remain available for lookup. The original bass family, motif and answer, rhythms, two complete miniatures and physical boundaries remain unchanged. Actual sequential website walkthrough and player feedback are outstanding; do not author detailed Sprint 02 exercises before learning from this work.
+Use the [Sprint 01 integrated daily manual v3.1](phase-01/sprint-01-daily-lessons.md) as the primary learning sequence. The [dependency audit](phase-01/sprint-01-sequencing-audit.md) maps all concepts, prior optional readings and figures to the correct day. The [exact syllabus v1.2](phase-01/sprint-01-establish.md), [topic guide v2.2](phase-01/sprint-01-teaching-guide.md) and [previous illustrated HTML reference](phase-01/sprint-01-learning-manual.html) remain available for lookup. The original bass family, motif and answer, rhythms, two complete miniatures and physical boundaries remain unchanged; the main lessons add foundational notation, spoken and harmonic teaching. The separate [optional creative excursions](phase-01/sprint-01-creative-excursions.md) demonstrate how to taste other rings without changing daily lesson content. Actual sequential website walkthrough and player feedback are outstanding; Use player feedback when authoring the next detailed sprint.

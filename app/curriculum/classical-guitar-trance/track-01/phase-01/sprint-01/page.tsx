@@ -11,10 +11,11 @@ export const metadata = metaFor(SPRINT)
 const CORE_OPTIONAL: [string, string, string][] = [
   ['Bass', 'B0 — open E2 on every beat (p)', 'B1 — E2, B2, E3, E2; B1 combined with the melody'],
   ['Melody', 'M (E4–G4–F♯4) and M-home (E4–G4–E4) on string 1 (m)', 'a instead of m; m/a alternation as a separate exercise'],
-  ['Rhythm', 'R0 (1, 2, 4) and R1 (1, &2, 4)', 'R2 and R3 rotations — clap or play on one note'],
-  ['Middle voice', '—', 'Open B3 with i on & of 1, released at & of 4'],
+  ['Rhythm', 'R0 (1, 2, 4) and R1 (1, &2, 4)', 'R2 and R3 rotations — clap or play on one note; mixed subdivisions'],
+  ['Rhythm reading', '4/4 Lap Map and spoken groups (ta / ta ka / ta ki ta / ta ka di mi); quarter, eighth, half and dotted-quarter values, simple rests and ties; fresh reading and short echo drills', 'Further companion explorations away from the guitar'],
+  ['Middle voice', '—', 'Open B3 with i on & of 1, released at & of 4; three-voice execution'],
   ['Clave', 'Clap or vocalize 3–2 and 2–3 son clave', 'A slow bass + single-note clave trial, only if comfortable'],
-  ['Emotional Map', 'Compare M and M-home endings over B0', 'Em versus Cmaj7 listening demonstration'],
+  ['Emotional Map and harmony', 'Compare M and M-home endings over B0; hear Em/G ↔ C/G (m8M, M4m) as a separate sequential listening/playing comparison — E and G stay, B moves to C', 'Em versus Cmaj7 listening demonstration; other modes and rings'],
   ['Pieces', 'Week 1 four-bar miniature; Week 2 12-bar Still Current', 'Alternative routes and endings; accent-only experiment'],
 ]
 
@@ -63,8 +64,9 @@ export default function Sprint01() {
             <li>Find the core bass and melody notes (E, B, G, F♯) in Zone 1 by their relationships, not a scale chart.</li>
             <li>Keep a recognizable pulse with the thumb while a melody attacks with or between bass notes.</li>
             <li>Distinguish attack from hold and rest, and hear how the same pitches change with placement (R0 versus R1).</li>
+            <li>Speak familiar groups over the 4/4 Lap Map, and read or echo a short unfamiliar rhythm written in the note values already taught.</li>
             <li>Clap or vocalize son clave in both orientations, and identify stops in the Rhythm Code sense.</li>
-            <li>Hear and describe how an ending (F♯ or E) changes the same motif, separating key-relative role from chord support.</li>
+            <li>Hear and describe how an ending (F♯ or E) changes the same motif, separating key-relative role from chord support; hear Em/G ↔ C/G keep E and G while B moves to C.</li>
             <li>Play a complete short journey, vary one choice deliberately, and recover to a simple E anchor if you lose your place.</li>
           </ul>
 

@@ -138,3 +138,37 @@ daily manual v3.0 `bfedc2c` (vendored) · Phase 01 v1.4 `4e971ee` (vendored) · 
 | Regression vs live | `/`, Ajourné (+weeks 1–2), semester-1, ted-greene, systems, musical-universe, materials identical; `/curriculum` differs only by tile wording |
 
 Fix made during verification: 40-character source blob ids in the manual preamble overflowed at 320/390 px; scoped `overflow-wrap` added. Evidence: `inventory-report.json`, `walkthrough-report.json`, `browser-report.json`, `shots-01d/`. No physical guitar validation claimed.
+
+---
+
+# Dec 18 revision — revised first two weeks and core notation graphics (2026-12-18)
+
+**Authority:** owner request slk-C0CEW04C30V-1797653507.897749; AMF `739ec7c8f4aa5c38c9873bc9dd6a75d7dda311e4` (`04-curriculum/classical-guitar-trance`). Same branch/worktree.
+**Custody found:** branch head `9d66584` (= remote); worktree clean; live `/srv/amf-site/current` = `4e8e302` (ancestor of head); no `.github/`, `core.hooksPath=/dev/null`; Actions untouched.
+
+## Inputs (exact copies; blob = upstream)
+
+| File | Version | Blob |
+|---|---|---|
+| sprint-01-daily-lessons.md | 3.1 | `c68bacb` |
+| sprint-01-establish.md | 1.2 — prose only; all 64 score-table/grid lines byte-identical to v1.1 (sha256 `415fe173…`) | `6e0c4ca` |
+| phase-01-foundations.md | 1.9 | `89cd5fd` |
+| phase-02-expansion.md / phase-03-creative-freedom.md | 1.5 / 1.5 | `4a96cce` / `b6c676e` |
+| sprint-01-teaching-guide.md | 2.2 unchanged | `bbe6ede` |
+| CGN-01…06.svg | notation library v1.0 → `public/cgts/sprint-01-notation/` | `099980d`, `0494ec3`, `ad7c751`, `be85756`, `609bce4`, `5fe849b` |
+
+PROVENANCE.json and `assets-provenance.json` (`notation_sprint01`: git blob, sha256, bytes) refreshed. Master plan v2.2, sequencing audit, frameworks, research and the rhythm/creative companions are not vendored; their links render as unlinked private citations. Publication holds unchanged (55 paths).
+
+## Changes
+
+- Daily manual v3.1 drives Days 1–14, week lists, Prev/Next and read-all (same renderer). All v3.0 score grids/TAB remain (319/319 lines present); Day 7 miniature and Day 13 Still Current tables unchanged; 35 readings on the same days; 8 topic chapters unchanged.
+- CGN-01…06 render at their authored inline places in the main lesson (outside optional readings, in Learn, before At the guitar): CGN-01 D1, CGN-02 D2 (follow-up D3), CGN-03 D5, CGN-04 D6, CGN-05 D9, CGN-06 D12. Labelled "Core notation illustration · CGN-NN" with title, authored alt text, intrinsic size, full-size link, solid frame, 600px readable minimum with sideways scroll on phones; anchors `fig-CGN-NN` (read-all `dN-fig-CGN-NN`). Reference figure index: 30 asset IDs + 4 diagrams, CGN rows linking to the actual day anchor (CGN-02 also Day 3).
+- Twelve-sprint progression is now parsed from the three revised outlines (core harmony, core rhythm, evidence, optional depth) — equal to master v2.2 §8 for all 12 rows. Journey shows harmony/rhythm per sprint and evidence/optional per sprint; Phase 01 cards show the same; phase summaries, harmony strand and Sprint 01 core/optional table aligned (Lap Map, spoken groups, notation/reading/echo, Em/G↔C/G core; Cmaj7 demo, R2/R3 guitar, mixed subdivisions, other rings optional). No later daily lessons added.
+
+## Verification (local production standalone)
+
+- `tsc` clean; build OK (the same 2 pre-existing warnings); `tests/cgts.test.mts` 26/26 (fixtures updated to the approved blobs; new CGN test; syllabus check now pins the unchanged score grid instead of the whole v1.1 file).
+- Inventory: 32/32 routes 200, invalid 404; 14 days, 35/35 readings; every daily text unit on day pages and read-all (1859/1859); CGN once each on the right day, before the guitar heading; read-all 6 CGN + 6 CGX, CGN anchors `d1/d2/d5/d6/d9/d12-fig-CGN-NN`; syllabus 334/334; 72 internal paths + anchors resolve; failures [].
+- Walkthrough Day 1→14: first use B0 D1; Lap Map, ta ka D1; M/R0, R0, ta ki ta, half note D2; M-home, m8M/M4m, C/G D4; R1, clave, dotted, tie D5; R2/R3, stop map D9; B1 D10; M-middle, Cmaj7 D11 — 0 violations; notation sequence exact, all images loaded, none optional.
+- Browser: 128 route×width checks 0 failures; keyboard/skip link, JS-off, print (35 readings), 200% zoom no overflow (journey evidence list fixed to stack). Visual inspection of all six CGN at 1440 and 320 (`docs/cgts-01/dec18/`).
+- Regression vs live: home, soundscape path + weeks 1–2, semester-1, ted-greene, systems, musical-universe, materials and `/curriculum` identical.
