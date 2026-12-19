@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parents[2]
 GUIDE = (ROOT / 'lib/cgts/source/sprint-01-teaching-guide.md').read_text()
 SYL = (ROOT / 'lib/cgts/source/sprint-01-establish.md').read_text()
 DAILY = (ROOT / 'lib/cgts/source/sprint-01-daily-lessons.md').read_text()
+ORIENTATION = (ROOT / 'lib/cgts/source/sprint-01-overviews.md').read_text()
 CH = '/curriculum/classical-guitar-trance'
 SP = CH + '/track-01/phase-01/sprint-01'
 ROUTES = [CH, CH + '/how-to-study', CH + '/journey', CH + '/track-01', CH + '/track-01/phase-01', SP, SP + '/week-1', SP + '/week-2'] + \
@@ -212,6 +213,60 @@ syl_missing = [u for u in syl_units if u not in ref.plain]
 report['syllabus_on_reference'] = {'units': len(syl_units), 'missing': syl_missing[:5], 'pre_blocks': ref.tags.get('pre', 0)}
 if syl_missing:
     report['failures'].append('syllabus text missing on reference')
+
+# ---- Orientation: every canonical section on its overview page and in the complete manual ----------------------
+orientation_parts = re.split(r'^## (.+) -----------------------------------------------------------------------------------------
+checked, ext = {}, set()
+for r, p in pages.items():
+    for href in p.links:
+        if href.startswith('http'):
+            ext.add(href)
+            continue
+        if href.startswith('#'):
+            if href[1:] not in p.ids:
+                report['failures'].append(f'{r}: dead fragment {href}')
+            continue
+        path, _, frag = href.partition('#')
+        if path not in checked:
+            st, b = get(path)
+            checked[path] = (st, parse(b).ids if st == 200 else set())
+        st, ids = checked[path]
+        if st != 200:
+            report['failures'].append(f'{r}: link {href} -> {st}')
+        elif frag and frag not in ids:
+            report['failures'].append(f'{r}: missing anchor {href}')
+report['links'] = {'internal_paths_checked': len(checked), 'external': sorted(ext)}
+report['totals'] = {'routes_200': sum(1 for v in report['routes'].values() if v == 200), 'chapters': len(report['chapters']),
+                    'deeper_readings_on_chapter_pages': total_details, 'days': len(report['days']),
+                    'deeper_readings_on_day_pages': sum(d['readings_page'] for d in report['days'])}
+for bad in [SP + '/day-15', SP + '/day-00', SP + '/day-1', SP + '/chapter-09', CH + '/track-02']:
+    st, _ = get(bad)
+    report['routes'][bad] = st
+    if st != 404:
+        report['failures'].append(f'{bad} -> {st} (expected 404)')
+print(json.dumps(report, indent=1, ensure_ascii=False))
+sys.exit(1 if report['failures'] else 0)
+, ORIENTATION, flags=re.M)
+orientation_sections = {orientation_parts[i]: orientation_parts[i + 1] for i in range(1, len(orientation_parts), 2)}
+orientation_routes = {
+    'Sprint overview': SP, 'Week 1 overview': SP + '/week-1', 'Week 1 review': SP + '/week-1',
+    'Week 2 overview': SP + '/week-2', 'Week 2 review': SP + '/week-2',
+}
+report['orientation'] = {}
+if set(orientation_sections) != set(orientation_routes):
+    report['failures'].append('orientation section inventory mismatch')
+for section, route in orientation_routes.items():
+    units = source_units(orientation_sections.get(section, ''))
+    page_missing = [u for u in units if u not in pages[route].plain]
+    manual_missing = [u for u in units if u not in ra.plain]
+    report['orientation'][section] = {'units': len(units), 'page_missing': page_missing[:3], 'manual_missing': manual_missing[:3]}
+    if not units or page_missing or manual_missing:
+        report['failures'].append(f'{section}: orientation content missing')
+expected_manual_order = ['sprint-overview', 'week-1-overview', 'day-1', 'day-7', 'week-1-review',
+                         'week-2-overview', 'day-8', 'day-14', 'week-2-review', 'source-notes']
+positions = [ra.raw.find(f'id="{ident}"') for ident in expected_manual_order]
+if -1 in positions or positions != sorted(set(positions)):
+    report['failures'].append('manual orientation out of order')
 
 # ---- Links and anchors -----------------------------------------------------------------------------------------
 checked, ext = {}, set()
