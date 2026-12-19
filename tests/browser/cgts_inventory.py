@@ -215,38 +215,7 @@ if syl_missing:
     report['failures'].append('syllabus text missing on reference')
 
 # ---- Orientation: every canonical section on its overview page and in the complete manual ----------------------
-orientation_parts = re.split(r'^## (.+) -----------------------------------------------------------------------------------------
-checked, ext = {}, set()
-for r, p in pages.items():
-    for href in p.links:
-        if href.startswith('http'):
-            ext.add(href)
-            continue
-        if href.startswith('#'):
-            if href[1:] not in p.ids:
-                report['failures'].append(f'{r}: dead fragment {href}')
-            continue
-        path, _, frag = href.partition('#')
-        if path not in checked:
-            st, b = get(path)
-            checked[path] = (st, parse(b).ids if st == 200 else set())
-        st, ids = checked[path]
-        if st != 200:
-            report['failures'].append(f'{r}: link {href} -> {st}')
-        elif frag and frag not in ids:
-            report['failures'].append(f'{r}: missing anchor {href}')
-report['links'] = {'internal_paths_checked': len(checked), 'external': sorted(ext)}
-report['totals'] = {'routes_200': sum(1 for v in report['routes'].values() if v == 200), 'chapters': len(report['chapters']),
-                    'deeper_readings_on_chapter_pages': total_details, 'days': len(report['days']),
-                    'deeper_readings_on_day_pages': sum(d['readings_page'] for d in report['days'])}
-for bad in [SP + '/day-15', SP + '/day-00', SP + '/day-1', SP + '/chapter-09', CH + '/track-02']:
-    st, _ = get(bad)
-    report['routes'][bad] = st
-    if st != 404:
-        report['failures'].append(f'{bad} -> {st} (expected 404)')
-print(json.dumps(report, indent=1, ensure_ascii=False))
-sys.exit(1 if report['failures'] else 0)
-, ORIENTATION, flags=re.M)
+orientation_parts = re.split(r'^## (.+)$', ORIENTATION, flags=re.M)
 orientation_sections = {orientation_parts[i]: orientation_parts[i + 1] for i in range(1, len(orientation_parts), 2)}
 orientation_routes = {
     'Sprint overview': SP, 'Week 1 overview': SP + '/week-1', 'Week 1 review': SP + '/week-1',
