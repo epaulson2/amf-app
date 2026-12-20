@@ -3,7 +3,7 @@ JS-off reading, 200% zoom, print). Uses the repo's existing Playwright environme
 
   ~/queen-city-redline/.venv-crawl4ai/bin/python tests/browser/cgts_browser.py http://127.0.0.1:3391 OUT_DIR
 """
-import json, sys
+import json, re, sys
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
@@ -11,9 +11,11 @@ BASE, OUT = sys.argv[1].rstrip('/'), Path(sys.argv[2])
 OUT.mkdir(parents=True, exist_ok=True)
 CH = '/curriculum/classical-guitar-trance'
 SP = CH + '/track-01/phase-01/sprint-01'
+ROOT = Path(__file__).resolve().parents[2]
+PUBLISHED = sorted(int(f['file'][9:11]) for f in json.loads((ROOT / 'lib/cgts/source/PROVENANCE.json').read_text())['files'] if re.match(r'^learning-\d\d\.md$', f['file']))
 ROUTES = [CH, CH + '/how-to-study', CH + '/journey', CH + '/track-01', CH + '/track-01/phase-01', SP, SP + '/week-1', SP + '/week-2'] + \
          [f'{SP}/day-{i:02d}' for i in range(1, 15)] + [f'{SP}/chapter-0{i}' for i in range(1, 9)] + [SP + '/reference', SP + '/read-all'] + \
-    [SP + '/learn', SP + '/learn/lesson-01', SP + '/practice', SP + '/practice/read-all'] + [f'{SP}/practice/lesson-{i:02d}' for i in range(1, 15)]
+    [SP + '/learn', SP + '/learn/read-all'] + [f'{SP}/learn/lesson-{n:02d}' for n in PUBLISHED] + [SP + '/practice', SP + '/practice/read-all'] + [f'{SP}/practice/lesson-{i:02d}' for i in range(1, 15)]
 REGRESSION = ['/', '/curriculum', '/curriculum/soundscape-path', '/curriculum/soundscape-path/week-1', '/curriculum/semester-1', '/ted-greene']
 WIDTHS = [(1440, 900), (1024, 768), (390, 844), (320, 640)]
 name = lambda r: (r.replace(CH, 'cgts').strip('/').replace('/', '_') or 'root')
@@ -174,6 +176,12 @@ with sync_playwright() as pw:
     page.goto(BASE + SP + '/practice/read-all', wait_until='networkidle')
     page.emulate_media(media='print')
     report['print_practice_all'] = page.evaluate("[...document.querySelectorAll('.cg-deeper')].filter(d => d.open).length")
+    page.emulate_media(media='screen')
+    page.goto(BASE + SP + '/learn/read-all', wait_until='networkidle')
+    page.emulate_media(media='print')
+    report['print_learning_all'] = page.evaluate("({ open: [...document.querySelectorAll('.cg-deeper')].filter(d => d.open).length, total: document.querySelectorAll('.cg-deeper').length, listen: [...document.querySelectorAll('.cg-listen')].every(e => getComputedStyle(e).display === 'none'), side: getComputedStyle(document.querySelector('.cg-frame__side')).display })")
+    if report['print_learning_all']['open'] != report['print_learning_all']['total'] or not report['print_learning_all']['listen'] or report['print_learning_all']['side'] != 'none':
+        report['failures'].append({'print': 'learning_read_all'})
     if report['print_practice_all'] != 35:
         report['failures'].append({'print': 'practice_read_all'})
     ctx.close()
@@ -183,6 +191,6 @@ with sync_playwright() as pw:
 summary = {'pages_checked': len(report['pages']), 'failures': len(report['failures']), 'keyboard': report['keyboard'], 'print': report['print'],
            'zoom200': report['zoom200'], 'js_off_ok': all(v.get('status') == 200 for k, v in report['js_off'].items() if isinstance(v, dict) and k.startswith('/')),
            'js_off_disclosure': report['js_off'].get('native_disclosure_opens'), 'js_off_learning_01': report['js_off'].get('learning_01'),
-           'print_learning_01': report.get('print_learning_01'), 'print_practice_all_open': report.get('print_practice_all'), 'failure_list': report['failures'][:10]}
+           'print_learning_01': report.get('print_learning_01'), 'print_practice_all_open': report.get('print_practice_all'), 'print_learning_all': report.get('print_learning_all'), 'failure_list': report['failures'][:10]}
 print(json.dumps(summary, indent=1))
 sys.exit(1 if report['failures'] else 0)

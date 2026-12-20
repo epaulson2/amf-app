@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { Breadcrumbs, Content, Masthead, PrevNext, SprintFrame } from '@/components/cgts/Shell'
-import { BASE, CHANNEL_NAME, days, isLearningPublished, LEARN, learnHref, PHASE, PRACTICE, practiceHref, SPRINT, TRACK } from '@/lib/cgts/registry'
+import { BASE, CHANNEL_NAME, days, isLearningPublished, LEARN, learnHref, learningStatus, PHASE, PRACTICE, practiceHref, SPRINT, TRACK } from '@/lib/cgts/registry'
 import { metaFor } from '@/lib/cgts/meta'
 
 export const dynamic = 'force-static'
@@ -26,12 +26,13 @@ export default function LearningIndex() {
             re-reading the lesson.
           </p>
           <p className="cg-note">
-            <strong>What is published now.</strong> Lesson 1 is the first complete textbook lesson. Lessons 2–14 of the
-            textbook are being written and are not yet published. Until each appears, its Practice session keeps its own
-            integrated explanation, so the whole sprint can be studied and played today.
+            <strong>What is published now.</strong> {learningStatus().text}{learningStatus().all
+              ? ' Each lesson has its matching Practice session, and the whole sprint can also be read on one page.'
+              : ' Until each appears, its Practice session keeps its own integrated explanation, so the whole sprint can be studied and played today.'}
           </p>
           <div className="cg-actions">
             <Link className="cg-btn cg-btn--primary" href={learnHref(1)}>Read Lesson 1 →</Link>
+            <Link className="cg-btn" href={`${LEARN}/read-all`}>All Learning lessons on one page</Link>
             <Link className="cg-btn" href={PRACTICE}>Practice index</Link>
           </div>
           {([1, 2] as const).map(w => (
@@ -52,9 +53,9 @@ export default function LearningIndex() {
             </section>
           ))}
           <p className="cg-note">
-            To print Lesson 1, open it and use your browser’s Print command; the whole lesson prints with its figures (open
-            any check you want printed). The <Link href={`${SPRINT}/read-all`}>complete manual</Link> prints Lesson 1 with every
-            check and reading open, together with all fourteen practice sessions.
+            To print one lesson, open it and use your browser’s Print command; it prints with its figures (open any check you
+            want printed). <Link href={`${LEARN}/read-all`}>All Learning lessons on one page</Link> prints every lesson with its
+            checks open; the <Link href={`${SPRINT}/read-all`}>complete manual</Link> adds all fourteen Practice sessions.
           </p>
           <PrevNext prev={{ label: 'Sprint 01 overview', href: SPRINT }} next={{ label: `Lesson 1 — ${ds[0].title}`, href: learnHref(1) }} />
         </Content>

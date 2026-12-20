@@ -10,7 +10,7 @@ import type { Block } from '@/lib/cgts/source'
 import { FIGURE_BY_ID, inlineFigureId, STATUS_LABEL } from '@/lib/cgts/figures'
 import { FigureView } from './Figure'
 import { ListenStation } from './Listen'
-import { LESSON1_FIGURES, lessonFigureSrc, STATIONS } from '@/lib/cgts/learning'
+import { lessonFigureSrc, lessonMeta } from '@/lib/cgts/learning'
 
 function SourceLink({ href = '', children }: ComponentProps<'a'>) {
   const m = mapHref(href)
@@ -80,7 +80,7 @@ function H({ level, id, children }: { level: number; id: string; children: React
  * Render blocks. `offset` maps source heading levels to page levels (source ### → page h(3 + offset)).
  * Readings and excerpts nest one or two levels deeper. `openAll` opens every reading (full manual / print).
  */
-export function Blocks({ blocks, offset, openAll = false, figurePrefix = '', daily = false }: { blocks: Block[]; offset: number; openAll?: boolean; figurePrefix?: string; daily?: boolean }) {
+export function Blocks({ blocks, offset, openAll = false, figurePrefix = '', daily = false, lesson }: { blocks: Block[]; offset: number; openAll?: boolean; figurePrefix?: string; daily?: boolean; lesson?: number }) {
   return (
     <>
       {blocks.map((b, i) => {
@@ -94,7 +94,7 @@ export function Blocks({ blocks, offset, openAll = false, figurePrefix = '', dai
               <details key={i} id={b.id} className="cg-deeper" open={openAll || undefined}>
                 <summary><span className="cg-deeper__kicker">Deeper study · optional</span><span className="cg-deeper__title">{b.summary}</span></summary>
                 <div className="cg-deeper__body">
-                  <Blocks blocks={b.blocks} offset={offset + 1} openAll={openAll} figurePrefix={figurePrefix} daily={daily} />
+                  <Blocks blocks={b.blocks} offset={offset + 1} openAll={openAll} figurePrefix={figurePrefix} daily={daily} lesson={lesson} />
                 </div>
               </details>
             )
@@ -110,14 +110,16 @@ export function Blocks({ blocks, offset, openAll = false, figurePrefix = '', dai
             )
           }
           case 'listen': {
-            const st = STATIONS[b.example]
-            if (!st) throw new Error(`CGTS: unknown listening station ${b.example}`)
+            if (!lesson) throw new Error('CGTS: listening station outside a Learning lesson')
+            const st = lessonMeta(lesson).stations[b.example]
+            if (!st) throw new Error(`CGTS: Lesson ${lesson} has no listening station ${b.example}`)
             return <ListenStation key={i} id={`${figurePrefix}listen-${b.example}`} station={st} />
           }
           case 'lfig': {
-            const f = LESSON1_FIGURES[b.key]
-            if (!f) throw new Error(`CGTS: unknown lesson figure ${b.key}`)
-            const src = lessonFigureSrc(b.src)
+            if (!lesson) throw new Error('CGTS: lesson figure outside a Learning lesson')
+            const f = lessonMeta(lesson).figures[b.key]
+            if (!f) throw new Error(`CGTS: Lesson ${lesson} has no figure ${b.key}`)
+            const src = lessonFigureSrc(lesson, b.src)
             return (
               <figure key={i} id={b.id} className="cg-lfig">
                 <div className="cg-lfig__media" tabIndex={0} role="region" aria-label={`${f.title} — scrolls sideways on narrow screens`}>
@@ -135,7 +137,7 @@ export function Blocks({ blocks, offset, openAll = false, figurePrefix = '', dai
             return (
               <aside key={i} className="cg-excerpt" aria-labelledby={b.id}>
                 <p className="cg-excerpt__label" id={b.id}>{b.label}</p>
-                <Blocks blocks={b.blocks} offset={offset + 2} openAll={openAll} figurePrefix={figurePrefix} daily={daily} />
+                <Blocks blocks={b.blocks} offset={offset + 2} openAll={openAll} figurePrefix={figurePrefix} daily={daily} lesson={lesson} />
               </aside>
             )
         }

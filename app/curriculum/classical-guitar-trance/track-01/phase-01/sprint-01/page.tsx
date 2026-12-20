@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { Breadcrumbs, Content, Masthead, PrevNext, SprintFrame } from '@/components/cgts/Shell'
 import { Blocks } from '@/components/cgts/Prose'
-import { BASE, CHANNEL_NAME, days, isLearningPublished, LEARN, learnHref, PHASE, PRACTICE, practiceHref, SPRINT, syllabusExcerpt, TRACK } from '@/lib/cgts/registry'
+import { BASE, CHANNEL_NAME, days, isLearningPublished, LEARN, learnHref, learningStatus, PHASE, PRACTICE, practiceHref, SPRINT, syllabusExcerpt, TRACK } from '@/lib/cgts/registry'
 import { metaFor } from '@/lib/cgts/meta'
 import { orientationBlocks, parseBlocks, Slugger, splitDaily } from '@/lib/cgts/source'
 
@@ -41,7 +41,7 @@ export default function Sprint01() {
             <div className="cg-entry__card">
               <p className="cg-entry__k">Learning · textbook</p>
               <p className="cg-entry__t"><Link href={learnHref(1)}>{`Lesson 1 — ${ds[0].title}`}</Link></p>
-              <p>The ideas, sources, worked examples and listening behind the first session. Lessons 2–14 of the textbook are not yet published.</p>
+              <p>The ideas, sources, worked examples and listening behind each session, taught before you play. {learningStatus().text}</p>
               <p><Link href={LEARN}>Learning index</Link></p>
             </div>
             <div className="cg-entry__card">
@@ -89,8 +89,7 @@ export default function Sprint01() {
           </p>
           <p>
             A lesson number is a learning session, not a calendar day. Read first and then play, alternate, or split a
-            lesson across several sittings. Learning · Lesson 1 is published; the textbook for Lessons 2–14 is still being
-            written, and until each appears, its Practice session keeps the explanation it has always had.
+            lesson across several sittings. {learningStatus().text}{learningStatus().all ? '' : ' Until a Learning lesson appears, its Practice session keeps the explanation it has always had.'}
           </p>
           <h2 className="cg-h cg-h2" id="sessions">The fourteen lessons</h2>
           {([1, 2] as const).map(w => (

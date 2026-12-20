@@ -15,7 +15,10 @@ GUIDE = (ROOT / 'lib/cgts/source/sprint-01-teaching-guide.md').read_text()
 SYL = (ROOT / 'lib/cgts/source/sprint-01-establish.md').read_text()
 DAILY = (ROOT / 'lib/cgts/source/sprint-01-daily-lessons.md').read_text()
 ORIENTATION = (ROOT / 'lib/cgts/source/sprint-01-overviews.md').read_text()
-LESSON1 = (ROOT / 'lib/cgts/source/learning-01.md').read_text()
+PROV = json.loads((ROOT / 'lib/cgts/source/PROVENANCE.json').read_text())
+PUBLISHED = sorted(int(f['file'][9:11]) for f in PROV['files'] if re.match(r'^learning-\d\d\.md$', f['file']))
+LESSONS = {n: (ROOT / f'lib/cgts/source/learning-{n:02d}.md').read_text() for n in PUBLISHED}
+LMETA = {n: json.loads((ROOT / f'lib/cgts/source/learning-{n:02d}.meta.json').read_text()) for n in PUBLISHED}
 
 
 def pandoc_to_md(md):
@@ -37,7 +40,7 @@ CH = '/curriculum/classical-guitar-trance'
 SP = CH + '/track-01/phase-01/sprint-01'
 ROUTES = [CH, CH + '/how-to-study', CH + '/journey', CH + '/track-01', CH + '/track-01/phase-01', SP, SP + '/week-1', SP + '/week-2'] + \
          [f'{SP}/day-{i:02d}' for i in range(1, 15)] + [f'{SP}/chapter-0{i}' for i in range(1, 9)] + [SP + '/reference', SP + '/read-all'] + \
-    [SP + '/learn', SP + '/learn/lesson-01', SP + '/practice', SP + '/practice/read-all'] + [f'{SP}/practice/lesson-{i:02d}' for i in range(1, 15)]
+    [SP + '/learn', SP + '/learn/read-all'] + [f'{SP}/learn/lesson-{n:02d}' for n in PUBLISHED] + [SP + '/practice', SP + '/practice/read-all'] + [f'{SP}/practice/lesson-{i:02d}' for i in range(1, 15)]
 
 
 def get(path):
@@ -220,8 +223,9 @@ report['read_all'] = {'details': ra.tags.get('details', 0) - 1, 'details_open': 
                       'text_missing_count': len(ra_missing), 'figures': ra.tags.get('figure', 0)}
 # Combined manual: the 35 daily readings plus Learning · Lesson 1's 8 checks/deeper study, all open.
 report['read_all']['daily_readings'] = len(re.findall(r'<details[^>]*id="d\d+-', ra_body))
-report['read_all']['lesson_checks'] = len(re.findall(r'<details[^>]*id="l1-', ra_body))
-if report['read_all']['daily_readings'] != 35 or report['read_all']['lesson_checks'] != 8 or report['read_all']['details'] != 43 or open_details < 43 or ra_missing or report['read_all']['notation_anchors'] != ['d1-fig-CGN-01', 'd12-fig-CGN-06', 'd2-fig-CGN-02', 'd5-fig-CGN-03', 'd6-fig-CGN-04', 'd9-fig-CGN-05']:
+report['read_all']['lesson_checks'] = len(re.findall(r'<details[^>]*id="l\d+-', ra_body))
+lesson_checks = sum(len(re.findall(r'^<details>$', LESSONS[n], flags=re.M)) for n in PUBLISHED)
+if report['read_all']['daily_readings'] != 35 or report['read_all']['lesson_checks'] != lesson_checks or report['read_all']['details'] != 35 + lesson_checks or open_details < 35 + lesson_checks or ra_missing or report['read_all']['notation_anchors'] != ['d1-fig-CGN-01', 'd12-fig-CGN-06', 'd2-fig-CGN-02', 'd5-fig-CGN-03', 'd6-fig-CGN-04', 'd9-fig-CGN-05']:
     report['failures'].append('read-all inventory mismatch')
 notes = source_units(GUIDE.split('## Source notes and scope')[1])
 ref = pages[SP + '/reference']
@@ -271,29 +275,37 @@ for n, title, body in daily_days():
     miss = [u for u in units if u not in pr.plain]
     rec = {'n': n, 'units': len(units), 'missing': miss[:3], 'h1': f'Practice · Lesson {n} — {title}' in pr.plain,
            'readings': pr.tags.get('details', 0) - 1, 'legacy_same_main': dy.raw.count('cg-deeper') == pr.raw.count('cg-deeper'),
-           'learning_link': (f'{SP}/learn/lesson-{n:02d}' in pr.raw) if n == 1 else ('not yet published' in pr.plain)}
+           'learning_link': (f'{SP}/learn/lesson-{n:02d}' in pr.raw) if n in PUBLISHED else ('not yet published' in pr.plain)}
     report['practice'].append(rec)
     if miss or not rec['h1'] or not rec['legacy_same_main'] or not rec['learning_link']:
         report['failures'].append(f'practice {n} mismatch')
-l1 = pages[SP + '/learn/lesson-01']
-lesson_body = pandoc_to_md(LESSON1.split('\n', 3)[3])
-l_units = source_units(lesson_body)
-l_missing = [u for u in l_units if u not in l1.plain]
-ra_l_missing = [u for u in l_units if u not in ra.plain]
 pra = pages[SP + '/practice/read-all']
-report['learning_1'] = {'units': len(l_units), 'missing': l_missing[:5], 'manual_missing': ra_l_missing[:5],
-                        'figures': l1.raw.count('class="cg-lfig"'), 'stations': l1.raw.count('class="cg-listen"'),
-                        'checks': l1.tags.get('details', 0) - 1, 'practice_link_top': l1.raw.find(f'{SP}/practice/lesson-01') < l1.raw.find('id="anchor"'),
-                        'practice_read_all_has_no_learning': 'id="learning-1"' not in pra.raw,
-                        'practice_read_all_units_missing': len([u for _, _, b in daily_days() for u in source_units(b) if u not in pra.plain])}
-L = report['learning_1']
-if l_missing or ra_l_missing or L['figures'] != 11 or L['stations'] != 3 or L['checks'] != 8 or not L['practice_link_top'] \
-        or not L['practice_read_all_has_no_learning'] or L['practice_read_all_units_missing']:
-    report['failures'].append('learning lesson 1 inventory mismatch')
+lra = pages[SP + '/learn/read-all']
+report['learning'] = {}
+for n in PUBLISHED:
+    lp = pages[f'{SP}/learn/lesson-{n:02d}']
+    units = source_units(pandoc_to_md(LESSONS[n].split('\n', 3)[3]))
+    rec = {'units': len(units), 'missing': [u for u in units if u not in lp.plain][:5],
+           'manual_missing': [u for u in units if u not in ra.plain][:5], 'learning_manual_missing': [u for u in units if u not in lra.plain][:5],
+           'figures': lp.raw.count('class="cg-lfig"'), 'figures_meta': len(LMETA[n]['figures']),
+           'stations': lp.raw.count('class="cg-listen"'), 'stations_meta': len(LMETA[n]['stations']),
+           'checks': lp.tags.get('details', 0) - 1, 'checks_src': len(re.findall(r'^<details>$', LESSONS[n], flags=re.M)),
+           'practice_link_top': 0 <= lp.raw.find(f'{SP}/practice/lesson-{n:02d}') < lp.raw.find('class="cg-ontoc"')}
+    report['learning'][n] = rec
+    if rec['missing'] or rec['manual_missing'] or rec['learning_manual_missing'] or rec['figures'] != rec['figures_meta'] \
+            or rec['stations'] != rec['stations_meta'] or rec['checks'] != rec['checks_src'] or not rec['practice_link_top']:
+        report['failures'].append(f'learning lesson {n} inventory mismatch')
+report['learning_views'] = {'practice_read_all_has_no_learning': 'id="learning-1"' not in pra.raw,
+                            'practice_read_all_units_missing': len([u for _, _, b in daily_days() for u in source_units(b) if u not in pra.plain]),
+                            'learning_read_all_has_no_practice': 'id="day-1"' not in lra.raw,
+                            'learning_read_all_lessons': len(re.findall(r'<section[^>]*aria-labelledby="learning-\d+"', lra.raw))}
+V = report['learning_views']
+if not V['practice_read_all_has_no_learning'] or V['practice_read_all_units_missing'] or not V['learning_read_all_has_no_practice'] or V['learning_read_all_lessons'] != len(PUBLISHED):
+    report['failures'].append('continuous view mismatch')
 li = pages[SP + '/learn']
 report['learning_index'] = {'lesson_links': sorted(set(re.findall(r'href="(' + re.escape(SP) + r'/learn/lesson-\d\d)', li.raw))),
                             'not_yet_published': li.plain.count('Not yet published')}
-if report['learning_index']['lesson_links'] != [SP + '/learn/lesson-01'] or report['learning_index']['not_yet_published'] != 13:
+if report['learning_index']['lesson_links'] != [f'{SP}/learn/lesson-{n:02d}' for n in PUBLISHED] or report['learning_index']['not_yet_published'] != 14 - len(PUBLISHED):
     report['failures'].append('learning index publication state')
 
 # ---- Links and anchors -----------------------------------------------------------------------------------------
@@ -320,7 +332,7 @@ report['links'] = {'internal_paths_checked': len(checked), 'external': sorted(ex
 report['totals'] = {'routes_200': sum(1 for v in report['routes'].values() if v == 200), 'chapters': len(report['chapters']),
                     'deeper_readings_on_chapter_pages': total_details, 'days': len(report['days']),
                     'deeper_readings_on_day_pages': sum(d['readings_page'] for d in report['days'])}
-for bad in [SP + '/day-15', SP + '/day-00', SP + '/day-1', SP + '/chapter-09', CH + '/track-02', SP + '/learn/lesson-02', SP + '/learn/lesson-14', SP + '/practice/lesson-15', SP + '/practice/lesson-00', SP + '/practice/day-01']:
+for bad in [SP + '/day-15', SP + '/day-00', SP + '/day-1', SP + '/chapter-09', CH + '/track-02', SP + '/learn/lesson-15', SP + '/learn/lesson-00'] + [f'{SP}/learn/lesson-{n:02d}' for n in range(1, 15) if n not in PUBLISHED][:2] + [SP + '/practice/lesson-15', SP + '/practice/lesson-00', SP + '/practice/day-01']:
     st, _ = get(bad)
     report['routes'][bad] = st
     if st != 404:

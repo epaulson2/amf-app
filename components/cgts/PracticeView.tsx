@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { Breadcrumbs, Content, Masthead, PrevNext, SprintFrame, StreamSwitch } from './Shell'
 import { Blocks, Md } from './Prose'
 import { BASE, CHANNEL_NAME, dayBlocks, days, isLearningPublished, LEARN, learnHref, PHASE, PRACTICE, practiceHref, SPRINT, TRACK } from '@/lib/cgts/registry'
-import { LESSON1_LINKS } from '@/lib/cgts/learning'
+import { lessonMeta } from '@/lib/cgts/learning'
 import type { Block } from '@/lib/cgts/source'
 
 export function outline(blocks: Block[]) {
@@ -50,11 +50,9 @@ export function PracticeView({ n, legacy = false }: { n: number; legacy?: boolea
             {learning ? (
               <>
                 <p><strong>Review the textbook:</strong> <Link href={learnHref(n)}>{`Learning · Lesson ${n} — ${d.title}`}</Link> explains everything this session uses, with sources, worked examples and listening.</p>
-                {n === 1 && (
-                  <p className="cg-pair__links">Concepts:{' '}
-                    {LESSON1_LINKS.toLearning.map((l, i) => <span key={l.anchor}>{i ? ' · ' : ''}<Link href={`${learnHref(1)}#${l.anchor}`}>{l.label}</Link></span>)}
-                  </p>
-                )}
+                <p className="cg-pair__links">Concepts:{' '}
+                  {lessonMeta(n).links.toLearning.map((l, i) => <span key={l.anchor}>{i ? ' · ' : ''}<Link href={`${learnHref(n)}#${l.anchor}`}>{l.label}</Link></span>)}
+                </p>
               </>
             ) : (
               <p>

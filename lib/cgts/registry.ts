@@ -2,7 +2,7 @@
 // chapter composition (guide text + placed figures + syllabus excerpts) and source-link mapping. Pages, navigation, the full manual and the tests all
 // read from here.
 import { FIGURE_BY_ID, PLACEMENTS, type Placement } from './figures'
-import { parseBlocks, readSource, Slugger, splitDaily, splitGuide, type Block } from './source'
+import { parseBlocks, readSource, Slugger, splitDaily, splitGuide, vendoredLessons, type Block } from './source'
 
 export const BASE = '/curriculum/classical-guitar-trance'
 export const TRACK = `${BASE}/track-01`
@@ -17,9 +17,18 @@ export const PRACTICE = `${SPRINT}/practice`
 const two = (n: number) => String(n).padStart(2, '0')
 export const learnHref = (n: number) => `${LEARN}/lesson-${two(n)}`
 export const practiceHref = (n: number) => `${PRACTICE}/lesson-${two(n)}`
-/** Learning lessons with an authored, published textbook page. Later lessons are shown as not yet published. */
-export const PUBLISHED_LEARNING = [1] as const
-export const isLearningPublished = (n: number) => (PUBLISHED_LEARNING as readonly number[]).includes(n)
+/** Learning lessons with an authored, published textbook page = those whose source is vendored. Any others are
+ * shown honestly as not yet published (no empty pages). */
+export const publishedLearning = () => vendoredLessons()
+export const isLearningPublished = (n: number) => vendoredLessons().includes(n)
+/** Plain-language publication status of the Learning stream, e.g. "Lessons 1–4 are published; Lessons 5–14 are not yet published." */
+export function learningStatus(): { all: boolean; text: string } {
+  const pub = vendoredLessons(), total = splitDaily().days.length
+  const missing = Array.from({ length: total }, (_, i) => i + 1).filter(n => !pub.includes(n))
+  const span = (xs: number[]) => (xs.length === 1 ? `Lesson ${xs[0]}` : `Lessons ${xs[0]}–${xs[xs.length - 1]}`)
+  if (!missing.length) return { all: true, text: `All ${total} Learning lessons are published.` }
+  return { all: false, text: `${span(pub)} ${pub.length === 1 ? 'is' : 'are'} published; ${missing.length === 1 ? `Lesson ${missing[0]} is` : `${missing.length} later lessons are`} not yet published.` }
+}
 
 // ---------------------------------------------------------------------------------------------------------------
 // Chapters
@@ -116,6 +125,10 @@ export function mapHref(href: string): MappedLink {
   if (base === 'sprint-01-teaching-guide.md') return { kind: 'internal', href: SPRINT }
   if (base === 'sprint-01-learning-manual.html') return { kind: 'internal', href: `${SPRINT}/read-all` }
   if (base === 'phase-01-foundations.md') return { kind: 'internal', href: PHASE }
+  // Another Learning lesson (canonical sibling directory day-NN-textbook/lesson.md).
+  const lt = /(?:^|\/)day-(\d\d)-textbook\/lesson\.md$/.exec(file)
+  if (lt) return { kind: 'internal', href: `${learnHref(Number(lt[1]))}${hash ? `#${hash}` : ''}` }
+  if (base === 'sprint-01-overviews.md') return { kind: 'internal', href: SPRINT }
   if (base === 'sprint-01-daily-lessons.md') {
     const d = /^day-(\d\d)--/.exec(hash ?? '')
     return { kind: 'internal', href: d ? practiceHref(Number(d[1])) : SPRINT }
@@ -220,7 +233,8 @@ export function routes(): RouteMeta[] {
     { path: `${SPRINT}/week-2`, title: 'Week 2 — Transform and internalize', description: 'Days 8–14 of Sprint 01: transform the groove, the Rhythm Code, a moving bass, harmonic context and the 12-bar Still Current.' },
     ...days().map(d => ({ path: d.legacy, title: `Practice · Lesson ${d.n} — ${d.title} (former Day ${d.n} address)`, description: d.objective })),
     { path: LEARN, title: 'Learning — Sprint 01 textbook', description: 'The Learning stream of Sprint 01: the complete textbook Lesson 1 and the publication status of Lessons 2–14.' },
-    ...PUBLISHED_LEARNING.map(n => ({ path: learnHref(n), title: `Learning · Lesson ${n} — ${days()[n - 1].title}`, description: `Textbook lesson ${n}: the concepts, sources, worked examples and listening behind Practice ${n}.` })),
+    ...publishedLearning().map(n => ({ path: learnHref(n), title: `Learning · Lesson ${n} — ${days()[n - 1].title}`, description: `Textbook lesson ${n}: the concepts, sources, worked examples and listening behind Practice ${n}.` })),
+    { path: `${LEARN}/read-all`, title: 'Learning — all published textbook lessons on one page', description: 'Every published Sprint 01 Learning lesson in order, with every check and expansion open, for continuous reading or printing.' },
     { path: PRACTICE, title: 'Practice — Sprint 01 workbook', description: 'The Practice stream of Sprint 01: all fourteen practice sessions with exact music, exercises and creative reflection.' },
     { path: `${PRACTICE}/read-all`, title: 'Practice — all fourteen sessions on one page', description: 'Sprint and week orientation, the fourteen Sprint 01 practice sessions and both week reviews, every optional reading open.' },
     ...days().map(d => ({ path: practiceHref(d.n), title: `Practice · Lesson ${d.n} — ${d.title}`, description: d.objective })),

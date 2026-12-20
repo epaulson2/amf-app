@@ -1,0 +1,533 @@
+{
+ "lesson": 1,
+ "note": "Presentation data for the locked Lesson 1 (captions and listening stations as in render.py at c639d0f; stations re-expressed in the shared event format, identical sound). lesson.md is unchanged.",
+ "figures": {
+  "fig-anchor": {
+   "title": "Repetition and change",
+   "file": "anchor.svg",
+   "width": 720,
+   "height": 246,
+   "caption": "Four bars. The third becomes quieter, but the pitch and attack positions remain the same."
+  },
+  "fig-hierarchy": {
+   "title": "Metric hierarchy in four-four",
+   "file": "hierarchy.svg",
+   "width": 720,
+   "height": 312,
+   "caption": "Metric hierarchy: one bar, two groups, four beats, eight subdivisions."
+  },
+  "fig-attack": {
+   "title": "Attack, hold and rest",
+   "file": "attack-hold-rest.svg",
+   "width": 720,
+   "height": 300,
+   "caption": "The same grid can carry a hold, a reattack, or silence."
+  },
+  "fig-lap": {
+   "title": "The CGTS simplified Lap Map",
+   "file": "lap.svg",
+   "width": 720,
+   "height": 362,
+   "caption": "Learner’s perspective. Our simplified 4/4 map, not the original source diagram."
+  },
+  "fig-spoken": {
+   "title": "Speak the grid; play the beats",
+   "file": "spoken.svg",
+   "width": 720,
+   "height": 267,
+   "caption": "Eight spoken units; four guitar attacks. Keep both in the same meter."
+  },
+  "fig-values": {
+   "title": "Quarter and eighth notes",
+   "file": "note-values.svg",
+   "width": 720,
+   "height": 244,
+   "caption": "A quarter and two eighths occupy the same total duration."
+  },
+  "fig-reading": {
+   "title": "Read the pulse and the subdivision (CGN-01)",
+   "width": 720,
+   "height": 470,
+   "caption": "The existing workbook’s rhythm-only staff. Attempt the fresh bar before checking its answer."
+  },
+  "fig-cells": {
+   "title": "Four original A/B families",
+   "file": "cells.svg",
+   "width": 720,
+   "height": 384,
+   "caption": "An original generated family: the length is constant, the action within each beat varies."
+  },
+  "fig-fretboard": {
+   "title": "Open low E fretboard locator",
+   "file": "fretboard.svg",
+   "width": 720,
+   "height": 373,
+   "caption": "Open low E is today’s sole required guitar location. Green marks the bass location, not a chord-interval label."
+  },
+  "fig-b0": {
+   "title": "B0 rhythm and sound",
+   "file": "b0.svg",
+   "width": 720,
+   "height": 296,
+   "caption": "One B0 bar: exact rhythm, sounding pitch and right-hand finger."
+  },
+  "fig-journey": {
+   "title": "Anchor, transform, return",
+   "file": "journey.svg",
+   "width": 720,
+   "height": 294,
+   "caption": "A possible four-bar musical arc. No new notes or attack locations."
+  }
+ },
+ "stations": {
+  "anchor": {
+   "title": "Hear the relationship",
+   "desc": "Compare two 4-bar versions at the same pitch, tempo and attack locations.",
+   "tempo": 60,
+   "patterns": [
+    {
+     "key": "anchor-steady",
+     "label": "Unchanged: 4 bars",
+     "bars": 4,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       1,
+       "E2",
+       0.62
+      ],
+      [
+       1,
+       1,
+       "E2",
+       0.62
+      ],
+      [
+       2,
+       1,
+       "E2",
+       0.62
+      ],
+      [
+       3,
+       1,
+       "E2",
+       0.62
+      ],
+      [
+       4,
+       1,
+       "E2",
+       0.62
+      ],
+      [
+       5,
+       1,
+       "E2",
+       0.62
+      ],
+      [
+       6,
+       1,
+       "E2",
+       0.62
+      ],
+      [
+       7,
+       1,
+       "E2",
+       0.62
+      ],
+      [
+       8,
+       1,
+       "E2",
+       0.62
+      ],
+      [
+       9,
+       1,
+       "E2",
+       0.62
+      ],
+      [
+       10,
+       1,
+       "E2",
+       0.62
+      ],
+      [
+       11,
+       1,
+       "E2",
+       0.62
+      ],
+      [
+       12,
+       1,
+       "E2",
+       0.62
+      ],
+      [
+       13,
+       1,
+       "E2",
+       0.62
+      ],
+      [
+       14,
+       1,
+       "E2",
+       0.62
+      ],
+      [
+       15,
+       1,
+       "E2",
+       0.62
+      ]
+     ]
+    },
+    {
+     "key": "anchor-change",
+     "label": "Quieter third bar",
+     "bars": 4,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       1,
+       "E2",
+       0.62
+      ],
+      [
+       1,
+       1,
+       "E2",
+       0.62
+      ],
+      [
+       2,
+       1,
+       "E2",
+       0.62
+      ],
+      [
+       3,
+       1,
+       "E2",
+       0.62
+      ],
+      [
+       4,
+       1,
+       "E2",
+       0.62
+      ],
+      [
+       5,
+       1,
+       "E2",
+       0.62
+      ],
+      [
+       6,
+       1,
+       "E2",
+       0.62
+      ],
+      [
+       7,
+       1,
+       "E2",
+       0.62
+      ],
+      [
+       8,
+       1,
+       "E2",
+       0.28
+      ],
+      [
+       9,
+       1,
+       "E2",
+       0.28
+      ],
+      [
+       10,
+       1,
+       "E2",
+       0.28
+      ],
+      [
+       11,
+       1,
+       "E2",
+       0.28
+      ],
+      [
+       12,
+       1,
+       "E2",
+       0.62
+      ],
+      [
+       13,
+       1,
+       "E2",
+       0.62
+      ],
+      [
+       14,
+       1,
+       "E2",
+       0.62
+      ],
+      [
+       15,
+       1,
+       "E2",
+       0.62
+      ]
+     ]
+    }
+   ]
+  },
+  "reading": {
+   "title": "Hear the notation",
+   "desc": "Read first, then compare. A high click marks the steady quarter pulse; a lower tone makes the written attacks audible.",
+   "tempo": 60,
+   "patterns": [
+    {
+     "key": "reading-q",
+     "label": "Four quarters",
+     "bars": 1,
+     "timbre": "tone",
+     "click": true,
+     "events": [
+      [
+       0,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       1,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       2,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       3,
+       0.33,
+       "G3",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "reading-e",
+     "label": "Eight eighths",
+     "bars": 1,
+     "timbre": "tone",
+     "click": true,
+     "events": [
+      [
+       0,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       0.5,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       1,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       1.5,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       2,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       2.5,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       3,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       3.5,
+       0.33,
+       "G3",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "reading-m",
+     "label": "Fresh mixed bar",
+     "bars": 1,
+     "timbre": "tone",
+     "click": true,
+     "events": [
+      [
+       0,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       1,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       1.5,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       2,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       3,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       3.5,
+       0.33,
+       "G3",
+       0.6
+      ]
+     ]
+    }
+   ]
+  },
+  "b0": {
+   "title": "Hear B0",
+   "desc": "One four-beat bar of E2 attacks. Let each sound decay to the next attack.",
+   "tempo": 60,
+   "patterns": [
+    {
+     "key": "b0",
+     "label": "B0: E2 × 4",
+     "bars": 1,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       1,
+       "E2",
+       0.62
+      ],
+      [
+       1,
+       1,
+       "E2",
+       0.62
+      ],
+      [
+       2,
+       1,
+       "E2",
+       0.62
+      ],
+      [
+       3,
+       1,
+       "E2",
+       0.62
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "links": {
+  "toPractice": [
+   {
+    "label": "Learn (the session’s own short explanation)",
+    "anchor": "learn--repetition-gives-change-a-meaning"
+   },
+   {
+    "label": "Hear and explore",
+    "anchor": "hear-and-explore"
+   },
+   {
+    "label": "At the guitar (B0)",
+    "anchor": "at-the-guitar"
+   },
+   {
+    "label": "Create and reflect",
+    "anchor": "create-and-reflect"
+   }
+  ],
+  "toLearning": [
+   {
+    "label": "Repetition and the anchor",
+    "anchor": "anchor"
+   },
+   {
+    "label": "Pulse, meter and subdivision",
+    "anchor": "time"
+   },
+   {
+    "label": "Ploger’s Lap Map",
+    "anchor": "lap-map"
+   },
+   {
+    "label": "Spoken rhythm: ta, ta ka",
+    "anchor": "spoken"
+   },
+   {
+    "label": "Reading quarters and eighths (CGN-01)",
+    "anchor": "notation"
+   },
+   {
+    "label": "Open E2, the thumb and B0",
+    "anchor": "guitar"
+   },
+   {
+    "label": "ALTER: anchor, transform, return",
+    "anchor": "alter"
+   }
+  ]
+ }
+}

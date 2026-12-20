@@ -29,6 +29,15 @@ FIRST = {
 }
 # Core notation illustrations: day → figure ids expected in the main lesson, in this order.
 NOTATION = {1: ['CGN-01'], 2: ['CGN-02'], 5: ['CGN-03'], 6: ['CGN-04'], 9: ['CGN-05'], 12: ['CGN-06']}
+ROOT = Path(__file__).resolve().parents[2]
+PROV = json.loads((ROOT / 'lib/cgts/source/PROVENANCE.json').read_text())
+PUBLISHED = sorted(int(f['file'][9:11]) for f in PROV['files'] if re.match(r'^learning-\d\d\.md$', f['file']))
+LMETA = {n: json.loads((ROOT / f'lib/cgts/source/learning-{n:02d}.meta.json').read_text()) for n in PUBLISHED}
+TITLES = {}
+# Identifier → first Learning lesson that may name it (sequencing audit v3.1, CGTS-01G §3).
+LEARN_FIRST = [(r'half notes?\b', 2, re.I), (r'\bM/R0\b', 2, 0), (r'\bR0\b', 2, 0), (r'ta ki ta', 2, re.I), (r'\bM-home\b', 4, 0), (r'\bm8M\b|\bM4m\b', 4, 0),
+               (r'\bR1\b', 5, 0), (r'\bdotted\b', 5, re.I), (r'\bties?\b|\btied\b', 5, re.I), (r'\bclave\b', 5, re.I), (r'\bR2\b|\bR3\b', 9, 0),
+               (r'stop(-placement)? map', 9, re.I), (r'\bB1\b', 10, 0), (r'\bM-middle\b', 11, 0), (r'\bCmaj7\b', 11, 0)]
 OLD_PATH = [r'Start Chapter 1', r'Week 1 practice path', r'Reading focus', r'Play — exact exercises', r'Two suggested practice weeks']
 
 report = {'path': [], 'first_use': {}, 'violations': [], 'old_path_hits': [], 'mobile': {}}
@@ -141,6 +150,27 @@ with sync_playwright() as pw:
     # Keyboard: Tab to the stream switch and activate Practice with Enter.
     page.focus('.cg-stream a:not([aria-current])'); page.keyboard.press('Enter'); page.wait_for_url(BASE + SP + '/practice/lesson-01')
     L['keyboard_switch'] = True
+    # Learning-only progression: Learning index → Lesson 1 → Next … through every published lesson.
+    page.goto(BASE + SP + '/learn', wait_until='networkidle')
+    page.click('#cg-content .cg-actions >> text=Read Lesson 1')
+    seq = []
+    for n in PUBLISHED:
+        page.wait_for_url(f'{BASE}{SP}/learn/lesson-{n:02d}', timeout=15000); page.wait_for_load_state('networkidle')
+        txt = page.inner_text('#cg-content')
+        loaded = page.evaluate("""async () => { const r = []; for (const i of document.querySelectorAll('#cg-content img')) { i.loading='eager'; i.scrollIntoView();
+            if (!i.complete) await new Promise(x => { i.onload = i.onerror = x; setTimeout(x, 5000) }); r.push(i.naturalWidth > 0) } return r }""")
+        early = [rx for rx, first, fl in LEARN_FIRST if n < first and re.search(rx, txt, fl)]
+        rec = {'n': n, 'h1': page.inner_text('h1'), 'stream': page.locator('.cg-stream a[aria-current="page"] .cg-stream__k').all_inner_texts(),
+               'sidebar': page.locator('.cg-frame__side a[aria-current="page"]').all_inner_texts(), 'images': f'{sum(loaded)}/{len(loaded)}',
+               'figures': page.locator('.cg-lfig').count(), 'figures_meta': len(LMETA[n]['figures']), 'stations': page.locator('.cg-listen').count(),
+               'stations_meta': len(LMETA[n]['stations']), 'practice_pair': page.locator(f'.cg-pair a[href$="/practice/lesson-{n:02d}"]').count() > 0,
+               'early_identifiers': early, 'chars': len(txt)}
+        seq.append(rec)
+        if early: report['violations'].append(f'Learning {n}: {early} named before taught')
+        nxt = page.locator('a[rel="next"]')
+        if n != PUBLISHED[-1]:
+            nxt.first.click()
+    L['learning_sequence'] = seq
     L['pageerrors'] = list(errors)
     report['learning'] = L
     # Former /day-NN addresses: same session, figures and anchors still resolve.
@@ -172,7 +202,11 @@ ok = (not report['violations'] and not report['old_path_hits'] and not report['p
       and report['after_day14'].startswith(SP) and not report['mobile']['overflow']
       and L['h1'] == 'Learning · Lesson 1 — The sound of a musical anchor' and L['stream_current'] == ['Learning']
       and L['.cg-lfig img'] == 11 and L['.cg-listen'] == 3 and L['images_loaded'] == '11/11' and L['anchor_target_visible']
-      and L['index_learning_links'] == [f'{SP}/learn/lesson-01'] and L['index_pending'] == 13 and 'not yet published' in L['practice3_learning_state']
+      and L['index_learning_links'] == [f'{SP}/learn/lesson-{n:02d}' for n in PUBLISHED] and L['index_pending'] == 14 - len(PUBLISHED)
+      and (3 in PUBLISHED or 'not yet published' in L['practice3_learning_state'])
+      and len(L['learning_sequence']) == len(PUBLISHED)
+      and all(r['h1'].startswith(f'Learning · Lesson {r["n"]} — ') and r['stream'] == ['Learning'] and r['figures'] == r['figures_meta']
+              and r['stations'] == r['stations_meta'] and r['practice_pair'] and r['images'].split('/')[0] == r['images'].split('/')[1] for r in L['learning_sequence'])
       and all(x['status'] == 200 and x['h1'].startswith(f'Practice · Lesson {x["n"]} — ') and x['canonical'].endswith(f'/practice/lesson-{x["n"]:02d}') for x in report['legacy'])
       and report['mobile320']['streams'] and not report['mobile320']['overflow'] and report['mobile320']['practice_links'] == 14
       and any('Lesson 1' in c for c in report['mobile320']['current']))

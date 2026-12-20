@@ -67,6 +67,14 @@
       "version": "Lesson 1 textbook exemplar (CGTS-01F revision)",
       "sha256": "98dd9b109481adb149afce9768030cab52496f158f269ec6ded038061c8851f6",
       "bytes": 39473
+    },
+    {
+      "file": "learning-01.meta.json",
+      "upstream_path": "04-curriculum/classical-guitar-trance/curriculum/t01/phase-01/day-01-textbook/meta.json",
+      "upstream_blob": "93db49005c0af4dded2e7e6de55f4ce08d2b2720",
+      "version": "Lesson 1 presentation data (captions, stations, deep links; lesson text unchanged)",
+      "sha256": "2ca4db81f1412a02ef31351021128486447635861e206e7c2670321494e59fae",
+      "bytes": 8527
     }
   ]
 }

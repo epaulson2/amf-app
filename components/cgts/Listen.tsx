@@ -5,20 +5,17 @@
 import { useEffect, useRef, useState } from 'react'
 import type { Station } from '@/lib/cgts/learning'
 
-type Pattern = { bars: number; events: [number, number][]; click: boolean; kind: 'e' | 'r' }
-const PATTERNS: Record<string, Pattern> = {
-  'anchor-steady': { bars: 4, events: Array.from({ length: 16 }, (_, i) => [i, 0.62]), click: false, kind: 'e' },
-  'anchor-change': { bars: 4, events: Array.from({ length: 16 }, (_, i) => [i, i >= 8 && i < 12 ? 0.28 : 0.62]), click: false, kind: 'e' },
-  'reading-q': { bars: 1, events: [0, 1, 2, 3].map(i => [i, 0.6]), click: true, kind: 'r' },
-  'reading-e': { bars: 1, events: [0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5].map(i => [i, 0.6]), click: true, kind: 'r' },
-  'reading-m': { bars: 1, events: [0, 1, 1.5, 2, 3, 3.5].map(i => [i, 0.6]), click: true, kind: 'r' },
-  b0: { bars: 1, events: [0, 1, 2, 3].map(i => [i, 0.62]), click: false, kind: 'e' },
+const SEMI: Record<string, number> = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 }
+/** Equal-tempered frequency of a sounding pitch name such as "E2", "F#4" or "F♯4" (A4 = 440 Hz). */
+export function freqOf(p: string): number {
+  const m = /^([A-G])(#|♯|b|♭)?(\d)$/.exec(p)
+  if (!m) throw new Error(`CGTS: bad pitch ${p}`)
+  const midi = 12 * (Number(m[3]) + 1) + SEMI[m[1]] + (m[2] === '#' || m[2] === '♯' ? 1 : m[2] ? -1 : 0)
+  return 440 * Math.pow(2, (midi - 69) / 12)
 }
-const NOTE = '60 quarter beats/min · synthesized demonstration, not a guitar recording'
-
-function tone(ctx: AudioContext, out: AudioNode, t: number, level: number, duration: number, kind: 'e' | 'r') {
-  const freq = kind === 'e' ? 82.4069 : 196
-  const harmonics = kind === 'e' ? [1, 0.52, 0.3, 0.14, 0.09, 0.055] : [1, 0.24, 0.11]
+function tone(ctx: AudioContext, out: AudioNode, t: number, level: number, duration: number, freq: number, timbre: 'pluck' | 'tone') {
+  // 'pluck': harmonic-rich decaying tone (plucked-string-like); 'tone': plainer short reading tone (Lesson 1 export).
+  const harmonics = timbre === 'pluck' ? [1, 0.52, 0.3, 0.14, 0.09, 0.055] : [1, 0.24, 0.11]
   const norm = harmonics.reduce((a, b) => a + b, 0)
   const env = ctx.createGain()
   env.gain.setValueAtTime(0.0001, t)
@@ -41,6 +38,8 @@ function tick(ctx: AudioContext, out: AudioNode, t: number, beat: number) {
 }
 
 export function ListenStation({ id, station }: { id: string; station: Station }) {
+  const tempo = station.tempo ?? 60
+  const NOTE = `${tempo} quarter beats/min · synthesized demonstration, not a guitar recording`
   const [ready, setReady] = useState(false)
   const [playing, setPlaying] = useState<string | null>(null)
   const [status, setStatus] = useState('Audio needs JavaScript and Web Audio; the written comparison above is complete without it.')
@@ -64,7 +63,8 @@ export function ListenStation({ id, station }: { id: string; station: Station })
   async function play(key: string, label: string) {
     stop(NOTE)
     const AC = window.AudioContext || (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext
-    const c = PATTERNS[key]
+    const c = station.patterns.find(p => p.key === key)!
+    const spb = 60 / tempo
     const ctx = new AC(), out = ctx.createGain()
     out.gain.value = 0.65; out.connect(ctx.destination)
     const r = { ctx, raf: 0 }
@@ -73,15 +73,12 @@ export function ListenStation({ id, station }: { id: string; station: Station })
       await ctx.resume()
       if (run.current !== r) return
       const start = ctx.currentTime + 0.15, total = c.bars * 4
-      c.events.forEach(([b, l], i) => {
-        const gap = i + 1 < c.events.length ? c.events[i + 1][0] - b : total - b
-        tone(ctx, out, start + b, l, c.kind === 'r' ? Math.min(gap, 0.33) : gap, c.kind)
-      })
-      if (c.click) for (let b = 0; b < total; b++) tick(ctx, out, start + b, b)
+      for (const [b, dur, pitch, level] of c.events) tone(ctx, out, start + b * spb, level, Math.max(0.06, dur * spb), freqOf(pitch), c.timbre ?? 'pluck')
+      if (c.click) for (let b = 0; b < total; b++) tick(ctx, out, start + b * spb, b)
       setPlaying(key); setStatus(`Playing ${label} · ${NOTE}`)
       const frame = () => {
         if (run.current !== r) return
-        const elapsed = ctx.currentTime - start
+        const elapsed = (ctx.currentTime - start) / spb
         if (elapsed >= total + 0.04) { stop(`Finished. ${NOTE}`); return }
         const b = Math.max(0, elapsed)
         setPos({ value: Math.min(1, b / total), label: elapsed < 0 ? 'Ready' : `Bar ${Math.min(c.bars, Math.floor(b / 4) + 1)} · beat ${(Math.floor(b) % 4) + 1}` })

@@ -11,7 +11,8 @@ const SOURCE_DIR = path.join(/*turbopackIgnore: true*/ process.cwd(), 'lib/cgts/
 export type SourceFile =
   | 'sprint-01-teaching-guide.md' | 'sprint-01-establish.md'
   | 'phase-01-foundations.md' | 'phase-02-expansion.md' | 'phase-03-creative-freedom.md'
-  | 'sprint-01-daily-lessons.md' | 'sprint-01-overviews.md' | 'learning-01.md'
+  | 'sprint-01-daily-lessons.md' | 'sprint-01-overviews.md'
+  | `learning-${string}.md` | `learning-${string}.meta.json`
 
 const cache = new Map<SourceFile, string>()
 
@@ -259,7 +260,15 @@ export function orientationBlocks(title: OrientationSection, prefix: string): Bl
 // Learning lessons (textbook). Lesson 1 is the authored exemplar; the title is its H1, the italic second line is
 // the volume/sprint kicker; the rest is the lesson body.
 // ---------------------------------------------------------------------------------------------------------------
-export function splitLesson(raw = readSource('learning-01.md')) {
+export const lessonFile = (n: number) => `learning-${String(n).padStart(2, '0')}.md` as const
+export const lessonMetaFile = (n: number) => `learning-${String(n).padStart(2, '0')}.meta.json` as const
+
+/** Learning lessons whose source is vendored (and therefore published): from the provenance record. */
+export function vendoredLessons(): number[] {
+  return provenance.files.map(f => /^learning-(\d\d)\.md$/.exec(f.file)?.[1]).filter((x): x is string => !!x).map(Number).sort((a, b) => a - b)
+}
+
+export function splitLesson(n = 1, raw = readSource(lessonFile(n))) {
   const lines = raw.split('\n')
   if (!lines[0].startsWith('# ')) throw new Error('CGTS: learning lesson has no H1')
   const kicker = /^\*(.+)\*$/.exec(lines[2] ?? '')?.[1]

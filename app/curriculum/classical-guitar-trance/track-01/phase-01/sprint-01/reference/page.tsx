@@ -2,12 +2,12 @@ import Link from 'next/link'
 import { Breadcrumbs, Content, Masthead, PrevNext, SprintFrame } from '@/components/cgts/Shell'
 import { Blocks } from '@/components/cgts/Prose'
 import { PracticeSheets } from '@/components/cgts/PracticeSheets'
-import { BASE, chapterDays, chapters, CHANNEL_NAME, days, learnHref, PHASE, SPRINT, TRACK } from '@/lib/cgts/registry'
+import { BASE, chapterDays, chapters, CHANNEL_NAME, days, learnHref, PHASE, publishedLearning, SPRINT, TRACK } from '@/lib/cgts/registry'
 import { metaFor } from '@/lib/cgts/meta'
 import { parseBlocks, readSource, Slugger, splitDaily, splitGuide } from '@/lib/cgts/source'
 import { FIGURES, inlineFigureId, STATUS_LABEL } from '@/lib/cgts/figures'
 import { GLOSSARY } from '@/lib/cgts/glossary'
-import { LESSON1_FIGURES } from '@/lib/cgts/learning'
+import { lessonMeta } from '@/lib/cgts/learning'
 
 export const dynamic = 'force-static'
 export const metadata = metaFor(`${SPRINT}/reference`)
@@ -114,19 +114,23 @@ export default function Reference() {
               </tbody>
             </table>
           </div>
-          <h3 className="cg-h cg-h3" id="learning-figures">Learning · Lesson 1 figures</h3>
+          <h3 className="cg-h cg-h3" id="learning-figures">Learning lesson figures</h3>
           <p>
-            Ten original diagrams drawn for the first textbook lesson, plus the existing CGN-01 rhythm staff, which the lesson
-            reuses unchanged.
+            Original diagrams drawn for the Learning lessons, with any existing approved asset a lesson reuses unchanged.
           </p>
-          <ul>
-            {Object.entries(LESSON1_FIGURES).map(([key, f]) => (
-              <li key={key}>
-                <Link href={`${learnHref(1)}#${key}`}>{f.title}</Link> — {f.caption}
-                {f.file && <> <a href={`/cgts/learning-01/${f.file}`}>Full-size image</a></>}
-              </li>
-            ))}
-          </ul>
+          {publishedLearning().map(n => (
+            <div key={n}>
+              <h4 className="cg-h cg-h4" id={`learning-figures-${n}`}>{`Learning · Lesson ${n} — ${ds[n - 1].title}`}</h4>
+              <ul>
+                {Object.entries(lessonMeta(n).figures).map(([key, f]) => (
+                  <li key={key}>
+                    <Link href={`${learnHref(n)}#${key}`}>{f.title}</Link> — {f.caption}
+                    {f.file && <> <a href={`/cgts/learning-${String(n).padStart(2, '0')}/${f.file}`}>Full-size image</a></>}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
           <p className="cg-meta">
             Asset source: CGTS Month 01 final handoff archive (SHA-256 49ea24c4…d1ed2cd), verified against its manifest on
             2026-12-13. Colours use the canonical interval palette; they mark the interval above E, not emotions.

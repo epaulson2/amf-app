@@ -123,7 +123,8 @@ function SprintToc({ current, sections, idSuffix }: { current: string; sections:
       <p className="cg-toc__group">Reference (optional)</p>
       <ul>
         {item('reference', 'Reference and practice sheets', `${SPRINT}/reference`)}
-        {item('read-all', 'Complete manual (Learning 1 + all 14 Practice)', `${SPRINT}/read-all`)}
+        {item('read-all', 'Complete manual (Learning + Practice)', `${SPRINT}/read-all`)}
+        {item('learn-read-all', 'All Learning lessons on one page', `${LEARN}/read-all`)}
         {item('practice-read-all', 'All Practice sessions on one page', `${PRACTICE}/read-all`)}
         {onChapter
           ? chapters().map(c => item(c.slug, `Topic ${c.n}. ${c.title}`, c.href))
