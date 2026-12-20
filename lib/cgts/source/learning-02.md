@@ -80,7 +80,7 @@ The first row may look odd until you check the arithmetic. String 3 is tuned to 
 
 Our working territory for the sprint is **Zone 1**: the open strings and frets 1 to 4, in standard tuning. Inside it, the core music of this sprint uses only four pitch classes: E, G, B and F♯. (Other notes of the collection appear only in optional comparisons.) The figure below shows every Zone 1 location of those four, placed at their exact sounding heights.
 
-![Four columns for pitch classes E, F-sharp, G and B, labelled root, second, minor third and fifth. Within each column, each sounding pitch is placed at its exact height in semitones with its location: E2 6/0, E3 4/2, E4 1/0; F-sharp2 6/2, F-sharp3 4/4, F-sharp4 1/2; G2 6/3, G3 3/0, G4 1/3; B2 5/2, B3 2/0 or 3/4. E4, G4 and F-sharp4 are ringed.](figures/pitch-map.svg){#fig-pitch-map}
+![Four columns for pitch classes E, F-sharp, G and B, labeled root, second, minor third and fifth. Within each column, each sounding pitch is placed at its exact height in semitones with its location: E2 6/0, E3 4/2, E4 1/0; F-sharp2 6/2, F-sharp3 4/4, F-sharp4 1/2; G2 6/3, G3 3/0, G4 1/3; B2 5/2, B3 2/0 or 3/4. E4, G4 and F-sharp4 are ringed.](figures/pitch-map.svg){#fig-pitch-map}
 
 **Read the figure.** Read *across* to compare pitch classes and *up* to compare height. Each column is one pitch class; moving up a column you meet the same name an octave higher each time. Because the vertical scale is exact, you can see real intervals: G4 is three semitones above E4; F♯4 sits between them, one semitone below G4. Notice also what the figure says about choice. Within Zone 1, B3 is the only one of these pitches with two locations. The three ringed pitches of today's melody have exactly one Zone 1 location each, all on string 1. So the melody's string is not a fingering preference; with these exact pitches inside this zone, string 1 is where they are.
 
@@ -168,7 +168,7 @@ M specifies pitches and their order. It does not specify *when* the notes happen
 
 ![Semitone-scaled contour of M. E4 rises three semitones, a minor third, to G4, then turns back down one semitone to F-sharp4, ending two semitones above the start. A dashed segment shows the whole-step descent to the next E4 when the motif repeats.](figures/contour.svg){#fig-contour}
 
-**Read the figure.** The horizontal axis is the *order* of the notes, not time: the spacing says nothing about rhythm. The vertical axis is exact, one gridline per semitone, with F4 shown in grey because it is not in E natural minor and the motif steps over it. M rises **+3** semitones (a minor third), then turns back **−1** semitone. It ends **+2** semitones above where it began.
+**Read the figure.** The horizontal axis is the *order* of the notes, not time: the spacing says nothing about rhythm. The vertical axis is exact, one gridline per semitone, with F4 shown in gray because it is not in E natural minor and the motif steps over it. M rises **+3** semitones (a minor third), then turns back **−1** semitone. It ends **+2** semitones above where it began.
 
 ### Why the turn-back leaves the motif open
 

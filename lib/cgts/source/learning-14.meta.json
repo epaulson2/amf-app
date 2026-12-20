@@ -1,0 +1,1276 @@
+{
+  "lesson": 14,
+  "figures": {
+    "fig-sprint-map": {
+      "title": "Sprint 01 in one map",
+      "file": "sprint-map.svg",
+      "width": 720,
+      "height": 576,
+      "caption": "Six strands around the two pieces they feed, each idea tagged with the lesson that taught it. Use it as a retrieval prompt: cover a box and recall it."
+    },
+    "fig-cgn05": {
+      "title": "New bars with familiar durations (CGN-05)",
+      "width": 720,
+      "height": 470,
+      "caption": "Practice 9's three fresh bars, reused here as Practice 14 suggests for a reading transfer. Count through the rests and keep all four beats."
+    },
+    "fig-variation-map": {
+      "title": "Designing a variation: one dimension at a time",
+      "file": "variation-map.svg",
+      "width": 720,
+      "height": 544,
+      "caption": "Six dimensions you can vary, each linked to the lessons that taught it. Change one, keep the landmarks in the center, compare, then keep it or return."
+    },
+    "fig-variants": {
+      "title": "One piece, three one-dimension variants",
+      "file": "variants.svg",
+      "width": 720,
+      "height": 588,
+      "caption": "The looping four-bar piece and three variants that each change one thing in one place: placement in bar 2, the ending in bar 4, or the thumb's presence in bars 3–4."
+    },
+    "fig-readiness": {
+      "title": "Readiness self-check",
+      "file": "readiness.svg",
+      "width": 720,
+      "height": 596,
+      "caption": "The syllabus §10 readiness criteria and its learning evidence, the kind of evidence each asks for, and the lessons to revisit. Developing is a normal answer after two weeks."
+    }
+  },
+  "stations": {
+    "echo": {
+      "title": "Echo and dictate: two fresh bars",
+      "desc": "Two original one-bar rhythms from familiar values, each played twice on one reading tone with a click on every beat. Echo, locate the starts, decide hold or rest, then write the values before checking.",
+      "tempo": 60,
+      "patterns": [
+        {
+          "key": "echo-1",
+          "label": "Echo bar 1 (twice)",
+          "bars": 2,
+          "timbre": "tone",
+          "click": true,
+          "events": [
+            [
+              0,
+              1,
+              "E4",
+              0.7
+            ],
+            [
+              2,
+              0.5,
+              "E4",
+              0.7
+            ],
+            [
+              2.5,
+              0.5,
+              "E4",
+              0.7
+            ],
+            [
+              3,
+              1,
+              "E4",
+              0.7
+            ],
+            [
+              4,
+              1,
+              "E4",
+              0.7
+            ],
+            [
+              6,
+              0.5,
+              "E4",
+              0.7
+            ],
+            [
+              6.5,
+              0.5,
+              "E4",
+              0.7
+            ],
+            [
+              7,
+              1,
+              "E4",
+              0.7
+            ]
+          ]
+        },
+        {
+          "key": "echo-2",
+          "label": "Echo bar 2 (twice)",
+          "bars": 2,
+          "timbre": "tone",
+          "click": true,
+          "events": [
+            [
+              0,
+              0.5,
+              "E4",
+              0.7
+            ],
+            [
+              0.5,
+              0.5,
+              "E4",
+              0.7
+            ],
+            [
+              1,
+              2,
+              "E4",
+              0.7
+            ],
+            [
+              3.5,
+              0.5,
+              "E4",
+              0.7
+            ],
+            [
+              4,
+              0.5,
+              "E4",
+              0.7
+            ],
+            [
+              4.5,
+              0.5,
+              "E4",
+              0.7
+            ],
+            [
+              5,
+              2,
+              "E4",
+              0.7
+            ],
+            [
+              7.5,
+              0.5,
+              "E4",
+              0.7
+            ]
+          ]
+        }
+      ]
+    },
+    "variants": {
+      "title": "One piece, three one-dimension variants",
+      "desc": "The looping four-bar piece (B0 throughout; upper E4, G4, F♯4 on 1, 2, 4; bar 3 ends on E4), then three variants that each change one thing: bar 2 in R1, bar 4 closing on E4, or a softer thumb in bars 3–4.",
+      "tempo": 60,
+      "patterns": [
+        {
+          "key": "original",
+          "label": "Original: looping A A B A",
+          "bars": 4,
+          "timbre": "pluck",
+          "click": false,
+          "events": [
+            [
+              0,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              0,
+              1,
+              "E4",
+              0.62
+            ],
+            [
+              1,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              1,
+              2,
+              "G4",
+              0.62
+            ],
+            [
+              2,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              3,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              3,
+              1,
+              "F#4",
+              0.62
+            ],
+            [
+              4,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              4,
+              1,
+              "E4",
+              0.62
+            ],
+            [
+              5,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              5,
+              2,
+              "G4",
+              0.62
+            ],
+            [
+              6,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              7,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              7,
+              1,
+              "F#4",
+              0.62
+            ],
+            [
+              8,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              8,
+              1,
+              "E4",
+              0.62
+            ],
+            [
+              9,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              9,
+              2,
+              "G4",
+              0.62
+            ],
+            [
+              10,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              11,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              11,
+              1,
+              "E4",
+              0.62
+            ],
+            [
+              12,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              12,
+              1,
+              "E4",
+              0.62
+            ],
+            [
+              13,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              13,
+              2,
+              "G4",
+              0.62
+            ],
+            [
+              14,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              15,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              15,
+              1,
+              "F#4",
+              0.62
+            ]
+          ]
+        },
+        {
+          "key": "placement",
+          "label": "Placement: bar 2 in R1",
+          "bars": 4,
+          "timbre": "pluck",
+          "click": false,
+          "events": [
+            [
+              0,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              0,
+              1,
+              "E4",
+              0.62
+            ],
+            [
+              1,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              1,
+              2,
+              "G4",
+              0.62
+            ],
+            [
+              2,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              3,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              3,
+              1,
+              "F#4",
+              0.62
+            ],
+            [
+              4,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              4,
+              1.5,
+              "E4",
+              0.62
+            ],
+            [
+              5,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              5.5,
+              1.5,
+              "G4",
+              0.62
+            ],
+            [
+              6,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              7,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              7,
+              1,
+              "F#4",
+              0.62
+            ],
+            [
+              8,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              8,
+              1,
+              "E4",
+              0.62
+            ],
+            [
+              9,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              9,
+              2,
+              "G4",
+              0.62
+            ],
+            [
+              10,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              11,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              11,
+              1,
+              "E4",
+              0.62
+            ],
+            [
+              12,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              12,
+              1,
+              "E4",
+              0.62
+            ],
+            [
+              13,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              13,
+              2,
+              "G4",
+              0.62
+            ],
+            [
+              14,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              15,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              15,
+              1,
+              "F#4",
+              0.62
+            ]
+          ]
+        },
+        {
+          "key": "ending",
+          "label": "Ending: closing A A B B",
+          "bars": 4,
+          "timbre": "pluck",
+          "click": false,
+          "events": [
+            [
+              0,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              0,
+              1,
+              "E4",
+              0.62
+            ],
+            [
+              1,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              1,
+              2,
+              "G4",
+              0.62
+            ],
+            [
+              2,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              3,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              3,
+              1,
+              "F#4",
+              0.62
+            ],
+            [
+              4,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              4,
+              1,
+              "E4",
+              0.62
+            ],
+            [
+              5,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              5,
+              2,
+              "G4",
+              0.62
+            ],
+            [
+              6,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              7,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              7,
+              1,
+              "F#4",
+              0.62
+            ],
+            [
+              8,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              8,
+              1,
+              "E4",
+              0.62
+            ],
+            [
+              9,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              9,
+              2,
+              "G4",
+              0.62
+            ],
+            [
+              10,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              11,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              11,
+              1,
+              "E4",
+              0.62
+            ],
+            [
+              12,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              12,
+              1,
+              "E4",
+              0.62
+            ],
+            [
+              13,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              13,
+              2,
+              "G4",
+              0.62
+            ],
+            [
+              14,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              15,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              15,
+              1,
+              "E4",
+              0.62
+            ]
+          ]
+        },
+        {
+          "key": "presence",
+          "label": "Presence: softer thumb in bars 3–4",
+          "bars": 4,
+          "timbre": "pluck",
+          "click": false,
+          "events": [
+            [
+              0,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              0,
+              1,
+              "E4",
+              0.62
+            ],
+            [
+              1,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              1,
+              2,
+              "G4",
+              0.62
+            ],
+            [
+              2,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              3,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              3,
+              1,
+              "F#4",
+              0.62
+            ],
+            [
+              4,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              4,
+              1,
+              "E4",
+              0.62
+            ],
+            [
+              5,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              5,
+              2,
+              "G4",
+              0.62
+            ],
+            [
+              6,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              7,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              7,
+              1,
+              "F#4",
+              0.62
+            ],
+            [
+              8,
+              1,
+              "E2",
+              0.28
+            ],
+            [
+              8,
+              1,
+              "E4",
+              0.62
+            ],
+            [
+              9,
+              1,
+              "E2",
+              0.28
+            ],
+            [
+              9,
+              2,
+              "G4",
+              0.62
+            ],
+            [
+              10,
+              1,
+              "E2",
+              0.28
+            ],
+            [
+              11,
+              1,
+              "E2",
+              0.28
+            ],
+            [
+              11,
+              1,
+              "E4",
+              0.62
+            ],
+            [
+              12,
+              1,
+              "E2",
+              0.28
+            ],
+            [
+              12,
+              1,
+              "E4",
+              0.62
+            ],
+            [
+              13,
+              1,
+              "E2",
+              0.28
+            ],
+            [
+              13,
+              2,
+              "G4",
+              0.62
+            ],
+            [
+              14,
+              1,
+              "E2",
+              0.28
+            ],
+            [
+              15,
+              1,
+              "E2",
+              0.28
+            ],
+            [
+              15,
+              1,
+              "F#4",
+              0.62
+            ]
+          ]
+        }
+      ]
+    },
+    "recover": {
+      "title": "Recovery: keep the anchor, rejoin on beat 1",
+      "desc": "First, the looping piece with the melody lost after beat 1 of bar 2 (E4 rings, G4 and F♯4 are not played); the bass continues and the melody rejoins at bar 3 with M-home. Second, Still Current bars 9–12 with the source fallback: E2 on beat 1 only under M/R1, then B0 + M/R0 and a closing M-home/R0.",
+      "tempo": 60,
+      "patterns": [
+        {
+          "key": "lost-cue",
+          "label": "Lost cue in bar 2, rejoin at bar 3",
+          "bars": 4,
+          "timbre": "pluck",
+          "click": false,
+          "events": [
+            [
+              0,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              0,
+              1,
+              "E4",
+              0.62
+            ],
+            [
+              1,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              1,
+              2,
+              "G4",
+              0.62
+            ],
+            [
+              2,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              3,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              3,
+              1,
+              "F#4",
+              0.62
+            ],
+            [
+              4,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              4,
+              4,
+              "E4",
+              0.62
+            ],
+            [
+              5,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              6,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              7,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              8,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              8,
+              1,
+              "E4",
+              0.62
+            ],
+            [
+              9,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              9,
+              2,
+              "G4",
+              0.62
+            ],
+            [
+              10,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              11,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              11,
+              1,
+              "E4",
+              0.62
+            ],
+            [
+              12,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              12,
+              1,
+              "E4",
+              0.62
+            ],
+            [
+              13,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              13,
+              2,
+              "G4",
+              0.62
+            ],
+            [
+              14,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              15,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              15,
+              1,
+              "F#4",
+              0.62
+            ]
+          ]
+        },
+        {
+          "key": "fallback",
+          "label": "Still Current bars 9–12, beat-1 fallback, closing",
+          "bars": 4,
+          "timbre": "pluck",
+          "click": false,
+          "events": [
+            [
+              0,
+              4,
+              "E2",
+              0.5
+            ],
+            [
+              0,
+              1.5,
+              "E4",
+              0.62
+            ],
+            [
+              1.5,
+              1.5,
+              "G4",
+              0.62
+            ],
+            [
+              3,
+              1,
+              "F#4",
+              0.62
+            ],
+            [
+              4,
+              4,
+              "E2",
+              0.5
+            ],
+            [
+              4,
+              1.5,
+              "E4",
+              0.62
+            ],
+            [
+              5.5,
+              1.5,
+              "G4",
+              0.62
+            ],
+            [
+              7,
+              1,
+              "F#4",
+              0.62
+            ],
+            [
+              8,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              8,
+              1,
+              "E4",
+              0.62
+            ],
+            [
+              9,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              9,
+              2,
+              "G4",
+              0.62
+            ],
+            [
+              10,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              11,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              11,
+              1,
+              "F#4",
+              0.62
+            ],
+            [
+              12,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              12,
+              1,
+              "E4",
+              0.62
+            ],
+            [
+              13,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              13,
+              2,
+              "G4",
+              0.62
+            ],
+            [
+              14,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              15,
+              1,
+              "E2",
+              0.5
+            ],
+            [
+              15,
+              1,
+              "E4",
+              0.62
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "links": {
+    "toPractice": [
+      {
+        "label": "Review",
+        "anchor": "review"
+      },
+      {
+        "label": "Independence is choosing, not abandoning support",
+        "anchor": "learn--independence-is-choosing-not-abandoning-support"
+      },
+      {
+        "label": "Retrieval that survives a new situation",
+        "anchor": "retrieval-that-survives-a-new-situation"
+      },
+      {
+        "label": "Hear and explore",
+        "anchor": "hear-and-explore"
+      },
+      {
+        "label": "At the guitar",
+        "anchor": "at-the-guitar"
+      },
+      {
+        "label": "Reflect: Sprint 01 learning and musical readiness",
+        "anchor": "reflect--sprint-01-learning-and-musical-readiness"
+      },
+      {
+        "label": "Reading: Listening back",
+        "anchor": "deeper-listening-back-evaluate-musical-intent-not-a-scorecard"
+      },
+      {
+        "label": "Reading: A personal creative notebook",
+        "anchor": "deeper-a-personal-creative-notebook-and-meaningful-readiness"
+      },
+      {
+        "label": "Reading: Workshop G",
+        "anchor": "deeper-workshop-g--from-guided-playing-to-personal-musical-choice"
+      },
+      {
+        "label": "Diagnose the obstacle",
+        "anchor": "diagnose-the-obstacle-before-making-the-exercise-harder"
+      },
+      {
+        "label": "What is enough for the first sprint?",
+        "anchor": "what-is-enough-for-the-first-sprint"
+      }
+    ],
+    "toLearning": [
+      {
+        "label": "What it means to own music",
+        "anchor": "owning"
+      },
+      {
+        "label": "Retrieval that survives a new situation",
+        "anchor": "retrieve"
+      },
+      {
+        "label": "Harmony without a chart",
+        "anchor": "harmony"
+      },
+      {
+        "label": "Designing a variation",
+        "anchor": "variation"
+      },
+      {
+        "label": "Giving a musical reason",
+        "anchor": "reason"
+      },
+      {
+        "label": "Listening back",
+        "anchor": "listen-back"
+      },
+      {
+        "label": "Recovery",
+        "anchor": "recover"
+      },
+      {
+        "label": "Honest readiness",
+        "anchor": "readiness"
+      },
+      {
+        "label": "Where this leads: Sprint 02",
+        "anchor": "next"
+      }
+    ]
+  }
+}

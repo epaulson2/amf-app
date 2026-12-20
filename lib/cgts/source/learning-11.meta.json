@@ -1,0 +1,926 @@
+{
+ "lesson": 11,
+ "figures": {
+  "fig-roles": {
+   "title": "One attack, two roles",
+   "file": "roles.svg",
+   "width": 720,
+   "height": 440,
+   "caption": "E4 and G3 are plucked once and keep ringing while Em/G becomes C/G. Their degree from E stays the same; their role in the chord changes at the barline."
+  },
+  "fig-map": {
+   "title": "Two coordinates for one collection",
+   "file": "map.svg",
+   "width": 720,
+   "height": 636,
+   "caption": "Our layout of Bodzsar’s two coordinates, not the book’s diagram. The columns stay fixed; changing the chord moves notes between rows."
+  },
+  "fig-em-cmaj7": {
+   "title": "Optional: Em and Cmaj7 on the strings",
+   "file": "em-cmaj7.svg",
+   "width": 720,
+   "height": 690,
+   "caption": "Optional listening voicings from syllabus §6. Only the bass changes; every upper note takes a new role, and B3’s sustain decides between triad and seventh chord."
+  },
+  "fig-middle-register": {
+   "title": "Where the middle voice lives",
+   "file": "middle-register.svg",
+   "width": 720,
+   "height": 490,
+   "caption": "The optional B3 sits in the empty octave between B0 and M, a fourth or more below every melody note."
+  },
+  "fig-middle-grid": {
+   "title": "B0 + M/R1 with the optional middle voice",
+   "file": "middle-grid.svg",
+   "width": 720,
+   "height": 450,
+   "caption": "Optional third lane: B3 attacked with i on the & of 1 and released at the & of 4. Colors mark voices, not intervals."
+  }
+ },
+ "stations": {
+  "contexts": {
+   "title": "Endings and contexts",
+   "desc": "M/R1 and M-home/R1 over B0; E4 and G3 held while Em/G becomes C/G; then, optionally, Practice 11's four region examples, one bar each: G4 over Em, B3 over C, F♯4 over D (D3 and A3, from Practice 11), F♯4 over Em. The Em (E3 G3 B3) and C (C3 E3 G3) supports are this lesson's own synthesized listening illustrations, not voicings to learn.",
+   "tempo": 60,
+   "patterns": [
+    {
+     "key": "m",
+     "label": "M/R1 over B0 (F♯4 ending)",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       0,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       1,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       1.5,
+       1.5,
+       "G4",
+       0.6
+      ],
+      [
+       2,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       3,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       3,
+       1,
+       "F#4",
+       0.6
+      ],
+      [
+       4,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       4,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       5,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       5.5,
+       1.5,
+       "G4",
+       0.6
+      ],
+      [
+       6,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       7,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       7,
+       1,
+       "F#4",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "m-home",
+     "label": "M-home/R1 over B0 (E4 ending)",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       0,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       1,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       1.5,
+       1.5,
+       "G4",
+       0.6
+      ],
+      [
+       2,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       3,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       3,
+       1,
+       "E4",
+       0.6
+      ],
+      [
+       4,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       4,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       5,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       5.5,
+       1.5,
+       "G4",
+       0.6
+      ],
+      [
+       6,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       7,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       7,
+       1,
+       "E4",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "held-e",
+     "label": "E4 and G3 held: Em/G, then C/G",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       4,
+       "B3",
+       0.45
+      ],
+      [
+       0,
+       8,
+       "E4",
+       0.55
+      ],
+      [
+       0,
+       8,
+       "G3",
+       0.45
+      ],
+      [
+       4,
+       4,
+       "C4",
+       0.5
+      ]
+     ]
+    },
+    {
+     "key": "regions",
+     "label": "Optional: regions 1–4, G4/Em, B3/C, F♯4/D, F♯4/Em",
+     "bars": 4,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       4,
+       "B3",
+       0.32
+      ],
+      [
+       0,
+       4,
+       "E3",
+       0.32
+      ],
+      [
+       0,
+       4,
+       "G3",
+       0.32
+      ],
+      [
+       1,
+       3,
+       "G4",
+       0.6
+      ],
+      [
+       4,
+       4,
+       "C3",
+       0.32
+      ],
+      [
+       4,
+       4,
+       "E3",
+       0.32
+      ],
+      [
+       4,
+       4,
+       "G3",
+       0.32
+      ],
+      [
+       5,
+       3,
+       "B3",
+       0.6
+      ],
+      [
+       8,
+       4,
+       "A3",
+       0.32
+      ],
+      [
+       8,
+       4,
+       "D3",
+       0.32
+      ],
+      [
+       9,
+       3,
+       "F#4",
+       0.6
+      ],
+      [
+       12,
+       4,
+       "B3",
+       0.32
+      ],
+      [
+       12,
+       4,
+       "E3",
+       0.32
+      ],
+      [
+       12,
+       4,
+       "G3",
+       0.32
+      ],
+      [
+       13,
+       3,
+       "F#4",
+       0.6
+      ]
+     ]
+    }
+   ]
+  },
+  "cmaj7": {
+   "title": "Optional: Em and Cmaj7",
+   "desc": "Optional listening comparison from syllabus §6. Slow arpeggios: Em (E2 E3 G3 B3), Cmaj7 (C3 E3 G3 B3), Em again; Cmaj7 with B3 ringing, then with B3 released on the & of 3; and B3 alone over E2, then over C3.",
+   "tempo": 60,
+   "patterns": [
+    {
+     "key": "em-cmaj7-em",
+     "label": "Em, then Cmaj7, then Em",
+     "bars": 3,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       4,
+       "E2",
+       0.42
+      ],
+      [
+       0.5,
+       3.5,
+       "E3",
+       0.45
+      ],
+      [
+       1,
+       3,
+       "G3",
+       0.45
+      ],
+      [
+       1.5,
+       2.5,
+       "B3",
+       0.45
+      ],
+      [
+       4,
+       4,
+       "C3",
+       0.42
+      ],
+      [
+       4.5,
+       3.5,
+       "E3",
+       0.45
+      ],
+      [
+       5,
+       3,
+       "G3",
+       0.45
+      ],
+      [
+       5.5,
+       2.5,
+       "B3",
+       0.45
+      ],
+      [
+       8,
+       4,
+       "E2",
+       0.42
+      ],
+      [
+       8.5,
+       3.5,
+       "E3",
+       0.45
+      ],
+      [
+       9,
+       3,
+       "G3",
+       0.45
+      ],
+      [
+       9.5,
+       2.5,
+       "B3",
+       0.45
+      ]
+     ]
+    },
+    {
+     "key": "b-ring-release",
+     "label": "Cmaj7: B3 ringing, then B3 released",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       4,
+       "C3",
+       0.45
+      ],
+      [
+       0.5,
+       3.5,
+       "E3",
+       0.45
+      ],
+      [
+       1,
+       3,
+       "G3",
+       0.45
+      ],
+      [
+       1.5,
+       2.5,
+       "B3",
+       0.5
+      ],
+      [
+       4,
+       4,
+       "C3",
+       0.45
+      ],
+      [
+       4.5,
+       3.5,
+       "E3",
+       0.45
+      ],
+      [
+       5,
+       3,
+       "G3",
+       0.45
+      ],
+      [
+       5.5,
+       1,
+       "B3",
+       0.5
+      ]
+     ]
+    },
+    {
+     "key": "b-over-bass",
+     "label": "B3 over E2, then over C3",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       4,
+       "E2",
+       0.45
+      ],
+      [
+       1,
+       3,
+       "B3",
+       0.5
+      ],
+      [
+       4,
+       4,
+       "C3",
+       0.45
+      ],
+      [
+       5,
+       3,
+       "B3",
+       0.5
+      ]
+     ]
+    }
+   ]
+  },
+  "middle": {
+   "title": "The seed with and without the middle voice",
+   "desc": "Optional M-middle, open B3 attacked on the & of 1 and released at the & of 4: alone with a click; over B0; then B0 + M/R1 without and with B3.",
+   "tempo": 60,
+   "patterns": [
+    {
+     "key": "b3-alone",
+     "label": "B3 alone, & of 1 to & of 4",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": true,
+     "events": [
+      [
+       0.5,
+       3,
+       "B3",
+       0.38
+      ],
+      [
+       4.5,
+       3,
+       "B3",
+       0.38
+      ]
+     ]
+    },
+    {
+     "key": "b0-b3",
+     "label": "B0 + B3",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       0.5,
+       3,
+       "B3",
+       0.38
+      ],
+      [
+       1,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       2,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       3,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       4,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       4.5,
+       3,
+       "B3",
+       0.38
+      ],
+      [
+       5,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       6,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       7,
+       1,
+       "E2",
+       0.42
+      ]
+     ]
+    },
+    {
+     "key": "seed",
+     "label": "B0 + M/R1 (two voices)",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       0,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       1,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       1.5,
+       1.5,
+       "G4",
+       0.6
+      ],
+      [
+       2,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       3,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       3,
+       1,
+       "F#4",
+       0.6
+      ],
+      [
+       4,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       4,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       5,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       5.5,
+       1.5,
+       "G4",
+       0.6
+      ],
+      [
+       6,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       7,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       7,
+       1,
+       "F#4",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "seed-b3",
+     "label": "B0 + M/R1 + optional B3",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       0,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       0.5,
+       3,
+       "B3",
+       0.38
+      ],
+      [
+       1,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       1.5,
+       1.5,
+       "G4",
+       0.6
+      ],
+      [
+       2,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       3,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       3,
+       1,
+       "F#4",
+       0.6
+      ],
+      [
+       4,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       4,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       4.5,
+       3,
+       "B3",
+       0.38
+      ],
+      [
+       5,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       5.5,
+       1.5,
+       "G4",
+       0.6
+      ],
+      [
+       6,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       7,
+       1,
+       "E2",
+       0.42
+      ],
+      [
+       7,
+       1,
+       "F#4",
+       0.6
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "links": {
+  "toPractice": [
+   {
+    "label": "Review",
+    "anchor": "review"
+   },
+   {
+    "label": "Learn — two axes of melodic meaning",
+    "anchor": "learn--two-axes-of-melodic-meaning"
+   },
+   {
+    "label": "Preserve the upper notes, change the support (optional)",
+    "anchor": "preserve-the-upper-notes-change-the-support-optional"
+   },
+   {
+    "label": "Optional M-middle — open B3",
+    "anchor": "optional-m-middle--open-b3"
+   },
+   {
+    "label": "One melody pitch, two harmonic meanings",
+    "anchor": "one-melody-pitch-two-harmonic-meanings"
+   },
+   {
+    "label": "Hear and explore",
+    "anchor": "hear-and-explore"
+   },
+   {
+    "label": "At the guitar",
+    "anchor": "at-the-guitar"
+   },
+   {
+    "label": "Reading: How Bodzsar’s stability axis works",
+    "anchor": "deeper-how-bodzsars-stability-axis-works-especially-in-minor"
+   },
+   {
+    "label": "Reading: The four regions",
+    "anchor": "deeper-the-four-regions-how-chord-support-changes-the-meaning-of-an-axis"
+   },
+   {
+    "label": "Reading: Pillar notes and arrival",
+    "anchor": "deeper-pillar-notes-arrival-and-designing-an-emotional-phrase"
+   },
+   {
+    "label": "Workshop E — Independent roles and changing harmonic support",
+    "anchor": "deeper-workshop-e--independent-roles-and-changing-harmonic-support"
+   },
+   {
+    "label": "Reading: From separate parts to a complete musical texture",
+    "anchor": "deeper-from-separate-parts-to-a-complete-musical-texture"
+   }
+  ],
+  "toLearning": [
+   {
+    "label": "What context means",
+    "anchor": "context"
+   },
+   {
+    "label": "One held E, two chords",
+    "anchor": "retained"
+   },
+   {
+    "label": "The source: Bodzsar’s Emotional Map",
+    "anchor": "source"
+   },
+   {
+    "label": "Chord membership and four regions",
+    "anchor": "regions"
+   },
+   {
+    "label": "Pillar notes and the ending comparison",
+    "anchor": "pillars"
+   },
+   {
+    "label": "Optional Em and Cmaj7",
+    "anchor": "cmaj7"
+   },
+   {
+    "label": "The optional middle voice",
+    "anchor": "middle"
+   },
+   {
+    "label": "Three voices, one texture",
+    "anchor": "three-voices"
+   }
+  ]
+ }
+}

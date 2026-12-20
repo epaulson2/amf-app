@@ -271,3 +271,111 @@ Not introduced in Lesson 1 (test-enforced): R0–R3, M/M-home, B1, half notes, t
 - Physical guitar validation is still outstanding.
 - Learning · Lessons 2–14 are deliberately not authored (owner review of this exemplar comes first).
 - The AMF source branch `docs/cgts-01f-lesson-01-source` still needs owner merge into AMF main.
+
+---
+
+# CGTS-01G — complete Sprint 01 Learning textbook, Lessons 2–14 (2026-12-20)
+
+**Contract:** AMF `implementation/CGTS-01G-COMPLETE-SPRINT-01-TEXTBOOK.md` at AMF `95e3394` (master v2.6, architecture v1.3 §§2, 5–9; owner acceptance of Lesson 1 as the standard). Owner request slk-C0CEW04C30V-1797699509.288679.
+**Custody found:** release branch `feat/cgts-01-learning-channel-20261213` at `7b74883` (= remote, docs-only receipt over live `0949752`); live `/srv/amf-site/current` = `0949752` (unchanged by this work). This branch, `feat/cgts-01g-sprint-01-textbook`, starts from `7b74883`. No stale-main merge, no `.github/`, hooks off, Actions untouched.
+**Status:** verified on a local production standalone build = **true** · merged = **false** · live = **false** (awaits exact-candidate release authorization).
+
+## Canonical source (authored first, then vendored verbatim)
+
+AMF branch `docs/cgts-01g-sprint-01-textbook` (from AMF main `95e3394`), final commit `f38d1b323bf2d1f9ad5f804845759a12b8b4851e`:
+- `curriculum/t01/phase-01/day-02-textbook/` … `day-14-textbook/`: `lesson.md`, `meta.json` (figure captions, synthesized listening stations, deep links), `figures.py` + original SVGs, `REVIEW.md` (source and concept traceability table, checks performed, independent review section, open limitations).
+- `day-01-textbook/meta.json`: Lesson 1's existing captions, stations (same sound, shared event format) and links. **Lesson 1 `lesson.md` unchanged** (blob `dab52dc`).
+- `textbook-tools/`: `svgkit.py` (figure kit derived from Lesson 1), `lint_lesson.py` (renderer-syntax, link/anchor, station, first-use and plain-text-heading/summary validator; passes on the locked Lesson 1), `render_check.py`, `AUTHORING-BRIEF.md`, `REVIEW-BRIEF.md`, `manifest.py`; `sprint-01-textbook-manifest.md` (status, hashes, dependencies, Practice destination per lesson).
+- Commits by group: `3f0ec7d` (Lessons 2–4), `10bc874` (5–7), `b450f3f`/`223d2b3` (plain-text summary/heading fixes), `47874da` (8–10), `f38d1b3` (11–14 + spelling + manifest).
+
+**Process per lesson:**
+- An author worked from the brief: the locked Lesson 1 as the standard, the exact Practice N, syllabus v1.2, the sequencing audit, the frameworks, and AMF source records.
+- Every figure was rendered and inspected, and `lint_lesson.py` had to pass.
+- A different reviewer then did an independent adversarial review-and-fix (the REVIEW.md "Independent review" section):
+  - musical data recomputed against the syllabus, Practice and `music.ts`;
+  - every station event checked;
+  - figures re-rendered;
+  - teach-before-use against Practice 1…N and the earlier lessons;
+  - source claims traced to AMF records or checked public pages;
+  - back-links added, re-teaching reduced to recall.
+- The integrator re-checked lint, spelling and figure renders, and resolved cross-lesson issues.
+
+**Examples of defects caught in review and fixed:**
+- false CGN-02 alt text;
+- the meaning of "tresillo";
+- the habanera pattern;
+- the hypermeter attribution;
+- misattributed Callipari, Butler and voice-roles claims;
+- a resonance figure that contradicted the syllabus's E2 pedal;
+- a readiness chart that differed from syllabus §10;
+- markup inside headings and summaries (now lint- and test-enforced).
+
+## Per-lesson evidence (local production standalone)
+
+| Lesson | Words | Figures | Stations | Checks | Units on page / manual | Practice anchors | Learning anchors | Lint |
+|---|---|---|---|---|---|---|---|---|
+| 1 The sound of a musical anchor | 6270 | 11 | 3 | 8 | 192/192 | 4 | 7 | OK |
+| 2 A small melody inside E minor | 8570 | 8 | 3 | 11 | 302/302 | 6 | 8 | OK |
+| 3 Two voices, one pulse | 8155 | 8 | 3 | 9 | 226/226 | 6 | 6 | OK |
+| 4 Melodic identity and an answering ending | 8030 | 5 | 3 | 9 | 282/282 | 6 | 6 | OK |
+| 5 Ground and Air — change the timing, not the pitches | 9133 | 8 | 3 | 12 | 253/253 | 7 | 8 | OK |
+| 6 Son clave — a two-bar rhythmic relationship | 8268 | 5 | 3 | 10 | 221/221 | 8 | 8 | OK |
+| 7 Make your first complete four-bar piece | 9338 | 4 | 3 | 18 | 282/282 | 8 | 9 | OK |
+| 8 Transform the two-voice groove | 9996 | 5 | 3 | 10 | 276/276 | 9 | 8 | OK |
+| 9 Rhythm Code — stops, rotations and accents | 10232 | 6 | 3 | 16 | 269/269 | 9 | 8 | OK |
+| 10 A moving bass inside the same world | 8641 | 5 | 3 | 10 | 268/268 | 7 | 8 | OK |
+| 11 Harmonic context and a possible middle voice | 10695 | 5 | 3 | 11 | 418/418 | 12 | 8 | OK |
+| 12 Presence, space and return | 11239 | 6 | 3 | 12 | 260/260 | 11 | 8 | OK |
+| 13 Still Current — assemble the musical journey | 10090 | 3 | 3 | 11 | 360/360 | 8 | 8 | OK |
+| 14 Own the music — perform, vary and reflect | 11779 | 5 | 3 | 23 | 432/432 | 11 | 9 | OK |
+
+Units = every non-empty source line (table cells split), found on the lesson page, in the Learning-only view and in the combined manual. Anchors = meta deep links verified against real ids. Every station pattern in all 14 lessons was clicked in Chromium and reported "Playing" (42 stations).
+
+## App integration
+
+- **Data-driven Learning lessons.** Any vendored `learning-NN.md` + `learning-NN.meta.json` pair is a published lesson. Both files are hash-checked at build, and publication state is derived from provenance. The same renderer handles all 14 lessons.
+- **Stations play data.** They use a shared synth with exact sounding pitches and durations; Lesson 1 sounds as before.
+- **Routes (+14 → 64 total):**
+  - `/learn/lesson-01…14`;
+  - `/learn/read-all`, the Learning-only continuous view.
+- **Existing views:**
+  - The Practice-only view is unchanged.
+  - The combined manual places every Learning lesson before its Practice session, with orientation and both week reviews.
+  - Former `/day-NN` aliases are unchanged.
+- **Navigation and status:**
+  - Learning prev/next runs 1→14; Lesson 14 ends at the Week 2 review and Sprint readiness.
+  - Index, sidebar, status text and the reference figure index all reflect real availability (all 14 published, no placeholders).
+- **Links:** sibling-lesson links (`day-NN-textbook/lesson.md#id`) map to `/learn/lesson-NN#id`. Framework, research and audit links render as private citations.
+
+## Verification
+
+- `tsc` clean. Production build OK, with the same 2 pre-existing warnings.
+- `tests/cgts.test.mts` 44/44: a generic per-lesson test for each of the 14 lessons covers completeness, figures, stations, anchors, plain-text headings and summaries, first-use rules and asset hashes. Lesson 1 locked assertions are kept, and the provenance and route-count fixtures are updated.
+- **Inventory:**
+  - 64/64 routes return 200, and 10 invalid paths return 404.
+  - All 14 Learning lessons are complete on their pages, in `/learn/read-all` and in `/read-all`.
+  - The combined manual has 205 disclosures open (35 daily readings + 170 lesson checks), with daily text 1859/1859.
+  - The Practice-only view has no Learning content; the Learning-only view has no Practice content.
+  - Orientation is complete. 164 internal paths and anchors resolve. Failures [].
+- **Walkthrough:**
+  - Practice 1→14→readiness, with first use in order and 0 violations.
+  - Learning index → Lesson 1 → Next … Lesson 14: every page is in the Learning stream, all images load, figure and station counts equal meta, and no identifier is named before its lesson.
+  - Pairs, deep anchors, back/forward and the keyboard stream switch all work.
+  - All 14 Day aliases return 200 with a canonical Practice link.
+  - At 320 px: both stream lists are present, nothing is pending, and nothing overflows.
+- **Browser:**
+  - 256 route×width checks (1440/1024/390/320), 0 failures.
+  - JS-off 64/64.
+  - No overflow at 200% zoom.
+  - Print: the combined manual opens 205/205; the Learning-only view opens 170/170 with audio hidden; Lesson 1 prints its figures with no chrome.
+  - Keyboard and skip link unchanged.
+- **Regression vs live:** home, `/curriculum`, soundscape path and weeks 1–2, semester-1, ted-greene, systems, musical-universe and materials are identical.
+- **Visual review:** lesson tops and key figures at 1440 and 390 px (`docs/cgts-01/01g/`), plus all figures inspected as PNGs at the source stage.
+
+## Open limitations
+
+- **Source books not reopened.** The books cited (Bodzsar, Ploger, Callipari, Starer, Nelson, Cone, Iler, Agres et al., Roediger & Karpicke) were not available. Locators are only those AMF records give, and conflicts between records are reported rather than resolved. Public pages were cited only where they were actually checked.
+- **Listening claims.** Listening effects are hypotheses. Audio is synthesized, not a guitar recording.
+- **No physical playing validation** of any fingering, coordination or timing.
+- **Station endings.** The closing ending of Lesson 13's full-piece station rings for one beat, because the pattern is exactly 12 bars.
+- **Owner merge.** The AMF branch awaits owner merge into AMF main, together with release authorization.

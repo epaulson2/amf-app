@@ -134,7 +134,7 @@ Two practical consequences follow. First, a hold on the guitar is never a consta
 
 ![Three schematic loudness curves for one open-string note attacked on beat 1. Hold: a half note that fades gradually until the next note is attacked on beat 3 and replaces it. Undamped: a quarter note followed by a quarter rest, where the string is not stopped and its sound leaks into the rest. Damped: the same notes, with the string touched on beat 2 so the sound ends when the rest begins.](figures/decay.svg){#fig-decay}
 
-**Read the figure.** The colored strips above each curve show what is *written*: green for a note, copper for a rest. The blue curve shows, schematically, what the *string* does. In the top row the written note and the actual sound agree: the note is held, fading, until the next note (grey) is attacked on the same string and replaces it. In the middle row the writing says "silence on beat 2" but the string has not been told, so its sound continues. In the bottom row a deliberate touch on beat 2 makes the sound match the writing. The curves illustrate the idea; they are not measured from a real guitar.
+**Read the figure.** The colored strips above each curve show what is *written*: green for a note, copper for a rest. The blue curve shows, schematically, what the *string* does. In the top row the written note and the actual sound agree: the note is held, fading, until the next note (gray) is attacked on the same string and replaces it. In the middle row the writing says "silence on beat 2" but the string has not been told, so its sound continues. In the bottom row a deliberate touch on beat 2 makes the sound match the writing. The curves illustrate the idea; they are not measured from a real guitar.
 
 ### Damping: making silence happen
 

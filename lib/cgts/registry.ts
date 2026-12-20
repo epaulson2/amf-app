@@ -232,7 +232,7 @@ export function routes(): RouteMeta[] {
     { path: `${SPRINT}/week-1`, title: 'Week 1 — Establish and layer', description: 'Days 1–7 of Sprint 01: the anchor, the melody, two voices, an answering ending, Ground and Air, son clave and the first four-bar piece.' },
     { path: `${SPRINT}/week-2`, title: 'Week 2 — Transform and internalize', description: 'Days 8–14 of Sprint 01: transform the groove, the Rhythm Code, a moving bass, harmonic context and the 12-bar Still Current.' },
     ...days().map(d => ({ path: d.legacy, title: `Practice · Lesson ${d.n} — ${d.title} (former Day ${d.n} address)`, description: d.objective })),
-    { path: LEARN, title: 'Learning — Sprint 01 textbook', description: 'The Learning stream of Sprint 01: the complete textbook Lesson 1 and the publication status of Lessons 2–14.' },
+    { path: LEARN, title: 'Learning — Sprint 01 textbook', description: 'The Learning stream of Sprint 01: textbook lessons that explain the ideas, sources, worked examples and listening behind each Practice session.' },
     ...publishedLearning().map(n => ({ path: learnHref(n), title: `Learning · Lesson ${n} — ${days()[n - 1].title}`, description: `Textbook lesson ${n}: the concepts, sources, worked examples and listening behind Practice ${n}.` })),
     { path: `${LEARN}/read-all`, title: 'Learning — all published textbook lessons on one page', description: 'Every published Sprint 01 Learning lesson in order, with every check and expansion open, for continuous reading or printing.' },
     { path: PRACTICE, title: 'Practice — Sprint 01 workbook', description: 'The Practice stream of Sprint 01: all fourteen practice sessions with exact music, exercises and creative reflection.' },
