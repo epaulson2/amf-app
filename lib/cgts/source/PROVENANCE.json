@@ -1,7 +1,7 @@
 {
   "note": "Verbatim learner-facing snapshots of the CGTS curriculum (private epaulson2/AMF). Do not edit here: update upstream, re-copy and update hashes. Research records, source books and the master research plan are deliberately not vendored.",
   "upstream_repo": "epaulson2/AMF",
-  "upstream_commit": "223d2b33e2183373ae0ae43b95ae65c160e47e36",
+  "upstream_commit": "47874daff1c26a7901baec3615d6bc73bd8d004e",
   "retrieved": "2026-12-19 (CGTS-01F: Learning Lesson 1 textbook from AMF branch docs/cgts-01f-lesson-01-source c639d0f = main d9c3e5a + §3 source deepening; orientation v1.0 654faa7; six earlier snapshots unchanged; master plan v2.5, architecture v1.2, frameworks, research and companions not vendored)",
   "files": [
     {
@@ -171,6 +171,54 @@
       "version": "Learning Lesson 7 presentation data (figures, stations, deep links)",
       "sha256": "d05497372cc8469373433b2c34cf657175188912f296dd718895d836f72741f8",
       "bytes": 19469
+    },
+    {
+      "file": "learning-08.md",
+      "upstream_path": "04-curriculum/classical-guitar-trance/curriculum/t01/phase-01/day-08-textbook/lesson.md",
+      "upstream_blob": "812108e32374ca3a3b10934d93b19e2f08692982",
+      "version": "Learning Lesson 8 text",
+      "sha256": "a74bcc99b58e7b4380557823300eabd248208d741ef1a8c1bca76a9836eef8f7",
+      "bytes": 57000
+    },
+    {
+      "file": "learning-08.meta.json",
+      "upstream_path": "04-curriculum/classical-guitar-trance/curriculum/t01/phase-01/day-08-textbook/meta.json",
+      "upstream_blob": "80f7a437ebe4510620487f01410e5b4f2e67ec0c",
+      "version": "Learning Lesson 8 presentation data (figures, stations, deep links)",
+      "sha256": "11c5c050ce4656c03ec5acb2718d825b80dcc4059e2b3bc43971e50ff42e12eb",
+      "bytes": 14782
+    },
+    {
+      "file": "learning-09.md",
+      "upstream_path": "04-curriculum/classical-guitar-trance/curriculum/t01/phase-01/day-09-textbook/lesson.md",
+      "upstream_blob": "d24ecf9de638d71eab88d6b3167650d91d279d1c",
+      "version": "Learning Lesson 9 text",
+      "sha256": "d1b4a5dd0e8d1c6f0aef3a2baaa929686e65adf33445d7a7e0be422b33e51e53",
+      "bytes": 56994
+    },
+    {
+      "file": "learning-09.meta.json",
+      "upstream_path": "04-curriculum/classical-guitar-trance/curriculum/t01/phase-01/day-09-textbook/meta.json",
+      "upstream_blob": "dcef85be385c0b2149b35169325308695efed80e",
+      "version": "Learning Lesson 9 presentation data (figures, stations, deep links)",
+      "sha256": "d3e8cee2d2089ff4561e14519afec315090b2d6c83fed274db899ae70935bbf4",
+      "bytes": 15949
+    },
+    {
+      "file": "learning-10.md",
+      "upstream_path": "04-curriculum/classical-guitar-trance/curriculum/t01/phase-01/day-10-textbook/lesson.md",
+      "upstream_blob": "1cdaf2b17fabe4ab39e458440a4014244c387fe8",
+      "version": "Learning Lesson 10 text",
+      "sha256": "933492659f93f5a2be43d3b279f4f6269c8535a1a4975f861b775bcd17806227",
+      "bytes": 47962
+    },
+    {
+      "file": "learning-10.meta.json",
+      "upstream_path": "04-curriculum/classical-guitar-trance/curriculum/t01/phase-01/day-10-textbook/meta.json",
+      "upstream_blob": "9c997b8f928c413fd169d96c60b36359faf1eb69",
+      "version": "Learning Lesson 10 presentation data (figures, stations, deep links)",
+      "sha256": "163a6694ad8c6d89f5240dfdf02bb9b2950e89612771c0b0ad7b3179e0d81c3b",
+      "bytes": 11052
     }
   ]
 }

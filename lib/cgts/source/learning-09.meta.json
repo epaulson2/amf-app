@@ -1,0 +1,1154 @@
+{
+ "lesson": 9,
+ "figures": {
+  "fig-rotations": {
+   "title": "Three rotations of one cycle",
+   "file": "rotations.svg",
+   "width": 720,
+   "height": 652,
+   "caption": "R1, R2 and R3 are one 3 + 3 + 2 cycle begun at each of its three attacks. Every attack in all three is a stop; they differ in where."
+  },
+  "fig-stop-map": {
+   "title": "The source stop map and the literal clave",
+   "file": "stop-map.svg",
+   "width": 720,
+   "height": 500,
+   "caption": "Bodzsar's frequent, occasional and rare stop positions, restated in words, against the five clave attacks. Two places disagree: three-side beat 1 and two-side &4."
+  },
+  "fig-seam": {
+   "title": "Moving one attack across a seam",
+   "file": "seam.svg",
+   "width": 720,
+   "height": 536,
+   "caption": "Practice 9's worked example: the three-side's beat-1 attack moves to the two-side's &4. Every attack stays a stop, and all five now sit on frequent positions."
+  },
+  "fig-accent-layers": {
+   "title": "Onset layer and accent layer",
+   "file": "accent-layers.svg",
+   "width": 720,
+   "height": 590,
+   "caption": "An accented continuous surface has no stops; its accent layer, analyzed as its own strand, has R1's onsets and stops. State which object you analyze."
+  },
+  "fig-cgn05": {
+   "title": "CGN-05 · New bars with familiar durations",
+   "width": 720,
+   "height": 470,
+   "caption": "Three fresh 4/4 bars from Practice 9 built from quarter, half and eighth notes and quarter and eighth rests. Read one before checking."
+  },
+  "fig-fresh-stops": {
+   "title": "Stop, hold and rest in the new bars",
+   "file": "fresh-stops.svg",
+   "width": 720,
+   "height": 504,
+   "caption": "CGN-05's bars as loops: stops are found from onsets alone. Every rest follows a stop, but most stops are followed by held sound."
+  }
+ },
+ "stations": {
+  "rotations": {
+   "title": "R1, R2 and R3 on one pitch",
+   "desc": "One open E4, each note ringing to the next, over a beat click: each rotation for two bars, then R1, R2, R3 and R1 in successive bars.",
+   "tempo": 60,
+   "patterns": [
+    {
+     "key": "rot-r1",
+     "label": "R1: 1, &2, 4 (3 + 3 + 2)",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": true,
+     "events": [
+      [
+       0.0,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       1.5,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       3.0,
+       1.0,
+       "E4",
+       0.6
+      ],
+      [
+       4.0,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       5.5,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       7.0,
+       1.0,
+       "E4",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "rot-r2",
+     "label": "R2: 1, &2, &3 (3 + 2 + 3)",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": true,
+     "events": [
+      [
+       0.0,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       1.5,
+       1.0,
+       "E4",
+       0.6
+      ],
+      [
+       2.5,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       4.0,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       5.5,
+       1.0,
+       "E4",
+       0.6
+      ],
+      [
+       6.5,
+       1.5,
+       "E4",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "rot-r3",
+     "label": "R3: 1, 2, &3 (2 + 3 + 3)",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": true,
+     "events": [
+      [
+       0.0,
+       1.0,
+       "E4",
+       0.6
+      ],
+      [
+       1.0,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       2.5,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       4.0,
+       1.0,
+       "E4",
+       0.6
+      ],
+      [
+       5.0,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       6.5,
+       1.5,
+       "E4",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "rot-all",
+     "label": "R1, R2, R3, then R1 again",
+     "bars": 4,
+     "timbre": "pluck",
+     "click": true,
+     "events": [
+      [
+       0.0,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       1.5,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       3.0,
+       1.0,
+       "E4",
+       0.6
+      ],
+      [
+       4.0,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       5.5,
+       1.0,
+       "E4",
+       0.6
+      ],
+      [
+       6.5,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       8.0,
+       1.0,
+       "E4",
+       0.6
+      ],
+      [
+       9.0,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       10.5,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       12.0,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       13.5,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       15.0,
+       1.0,
+       "E4",
+       0.6
+      ]
+     ]
+    }
+   ]
+  },
+  "seam": {
+   "title": "Moving one attack across a seam",
+   "desc": "Short E4 notes for the upper part. Literal 2–3 clave and the early-arrival version over a quiet E2 on every beat, each twice through; then the early arrival with the click alone.",
+   "tempo": 60,
+   "patterns": [
+    {
+     "key": "seam-literal",
+     "label": "Literal 2–3 with bass reference",
+     "bars": 4,
+     "timbre": "pluck",
+     "click": true,
+     "events": [
+      [
+       0.0,
+       1,
+       "E2",
+       0.35
+      ],
+      [
+       1.0,
+       0.5,
+       "E4",
+       0.75
+      ],
+      [
+       1.0,
+       1,
+       "E2",
+       0.35
+      ],
+      [
+       2.0,
+       0.5,
+       "E4",
+       0.75
+      ],
+      [
+       2.0,
+       1,
+       "E2",
+       0.35
+      ],
+      [
+       3.0,
+       1,
+       "E2",
+       0.35
+      ],
+      [
+       4.0,
+       0.5,
+       "E4",
+       0.75
+      ],
+      [
+       4.0,
+       1,
+       "E2",
+       0.35
+      ],
+      [
+       5.0,
+       1,
+       "E2",
+       0.35
+      ],
+      [
+       5.5,
+       0.5,
+       "E4",
+       0.75
+      ],
+      [
+       6.0,
+       1,
+       "E2",
+       0.35
+      ],
+      [
+       7.0,
+       0.5,
+       "E4",
+       0.75
+      ],
+      [
+       7.0,
+       1,
+       "E2",
+       0.35
+      ],
+      [
+       8.0,
+       1,
+       "E2",
+       0.35
+      ],
+      [
+       9.0,
+       0.5,
+       "E4",
+       0.75
+      ],
+      [
+       9.0,
+       1,
+       "E2",
+       0.35
+      ],
+      [
+       10.0,
+       0.5,
+       "E4",
+       0.75
+      ],
+      [
+       10.0,
+       1,
+       "E2",
+       0.35
+      ],
+      [
+       11.0,
+       1,
+       "E2",
+       0.35
+      ],
+      [
+       12.0,
+       0.5,
+       "E4",
+       0.75
+      ],
+      [
+       12.0,
+       1,
+       "E2",
+       0.35
+      ],
+      [
+       13.0,
+       1,
+       "E2",
+       0.35
+      ],
+      [
+       13.5,
+       0.5,
+       "E4",
+       0.75
+      ],
+      [
+       14.0,
+       1,
+       "E2",
+       0.35
+      ],
+      [
+       15.0,
+       0.5,
+       "E4",
+       0.75
+      ],
+      [
+       15.0,
+       1,
+       "E2",
+       0.35
+      ]
+     ]
+    },
+    {
+     "key": "seam-early",
+     "label": "Early arrival on &4, with bass reference",
+     "bars": 4,
+     "timbre": "pluck",
+     "click": true,
+     "events": [
+      [
+       0.0,
+       1,
+       "E2",
+       0.35
+      ],
+      [
+       1.0,
+       0.5,
+       "E4",
+       0.75
+      ],
+      [
+       1.0,
+       1,
+       "E2",
+       0.35
+      ],
+      [
+       2.0,
+       0.5,
+       "E4",
+       0.75
+      ],
+      [
+       2.0,
+       1,
+       "E2",
+       0.35
+      ],
+      [
+       3.0,
+       1,
+       "E2",
+       0.35
+      ],
+      [
+       3.5,
+       0.5,
+       "E4",
+       0.75
+      ],
+      [
+       4.0,
+       1,
+       "E2",
+       0.35
+      ],
+      [
+       5.0,
+       1,
+       "E2",
+       0.35
+      ],
+      [
+       5.5,
+       0.5,
+       "E4",
+       0.75
+      ],
+      [
+       6.0,
+       1,
+       "E2",
+       0.35
+      ],
+      [
+       7.0,
+       0.5,
+       "E4",
+       0.75
+      ],
+      [
+       7.0,
+       1,
+       "E2",
+       0.35
+      ],
+      [
+       8.0,
+       1,
+       "E2",
+       0.35
+      ],
+      [
+       9.0,
+       0.5,
+       "E4",
+       0.75
+      ],
+      [
+       9.0,
+       1,
+       "E2",
+       0.35
+      ],
+      [
+       10.0,
+       0.5,
+       "E4",
+       0.75
+      ],
+      [
+       10.0,
+       1,
+       "E2",
+       0.35
+      ],
+      [
+       11.0,
+       1,
+       "E2",
+       0.35
+      ],
+      [
+       11.5,
+       0.5,
+       "E4",
+       0.75
+      ],
+      [
+       12.0,
+       1,
+       "E2",
+       0.35
+      ],
+      [
+       13.0,
+       1,
+       "E2",
+       0.35
+      ],
+      [
+       13.5,
+       0.5,
+       "E4",
+       0.75
+      ],
+      [
+       14.0,
+       1,
+       "E2",
+       0.35
+      ],
+      [
+       15.0,
+       0.5,
+       "E4",
+       0.75
+      ],
+      [
+       15.0,
+       1,
+       "E2",
+       0.35
+      ]
+     ]
+    },
+    {
+     "key": "seam-early-click",
+     "label": "Early arrival, click only",
+     "bars": 4,
+     "timbre": "pluck",
+     "click": true,
+     "events": [
+      [
+       1.0,
+       0.5,
+       "E4",
+       0.75
+      ],
+      [
+       2.0,
+       0.5,
+       "E4",
+       0.75
+      ],
+      [
+       3.5,
+       0.5,
+       "E4",
+       0.75
+      ],
+      [
+       5.5,
+       0.5,
+       "E4",
+       0.75
+      ],
+      [
+       7.0,
+       0.5,
+       "E4",
+       0.75
+      ],
+      [
+       9.0,
+       0.5,
+       "E4",
+       0.75
+      ],
+      [
+       10.0,
+       0.5,
+       "E4",
+       0.75
+      ],
+      [
+       11.5,
+       0.5,
+       "E4",
+       0.75
+      ],
+      [
+       13.5,
+       0.5,
+       "E4",
+       0.75
+      ],
+      [
+       15.0,
+       0.5,
+       "E4",
+       0.75
+      ]
+     ]
+    }
+   ]
+  },
+  "accents": {
+   "title": "Accents versus onsets",
+   "desc": "Reading tones over a click: sparse R1; eight even tones accented on 1, &2 and 4; the same eight accented on the beats; then the accented surface followed by sparse R1.",
+   "tempo": 60,
+   "patterns": [
+    {
+     "key": "acc-sparse",
+     "label": "Sparse R1: three attacks",
+     "bars": 2,
+     "timbre": "tone",
+     "click": true,
+     "events": [
+      [
+       0.0,
+       0.5,
+       "E4",
+       0.9
+      ],
+      [
+       1.5,
+       0.5,
+       "E4",
+       0.9
+      ],
+      [
+       3.0,
+       0.5,
+       "E4",
+       0.9
+      ],
+      [
+       4.0,
+       0.5,
+       "E4",
+       0.9
+      ],
+      [
+       5.5,
+       0.5,
+       "E4",
+       0.9
+      ],
+      [
+       7.0,
+       0.5,
+       "E4",
+       0.9
+      ]
+     ]
+    },
+    {
+     "key": "acc-r1",
+     "label": "Eight attacks, accents on 1, &2, 4",
+     "bars": 2,
+     "timbre": "tone",
+     "click": true,
+     "events": [
+      [
+       0.0,
+       0.5,
+       "E4",
+       0.9
+      ],
+      [
+       0.5,
+       0.5,
+       "E4",
+       0.3
+      ],
+      [
+       1.0,
+       0.5,
+       "E4",
+       0.3
+      ],
+      [
+       1.5,
+       0.5,
+       "E4",
+       0.9
+      ],
+      [
+       2.0,
+       0.5,
+       "E4",
+       0.3
+      ],
+      [
+       2.5,
+       0.5,
+       "E4",
+       0.3
+      ],
+      [
+       3.0,
+       0.5,
+       "E4",
+       0.9
+      ],
+      [
+       3.5,
+       0.5,
+       "E4",
+       0.3
+      ],
+      [
+       4.0,
+       0.5,
+       "E4",
+       0.9
+      ],
+      [
+       4.5,
+       0.5,
+       "E4",
+       0.3
+      ],
+      [
+       5.0,
+       0.5,
+       "E4",
+       0.3
+      ],
+      [
+       5.5,
+       0.5,
+       "E4",
+       0.9
+      ],
+      [
+       6.0,
+       0.5,
+       "E4",
+       0.3
+      ],
+      [
+       6.5,
+       0.5,
+       "E4",
+       0.3
+      ],
+      [
+       7.0,
+       0.5,
+       "E4",
+       0.9
+      ],
+      [
+       7.5,
+       0.5,
+       "E4",
+       0.3
+      ]
+     ]
+    },
+    {
+     "key": "acc-beats",
+     "label": "Eight attacks, accents on the beats",
+     "bars": 2,
+     "timbre": "tone",
+     "click": true,
+     "events": [
+      [
+       0.0,
+       0.5,
+       "E4",
+       0.9
+      ],
+      [
+       0.5,
+       0.5,
+       "E4",
+       0.3
+      ],
+      [
+       1.0,
+       0.5,
+       "E4",
+       0.9
+      ],
+      [
+       1.5,
+       0.5,
+       "E4",
+       0.3
+      ],
+      [
+       2.0,
+       0.5,
+       "E4",
+       0.9
+      ],
+      [
+       2.5,
+       0.5,
+       "E4",
+       0.3
+      ],
+      [
+       3.0,
+       0.5,
+       "E4",
+       0.9
+      ],
+      [
+       3.5,
+       0.5,
+       "E4",
+       0.3
+      ],
+      [
+       4.0,
+       0.5,
+       "E4",
+       0.9
+      ],
+      [
+       4.5,
+       0.5,
+       "E4",
+       0.3
+      ],
+      [
+       5.0,
+       0.5,
+       "E4",
+       0.9
+      ],
+      [
+       5.5,
+       0.5,
+       "E4",
+       0.3
+      ],
+      [
+       6.0,
+       0.5,
+       "E4",
+       0.9
+      ],
+      [
+       6.5,
+       0.5,
+       "E4",
+       0.3
+      ],
+      [
+       7.0,
+       0.5,
+       "E4",
+       0.9
+      ],
+      [
+       7.5,
+       0.5,
+       "E4",
+       0.3
+      ]
+     ]
+    },
+    {
+     "key": "acc-then",
+     "label": "Accented surface, then sparse R1",
+     "bars": 4,
+     "timbre": "tone",
+     "click": true,
+     "events": [
+      [
+       0.0,
+       0.5,
+       "E4",
+       0.9
+      ],
+      [
+       0.5,
+       0.5,
+       "E4",
+       0.3
+      ],
+      [
+       1.0,
+       0.5,
+       "E4",
+       0.3
+      ],
+      [
+       1.5,
+       0.5,
+       "E4",
+       0.9
+      ],
+      [
+       2.0,
+       0.5,
+       "E4",
+       0.3
+      ],
+      [
+       2.5,
+       0.5,
+       "E4",
+       0.3
+      ],
+      [
+       3.0,
+       0.5,
+       "E4",
+       0.9
+      ],
+      [
+       3.5,
+       0.5,
+       "E4",
+       0.3
+      ],
+      [
+       4.0,
+       0.5,
+       "E4",
+       0.9
+      ],
+      [
+       4.5,
+       0.5,
+       "E4",
+       0.3
+      ],
+      [
+       5.0,
+       0.5,
+       "E4",
+       0.3
+      ],
+      [
+       5.5,
+       0.5,
+       "E4",
+       0.9
+      ],
+      [
+       6.0,
+       0.5,
+       "E4",
+       0.3
+      ],
+      [
+       6.5,
+       0.5,
+       "E4",
+       0.3
+      ],
+      [
+       7.0,
+       0.5,
+       "E4",
+       0.9
+      ],
+      [
+       7.5,
+       0.5,
+       "E4",
+       0.3
+      ],
+      [
+       8.0,
+       0.5,
+       "E4",
+       0.9
+      ],
+      [
+       9.5,
+       0.5,
+       "E4",
+       0.9
+      ],
+      [
+       11.0,
+       0.5,
+       "E4",
+       0.9
+      ],
+      [
+       12.0,
+       0.5,
+       "E4",
+       0.9
+      ],
+      [
+       13.5,
+       0.5,
+       "E4",
+       0.9
+      ],
+      [
+       15.0,
+       0.5,
+       "E4",
+       0.9
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "links": {
+  "toPractice": [
+   {
+    "label": "Review",
+    "anchor": "review"
+   },
+   {
+    "label": "Learn: rotate a familiar spacing family",
+    "anchor": "learn--rotate-a-familiar-spacing-family"
+   },
+   {
+    "label": "Find stops, not silence",
+    "anchor": "find-stops-not-silence"
+   },
+   {
+    "label": "The original stop-placement map",
+    "anchor": "the-original-stop-placement-map"
+   },
+   {
+    "label": "Generate a nearby written rhythm",
+    "anchor": "generate-a-nearby-written-rhythm"
+   },
+   {
+    "label": "Hear and explore",
+    "anchor": "hear-and-explore"
+   },
+   {
+    "label": "At the guitar",
+    "anchor": "at-the-guitar"
+   },
+   {
+    "label": "Worked example: moving one note across a seam",
+    "anchor": "a-worked-example-moving-one-note-across-a-seam"
+   },
+   {
+    "label": "Reading: anticipation, accents and hidden layers",
+    "anchor": "deeper-anticipation-accents-and-hidden-rhythmic-layers"
+   }
+  ],
+  "toLearning": [
+   {
+    "label": "Where a group of attacks ends",
+    "anchor": "stops"
+   },
+   {
+    "label": "Three rotations of one cycle",
+    "anchor": "rotations"
+   },
+   {
+    "label": "Bodzsar's stop map",
+    "anchor": "stop-map"
+   },
+   {
+    "label": "Map and clave",
+    "anchor": "map-clave"
+   },
+   {
+    "label": "Analyzing a seam",
+    "anchor": "seam"
+   },
+   {
+    "label": "Onset, duration, rest, accent",
+    "anchor": "accents"
+   },
+   {
+    "label": "Fresh reading",
+    "anchor": "reading"
+   },
+   {
+    "label": "A family of rhythms",
+    "anchor": "family"
+   }
+  ]
+ }
+}

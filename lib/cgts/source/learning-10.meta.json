@@ -1,0 +1,786 @@
+{
+ "lesson": 10,
+ "figures": {
+  "fig-lanes": {
+   "title": "B0 and B1: the same times, different heights",
+   "file": "lanes.svg",
+   "width": 720,
+   "height": 466,
+   "caption": "Exact semitone heights over one bar. B1 rises a fifth and a fourth to the octave, then falls home, on B0's own four beats."
+  },
+  "fig-register": {
+   "title": "Two registers, an octave apart",
+   "file": "register.svg",
+   "width": 720,
+   "height": 366,
+   "caption": "B1 spans E2 to E3, M spans E4 to G4. A whole empty octave separates them, so the lines never cross."
+  },
+  "fig-resonance": {
+   "title": "What keeps sounding in B1",
+   "file": "resonance.svg",
+   "width": 720,
+   "height": 484,
+   "caption": "Schematic, not measured. The open E2 rings all bar; B2 and E3 end when the left-hand finger lifts, so the lowest sounding pitch stays E2."
+  },
+  "fig-b1-fretboard": {
+   "title": "B1 on the fretboard",
+   "file": "b1-fretboard.svg",
+   "width": 720,
+   "height": 460,
+   "caption": "The two fretted notes share fret 2 on adjacent strings, both with LH1, played one after the other. Beats 1 and 4 are open E2."
+  },
+  "fig-optional-grid": {
+   "title": "Optional trial: B1 + M/R1",
+   "file": "optional-grid.svg",
+   "width": 720,
+   "height": 396,
+   "caption": "Optional and paper-checked only. The bass moves on 2 and 3 under held melody notes; the right-hand pattern is the same as B0 + M/R1."
+  }
+ },
+ "stations": {
+  "bass-pair": {
+   "title": "B0 and B1, alone",
+   "desc": "Two bars each: B0; B1 with the low E left ringing, as written; B1 with each note replacing the last (comparison only); B0 and B1 alternating; and the optional reading's one-note variant E2–B2–E2–E2.",
+   "tempo": 60,
+   "patterns": [
+    {
+     "key": "b0",
+     "label": "B0",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       1,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       2,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       3,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       4,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       5,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       6,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       7,
+       1,
+       "E2",
+       0.5
+      ]
+     ]
+    },
+    {
+     "key": "b1",
+     "label": "B1, low E ringing (as written)",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       3,
+       "E2",
+       0.5
+      ],
+      [
+       1,
+       1,
+       "B2",
+       0.5
+      ],
+      [
+       2,
+       1,
+       "E3",
+       0.5
+      ],
+      [
+       3,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       4,
+       3,
+       "E2",
+       0.5
+      ],
+      [
+       5,
+       1,
+       "B2",
+       0.5
+      ],
+      [
+       6,
+       1,
+       "E3",
+       0.5
+      ],
+      [
+       7,
+       1,
+       "E2",
+       0.5
+      ]
+     ]
+    },
+    {
+     "key": "b1-replaced",
+     "label": "B1, each note replaced (comparison)",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       1,
+       1,
+       "B2",
+       0.5
+      ],
+      [
+       2,
+       1,
+       "E3",
+       0.5
+      ],
+      [
+       3,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       4,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       5,
+       1,
+       "B2",
+       0.5
+      ],
+      [
+       6,
+       1,
+       "E3",
+       0.5
+      ],
+      [
+       7,
+       1,
+       "E2",
+       0.5
+      ]
+     ]
+    },
+    {
+     "key": "alternate",
+     "label": "B0, B1, B0, B1",
+     "bars": 4,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       1,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       2,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       3,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       4,
+       3,
+       "E2",
+       0.5
+      ],
+      [
+       5,
+       1,
+       "B2",
+       0.5
+      ],
+      [
+       6,
+       1,
+       "E3",
+       0.5
+      ],
+      [
+       7,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       8,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       9,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       10,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       11,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       12,
+       3,
+       "E2",
+       0.5
+      ],
+      [
+       13,
+       1,
+       "B2",
+       0.5
+      ],
+      [
+       14,
+       1,
+       "E3",
+       0.5
+      ],
+      [
+       15,
+       1,
+       "E2",
+       0.5
+      ]
+     ]
+    },
+    {
+     "key": "one-note",
+     "label": "Reading variant: E2–B2–E2–E2",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       1,
+       1,
+       "B2",
+       0.5
+      ],
+      [
+       2,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       3,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       4,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       5,
+       1,
+       "B2",
+       0.5
+      ],
+      [
+       6,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       7,
+       1,
+       "E2",
+       0.5
+      ]
+     ]
+    }
+   ]
+  },
+  "bass-or-chord": {
+   "title": "A moving bass or a chord change?",
+   "desc": "Listening only. First, the upper Em/G group sustained while B1 moves beneath it. Second, no bass: Em/G changes to C/G, the Lesson 4 chord change.",
+   "tempo": 60,
+   "patterns": [
+    {
+     "key": "bass-moves",
+     "label": "Bass moves, harmony stays (Em/G over B1)",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       4,
+       "G3",
+       0.33
+      ],
+      [
+       0,
+       4,
+       "B3",
+       0.33
+      ],
+      [
+       0,
+       4,
+       "E4",
+       0.33
+      ],
+      [
+       0,
+       3,
+       "E2",
+       0.5
+      ],
+      [
+       1,
+       1,
+       "B2",
+       0.5
+      ],
+      [
+       2,
+       1,
+       "E3",
+       0.5
+      ],
+      [
+       3,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       4,
+       4,
+       "G3",
+       0.33
+      ],
+      [
+       4,
+       4,
+       "B3",
+       0.33
+      ],
+      [
+       4,
+       4,
+       "E4",
+       0.33
+      ],
+      [
+       4,
+       3,
+       "E2",
+       0.5
+      ],
+      [
+       5,
+       1,
+       "B2",
+       0.5
+      ],
+      [
+       6,
+       1,
+       "E3",
+       0.5
+      ],
+      [
+       7,
+       1,
+       "E2",
+       0.5
+      ]
+     ]
+    },
+    {
+     "key": "chord-changes",
+     "label": "Lowest note stays, harmony changes (Em/G → C/G)",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       4,
+       "G3",
+       0.33
+      ],
+      [
+       0,
+       4,
+       "B3",
+       0.33
+      ],
+      [
+       0,
+       4,
+       "E4",
+       0.33
+      ],
+      [
+       4,
+       4,
+       "G3",
+       0.33
+      ],
+      [
+       4,
+       4,
+       "C4",
+       0.33
+      ],
+      [
+       4,
+       4,
+       "E4",
+       0.33
+      ]
+     ]
+    }
+   ]
+  },
+  "optional-combined": {
+   "title": "Optional: B0 + M/R1 and B1 + M/R1",
+   "desc": "The familiar two-voice bar with B0, then the optional paper-checked trial with B1. Same melody, same rhythm; only the bass pitches change.",
+   "tempo": 60,
+   "patterns": [
+    {
+     "key": "b0-mr1",
+     "label": "B0 + M/R1",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       1,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       2,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       3,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       0,
+       1.5,
+       "E4",
+       0.62
+      ],
+      [
+       1.5,
+       1.5,
+       "G4",
+       0.62
+      ],
+      [
+       3,
+       1,
+       "F#4",
+       0.62
+      ],
+      [
+       4,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       5,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       6,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       7,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       4,
+       1.5,
+       "E4",
+       0.62
+      ],
+      [
+       5.5,
+       1.5,
+       "G4",
+       0.62
+      ],
+      [
+       7,
+       1,
+       "F#4",
+       0.62
+      ]
+     ]
+    },
+    {
+     "key": "b1-mr1",
+     "label": "Optional: B1 + M/R1",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       3,
+       "E2",
+       0.5
+      ],
+      [
+       1,
+       1,
+       "B2",
+       0.5
+      ],
+      [
+       2,
+       1,
+       "E3",
+       0.5
+      ],
+      [
+       3,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       0,
+       1.5,
+       "E4",
+       0.62
+      ],
+      [
+       1.5,
+       1.5,
+       "G4",
+       0.62
+      ],
+      [
+       3,
+       1,
+       "F#4",
+       0.62
+      ],
+      [
+       4,
+       3,
+       "E2",
+       0.5
+      ],
+      [
+       5,
+       1,
+       "B2",
+       0.5
+      ],
+      [
+       6,
+       1,
+       "E3",
+       0.5
+      ],
+      [
+       7,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       4,
+       1.5,
+       "E4",
+       0.62
+      ],
+      [
+       5.5,
+       1.5,
+       "G4",
+       0.62
+      ],
+      [
+       7,
+       1,
+       "F#4",
+       0.62
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "links": {
+  "toPractice": [
+   {
+    "label": "Review: find E2, B2 and E3",
+    "anchor": "review"
+   },
+   {
+    "label": "Learn: the B0/B1 table",
+    "anchor": "learn--another-realization-of-the-same-bass-family"
+   },
+   {
+    "label": "Bass movement versus change of chord",
+    "anchor": "bass-movement-versus-change-of-chord"
+   },
+   {
+    "label": "Hear and explore",
+    "anchor": "hear-and-explore"
+   },
+   {
+    "label": "At the guitar (B1 alone; optional trial)",
+    "anchor": "at-the-guitar"
+   },
+   {
+    "label": "Create and reflect",
+    "anchor": "create-and-reflect"
+   },
+   {
+    "label": "Reading: a pedal and a moving ostinato",
+    "anchor": "deeper-why-a-pedal-and-a-moving-ostinato-belong-to-the-same-family"
+   }
+  ],
+  "toLearning": [
+   {
+    "label": "One family, a new shape",
+    "anchor": "family"
+   },
+   {
+    "label": "Root, fifth and octave",
+    "anchor": "members"
+   },
+   {
+    "label": "Motion is not a change of chord",
+    "anchor": "motion"
+   },
+   {
+    "label": "A line in the bass",
+    "anchor": "line"
+   },
+   {
+    "label": "Pedal resonance and release",
+    "anchor": "resonance"
+   },
+   {
+    "label": "The left hand's short journey",
+    "anchor": "left-hand"
+   },
+   {
+    "label": "Optional: B1 with M/R1",
+    "anchor": "optional"
+   },
+   {
+    "label": "Fallback and recovery",
+    "anchor": "fallback"
+   }
+  ]
+ }
+}
