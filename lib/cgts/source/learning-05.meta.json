@@ -1,0 +1,793 @@
+{
+ "lesson": 5,
+ "figures": {
+  "fig-lanes": {
+   "title": "Ground and Air lanes",
+   "file": "lanes.svg",
+   "width": 720,
+   "height": 530,
+   "caption": "M/R0 and M/R1 on one grid. Only G4's onset moves, from Ground (beat 2) to Air (&2); the first two durations change as a result."
+  },
+  "fig-cgx03": {
+   "title": "CGX-03 · Ground and Air",
+   "width": 800,
+   "height": 580,
+   "caption": "Practice 5's chart of beat (Ground) and offbeat (Air) placements. Each row is a separate listening option; color marks category, not accent."
+  },
+  "fig-gaps": {
+   "title": "Gaps and groups of R0 and R1",
+   "file": "gaps.svg",
+   "width": 720,
+   "height": 502,
+   "caption": "Gaps are counted from onset to onset, the last one across the seam. R1's second group begins on &2 and crosses beat 3."
+  },
+  "fig-necklace": {
+   "title": "The bar as a cycle",
+   "file": "necklace.svg",
+   "width": 720,
+   "height": 462,
+   "caption": "Drawn on a circle, R1's gaps 3 + 3 + 2 are as even as eight slots allow; R0's 2 + 4 + 2 keeps every onset on a beat."
+  },
+  "fig-additive": {
+   "title": "Dividing and adding",
+   "file": "additive.svg",
+   "width": 720,
+   "height": 474,
+   "caption": "The meter divides the bar; R1's grouping adds eighths into 3 + 3 + 2. The groups sit on top of an unchanged 4/4."
+  },
+  "fig-dotted-tie": {
+   "title": "Dot, tie and new attack",
+   "file": "dotted-tie.svg",
+   "width": 720,
+   "height": 572,
+   "caption": "A dot and a tie each make one three-eighth sound. Without the tie, beat 3 brings a new attack in the same time."
+  },
+  "fig-cgn03": {
+   "title": "CGN-03 · R0, R1 and an untied variation",
+   "width": 720,
+   "height": 470,
+   "caption": "R0; R1 as dotted quarter, eighth tied to quarter, quarter; and a reading variation without the tie."
+  },
+  "fig-stops": {
+   "title": "Finding stops",
+   "file": "stops.svg",
+   "width": 720,
+   "height": 520,
+   "caption": "A stop is an attack whose next eighth slot has no new attack. R1 has the same stops held or short; removing the tie moves one."
+  }
+ },
+ "stations": {
+  "same-pitches": {
+   "title": "Same pitches, one onset moved",
+   "desc": "M/R0 and M/R1 over a beat click, then each heard after three bars of the other. Predict where G4 will fall.",
+   "tempo": 60,
+   "patterns": [
+    {
+     "key": "same-r0",
+     "label": "M/R0, two bars",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": true,
+     "events": [
+      [
+       0,
+       1,
+       "E4",
+       0.6
+      ],
+      [
+       1,
+       2,
+       "G4",
+       0.6
+      ],
+      [
+       3,
+       1,
+       "F#4",
+       0.6
+      ],
+      [
+       4,
+       1,
+       "E4",
+       0.6
+      ],
+      [
+       5,
+       2,
+       "G4",
+       0.6
+      ],
+      [
+       7,
+       1,
+       "F#4",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "same-r1",
+     "label": "M/R1, two bars",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": true,
+     "events": [
+      [
+       0,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       1.5,
+       1.5,
+       "G4",
+       0.6
+      ],
+      [
+       3,
+       1,
+       "F#4",
+       0.6
+      ],
+      [
+       4,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       5.5,
+       1.5,
+       "G4",
+       0.6
+      ],
+      [
+       7,
+       1,
+       "F#4",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "same-r0-then-r1",
+     "label": "M/R0 three times, then M/R1",
+     "bars": 4,
+     "timbre": "pluck",
+     "click": true,
+     "events": [
+      [
+       0,
+       1,
+       "E4",
+       0.6
+      ],
+      [
+       1,
+       2,
+       "G4",
+       0.6
+      ],
+      [
+       3,
+       1,
+       "F#4",
+       0.6
+      ],
+      [
+       4,
+       1,
+       "E4",
+       0.6
+      ],
+      [
+       5,
+       2,
+       "G4",
+       0.6
+      ],
+      [
+       7,
+       1,
+       "F#4",
+       0.6
+      ],
+      [
+       8,
+       1,
+       "E4",
+       0.6
+      ],
+      [
+       9,
+       2,
+       "G4",
+       0.6
+      ],
+      [
+       11,
+       1,
+       "F#4",
+       0.6
+      ],
+      [
+       12,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       13.5,
+       1.5,
+       "G4",
+       0.6
+      ],
+      [
+       15,
+       1,
+       "F#4",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "same-r1-then-r0",
+     "label": "M/R1 three times, then M/R0",
+     "bars": 4,
+     "timbre": "pluck",
+     "click": true,
+     "events": [
+      [
+       0,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       1.5,
+       1.5,
+       "G4",
+       0.6
+      ],
+      [
+       3,
+       1,
+       "F#4",
+       0.6
+      ],
+      [
+       4,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       5.5,
+       1.5,
+       "G4",
+       0.6
+      ],
+      [
+       7,
+       1,
+       "F#4",
+       0.6
+      ],
+      [
+       8,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       9.5,
+       1.5,
+       "G4",
+       0.6
+      ],
+      [
+       11,
+       1,
+       "F#4",
+       0.6
+      ],
+      [
+       12,
+       1,
+       "E4",
+       0.6
+      ],
+      [
+       13,
+       2,
+       "G4",
+       0.6
+      ],
+      [
+       15,
+       1,
+       "F#4",
+       0.6
+      ]
+     ]
+    }
+   ]
+  },
+  "placement": {
+   "title": "Ground and Air",
+   "desc": "Reading tones over a beat click: one attack on 2 then on &2, all Ground and all Air, then R0 and R1.",
+   "tempo": 60,
+   "patterns": [
+    {
+     "key": "place-2",
+     "label": "One attack per bar on beat 2",
+     "bars": 2,
+     "timbre": "tone",
+     "click": true,
+     "events": [
+      [
+       1,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       5,
+       0.33,
+       "G3",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "place-and2",
+     "label": "The same attack moved to &2",
+     "bars": 2,
+     "timbre": "tone",
+     "click": true,
+     "events": [
+      [
+       1.5,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       5.5,
+       0.33,
+       "G3",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "place-ground",
+     "label": "Ground only: 1, 2, 3, 4",
+     "bars": 2,
+     "timbre": "tone",
+     "click": true,
+     "events": [
+      [
+       0,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       1,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       2,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       3,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       4,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       5,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       6,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       7,
+       0.33,
+       "G3",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "place-air",
+     "label": "Air only: &1, &2, &3, &4",
+     "bars": 2,
+     "timbre": "tone",
+     "click": true,
+     "events": [
+      [
+       0.5,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       1.5,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       2.5,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       3.5,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       4.5,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       5.5,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       6.5,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       7.5,
+       0.33,
+       "G3",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "place-r0",
+     "label": "Read R0: 1, 2, 4",
+     "bars": 2,
+     "timbre": "tone",
+     "click": true,
+     "events": [
+      [
+       0,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       1,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       3,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       4,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       5,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       7,
+       0.33,
+       "G3",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "place-r1",
+     "label": "Read R1: 1, &2, 4",
+     "bars": 2,
+     "timbre": "tone",
+     "click": true,
+     "events": [
+      [
+       0,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       1.5,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       3,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       4,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       5.5,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       7,
+       0.33,
+       "G3",
+       0.6
+      ]
+     ]
+    }
+   ]
+  },
+  "tie": {
+   "title": "Held, re-attacked, shortened",
+   "desc": "One open E4 over a beat click: R1 as written, the untied row with a new attack on 3, and R1's attacks played short.",
+   "tempo": 60,
+   "patterns": [
+    {
+     "key": "tie-held",
+     "label": "R1 on E4 as written (tie: held through beat 3)",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": true,
+     "events": [
+      [
+       0,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       1.5,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       3,
+       1,
+       "E4",
+       0.6
+      ],
+      [
+       4,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       5.5,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       7,
+       1,
+       "E4",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "tie-untied",
+     "label": "Untied: a new E4 on beat 3",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": true,
+     "events": [
+      [
+       0,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       1.5,
+       0.5,
+       "E4",
+       0.6
+      ],
+      [
+       2,
+       1,
+       "E4",
+       0.6
+      ],
+      [
+       3,
+       1,
+       "E4",
+       0.6
+      ],
+      [
+       4,
+       1.5,
+       "E4",
+       0.6
+      ],
+      [
+       5.5,
+       0.5,
+       "E4",
+       0.6
+      ],
+      [
+       6,
+       1,
+       "E4",
+       0.6
+      ],
+      [
+       7,
+       1,
+       "E4",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "tie-short",
+     "label": "R1 attacks, every note short",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": true,
+     "events": [
+      [
+       0,
+       0.5,
+       "E4",
+       0.6
+      ],
+      [
+       1.5,
+       0.5,
+       "E4",
+       0.6
+      ],
+      [
+       3,
+       0.5,
+       "E4",
+       0.6
+      ],
+      [
+       4,
+       0.5,
+       "E4",
+       0.6
+      ],
+      [
+       5.5,
+       0.5,
+       "E4",
+       0.6
+      ],
+      [
+       7,
+       0.5,
+       "E4",
+       0.6
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "links": {
+  "toPractice": [
+   {
+    "label": "Learn: a reference you can move against",
+    "anchor": "learn--a-reference-you-can-move-against"
+   },
+   {
+    "label": "R1: our additive placement",
+    "anchor": "r1--our-additive-placement"
+   },
+   {
+    "label": "Two distinctions to keep clear",
+    "anchor": "two-distinctions-to-keep-clear"
+   },
+   {
+    "label": "Read R1 as a duration and as a spoken grouping",
+    "anchor": "read-r1-as-a-duration-and-as-a-spoken-grouping"
+   },
+   {
+    "label": "Hear and explore",
+    "anchor": "hear-and-explore"
+   },
+   {
+    "label": "At the guitar",
+    "anchor": "at-the-guitar"
+   },
+   {
+    "label": "Workshop B: Ground and Air",
+    "anchor": "deeper-workshop-b--ground-and-air-a-reference-you-can-move-against"
+   }
+  ],
+  "toLearning": [
+   {
+    "label": "One onset moves",
+    "anchor": "placement"
+   },
+   {
+    "label": "Ground and Air",
+    "anchor": "ground-air"
+   },
+   {
+    "label": "R1 and 3 + 3 + 2",
+    "anchor": "r1"
+   },
+   {
+    "label": "Speaking R1",
+    "anchor": "speak"
+   },
+   {
+    "label": "Dots and ties",
+    "anchor": "dots-ties"
+   },
+   {
+    "label": "Tresillo",
+    "anchor": "tresillo"
+   },
+   {
+    "label": "Offbeat, anticipation, accent",
+    "anchor": "offbeat"
+   },
+   {
+    "label": "Bodzsar's stop",
+    "anchor": "stop"
+   }
+  ]
+ }
+}

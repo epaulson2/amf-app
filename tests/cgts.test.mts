@@ -572,6 +572,11 @@ for (const n of publishedLearning()) {
     assert.equal(h2[h2.length - 1].id, 'sources')
     const ids = idsOf(B)
     assert.equal(new Set(ids).size, ids.length, 'unique ids')
+    // headings and reading/check summaries render as plain text: no Markdown or HTML inside them
+    walk(B, b => {
+      if (b.kind === 'heading') assert.doesNotMatch(b.text, /[*`<]|\]\(/, `heading markup: ${b.text}`)
+      if (b.kind === 'details') assert.doesNotMatch(b.summary, /[*`<]|\]\(/, `summary markup: ${b.summary}`)
+    })
     // every non-empty source line survives parsing (no abridgement, nothing left unparsed)
     const text = lessonText(B)
     assert.doesNotMatch(text, /<\/?(p|em|details|summary)>|:::|\{#|&amp;|\[\[/, 'no raw Pandoc/HTML left')

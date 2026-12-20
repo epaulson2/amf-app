@@ -1,0 +1,636 @@
+{
+ "lesson": 6,
+ "figures": {
+  "fig-clave-pulse": {
+   "title": "The 3–2 son clave against the pulse and the Lap Map",
+   "file": "clave-pulse.svg",
+   "width": 720,
+   "height": 470,
+   "caption": "Five attacks over two bars of four beats. Only the &2 of the three-side is off the beat; the two-side leaves beats 1 and 4 empty."
+  },
+  "fig-orientations": {
+   "title": "Two orientations, one timeline",
+   "file": "orientations.svg",
+   "width": 720,
+   "height": 462,
+   "caption": "3–2 and 2–3 contain the same alternating sides. Which one you hear depends on which bar you treat as the start of the phrase."
+  },
+  "fig-cycle": {
+   "title": "One cycle, two starting points",
+   "file": "cycle.svg",
+   "width": 720,
+   "height": 544,
+   "caption": "The clave drawn as a circle: the attacks and gaps never change, only the point where you enter the cycle."
+  },
+  "fig-tresillo-clave": {
+   "title": "Tresillo twice versus the full son clave",
+   "file": "tresillo-clave.svg",
+   "width": 720,
+   "height": 446,
+   "caption": "The first bars agree; the second bars do not. The clave's attacks 1, 3 and 5 repeat the 3 + 3 + 2 proportion at twice the size."
+  },
+  "fig-cgn04": {
+   "title": "Son clave in two orientations (CGN-04)",
+   "width": 720,
+   "height": 348,
+   "caption": "The transcription from Practice 6: short eighth strikes with rests. The strike positions define the timeline; the short values are an articulation choice."
+  }
+ },
+ "stations": {
+  "sides": {
+   "title": "The three-side and the two-side",
+   "desc": "Each side repeated alone for two bars, then the full 3–2 cycle for four bars. A high click marks every beat; a short tone marks each clave strike.",
+   "tempo": 60,
+   "patterns": [
+    {
+     "key": "side-three",
+     "label": "Three-side alone (1, &2, 4)",
+     "bars": 2,
+     "timbre": "tone",
+     "click": true,
+     "events": [
+      [
+       0,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       1.5,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       3,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       4,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       5.5,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       7,
+       0.4,
+       "E4",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "side-two",
+     "label": "Two-side alone (2, 3)",
+     "bars": 2,
+     "timbre": "tone",
+     "click": true,
+     "events": [
+      [
+       1,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       2,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       5,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       6,
+       0.4,
+       "E4",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "side-both",
+     "label": "Both sides: 3–2, four bars",
+     "bars": 4,
+     "timbre": "tone",
+     "click": true,
+     "events": [
+      [
+       0,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       1.5,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       3,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       5,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       6,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       8,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       9.5,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       11,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       13,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       14,
+       0.4,
+       "E4",
+       0.6
+      ]
+     ]
+    }
+   ]
+  },
+  "orientations": {
+   "title": "3–2, 2–3 and the missing reference",
+   "desc": "Four bars of each orientation with a click on every beat, then the 2–3 strokes with no click. Where does each one seem to begin?",
+   "tempo": 60,
+   "patterns": [
+    {
+     "key": "or-32",
+     "label": "3–2 with click",
+     "bars": 4,
+     "timbre": "tone",
+     "click": true,
+     "events": [
+      [
+       0,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       1.5,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       3,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       5,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       6,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       8,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       9.5,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       11,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       13,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       14,
+       0.4,
+       "E4",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "or-23",
+     "label": "2–3 with click",
+     "bars": 4,
+     "timbre": "tone",
+     "click": true,
+     "events": [
+      [
+       1,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       2,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       4,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       5.5,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       7,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       9,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       10,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       12,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       13.5,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       15,
+       0.4,
+       "E4",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "or-23-noclick",
+     "label": "2–3, no click: where is beat 1?",
+     "bars": 4,
+     "timbre": "tone",
+     "click": false,
+     "events": [
+      [
+       1,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       2,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       4,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       5.5,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       7,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       9,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       10,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       12,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       13.5,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       15,
+       0.4,
+       "E4",
+       0.6
+      ]
+     ]
+    }
+   ]
+  },
+  "tresillo-clave": {
+   "title": "Tresillo twice versus son clave",
+   "desc": "Four bars of the one-bar tresillo (R1), then four bars of 3–2 son clave, both with a click on every beat. Listen to the start of each second bar.",
+   "tempo": 60,
+   "patterns": [
+    {
+     "key": "tc-tresillo",
+     "label": "Tresillo (R1) repeated",
+     "bars": 4,
+     "timbre": "tone",
+     "click": true,
+     "events": [
+      [
+       0,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       1.5,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       3,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       4,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       5.5,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       7,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       8,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       9.5,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       11,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       12,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       13.5,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       15,
+       0.4,
+       "E4",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "tc-clave",
+     "label": "Son clave 3–2",
+     "bars": 4,
+     "timbre": "tone",
+     "click": true,
+     "events": [
+      [
+       0,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       1.5,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       3,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       5,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       6,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       8,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       9.5,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       11,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       13,
+       0.4,
+       "E4",
+       0.6
+      ],
+      [
+       14,
+       0.4,
+       "E4",
+       0.6
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "links": {
+  "toPractice": [
+   {
+    "label": "Review: R1 through the seam",
+    "anchor": "review"
+   },
+   {
+    "label": "Learn: clave is a shared timeline (side and orientation tables, CG-13)",
+    "anchor": "learn--clave-is-a-shared-timeline"
+   },
+   {
+    "label": "Read the clave as a timeline (CGN-04, echo drill)",
+    "anchor": "read-the-clave-as-a-timeline"
+   },
+   {
+    "label": "Hear and explore",
+    "anchor": "hear-and-explore"
+   },
+   {
+    "label": "At the guitar (body and voice first; one open string optional)",
+    "anchor": "at-the-guitar"
+   },
+   {
+    "label": "Create and reflect",
+    "anchor": "create-and-reflect"
+   },
+   {
+    "label": "Deeper reading: the role of clave in a musical ensemble",
+    "anchor": "deeper-the-role-of-clave-in-a-musical-ensemble"
+   },
+   {
+    "label": "Deeper reading: build the two-bar timeline one side at a time",
+    "anchor": "deeper-build-the-two-bar-timeline-one-side-at-a-time"
+   }
+  ],
+  "toLearning": [
+   {
+    "label": "Rhythms longer than a bar",
+    "anchor": "two-bars"
+   },
+   {
+    "label": "What clave is, and where it comes from",
+    "anchor": "clave"
+   },
+   {
+    "label": "The two sides",
+    "anchor": "sides"
+   },
+   {
+    "label": "Orientation: 3–2 and 2–3",
+    "anchor": "orientation"
+   },
+   {
+    "label": "Not just tresillo twice",
+    "anchor": "tresillo"
+   },
+   {
+    "label": "Reading and echoing the clave",
+    "anchor": "reading"
+   },
+   {
+    "label": "Being in clave, and what CGTS borrows",
+    "anchor": "in-clave"
+   },
+   {
+    "label": "Voice and body first, then one string",
+    "anchor": "body"
+   }
+  ]
+ }
+}
