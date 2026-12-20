@@ -1,0 +1,457 @@
+{
+ "lesson": 2,
+ "figures": {
+  "fig-two-homes": {
+   "title": "One collection, two possible homes",
+   "file": "two-homes.svg",
+   "width": 720,
+   "height": 390,
+   "caption": "The same seven pitch classes numbered from E and from G. Which note is home depends on context, not on the collection."
+  },
+  "fig-pitch-map": {
+   "title": "Pitch class versus sounding pitch in Zone 1",
+   "file": "pitch-map.svg",
+   "width": 720,
+   "height": 514,
+   "caption": "Columns are pitch classes, height is exact sounding pitch, labels are string/fret. Only B3 has two Zone 1 locations."
+  },
+  "fig-contour": {
+   "title": "Contour of M",
+   "file": "contour.svg",
+   "width": 720,
+   "height": 372,
+   "caption": "Up three semitones, back one: the motif stops between its start and its peak, on a color note."
+  },
+  "fig-m-location": {
+   "title": "M on string 1 with finger labels",
+   "file": "m-location.svg",
+   "width": 720,
+   "height": 454,
+   "caption": "Three locations on string 1. Circled numbers are left-hand fingers; m is the right-hand middle finger. Fingering is a proposal."
+  },
+  "fig-half-note": {
+   "title": "Half note versus two quarters",
+   "file": "half-note.svg",
+   "width": 720,
+   "height": 472,
+   "caption": "One attack lasting two beats versus a fresh attack on beat 3. Same pitches, same bar length."
+  },
+  "fig-cgn02": {
+   "title": "Count duration through the beat (CGN-02)",
+   "width": 720,
+   "height": 470,
+   "caption": "The Practice session’s rhythm-only staff. Read rows 1 and 2 now; row 3 belongs to the next lesson."
+  },
+  "fig-groups": {
+   "title": "Group words as unit counts",
+   "file": "groups.svg",
+   "width": 720,
+   "height": 442,
+   "caption": "A group word counts equal units; the chosen unit decides its length. R0 speaks as 2 + 4 + 2 eighths."
+  },
+  "fig-r0-grid": {
+   "title": "M/R0 against the grid",
+   "file": "r0-grid.svg",
+   "width": 720,
+   "height": 530,
+   "caption": "Six views of one bar. Down the beat-3 column: tapped, spoken as di, but no new attack while G4 sounds."
+  }
+ },
+ "stations": {
+  "homes": {
+   "title": "Same melody, two reference notes",
+   "desc": "The motif with its R0 timing, twice, over a low note struck at each bar. Only the low note differs. A listening comparison, not a pattern to play.",
+   "tempo": 60,
+   "patterns": [
+    {
+     "key": "homes-e",
+     "label": "Over low E2",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       4,
+       "E2",
+       0.5
+      ],
+      [
+       4,
+       4,
+       "E2",
+       0.5
+      ],
+      [
+       0,
+       1,
+       "E4",
+       0.6
+      ],
+      [
+       1,
+       2,
+       "G4",
+       0.6
+      ],
+      [
+       3,
+       1,
+       "F#4",
+       0.6
+      ],
+      [
+       4,
+       1,
+       "E4",
+       0.6
+      ],
+      [
+       5,
+       2,
+       "G4",
+       0.6
+      ],
+      [
+       7,
+       1,
+       "F#4",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "homes-g",
+     "label": "Over low G2",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       4,
+       "G2",
+       0.5
+      ],
+      [
+       4,
+       4,
+       "G2",
+       0.5
+      ],
+      [
+       0,
+       1,
+       "E4",
+       0.6
+      ],
+      [
+       1,
+       2,
+       "G4",
+       0.6
+      ],
+      [
+       3,
+       1,
+       "F#4",
+       0.6
+      ],
+      [
+       4,
+       1,
+       "E4",
+       0.6
+      ],
+      [
+       5,
+       2,
+       "G4",
+       0.6
+      ],
+      [
+       7,
+       1,
+       "F#4",
+       0.6
+      ]
+     ]
+    }
+   ]
+  },
+  "roles": {
+   "title": "Roles above a low E",
+   "desc": "A low E2 rings for a bar; one note enters on beat 2. Compare root, minor third, fifth and second.",
+   "tempo": 60,
+   "patterns": [
+    {
+     "key": "roles-root",
+     "label": "E2 + E4 (root)",
+     "bars": 1,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       4,
+       "E2",
+       0.5
+      ],
+      [
+       1,
+       3,
+       "E4",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "roles-third",
+     "label": "E2 + G4 (minor third)",
+     "bars": 1,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       4,
+       "E2",
+       0.5
+      ],
+      [
+       1,
+       3,
+       "G4",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "roles-fifth",
+     "label": "E2 + B3 (fifth)",
+     "bars": 1,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       4,
+       "E2",
+       0.5
+      ],
+      [
+       1,
+       3,
+       "B3",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "roles-second",
+     "label": "E2 + F♯4 (second)",
+     "bars": 1,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       4,
+       "E2",
+       0.5
+      ],
+      [
+       1,
+       3,
+       "F#4",
+       0.6
+      ]
+     ]
+    }
+   ]
+  },
+  "half": {
+   "title": "Hear the half note",
+   "desc": "Reading tones mark attacks over a beat click: R0, then CGN-02 row 2. Then the motif as written, and with G4 played again on beat 3.",
+   "tempo": 60,
+   "patterns": [
+    {
+     "key": "half-r0",
+     "label": "Read: R0 (row 1)",
+     "bars": 1,
+     "timbre": "tone",
+     "click": true,
+     "events": [
+      [
+       0,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       1,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       3,
+       0.33,
+       "G3",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "half-row2",
+     "label": "Read: row 2",
+     "bars": 1,
+     "timbre": "tone",
+     "click": true,
+     "events": [
+      [
+       0,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       2,
+       0.33,
+       "G3",
+       0.6
+      ],
+      [
+       3,
+       0.33,
+       "G3",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "half-mr0",
+     "label": "M/R0: half note G4",
+     "bars": 1,
+     "timbre": "pluck",
+     "click": true,
+     "events": [
+      [
+       0,
+       1,
+       "E4",
+       0.6
+      ],
+      [
+       1,
+       2,
+       "G4",
+       0.6
+      ],
+      [
+       3,
+       1,
+       "F#4",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "half-quarters",
+     "label": "Comparison: G4 twice",
+     "bars": 1,
+     "timbre": "pluck",
+     "click": true,
+     "events": [
+      [
+       0,
+       1,
+       "E4",
+       0.6
+      ],
+      [
+       1,
+       1,
+       "G4",
+       0.6
+      ],
+      [
+       2,
+       1,
+       "G4",
+       0.6
+      ],
+      [
+       3,
+       1,
+       "F#4",
+       0.6
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "links": {
+  "toPractice": [
+   {
+    "label": "Learn — tonal home and physical landmarks",
+    "anchor": "learn--tonal-home-and-physical-landmarks"
+   },
+   {
+    "label": "Our melodic motif — M",
+    "anchor": "our-melodic-motif--m"
+   },
+   {
+    "label": "Our first rhythmic placement — R0",
+    "anchor": "our-first-rhythmic-placement--r0"
+   },
+   {
+    "label": "Read the space between melody attacks",
+    "anchor": "read-the-space-between-melody-attacks"
+   },
+   {
+    "label": "Hear and explore",
+    "anchor": "hear-and-explore"
+   },
+   {
+    "label": "At the guitar (M/R0 alone)",
+    "anchor": "at-the-guitar"
+   }
+  ],
+  "toLearning": [
+   {
+    "label": "Where is home?",
+    "anchor": "home"
+   },
+   {
+    "label": "Pitch class, pitch and place",
+    "anchor": "pitch-class"
+   },
+   {
+    "label": "Reference triad and the second",
+    "anchor": "triad"
+   },
+   {
+    "label": "The motif M and its contour",
+    "anchor": "motif"
+   },
+   {
+    "label": "Finger labels",
+    "anchor": "hands"
+   },
+   {
+    "label": "R0 in time",
+    "anchor": "r0"
+   },
+   {
+    "label": "The half note",
+    "anchor": "half-note"
+   },
+   {
+    "label": "Spoken groups",
+    "anchor": "groups"
+   }
+  ]
+ }
+}

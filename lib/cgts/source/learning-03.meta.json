@@ -1,0 +1,899 @@
+{
+ "lesson": 3,
+ "figures": {
+  "fig-two-voices": {
+   "title": "B0 + M/R0: two voices on one pulse",
+   "file": "two-voices.svg",
+   "width": 720,
+   "height": 360,
+   "caption": "Each lane is one voice. Both voices attack together on 1, 2 and 4; on 3 only the bass attacks while G4 keeps sounding."
+  },
+  "fig-beat-three": {
+   "title": "Beat 3: hold, reattack or rest",
+   "file": "beat-three.svg",
+   "width": 720,
+   "height": 514,
+   "caption": "Version A is the written music; B and C are listening comparisons. Their merged attack times are identical, so the difference lies inside the upper voice."
+  },
+  "fig-decay": {
+   "title": "Hold, natural decay and a damped rest",
+   "file": "decay.svg",
+   "width": 720,
+   "height": 486,
+   "caption": "Schematic, not measured. A plucked note fades during a hold; a written rest becomes silent only when the string is damped."
+  },
+  "fig-voice-strings": {
+   "title": "Where the two voices live",
+   "file": "voice-strings.svg",
+   "width": 720,
+   "height": 396,
+   "caption": "The bass on string 6 can ring under the upper voice on string 1. The three upper notes share one string, so each replaces the last."
+  },
+  "fig-rests": {
+   "title": "Quarter and eighth rests",
+   "file": "rests.svg",
+   "width": 720,
+   "height": 324,
+   "caption": "A rest occupies the same time as the matching note value. It is silent, but counted."
+  },
+  "fig-cgn-02": {
+   "title": "Count duration through the beat (CGN-02)",
+   "width": 720,
+   "height": 470,
+   "caption": "The rhythm plate from Practice 2. Today we read its third row: rests on beats 1 and 4."
+  },
+  "fig-row-three": {
+   "title": "Counting through silence: the third row",
+   "file": "row-three.svg",
+   "width": 720,
+   "height": 346,
+   "caption": "Count and tap all four beats. On one open string, only the release on beat 4 needs a deliberate damping touch."
+  },
+  "fig-three-views": {
+   "title": "One bar, three views: B0 + M/R0",
+   "file": "three-views.svg",
+   "width": 720,
+   "height": 540,
+   "caption": "Read straight down any count: the staff shows how long, the TAB where and with which finger, the grid what coincides and what holds."
+  }
+ },
+ "stations": {
+  "voices": {
+   "title": "Hear the two voices",
+   "desc": "Two bars each: the bass alone, the melody alone, the melody on open E4 with the bass, the real two-voice bar, and the same bar with a softer thumb.",
+   "tempo": 60,
+   "patterns": [
+    {
+     "key": "voices-b0",
+     "label": "B0 alone",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       1,
+       "E2",
+       0.55
+      ],
+      [
+       1,
+       1,
+       "E2",
+       0.55
+      ],
+      [
+       2,
+       1,
+       "E2",
+       0.55
+      ],
+      [
+       3,
+       1,
+       "E2",
+       0.55
+      ],
+      [
+       4,
+       1,
+       "E2",
+       0.55
+      ],
+      [
+       5,
+       1,
+       "E2",
+       0.55
+      ],
+      [
+       6,
+       1,
+       "E2",
+       0.55
+      ],
+      [
+       7,
+       1,
+       "E2",
+       0.55
+      ]
+     ]
+    },
+    {
+     "key": "voices-mr0",
+     "label": "M/R0 alone",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       1,
+       "E4",
+       0.62
+      ],
+      [
+       1,
+       2,
+       "G4",
+       0.62
+      ],
+      [
+       3,
+       1,
+       "F#4",
+       0.62
+      ],
+      [
+       4,
+       1,
+       "E4",
+       0.62
+      ],
+      [
+       5,
+       2,
+       "G4",
+       0.62
+      ],
+      [
+       7,
+       1,
+       "F#4",
+       0.62
+      ]
+     ]
+    },
+    {
+     "key": "voices-open",
+     "label": "Open strings: E4 on 1, 2, 4 over B0",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       0,
+       1,
+       "E4",
+       0.62
+      ],
+      [
+       1,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       1,
+       2,
+       "E4",
+       0.62
+      ],
+      [
+       2,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       3,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       3,
+       1,
+       "E4",
+       0.62
+      ],
+      [
+       4,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       4,
+       1,
+       "E4",
+       0.62
+      ],
+      [
+       5,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       5,
+       2,
+       "E4",
+       0.62
+      ],
+      [
+       6,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       7,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       7,
+       1,
+       "E4",
+       0.62
+      ]
+     ]
+    },
+    {
+     "key": "voices-both",
+     "label": "B0 + M/R0",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       0,
+       1,
+       "E4",
+       0.62
+      ],
+      [
+       1,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       1,
+       2,
+       "G4",
+       0.62
+      ],
+      [
+       2,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       3,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       3,
+       1,
+       "F#4",
+       0.62
+      ],
+      [
+       4,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       4,
+       1,
+       "E4",
+       0.62
+      ],
+      [
+       5,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       5,
+       2,
+       "G4",
+       0.62
+      ],
+      [
+       6,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       7,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       7,
+       1,
+       "F#4",
+       0.62
+      ]
+     ]
+    },
+    {
+     "key": "voices-soft",
+     "label": "B0 + M/R0, softer thumb",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       1,
+       "E2",
+       0.28
+      ],
+      [
+       0,
+       1,
+       "E4",
+       0.62
+      ],
+      [
+       1,
+       1,
+       "E2",
+       0.28
+      ],
+      [
+       1,
+       2,
+       "G4",
+       0.62
+      ],
+      [
+       2,
+       1,
+       "E2",
+       0.28
+      ],
+      [
+       3,
+       1,
+       "E2",
+       0.28
+      ],
+      [
+       3,
+       1,
+       "F#4",
+       0.62
+      ],
+      [
+       4,
+       1,
+       "E2",
+       0.28
+      ],
+      [
+       4,
+       1,
+       "E4",
+       0.62
+      ],
+      [
+       5,
+       1,
+       "E2",
+       0.28
+      ],
+      [
+       5,
+       2,
+       "G4",
+       0.62
+      ],
+      [
+       6,
+       1,
+       "E2",
+       0.28
+      ],
+      [
+       7,
+       1,
+       "E2",
+       0.28
+      ],
+      [
+       7,
+       1,
+       "F#4",
+       0.62
+      ]
+     ]
+    }
+   ]
+  },
+  "beat-three": {
+   "title": "Beat 3: hold, reattack or rest",
+   "desc": "The same B0 bass in all three. Only the upper voice changes on beat 3. A is the written music; B and C are comparisons.",
+   "tempo": 60,
+   "patterns": [
+    {
+     "key": "b3-hold",
+     "label": "A · G4 held (as written)",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       0,
+       1,
+       "E4",
+       0.62
+      ],
+      [
+       1,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       1,
+       2,
+       "G4",
+       0.62
+      ],
+      [
+       2,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       3,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       3,
+       1,
+       "F#4",
+       0.62
+      ],
+      [
+       4,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       4,
+       1,
+       "E4",
+       0.62
+      ],
+      [
+       5,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       5,
+       2,
+       "G4",
+       0.62
+      ],
+      [
+       6,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       7,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       7,
+       1,
+       "F#4",
+       0.62
+      ]
+     ]
+    },
+    {
+     "key": "b3-reattack",
+     "label": "B · G4 struck again on 3",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       0,
+       1,
+       "E4",
+       0.62
+      ],
+      [
+       1,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       1,
+       1,
+       "G4",
+       0.62
+      ],
+      [
+       2,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       2,
+       1,
+       "G4",
+       0.62
+      ],
+      [
+       3,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       3,
+       1,
+       "F#4",
+       0.62
+      ],
+      [
+       4,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       4,
+       1,
+       "E4",
+       0.62
+      ],
+      [
+       5,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       5,
+       1,
+       "G4",
+       0.62
+      ],
+      [
+       6,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       6,
+       1,
+       "G4",
+       0.62
+      ],
+      [
+       7,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       7,
+       1,
+       "F#4",
+       0.62
+      ]
+     ]
+    },
+    {
+     "key": "b3-rest",
+     "label": "C · upper voice rests on 3",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": false,
+     "events": [
+      [
+       0,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       0,
+       1,
+       "E4",
+       0.62
+      ],
+      [
+       1,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       1,
+       1,
+       "G4",
+       0.62
+      ],
+      [
+       2,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       3,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       3,
+       1,
+       "F#4",
+       0.62
+      ],
+      [
+       4,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       4,
+       1,
+       "E4",
+       0.62
+      ],
+      [
+       5,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       5,
+       1,
+       "G4",
+       0.62
+      ],
+      [
+       6,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       7,
+       1,
+       "E2",
+       0.5
+      ],
+      [
+       7,
+       1,
+       "F#4",
+       0.62
+      ]
+     ]
+    }
+   ]
+  },
+  "rest-bar": {
+   "title": "Counted rests on one open string",
+   "desc": "The third row of the rhythm plate, two bars on open high E with a click on each beat. First with a damping touch on beat 4, then left ringing.",
+   "tempo": 60,
+   "patterns": [
+    {
+     "key": "rest-damped",
+     "label": "Damped: rests are silent",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": true,
+     "events": [
+      [
+       1,
+       0.5,
+       "E4",
+       0.6
+      ],
+      [
+       1.5,
+       0.5,
+       "E4",
+       0.6
+      ],
+      [
+       2,
+       1,
+       "E4",
+       0.6
+      ],
+      [
+       5,
+       0.5,
+       "E4",
+       0.6
+      ],
+      [
+       5.5,
+       0.5,
+       "E4",
+       0.6
+      ],
+      [
+       6,
+       1,
+       "E4",
+       0.6
+      ]
+     ]
+    },
+    {
+     "key": "rest-ringing",
+     "label": "Left ringing into the rests",
+     "bars": 2,
+     "timbre": "pluck",
+     "click": true,
+     "events": [
+      [
+       1,
+       0.5,
+       "E4",
+       0.6
+      ],
+      [
+       1.5,
+       0.5,
+       "E4",
+       0.6
+      ],
+      [
+       2,
+       3,
+       "E4",
+       0.6
+      ],
+      [
+       5,
+       0.5,
+       "E4",
+       0.6
+      ],
+      [
+       5.5,
+       0.5,
+       "E4",
+       0.6
+      ],
+      [
+       6,
+       2,
+       "E4",
+       0.6
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "links": {
+  "toPractice": [
+   {
+    "label": "Learn (Practice 3's own explanation, table and TAB)",
+    "anchor": "learn--independent-voices-are-not-just-simultaneous-notes"
+   },
+   {
+    "label": "A rest has length too",
+    "anchor": "a-rest-has-length-too"
+   },
+   {
+    "label": "Hear and explore",
+    "anchor": "hear-and-explore"
+   },
+   {
+    "label": "At the guitar (open strings, then B0 + M/R0)",
+    "anchor": "at-the-guitar"
+   },
+   {
+    "label": "Create and reflect",
+    "anchor": "create-and-reflect"
+   },
+   {
+    "label": "Deeper reading: preparation, attack and release",
+    "anchor": "deeper-the-classical-guitar-sound-preparation-attack-and-release"
+   }
+  ],
+  "toLearning": [
+   {
+    "label": "What makes a voice?",
+    "anchor": "voice"
+   },
+   {
+    "label": "Coincident and individual attacks",
+    "anchor": "attacks"
+   },
+   {
+    "label": "Hold, decay, rest and damping",
+    "anchor": "duration"
+   },
+   {
+    "label": "Quarter and eighth rests (CGN-02 row 3)",
+    "anchor": "rests"
+   },
+   {
+    "label": "Staff, TAB and grid",
+    "anchor": "three-views"
+   },
+   {
+    "label": "Two voices in one texture",
+    "anchor": "texture"
+   }
+  ]
+ }
+}

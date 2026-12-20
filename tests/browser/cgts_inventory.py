@@ -109,6 +109,8 @@ def strip_md(line):
     line = re.sub(r'\[([^\]]+)\]\(([^)]*visual-library/[^)]*\.md)\)', r'\1 (CGTS visual-library record — not published on this site)', line)
     line = re.sub(r'\[([^\]]+)\]\(([^)]*(?:research/|master-research-plan)[^)]*)\)', r'\1 (CGTS research record — not published on this site)', line)
     line = re.sub(r'\[([^\]]+)\]\(([^)]*framework/[^)]*)\)', r'\1 (CGTS framework record — not published on this site)', line)
+    line = re.sub(r'\[([^\]]+)\]\(([^)]*sprint-01-sequencing-audit\.md[^)]*)\)', r'\1 (CGTS sequencing audit — not published on this site)', line)
+    line = re.sub(r'\[([^\]]+)\]\(([^)]*sprint-01-(?:rhythm-companion|creative-excursions)\.md[^)]*)\)', r'\1 (CGTS optional companion — not published on this site)', line)
     line = re.sub(r'\[([^\]]+)\]\((https://drive\.google\.com/[^)]+)\)', r'\1 (founder-supplied course material — not published on this site)', line)
     line = re.sub(r'\[([^\]]+)\]\((https://github\.com/epaulson2/[^)]+)\)', r'\1 (AMF project record — not published on this site)', line)
     line = re.sub(r'\[([^\]]+)\]\((https?://[^)]+)\)', r'\1 (external site)', line)  # visually-hidden suffix
