@@ -4,7 +4,7 @@
 
 > **You can play the piece from the page. What has to be true before it is yours?**
 
-For two weeks you have been given things: a low E, a three-note motif, an answer, two rhythms, a two-bar clave, a chord pair with a code, a moving bass, a twelve-bar route. Each arrived with an explanation and a reason. Today nothing new arrives. The question changes from *can I do what the lesson describes?* to *can I find it without the lesson, choose what to do with it, say why, hear whether it worked, and get back if it did not?*
+Across Sprint 01, however many days or weeks it has taken you, you have been given things: a low E, a three-note motif, an answer, two rhythms, a two-bar clave, a chord pair with a code, a moving bass, a twelve-bar route. Each arrived with an explanation and a reason. Today nothing new arrives. The question changes from *can I do what the lesson describes?* to *can I find it without the lesson, choose what to do with it, say why, hear whether it worked, and get back if it did not?*
 
 That is what this lesson means by **owning** music. It is not the same as playing it perfectly, and it is not the same as playing it from memory. A musician can play a piece flawlessly by imitation and still have no idea what would happen if one note moved. Another can play it hesitantly but know exactly which relationship they are changing, what the listener will still recognize, and where to rejoin if the hands slip. The second musician owns more of the music than the first. This lesson is about becoming the second kind.
 
@@ -15,9 +15,11 @@ That is what this lesson means by **owning** music. It is not the same as playin
 - How to read, echo and write a fresh bar made only of familiar values, and how to check yourself without a teacher.
 - How to design a variation of familiar material that keeps its identity by changing one dimension at a time, and which earlier lesson taught each dimension.
 - How to give a musical reason for a choice, how to listen back to your own performance, and how to recover when a cue is lost.
-- How to assess yourself honestly against the sprint's readiness evidence, which earlier lessons to revisit for each gap, and what a two-week sprint can and cannot be expected to produce.
+- How to assess yourself honestly against the sprint's readiness evidence, which earlier lessons to revisit for each gap, and what a first sprint can and cannot be expected to produce.
 
 This Learning lesson pairs with **Practice 14**, the last session of Sprint 01. Practice 14 holds the exact session: the review, the retrieval exercise, the performance and variation steps, the readiness reflection and three optional readings. Nothing here changes its music. There is no new repertoire, no new technique, no tempo target and no test you must pass before Sprint 02.
+
+**Pace is yours.** You do not need to read this whole lesson before you pick up the guitar. Sections 1, 3, 4 and 6 are enough to begin Practice 14; the sections marked optional (the sprint map, the phrase-and-role revisit and the toolkit) are revisits you can take on a later day. Spread the lesson and the session over as many sittings as suit you.
 
 ## 1. What it means to own music {#owning}
 
@@ -37,7 +39,7 @@ Notice the last clause. Owning music is not reserved for the technically finishe
 
 Practice 14's main lesson opens with an idea it attributes to **Brian Callipari**, whose *Ground* and *Air* you met in [Lesson 5](../day-05-textbook/lesson.md#ground-air) and whose "instrument as translator" framed the loop-or-close decision in [Lesson 7](../day-07-textbook/lesson.md#loop-close): "Callipari encourages gradually removing external guidance so musical intention, pulse and context can become internal." Its optional *Workshop G* gives the detail: Callipari describes progressing from playing with backing tracks, to playing with a metronome, to taking greater responsibility for pulse and harmony yourself (*Magic Glue for Guitar Players*, pp. 2, 20 and 173–181, as Workshop G cites it). AMF's [Callipari synthesis](../../../../research/callipari-two-book-integration-proposal.md) records the same principle for a group of pages from that book, including 173–181: gradually remove guidance while preserving melodic identity and developing independent voices. [Source note 1](#sources).
 
-How the original works, as far as our records tell us: Workshop G names three stages, backing tracks, then a metronome, then greater responsibility for pulse and harmony. Our reading of that order, which is an interpretation rather than a statement from the books, is that each stage takes away an external source the player was leaning on: a backing track sounds harmony and groove, a metronome only the pulse, and at the end neither. The books are not available in this workspace, so we cannot describe his specific exercises or how long he spends at each stage; we rely on the two AMF records above, which agree on the principle.
+How the original works, as far as our records tell us: Workshop G names three stages, backing tracks, then a metronome, then greater responsibility for pulse and harmony. Our reading of that order, which is an interpretation rather than a statement from the books, is that each stage takes away an external source the player was leaning on: a backing track sounds harmony and groove, a metronome only the pulse, and at the end neither. The principle itself has now been checked in the book: *Magic Glue* does teach gradually removing supports, and the support the original works with is a backing progression (owner-verified against the supplied edition, CGTS-01G independent audit, 20 December 2026, §4; the checked pages include pp. 173–181, the range Workshop G cites). Our supports are different, as the next paragraphs explain: a pedal bass and, if you want one, a metronome that can stay. That check did not cover his specific exercises, the exact order of stages or how long he spends at each, so we still do not describe them; the three-stage order above is Workshop G's.
 
 Why it matters to us: a support that is never removed becomes part of the music without your noticing. If you can only play the piece while reading the route table, the table has become a voice in the performance.
 
@@ -55,7 +57,7 @@ The [Sprint overview](../sprint-01-overviews.md) names four kinds of evidence yo
 
 ## 2. The sprint in one map {#sprint-map}
 
-Before retrieving anything, it is worth seeing the whole of what there is to retrieve. The Sprint overview describes six concurrent strands. They were never separate subjects; each lesson touched several. The map below shows them around the two pieces they feed.
+This optional section shows the whole of Sprint 01 at once, as a prompt for retrieval rather than new teaching. The Sprint overview describes six concurrent strands. They were never separate subjects; each lesson touched several. The map below shows them around the two pieces they feed.
 
 ![Concept map. In the center, the two complete pieces: the four-bar miniature of Lesson 7 and Still Current of Lesson 13. Around them six strand boxes with the lessons that taught each idea: fretboard fluency, rhythmic language, emotional and harmonic language, classical guitar technique, melodic vocabulary, and composition and improvisation.](figures/sprint-map.svg){#fig-sprint-map}
 
@@ -75,7 +77,12 @@ Three observations follow from the map.
 
 Practice 14 begins with a review that asks you to recall before you look: hear the opening E pulse and the upper E–G–F♯ gesture in your head, recall the home ending and the two rhythms, clap both son clave orientations. "If you cannot retrieve something, check the relevant day's explanation, then try again. Recall is not a speed test."
 
-There is a reason to do it in that order. Educational psychologists call it the **testing effect**, or **retrieval practice**: long-term memory improves when part of the learning time is spent retrieving material rather than re-reading it. Our only check of that research is a secondary one, the public reference article on the effect, which cites Henry Roediger and Jeffrey Karpicke's "Test-Enhanced Learning" (2006) for the finding that repeated testing outperforms repeated studying. [Source note 2](#sources). We have not read that study, and the research concerns memory for studied material, not guitar playing; it is not evidence about motor skill. What we take from it is modest and practical: trying to recall the motif before you look at it is not wasted time even when the attempt fails, because the failed attempt followed by a check is itself useful practice.
+There is a reason to do it in that order. Educational psychologists call it the **testing effect**, or **retrieval practice**: long-term memory improves when part of the learning time is spent retrieving material rather than re-reading it. What we take from it is modest and practical: trying to recall the motif before you look at it is not wasted time even when the attempt fails, because the failed attempt followed by a check is itself useful practice. [Source note 2](#sources).
+
+<details>
+<summary>Deeper study: what the retrieval research does and does not show</summary>
+<p>Our only check of that research is a secondary one, the public reference article on the effect, which cites Henry Roediger and Jeffrey Karpicke's "Test-Enhanced Learning" (2006) for the finding that repeated testing outperforms repeated studying. We have not read that study. The research concerns memory for studied material, not guitar playing; it is not evidence about motor skill, and nothing in this lesson depends on it being so. It is a working rationale for an order of work that Practices 7, 8 and 14 already ask for: recall first, then check.</p>
+</details>
 
 Retrieval has a second benefit that matters for performance. It tells you the truth about what you own. [Lesson 7](../day-07-textbook/lesson.md#retrieve) put it this way: looking at a page tells you whether you recognize it; producing it from memory tells you whether you own it.
 
@@ -83,9 +90,9 @@ Retrieval has a second benefit that matters for performance. It tells you the tr
 
 Practice 14 adds a harder demand: retrieval that **survives a new situation**. Recalling R1 when someone says "R1" is one thing. Recognizing that a bar you have never seen contains R1's placement, or writing down a rhythm you have only heard, is another. The second is **transfer**: knowledge that works outside the exact context in which it was learned. Practice 14 gives two compact exercises for it, one through the eye and one through the ear, both on a single note. Neither is a new piece.
 
-### Reading a fresh bar
+### Reading: a familiar plate, then a bar you have not seen
 
-The first option is to "pick one of the unfamiliar examples from Day 9 (or invent a familiar-value bar)". Day 9's plate is shown here exactly as Practice 9 uses it. Its three bars were built only from values you already know. [Lesson 9](../day-09-textbook/lesson.md#reading) read the same plate and mapped its stops; if you have already read those bars there, read a different one now, or read them in a different order.
+The first option is to "pick one of the unfamiliar examples from Day 9 (or invent a familiar-value bar)". Be honest about what each choice tests. CGN-05 below is the same plate you read in Practice 9 and in [Lesson 9](../day-09-textbook/lesson.md#reading), which also mapped its stops. Reading it again is **retrieval**: it shows whether the reading skill stayed with you, but you may partly remember the answers, and reading the bars in a different order does not make them new. It is a useful warm-up, not a fresh reading. For genuine transfer, the bar after it is one you have not met before.
 
 ![CGN-05, New bars with familiar durations: a one-line rhythm staff in 4/4 with three bars and no count row. Bar A: a quarter note, two beamed eighth notes, a half note. Bar B: two beamed eighth notes, a quarter rest, a quarter note, two beamed eighth notes. Bar C: a quarter note, an eighth rest, an eighth note, a quarter note, a quarter note.](../../../../visual-library/sprint-01-notation/CGN-05.svg){#fig-cgn05}
 
@@ -102,7 +109,38 @@ Practice 14 gives the procedure: read it aloud over the map, clap it, and transf
 <p>Bar A: attacks on 1, 2, &amp;2 and 3; the half note on 3 is held through beat 4. Bar B: attacks on 1, &amp;1, 3, 4 and &amp;4; beat 2 is a quarter rest, silent. Bar C: attacks on 1, &amp;2, 3 and 4; the eighth rest makes the first half of beat 2 silent. These are Practice 9's answers, checked against the plate.</p>
 </details>
 
-**Transfer question.** Which of the three bars contains R1's characteristic placement, an attack on &2 with no attack on beat 2? Bar C does: like R1, it sounds beat 1, leaves beat 2 without an attack, and attacks on &2. Unlike R1 it also attacks on beats 3 and 4, and its beat-1 note is a quarter followed by silence, not a dotted quarter. Recognizing a familiar relationship inside an unfamiliar bar is exactly the transfer Practice 14 asks for.
+**Transfer question.** Which of the three bars contains R1's characteristic placement, an attack on &2 with no attack on beat 2? Bar C does: like R1, it sounds beat 1, leaves beat 2 without an attack, and attacks on &2. Unlike R1 it also attacks on beats 3 and 4, and its beat-1 note is a quarter followed by silence, not a dotted quarter. Recognizing a familiar relationship inside a bar is exactly the transfer Practice 14 asks for. With CGN-05 you may already have known it from Lesson 9; the next bar is the real test.
+
+### A bar you have not seen
+
+This is Practice 14's other route, "invent a familiar-value bar", done for you: an original CGTS bar that appears nowhere else in the course. It uses only values you have read in this sprint: quarter, half and eighth notes, a dotted quarter followed by an eighth, a tie and a quarter rest. There is no count row and no answer on the figure. Use steps 1 to 4 above (map, rests first, speak, clap), and write your answer down, attack positions and the value of each note and rest, before you open the check.
+
+![A fresh bar: a one-line rhythm staff in 4/4 with one bar and no count row. A dotted quarter note, an eighth note with a flag, a quarter rest, then two beamed eighth notes.](figures/fresh-bar.svg){#fig-fresh-bar}
+
+**Read the figure.** Add the values before you count aloud: the bar must fill exactly eight eighths. Find the rest first and decide which beat it silences; then work out where each note begins and how long it lasts.
+
+<details>
+<summary>Check your reading of the fresh bar</summary>
+<p>Attacks on 1, &amp;2, 4 and &amp;4: slots 0, 3, 6 and 7. The dotted quarter on 1 lasts three eighths, held through &amp;1 and 2; the eighth on &amp;2 lasts one eighth and ends at beat 3; the quarter rest makes beat 3 and its &amp; silent; the two eighths fall on 4 and &amp;4. Total 3 + 1 + 2 + 1 + 1 = 8 eighths. Transfer: the first two attacks and beat 4 are R1's placements, but the &amp;2 note is not tied, so beat 3 is a rest, not a hold, as in row B of CGN-06 in Lesson 12. As a loop, the stops are 1 and &amp;2.</p>
+</details>
+
+**An optional open-note transfer.** If you want to, play the bar on one open string, open E4 with m or open E2 with p. The quarter rest asks you to touch the string on beat 3 so that the silence is real, as [Lesson 3](../day-03-textbook/lesson.md#rests) taught. Speaking and clapping already complete the exercise; the guitar step adds no requirement and no tempo.
+
+<details>
+<summary>Deeper study: a second fresh bar for a later visit</summary>
+
+Once you have read the bar above, it is no longer fresh. When you come back to this lesson on another day, or if someone has already shown you the first bar, read this one instead, by the same steps.
+
+![A second fresh bar: a one-line rhythm staff in 4/4 with one bar and no count row. A half note, then two beamed eighth notes, the second of them tied to a quarter note.](figures/fresh-bar-alt.svg){#fig-fresh-bar-alt}
+
+**Read the figure.** Follow the tie: it joins two written notes into one sound, so only the first is attacked.
+
+</details>
+
+<details>
+<summary>Check your reading of the second fresh bar (in the panel above)</summary>
+<p>Attacks on 1, 3 and &amp;3: slots 0, 4 and 5. The half note on 1 holds through beat 2; the eighths fall on 3 and &amp;3; the &amp;3 eighth is tied to the quarter on 4, so it keeps sounding through beat 4 and its &amp; with no attack on 4. Total 4 + 1 + 1 + 2 = 8 eighths. There is no rest at all: beats 2 and 4 are holds. As a loop, the stops are 1 and &amp;3. On one open string the tie means letting the note ring, with no new stroke on beat 4.</p>
+</details>
 
 ### Echo and a short dictation
 
@@ -135,11 +173,11 @@ If the dictation was hard, notice where. Missing an attack is a different proble
 
 ### Rhythm you already own: a retrieval list
 
-Before going on, try these from memory. Answers are in the [understanding check](#practice).
+Before going on, try these from memory. All three are essential, because Practice 14's review asks for them; the answers are core checks 5, 6 and 8 in the [understanding check](#practice).
 
 - R0 and R1: slots, written values and spoken groups.
-- The two sides of son clave, and the order of the 3–2 orientation.
 - The difference between a hold, a rest, a tie and a Rhythm Code stop.
+- The two sides of son clave, and the order of the 3–2 orientation.
 
 Then check against [Lesson 2](../day-02-textbook/lesson.md#r0) for R0, [Lesson 5](../day-05-textbook/lesson.md#r1) for R1 and its [spoken form](../day-05-textbook/lesson.md#speak), [Lesson 6](../day-06-textbook/lesson.md#sides) for the clave's sides and [orientation](../day-06-textbook/lesson.md#orientation), and [Lesson 5](../day-05-textbook/lesson.md#stop) for the stop. [Lesson 9](../day-09-textbook/lesson.md#stops) carried the stop into fresh bars, [rotations](../day-09-textbook/lesson.md#rotations) and the source's [stop map](../day-09-textbook/lesson.md#stop-map); that depth is not needed for today's retrieval.
 
@@ -178,7 +216,7 @@ Practice 14 adds one more instruction: "Compare the opening or returning feeling
 
 ### The organization of a phrase
 
-Retrieval is not only of notes; it includes how the music is organized. Here is what that means in the two pieces.
+This optional section is a revisit: it retrieves what Lessons 7, 12 and 13 taught about phrase, role and movement, and adds no new requirement. Retrieval is not only of notes; it includes how the music is organized. Here is what that means in the two pieces.
 
 At the level of the **phrase**, both pieces are built from one bar heard as a unit (the seed, B0 + M/R0) and its relatives. A relative keeps the bar's landmarks and changes one thing. [Lesson 7](../day-07-textbook/lesson.md#piece) gave letters to the four-bar piece: looping A A B A, closing A A B B, where B is the answer bar with M-home. The seams between bars are where the phrase is decided: the F♯4 that steps down to the next E4, or the E4 that ends.
 
@@ -249,7 +287,7 @@ The figure and station below apply three single-dimension changes to the [four-b
 ::: {.listen data-example="variants"}
 :::
 
-**Listening questions.** Play the original first, then each variant, then the original again (the both-orders habit of [Lesson 8](../day-08-textbook/lesson.md#orders)). In the placement variant, does the R1 bar make bar 3's answer more noticeable, less, or neither? In the ending variant, where do you first feel the piece settling? In the presence variant, does the melody step forward in bars 3–4, or does the pulse simply feel weaker? The station is synthesized; a real thumb played more softly also changes tone, as [Lesson 1](../day-01-textbook/lesson.md#guitar) noted.
+**Listening questions.** Play the original first, then each variant, then the original again (the both-orders habit of [Lesson 8](../day-08-textbook/lesson.md#orders)). In the placement variant, does the R1 bar make bar 3's answer more noticeable, less, or neither? In the ending variant, where do you first feel the piece settling? (The original, which loops, plays bar 1 once more after bar 4 so that you hear the seam back to the beginning; the ending variant lets its last notes ring for a few seconds after the final barline, a decay outside the meter rather than an extra bar.) In the presence variant, does the melody step forward in bars 3–4, or does the pulse simply feel weaker? The station is synthesized; a real thumb played more softly also changes tone, as [Lesson 1](../day-01-textbook/lesson.md#guitar) noted.
 
 ### Predict before you play
 
@@ -261,6 +299,26 @@ Choosing a variation is easier and more honest when you predict it first. [Lesso
 4. **What my hands must do differently** (if anything).
 
 For the ending variant: change bar 4's last note to E4; everything else stays; I expect bar 4 to confirm bar 3's arrival instead of leading back; the left hand releases LH3 on beat 4 and places nothing. For the placement variant: G4 moves from beat 2 to &2 in bar 2; beat 2 becomes a thumb-only attack under a ringing E4; m alone on &2. A variation you can predict is a variation you own.
+
+### Hear, name, choose: one cycle
+
+The variation map, the prediction steps and the listening of section 8 are one cycle seen from three sides. In plain musical words: **hear what is there**, **name what the music needs**, **add only what helps**, then hear again. The wider AMF method calls the same loop Perceive → Diagnose → Contribute; the labels are optional, and the musical questions are what matter. [Source note 3](#sources).
+
+| In plain words | AMF label (optional) | With this piece | Where in this lesson |
+|---|---|---|---|
+| Hear what is there | Perceive | The low reference, the motif, the landmarks; what you expect to come next | [Section 3](#retrieve), [section 8](#listen-back) |
+| Name what the music needs | Diagnose | Which one dimension to change, and why; after playing, whether the result came from the choice or the hands | This section's four steps, [section 7](#reason), [section 8](#listen-back) |
+| Add only what helps | Contribute | Play the one change, or keep the original; if the cue is lost, return to E | The map above, [section 9](#recover) |
+
+Read the variation map as the menu for the third row: each outer box is one thing you could add or take away, and the center box's last words, *keep it or return*, send you back to the first row. Keeping the original is a complete pass through the cycle.
+
+::: {.recall #recall-one-change title="One change: hear it, name it, choose"}
+**To make it:** name an expected feature and its landmarks → change one dimension (withdraw and return a layer, swap a voice's job, move a placement or change the ending) → say the feeling you intend → play, listen back, and keep it or return to the original.
+
+**To hear it:** notice what changed and what stayed → name the one dimension → ask whether it did what you meant, and whether the cause was the choice or the hands.
+
+*Expectation, not law:* the intended feeling is a hypothesis about the listener's expectation; listening decides.
+:::
 
 ## 7. Giving a musical reason {#reason}
 
@@ -344,7 +402,7 @@ Practice 14 adds a sentence worth keeping: an intentional simpler realization is
 
 ### Methods you can take with you
 
-Practice 14 says the goal is "to own a small musical vocabulary". The lessons also taught a handful of methods that do not depend on this material; they are how you will keep growing that vocabulary after the instructions stop.
+This optional section gathers the course's methods in one place. Practice 14 says the goal is "to own a small musical vocabulary". The lessons also taught a handful of methods that do not depend on this material; they are how you will keep growing that vocabulary after the instructions stop.
 
 | Method | What it is | Where you learned it | When to reach for it |
 |---|---|---|---|
@@ -379,7 +437,7 @@ The syllabus is equally explicit about what is **not** required: the optional mo
 
 ![Chart of twelve rows, the eight syllabus §10 readiness criteria and, below a dashed line, its four learning-evidence items, against four kinds of evidence, know, hear, play and create, with a revisit column naming the lessons for each row and a blank column for the learner to write secure, developing or revisit.](figures/readiness.svg){#fig-readiness}
 
-**Read the figure.** The first eight rows are the syllabus §10 criteria in their order (two are compressed: the attack row also takes the tie from the learning evidence, and the clave row includes the additive family); the four rows below the dashed line are the learning evidence. Nothing is added. The colored dots show which of the four kinds of evidence a row calls for; clapping counts as *play*, and a row with only *know* and *hear* dots does not require the guitar. The *revisit* column names the lessons to return to. The last column is yours. Writing *developing* is not a confession; after two weeks it is the expected answer for several rows.
+**Read the figure.** The first eight rows are the syllabus §10 criteria in their order (two are compressed: the attack row also takes the tie from the learning evidence, and the clave row includes the additive family); the four rows below the dashed line are the learning evidence. Nothing is added. The colored dots show which of the four kinds of evidence a row calls for; clapping counts as *play*, and a row with only *know* and *hear* dots does not require the guitar. The *revisit* column names the lessons to return to. The last column is yours. Writing *developing* is not a confession; at the end of a first sprint it is the expected answer for several rows.
 
 ### Using the self-check
 
@@ -402,9 +460,9 @@ Go through the rows without looking anything up, and write one of three words in
 
 The [Week 2 review](../sprint-01-overviews.md) gives the same advice in coarser form: Days 1–6 for pulse, reading and the first motif; Days 8–9 for timing changes; Days 4 and 11 for chord context; Days 12–14 for texture, recovery and form.
 
-### The honest limits of two weeks
+### The honest limits of a first sprint
 
-A two-week sprint cannot produce everything it touches, and was never meant to.
+A first sprint cannot produce everything it touches, and was never meant to.
 
 **Understanding runs ahead of the hands.** You may be able to explain R1, clap it, and hear it in a fresh bar, and still find B0 + M/R1 unreliable at the guitar. That is the normal order of things. The syllabus asks for B0 + M/R0 and *one* meaningful transformation, which can be the answer ending rather than R1.
 
@@ -420,11 +478,16 @@ A two-week sprint cannot produce everything it touches, and was never meant to.
 
 ### Not a new world, a deeper one
 
-This is the last Learning lesson of Sprint 01. Sprint 02, which the [Phase 01 outline](../../phase-01-foundations.md) titles **Internalize and vary Zone 1**, stays in Zone 1 (frets 0–4), as Practice 14 and the syllabus both stress, and deepens familiar relationships rather than racing to new territory. The outline plans it only at outline level; its exercises are not yet written, and the outline expects player feedback to shape them. What it currently plans:
+This is the last Learning lesson of Sprint 01. Sprint 02, which the [Phase 01 outline](../../phase-01-foundations.md) titles **Internalize and vary Zone 1**, stays in Zone 1 (frets 0–4), as Practice 14 and the syllabus both stress, and deepens familiar relationships rather than racing to new territory. The outline plans it only at outline level; its exercises are not yet written, and the outline expects player feedback to shape them. Today's Em↔C retrieval is the harmonic starting point, and the piece you keep is the musical one.
+
+<details>
+<summary>Deeper study: what the Phase 01 outline currently plans for Sprint 02</summary>
 
 - **Harmony.** Small neighborhoods around the E home: Em→C and Em→Am (m8M and m5m) and their returns (M4m and m7m); comparing the C triad with an actually sustained Cmaj7; identifying pillar notes and chord-relative roles. Today's Em↔C retrieval is the starting point.
 - **Rhythm.** The two-beat A/B family (A a quarter, B two eighths: AA, AB, BA, BB), which you met in [Lesson 1](../day-01-textbook/lesson.md#notation) and again in [Lesson 9](../day-09-textbook/lesson.md#family); revisiting literal clave; harmonic rhythm as chord duration; anticipation versus an ordinary offbeat.
 - **Music.** A second local journey, or a substantially personalized version of the first. The outline's learning evidence includes choosing an in-mode move from memory, reading an unfamiliar two-beat example, and varying one bar and reusing it in a local miniature.
+
+</details>
 
 ### What to carry forward
 
@@ -444,7 +507,7 @@ The matching [Practice 14](../sprint-01-daily-lessons.md#day-14--own-the-music--
 |---|---|
 | Retrieval without the page | *Review*: hear the E pulse and E–G–F♯, recall the home ending and two rhythms, clap both clave orientations |
 | Removing support gradually | *Learn*: remove one aid only when useful; a metronome and a pedal can remain |
-| Transfer through reading and the ear | *Retrieval that survives a new situation*: read a Day 9 bar or invent one; echo, locate starts, separate duration from silence, write the values |
+| Transfer through reading and the ear | *Retrieval that survives a new situation*: read a Day 9 bar (retrieval) or a familiar-value bar you have not seen (section 3 offers two); echo, locate starts, separate duration from silence, write the values |
 | Harmony without a chart | The same section: Em→C and back, B3–C4 on string 2, the root-gap number, E as home |
 | A whole journey | *At the guitar* steps 1–2: B0 or B0 + M/R0, then Still Current with its fallbacks |
 | One deliberate variation | Step 3: one change at a known cue, in a second performance or a short section |
@@ -452,7 +515,13 @@ The matching [Practice 14](../sprint-01-daily-lessons.md#day-14--own-the-music--
 | Listening back and reflection | Step 5 and the optional readings *Listening back* and *A personal creative notebook* |
 | Honest readiness | *Reflect — Sprint 01 learning and musical readiness*; optional *Workshop G* |
 
-### Understanding check: owning the music
+### Understanding check
+
+Try each question from memory first, then open the answer. If one is shaky, the table in [section 11](#readiness) names the lesson to revisit.
+
+### Core checks
+
+These eight are the essential retrieval: what owning a piece means, how to design and recover a variation, and the rhythm, clave and harmony facts that Practice 14's review asks for.
 
 <details>
 <summary>1. What distinguishes choice with understanding from imitation?</summary>
@@ -460,101 +529,101 @@ The matching [Practice 14](../sprint-01-daily-lessons.md#day-14--own-the-music--
 </details>
 
 <details>
-<summary>2. Name two ways CGTS adapts Callipari's gradual removal of guidance.</summary>
-<p>Any two of: the supports are the chart, written route, click or anchor rather than a backing track; remove one aid only when useful, not all at once; some supports, such as a metronome or a pedal bass, may stay as artistic or practice choices; repetition is itself a valid creative decision.</p>
-</details>
-
-<details>
-<summary>3. Why vary only one dimension at a time?</summary>
+<summary>2. Why vary only one dimension at a time?</summary>
 <p>The listener needs an unchanged reference to hear the change against, and you need one to evaluate it. If several things change at once and the result sounds different, you cannot tell which change did it.</p>
 </details>
 
 <details>
-<summary>4. What are the seed's landmarks?</summary>
+<summary>3. What are the seed's landmarks?</summary>
 <p>E2 and E4 struck together on beat 1, the rising E4–G4 opening, melody and bass meeting on beat 4, the E home and the four-beat bar. Keeping them makes a variation sound like the same music changed.</p>
 </details>
 
 <details>
-<summary>5. In the placement variant of section 6, what changes in bar 2 and what stays?</summary>
-<p>G4 moves from beat 2 to &amp;2: E4 now lasts three eighths, G4 three, F♯4 still two. Beat 2 becomes a thumb-only attack under a ringing E4, and m plays alone on &amp;2. The pitches, the bass, the attacks on 1 and 4, the seam into bar 3 and every other bar stay.</p>
-</details>
-
-<details>
-<summary>6. Give a weak and a strong reason for keeping B0 in Still Current bars 5–6.</summary>
-<p>Weak: because B1 is optional. Strong, for example: B1 with the melody takes my attention from the pulse, so I keep B0 to let the listener and me hear the R1 placement that began in bar 3; the route stays recognizable and the syllabus calls this no loss of musical objective.</p>
-</details>
-
-<details>
-<summary>7. While listening back, the planned dynamic change in bars 3–4 is not what you hear; you hear uneven timing. What do you do?</summary>
-<p>Separate intention, sound and execution: the intention was presence, the result was a timing problem. Simplify the execution (for example rehearse the softer thumb alone on B0, or keep the balance unchanged) and compare again, rather than adding another change.</p>
-</details>
-
-<details>
-<summary>8. You lose the melody during bar 6 of Still Current. Where and how do you rejoin?</summary>
+<summary>4. You lose the melody during bar 6 of Still Current. Where and how do you rejoin?</summary>
 <p>Keep the open bass going without cramming missed notes. Rejoin at the next section boundary, bar 7, on a certain beat 1, with B0 and M/R1 (optionally E4 alone first). Knowing the route tells you what belongs there.</p>
 </details>
 
-### Sprint 01 retrieval set
-
-Try each from memory first, then open the answer. Together they cover the readiness evidence. If one is shaky, the table in [section 11](#readiness) names the lesson to revisit.
-
 <details>
-<summary>A. Locate E2, E4, G4, F♯4, B2 and E3, with fingers.</summary>
-<p>E2: 6/0, RH p. E4: 1/0, RH m. G4: 1/3, LH3, RH m. F♯4: 1/2, LH2, RH m. B2: 5/2 and E3: 4/2, both LH1 in B1, RH p.</p>
-</details>
-
-<details>
-<summary>B. Describe the Lap Map for 4/4.</summary>
-<p>Beats 1 and 3, the strong beats, on the left thigh; 2 and 4 on the right. Beat 1 is the primary landmark and is distinguished, for example nearer the hip; beat 3 is the secondary landmark. It maps metric hierarchy, not every note.</p>
-</details>
-
-<details>
-<summary>C. Write R0 and R1 as slots, note values and spoken groups.</summary>
+<summary>5. Write R0 and R1 as slots, note values and spoken groups.</summary>
 <p>R0: slots 0, 2, 6 (beats 1, 2, 4); quarter, half, quarter; TA ka · TA ka di mi · TA ka. R1: slots 0, 3, 6 (1, &amp;2, 4); dotted quarter, eighth tied to a quarter, quarter; TA ki ta · TA ki ta · TA ka, gaps 3 + 3 + 2.</p>
 </details>
 
 <details>
-<summary>D. Distinguish an attack, a hold, a rest, a tie and a Rhythm Code stop.</summary>
+<summary>6. Distinguish an attack, a hold, a rest, a tie and a Rhythm Code stop.</summary>
 <p>An attack begins a note. A hold continues it without a new attack. A rest is intended silence, which on guitar may need damping. A tie joins two written notes of the same pitch so only the first is attacked. A stop is an attack followed by an empty onset slot, whether or not the note keeps ringing; it is defined by onsets, not by silence.</p>
 </details>
 
 <details>
-<summary>E. Clap son clave 3–2. How does 2–3 differ, and why is the one-bar 3 + 3 + 2 cell not the whole clave?</summary>
-<p>3–2: bar 1 on 1, &amp;2 and 4 (slots 0, 3, 6); bar 2 on beats 2 and 3 (slots 2, 4). 2–3 is the same two-bar cycle starting from the two-side. The cycle's gaps are 3, 3, 4, 2, 4. The one-bar cell is only the three-side; repeated, it lands on every beat 1, whereas the two-side leaves its beat 1 empty.</p>
-</details>
-
-<details>
-<summary>F. Em/G to C/G: what stays, what moves, and what do m8M and M4m mean?</summary>
+<summary>7. Em/G to C/G: what stays, what moves, and what do m8M and M4m mean?</summary>
 <p>G3 and E4 stay; B3 (2/0) moves up a semitone to C4 (2/1). Em→C is m8M: minor, root up 8 semitones from E to C, major. C→Em is M4m: major, up 4 from C to E, minor. The number is the upward root distance as pitch classes, not frets or the bass note.</p>
 </details>
 
 <details>
-<summary>G. E sounds in both Em and C. What changes about it, and what does not?</summary>
+<summary>8. Clap son clave 3–2. How does 2–3 differ, and why is the one-bar 3 + 3 + 2 cell not the whole clave?</summary>
+<p>3–2: bar 1 on 1, &amp;2 and 4 (slots 0, 3, 6); bar 2 on beats 2 and 3 (slots 2, 4). 2–3 is the same two-bar cycle starting from the two-side. The cycle's gaps are 3, 3, 4, 2, 4. The one-bar cell is only the three-side; repeated, it lands on every beat 1, whereas the two-side leaves its beat 1 empty.</p>
+</details>
+
+### Further checks (optional)
+
+These complete the Sprint 01 retrieval set. Together with the core checks they cover the readiness evidence; use them as a menu for later sessions, not as a test to finish today.
+
+<details>
+<summary>9. Name two ways CGTS adapts Callipari's gradual removal of guidance.</summary>
+<p>Any two of: the supports are the chart, written route, click or anchor rather than a backing track; remove one aid only when useful, not all at once; some supports, such as a metronome or a pedal bass, may stay as artistic or practice choices; repetition is itself a valid creative decision.</p>
+</details>
+
+<details>
+<summary>10. In the placement variant of section 6, what changes in bar 2 and what stays?</summary>
+<p>G4 moves from beat 2 to &amp;2: E4 now lasts three eighths, G4 three, F♯4 still two. Beat 2 becomes a thumb-only attack under a ringing E4, and m plays alone on &amp;2. The pitches, the bass, the attacks on 1 and 4, the seam into bar 3 and every other bar stay.</p>
+</details>
+
+<details>
+<summary>11. Give a weak and a strong reason for keeping B0 in Still Current bars 5–6.</summary>
+<p>Weak: because B1 is optional. Strong, for example: B1 with the melody takes my attention from the pulse, so I keep B0 to let the listener and me hear the R1 placement that began in bar 3; the route stays recognizable and the syllabus calls this no loss of musical objective.</p>
+</details>
+
+<details>
+<summary>12. While listening back, the planned dynamic change in bars 3–4 is not what you hear; you hear uneven timing. What do you do?</summary>
+<p>Separate intention, sound and execution: the intention was presence, the result was a timing problem. Simplify the execution (for example rehearse the softer thumb alone on B0, or keep the balance unchanged) and compare again, rather than adding another change.</p>
+</details>
+
+<details>
+<summary>13. Locate E2, E4, G4, F♯4, B2 and E3, with fingers.</summary>
+<p>E2: 6/0, RH p. E4: 1/0, RH m. G4: 1/3, LH3, RH m. F♯4: 1/2, LH2, RH m. B2: 5/2 and E3: 4/2, both LH1 in B1, RH p.</p>
+</details>
+
+<details>
+<summary>14. Describe the Lap Map for 4/4.</summary>
+<p>Beats 1 and 3, the strong beats, on the left thigh; 2 and 4 on the right. Beat 1 is the primary landmark and is distinguished, for example nearer the hip; beat 3 is the secondary landmark. It maps metric hierarchy, not every note.</p>
+</details>
+
+<details>
+<summary>15. E sounds in both Em and C. What changes about it, and what does not?</summary>
 <p>Its chord-relative role changes: root of Em, third of C. Its key-relative role does not: it remains degree 1 of E natural minor, the home, as long as the context keeps establishing E.</p>
 </details>
 
 <details>
-<summary>H. Why is B1 not a chord change?</summary>
+<summary>16. Why is B1 not a chord change?</summary>
 <p>E2, B2 and E3 are root, fifth and octave of E. The bass moves within the E world, on the same quarter-note onsets, beginning and ending on E2; no new chord root or quality is implied by those pitches.</p>
 </details>
 
 <details>
-<summary>I. Name Trance, Color and Engagement, and give one example of a role moving between voices.</summary>
+<summary>17. Name Trance, Color and Engagement, and give one example of a role moving between voices.</summary>
 <p>Trance keeps continuity, Color shades the atmosphere, Engagement draws attention. Example: in Still Current bars 9–10 the bass withdraws and the upper figure with the imagined pulse carries continuity; in bars 5–6 a moving B1 may draw attention while the upper figure sustains Trance. No role is fixed to a register.</p>
 </details>
 
 <details>
-<summary>J. Say the Still Current route from memory, section by section.</summary>
+<summary>18. Say the Still Current route from memory, section by section.</summary>
 <p>1–2 B0 + M/R0; 3–4 B0 + M/R1; 5–6 B1 or B0 + M/R1; 7–8 B0 + M/R1, optional B3 middle or a tone change; 9–10 bass absent (damped at the prior &amp;4; fallback E2 on beat 1) + M/R1, optional B3 or absent; 11–12 B0 + M/R0, with M-home/R0 in bar 12 if closing.</p>
 </details>
 
 <details>
-<summary>K. Read this bar: quarter, quarter rest, half note. Where are the attacks, and is it R0?</summary>
+<summary>19. Read this bar: quarter, quarter rest, half note. Where are the attacks, and is it R0?</summary>
 <p>Attacks on 1 and 3; beat 2 is silent; the half note on 3 holds through 4. It is not R0, which attacks on 1, 2 and 4 with a half note on 2. It is a fresh bar from familiar values.</p>
 </details>
 
 <details>
-<summary>L. Create: what one variation did you choose, why, and what did you hear?</summary>
+<summary>20. Create: what one variation did you choose, why, and what did you hear?</summary>
 <p>Any honest answer is correct. A complete one names the single dimension changed and where, what stayed, the intended effect, what you actually heard, whether you kept it or returned to the original, and the recovery cue you would use.</p>
 </details>
 
@@ -566,9 +635,9 @@ You are ready to move on to Sprint 02 when you can perform a complete short jour
 
 These are references for understanding and attribution, not additional required homework.
 
-1. **Brian Callipari — gradual removal of guidance.** Practice 14's *Workshop G* (reading 8.4 of the [v2.2 topic guide](../sprint-01-teaching-guide.md), chapter 8) cites *Magic Glue for Guitar Players* (MG) pp. 2, 20, 173–181 for progressing from backing tracks to a metronome and greater responsibility for pulse and harmony, and gives as its overall source line MG pp. 2, 20, 43–44, 104, 109–110, 170, 173–181 and *Illustrated Music from Scratch* pp. 23 and 50. AMF's [Callipari synthesis](../../../../research/callipari-two-book-integration-proposal.md), principal synthesis, attaches "gradually remove guidance, preserve common-tone or melodic identity … and develop independent voices" to MG pp. 2, 19–20, 117–123, 133–136, 162, 166–170, 173–181 as a group, and its practice paragraph says to remove the diagram, backing or metronome "when useful, not as a speed exam". The books were not available in this workspace; the description of how the original progression works is limited to these two records. The three adjustments for solo guitar are Practice 14's; the imitation/recognition/choice distinction is an original CGTS framing.
+1. **Brian Callipari — gradual removal of guidance.** Practice 14's *Workshop G* (reading 8.4 of the [v2.2 topic guide](../sprint-01-teaching-guide.md), chapter 8) cites *Magic Glue for Guitar Players* (MG) pp. 2, 20, 173–181 for progressing from backing tracks to a metronome and greater responsibility for pulse and harmony, and gives as its overall source line MG pp. 2, 20, 43–44, 104, 109–110, 170, 173–181 and *Illustrated Music from Scratch* pp. 23 and 50. AMF's [Callipari synthesis](../../../../research/callipari-two-book-integration-proposal.md), principal synthesis, attaches "gradually remove guidance, preserve common-tone or melodic identity … and develop independent voices" to MG pp. 2, 19–20, 117–123, 133–136, 162, 166–170, 173–181 as a group, and its practice paragraph says to remove the diagram, backing or metronome "when useful, not as a speed exam". The principle of gradually removing supports, with a backing progression as the original's support, is owner-verified against the supplied edition (CGTS-01G independent audit, 20 December 2026, §4, whose checked *Magic Glue* pages include pp. 173–181). The three-stage order, the specific exercises and their pacing were not part of that check; for those the description is limited to the two AMF records above. CGTS substitutes a pedal bass and an optional continued metronome for the backing progression. The three adjustments for solo guitar are Practice 14's; the imitation/recognition/choice distinction is an original CGTS framing.
 2. **Retrieval practice (secondary source only).** The public reference article [Testing effect](https://en.wikipedia.org/wiki/Testing_effect) (checked 2026-12-20) defines the effect as improved long-term memory when part of the learning period is spent retrieving information, and cites Henry L. Roediger III and Jeffrey D. Karpicke, "Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention", *Psychological Science* 17(3), 2006, pp. 249–255, for the finding that repeated testing outperforms repeated studying. The paper itself was not read (the publisher page was not accessible); its design and participants are not described here. No claim is made that this research measures musical or motor skill; its use here is a working rationale for recalling before looking, which Practices 7, 8 and 14 already ask for.
-3. **CGTS synthesis.** [Rhythm Emotional Map](../../../../framework/rhythm-emotional-map.md) (established condition → operation → new condition → experienced effect); [Interchangeable Voice Roles](../../../../framework/voice-roles.md) (Trance, Color, Engagement); [Pitch and Harmony Navigation](../../../../framework/pitch-and-harmony-navigation.md) (directed chord code; exposure versus fluent retrieval); [Rhythm Navigation](../../../../framework/rhythm-navigation.md). ALTER, the role vocabulary and the chord code are CGTS's own; no source author is claimed to teach them. Emotional descriptions are listening hypotheses.
+3. **CGTS synthesis.** [Rhythm Emotional Map](../../../../framework/rhythm-emotional-map.md) (established condition → operation → new condition → experienced effect); [Interchangeable Voice Roles](../../../../framework/voice-roles.md) (Trance, Color, Engagement); [Pitch and Harmony Navigation](../../../../framework/pitch-and-harmony-navigation.md) (directed chord code; exposure versus fluent retrieval); [Rhythm Navigation](../../../../framework/rhythm-navigation.md). The [master research and design plan](../../../../master-research-plan.md) lists AMF's PDC system, Perceive → Diagnose → Contribute, as real-time musical judgment; section 6's alignment of the variation cycle with it is a CGTS mapping in plain language, not a quotation of the PDC field manual, which was not reread for this lesson. ALTER, the role vocabulary, PDC and the chord code are CGTS's or AMF's own; no source author is claimed to teach them. Emotional descriptions are listening hypotheses.
 4. **Practice 14's readings.** *Listening back: evaluate musical intent, not a scorecard* (reading 7.3, topic guide chapter 7), *A personal creative notebook and meaningful readiness* (8.3) and *Workshop G — From guided playing to personal musical choice* (8.4), as preserved under Practice 14. These are CGTS-authored texts; sections 8, 10 and 11 paraphrase and apply them.
 5. **Sprint 02 bridge.** The [Phase 01 outline](../../phase-01-foundations.md) (*Classical Guitar Trance Studies — T01-P01: Foundations*, v1.9, *Sprint 02 — Internalize and vary Zone 1*) is the source for the Sprint 02 harmony, rhythm and evidence summary in section 12. It is an approved outline; exact Sprint 02 exercises are not yet written, and the outline expects player feedback to shape them. No Sprint 02 lesson is linked because none exists yet.
-6. **Actual musical authority.** [Sprint 01 syllabus v1.2](../sprint-01-establish.md#10-readiness-for-sprint-02), §§2–4, 8 (both pieces and the personal-variation rule), 9 and 10 (readiness and learning evidence); [Practice 14](../sprint-01-daily-lessons.md#day-14--own-the-music--perform-vary-and-reflect); [Practice 13](../sprint-01-daily-lessons.md#day-13--still-current--assemble-the-musical-journey), whose route table is reproduced above without change; [Practice 7](../sprint-01-daily-lessons.md#day-07--make-your-first-complete-four-bar-piece); the [Sprint and week overviews](../sprint-01-overviews.md) for the strands, the four kinds of evidence and the Week 2 review. CGN-05 is reused unchanged from the approved notation library with Practice 9's answers. The two echo bars, the three one-dimension variants, the recovery examples and all four figures are original CGTS teaching material built from those data. Listening stations are synthesized illustrations, not recordings of a guitarist. Fingerings remain syllabus proposals; nothing here was physically play-tested.
+6. **Actual musical authority.** [Sprint 01 syllabus v1.2](../sprint-01-establish.md#10-readiness-for-sprint-02), §§2–4, 8 (both pieces and the personal-variation rule), 9 and 10 (readiness and learning evidence); [Practice 14](../sprint-01-daily-lessons.md#day-14--own-the-music--perform-vary-and-reflect); [Practice 13](../sprint-01-daily-lessons.md#day-13--still-current--assemble-the-musical-journey), whose route table is reproduced above without change; [Practice 7](../sprint-01-daily-lessons.md#day-07--make-your-first-complete-four-bar-piece); the [Sprint and week overviews](../sprint-01-overviews.md) for the strands, the four kinds of evidence and the Week 2 review. CGN-05 is reused unchanged from the approved notation library with Practice 9's answers, as retrieval of Practice 9's plate. The two fresh reading bars (built only from quarter, half and eighth notes, dotted quarter plus eighth, tie and quarter rest, each checked to total eight eighths and to differ from R0, R1, every CGN-05 bar, the echo bars and further check 19), the two echo bars, the three one-dimension variants, the recovery examples and all six original figures are original CGTS teaching material built from those data. Listening stations are synthesized illustrations, not recordings of a guitarist. Fingerings remain syllabus proposals; nothing here was physically play-tested.

@@ -1,0 +1,246 @@
+[
+ {
+  "id": "L3 hold: G4 late in beat 3",
+  "lesson": 3,
+  "station": "beat-three",
+  "pattern": "b3-hold",
+  "pitch": "G4",
+  "beat": 2.75
+ },
+ {
+  "id": "L3 rest: G4 late in beat 3",
+  "lesson": 3,
+  "station": "beat-three",
+  "pattern": "b3-rest",
+  "pitch": "G4",
+  "beat": 2.75
+ },
+ {
+  "id": "L3 reattack: G4 late in beat 3",
+  "lesson": 3,
+  "station": "beat-three",
+  "pattern": "b3-reattack",
+  "pitch": "G4",
+  "beat": 2.75
+ },
+ {
+  "id": "L3 hold: G4 just before 3",
+  "lesson": 3,
+  "station": "beat-three",
+  "pattern": "b3-hold",
+  "pitch": "G4",
+  "beat": 1.95
+ },
+ {
+  "id": "L3 hold: G4 just after 3",
+  "lesson": 3,
+  "station": "beat-three",
+  "pattern": "b3-hold",
+  "pitch": "G4",
+  "beat": 2.1
+ },
+ {
+  "id": "L3 reattack: G4 just after 3",
+  "lesson": 3,
+  "station": "beat-three",
+  "pattern": "b3-reattack",
+  "pitch": "G4",
+  "beat": 2.1
+ },
+ {
+  "id": "L5 tie held: E4 at beat 2.1",
+  "lesson": 5,
+  "station": "tie",
+  "pattern": "tie-held",
+  "pitch": "E4",
+  "beat": 2.1
+ },
+ {
+  "id": "L5 untied: E4 at beat 2.1",
+  "lesson": 5,
+  "station": "tie",
+  "pattern": "tie-untied",
+  "pitch": "E4",
+  "beat": 2.1
+ },
+ {
+  "id": "L5 tie held: E4 at 2.75",
+  "lesson": 5,
+  "station": "tie",
+  "pattern": "tie-held",
+  "pitch": "E4",
+  "beat": 2.75
+ },
+ {
+  "id": "L5 short: E4 at 2.75",
+  "lesson": 5,
+  "station": "tie",
+  "pattern": "tie-short",
+  "pitch": "E4",
+  "beat": 2.75
+ },
+ {
+  "id": "L10 B1 ringing: E2 at 2.75",
+  "lesson": 10,
+  "station": "bass-pair",
+  "pattern": "b1",
+  "pitch": "E2",
+  "beat": 2.75
+ },
+ {
+  "id": "L10 B1 replaced: E2 at 2.75",
+  "lesson": 10,
+  "station": "bass-pair",
+  "pattern": "b1-replaced",
+  "pitch": "E2",
+  "beat": 2.75
+ },
+ {
+  "id": "L11 held: E4 at beat 6",
+  "lesson": 11,
+  "station": "contexts",
+  "pattern": "held-e",
+  "pitch": "E4",
+  "beat": 6
+ },
+ {
+  "id": "L11 held: G3 at beat 7.5",
+  "lesson": 11,
+  "station": "contexts",
+  "pattern": "held-e",
+  "pitch": "G3",
+  "beat": 7.5
+ },
+ {
+  "id": "L12 ring: E4 late in beat 3",
+  "lesson": 12,
+  "station": "space",
+  "pattern": "ring-e4",
+  "pitch": "E4",
+  "beat": 2.75
+ },
+ {
+  "id": "L12 silence: E4 late in beat 3",
+  "lesson": 12,
+  "station": "space",
+  "pattern": "silence-e4",
+  "pitch": "E4",
+  "beat": 2.75
+ },
+ {
+  "id": "L14 echo-2: note late",
+  "lesson": 14,
+  "station": "echo",
+  "pattern": "echo-2",
+  "pitch": "E4",
+  "beat": 1.75
+ },
+ {
+  "id": "L13 loop: E4 on returned bar 1",
+  "lesson": 13,
+  "station": "journey",
+  "pattern": "core-loop",
+  "pitch": "E4",
+  "beat": 48.3
+ },
+ {
+  "id": "L13 close: E4 1.5 beats after barline",
+  "lesson": 13,
+  "station": "journey",
+  "pattern": "core-close",
+  "pitch": "E4",
+  "beat": 49.5
+ },
+ {
+  "id": "L13 close: E2 1.5 beats after barline",
+  "lesson": 13,
+  "station": "journey",
+  "pattern": "core-close",
+  "pitch": "E2",
+  "beat": 49.5
+ },
+ {
+  "id": "L7 close: E4 1.5 beats after barline",
+  "lesson": 7,
+  "station": "form",
+  "pattern": "form-close",
+  "pitch": "E4",
+  "beat": 17.5
+ },
+ {
+  "id": "L14 ending: E4 1.5 beats after barline",
+  "lesson": 14,
+  "station": "variants",
+  "pattern": "ending",
+  "pitch": "E4",
+  "beat": 17.5
+ },
+ {
+  "id": "L14 looping: E4 on returned bar 1",
+  "lesson": 14,
+  "station": "variants",
+  "pattern": "original",
+  "pitch": "E4",
+  "beat": 16.3
+ },
+ {
+  "id": "L13 core-close: E4 at bar 1 beat 1 (unchanged)",
+  "lesson": 13,
+  "station": "journey",
+  "pattern": "core-close",
+  "pitch": "E4",
+  "beat": 0.3
+ },
+ {
+  "id": "L3 hold: G4 at the beat-3 boundary (30 ms)",
+  "lesson": 3,
+  "station": "beat-three",
+  "pattern": "b3-hold",
+  "pitch": "G4",
+  "beat": 1.985,
+  "win": 30
+ },
+ {
+  "id": "L3 reattack: G4 at the beat-3 boundary (30 ms)",
+  "lesson": 3,
+  "station": "beat-three",
+  "pattern": "b3-reattack",
+  "pitch": "G4",
+  "beat": 1.985,
+  "win": 30
+ },
+ {
+  "id": "L5 tie held: E4 at the beat-3 boundary (30 ms)",
+  "lesson": 5,
+  "station": "tie",
+  "pattern": "tie-held",
+  "pitch": "E4",
+  "beat": 1.985,
+  "win": 30
+ },
+ {
+  "id": "L5 untied: E4 at the beat-3 boundary (30 ms)",
+  "lesson": 5,
+  "station": "tie",
+  "pattern": "tie-untied",
+  "pitch": "E4",
+  "beat": 1.985,
+  "win": 30
+ },
+ {
+  "id": "L11 B3 ringing then released",
+  "lesson": 11,
+  "station": "middle",
+  "pattern": "b3-alone",
+  "pitch": "B3",
+  "beat": 3.25
+ },
+ {
+  "id": "L11 B3 after release on &4",
+  "lesson": 11,
+  "station": "middle",
+  "pattern": "b3-alone",
+  "pitch": "B3",
+  "beat": 3.85
+ }
+]

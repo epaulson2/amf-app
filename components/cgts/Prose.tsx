@@ -52,6 +52,7 @@ function SourceImage({ src = '', alt = '', idPrefix = '' }: ComponentProps<'img'
         <span className={`cg-badge ${notation ? 'cg-badge--core' : 'cg-badge--supplemental'}`}>{notation ? `${STATUS_LABEL.notation} · ${f.id}` : STATUS_LABEL.workshop.replace(' (optional)', '')}</span>
         {notation && <span className="cg-inline-fig__title">{f.title}</span>}
         <a href={m.href}>Open the full-size image</a>
+        <span className="cg-inline-fig__hint" aria-hidden="true">Swipe sideways to see the whole figure.</span>
       </span>
     </span>
   )
@@ -85,18 +86,38 @@ export function Blocks({ blocks, offset, openAll = false, figurePrefix = '', dai
     <>
       {blocks.map((b, i) => {
         switch (b.kind) {
-          case 'heading':
-            return <H key={i} level={b.level + offset} id={b.id}>{b.text}</H>
+          case 'heading': {
+            const optional = lesson && b.level === 2 && lessonMeta(lesson).path?.optional?.some(o => figurePrefix + o === b.id)
+            return (
+              <H key={i} level={b.level + offset} id={b.id}>
+                {b.text}{optional && <span className="cg-badge cg-badge--optional cg-h__badge">Optional excursion</span>}
+              </H>
+            )
+          }
           case 'md':
             return <Md key={i} text={b.text} idPrefix={figurePrefix} />
-          case 'details':
+          case 'details': {
+            // In a Learning lesson a disclosure is either an optional "Deeper study: …" reading or an understanding
+            // check (question as summary, answer inside). In Practice every disclosure is a deeper reading.
+            const deeper = /^Deeper study\b/.test(b.summary)
+            const check = !!lesson && !deeper
+            const title = deeper ? b.summary.replace(/^Deeper study:\s*/, '') : b.summary
             return (
-              <details key={i} id={b.id} className="cg-deeper" open={openAll || undefined}>
-                <summary><span className="cg-deeper__kicker">Deeper study · optional</span><span className="cg-deeper__title">{b.summary}</span></summary>
+              <details key={i} id={b.id} className={`cg-deeper${check ? ' cg-deeper--check' : ''}`} open={openAll || undefined}>
+                <summary><span className="cg-deeper__kicker">{check ? 'Check · answer inside' : 'Deeper study · optional'}</span><span className="cg-deeper__title">{title}</span></summary>
                 <div className="cg-deeper__body">
                   <Blocks blocks={b.blocks} offset={offset + 1} openAll={openAll} figurePrefix={figurePrefix} daily={daily} lesson={lesson} />
                 </div>
               </details>
+            )
+          }
+          case 'recall':
+            return (
+              <aside key={i} id={b.id} className="cg-recall" aria-labelledby={`${b.id}-h`}>
+                <p className="cg-recall__kicker">Recall card</p>
+                <p className="cg-recall__title" id={`${b.id}-h`}>{b.title}</p>
+                <Md text={b.text} idPrefix={figurePrefix} />
+              </aside>
             )
           case 'figure':
             return <FigureView key={i} id={b.figure} anchorPrefix={figurePrefix} daily={daily} />
@@ -126,6 +147,7 @@ export function Blocks({ blocks, offset, openAll = false, figurePrefix = '', dai
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={src} alt={b.alt} width={f.width} height={f.height} loading="lazy" decoding="async" />
                 </div>
+                <p className="cg-lfig__hint" aria-hidden="true">Wide figure: swipe sideways to see all of it, or open it full size.</p>
                 <figcaption>
                   <span className="cg-lfig__title">{f.title}.</span> {f.caption}{' '}
                   <a href={src} className="cg-lfig__full">Open the full-size image</a>

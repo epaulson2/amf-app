@@ -571,7 +571,7 @@
   },
   "tie": {
    "title": "Held, re-attacked, shortened",
-   "desc": "One open E4 over a beat click: R1 as written, the untied row with a new attack on 3, and R1's attacks played short.",
+   "desc": "One open E4 over a beat click: R1 as written, the untied row with a new attack on 3, and R1's attacks played short. Each note here stays clearly audible until its written end and then stops (a reading tone holds level; a plucked note fades only gently): an analytical sustain, so that held, tied, ringing and silent time can be told apart (a real string fades more).",
    "tempo": 60,
    "patterns": [
     {
@@ -617,7 +617,8 @@
        "E4",
        0.6
       ]
-     ]
+     ],
+     "sustain": true
     },
     {
      "key": "tie-untied",
@@ -674,7 +675,8 @@
        "E4",
        0.6
       ]
-     ]
+     ],
+     "sustain": true
     },
     {
      "key": "tie-short",
@@ -719,7 +721,8 @@
        "E4",
        0.6
       ]
-     ]
+     ],
+     "sustain": true
     }
    ]
   }
@@ -789,5 +792,9 @@
     "anchor": "stop"
    }
   ]
+ },
+ "path": {
+  "optional": [],
+  "practiceFrom": "dots-ties"
  }
 }

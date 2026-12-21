@@ -76,7 +76,14 @@ Why does adding the fifth not unsettle the world? Two reasons, one theoretical a
 
 The theoretical reason is the one you already know from triads: the fifth is a chord member. Lesson 2's station put B3 above a low E2 and asked what you heard; the usual description is that B reinforces E without adding a major or minor quality. The same holds an octave lower: B2 above E2, a perfect fifth, adds support rather than a new color.
 
-The acoustic reason is a general fact about vibrating strings, not a CGTS claim. A plucked string sounds not only its fundamental but a series of higher partials at whole-number multiples of it. Lesson 3 met them when it noted that open E4 is the fourth harmonic of E2. The third partial of E2 lies very close to B3, and B3 is exactly the second partial of B2. In other words, E2 already contains a faint B in its own sound, and B2 reinforces it. The octave E3 is even simpler: it *is* E2's second partial. That is one reason why root, fifth and octave sounding together over a low E tend to blend rather than clash: many of their partials coincide. (In equal temperament the fifth is very slightly narrower than the pure 3:2 ratio, which does not change the point.)
+The acoustic reason, in one sentence: the low E's own sound already contains faint partials at its octave, E3, and very close to B3, the fifth an octave higher, so E3 and B2 (whose own octave partial is B3) reinforce what E2 already contains rather than adding something foreign. The panel below gives the detail.
+
+<details>
+<summary>Deeper study: why root, fifth and octave blend (the partials)</summary>
+
+This is a general fact about vibrating strings, not a CGTS claim. A plucked string sounds not only its fundamental but a series of higher partials at whole-number multiples of it. Lesson 3 met them when it noted that open E4 is the fourth harmonic of E2. The third partial of E2 lies very close to B3, and B3 is exactly the second partial of B2. In other words, E2 already contains a faint B in its own sound, and B2 reinforces it. The octave E3 is even simpler: it *is* E2's second partial. That is one reason why root, fifth and octave sounding together over a low E tend to blend rather than clash: many of their partials coincide. (In equal temperament the fifth is very slightly narrower than the pure 3:2 ratio, which does not change the point.)
+
+</details>
 
 ### The octave: same name, different place
 
@@ -103,13 +110,14 @@ The station plays B0, then B1 with the low E left ringing as written, then B1 wi
 
 You have now heard two kinds of change in this sprint, and they are almost mirror images of each other.
 
-In [Lesson 4](../day-04-textbook/lesson.md#common-tones), Em/G moved to C/G. The **lowest note stayed exactly where it was**, G3 in both chords. Yet the harmony changed: one voice moved from B3 to C4, the root moved from E to C, and every note took a new role (E4 went from root to third). The directed chord code named it m8M.
+In [Lesson 4](../day-04-textbook/lesson.md#common-tones), Em/G moved to C/G. The **lowest note stayed exactly where it was**, G3 in both chords: zero movement in the bass. Yet the harmony changed: one voice moved from B3 to C4, the root moved from E to C, and every note took a new role (E4 went from root to third). The directed chord code named it m8M. Notice that the unchanged lowest note did not mean an unchanged inversion either. Inversion is a separate fact, decided by *which chord member* is lowest: G3 is the third of Em (first inversion) and the fifth of C (second inversion). Same lowest pitch, different member, different inversion.
 
-In B1, the **lowest attacked note moves on every beat**, from E2 to B2 to E3 and back. Yet the harmony does not change. No bass pitch enters that does not belong to Em. The implied root is E throughout. The melody notes keep their roles: E4 is still the root, G4 still the third, F♯4 still the second, the color outside the triad.
+In B1, the **lowest attacked note moves on every beat**, from E2 to B2 to E3 and back. Yet the harmony does not change. No bass pitch enters that does not belong to Em. The implied root is E throughout, and, as section 5 shows, the lowest *sounding* note stays E2 as written, because the open string is still ringing under the moving notes. The melody notes keep their roles: E4 is still the root, G4 still the third, F♯4 still the second, the color outside the triad.
 
 | | Em/G → C/G (Lesson 4) | B0 → B1 (today) |
 |---|---|---|
 | Lowest attacked note | stays (G3) | moves (E2, B2, E3, E2) |
+| Lowest sounding note | stays (G3) | stays E2 as written (E2 rings under beats 2 and 3) |
 | Pitch classes present | B replaced by C | only E and B in the bass |
 | Root | changes, E → C | stays E |
 | Role of E4 above | root → third | root throughout |
@@ -119,9 +127,19 @@ So the lowest note and the root are not the same thing. Our pitch and harmony fr
 
 ### Why a new bass note does not automatically make a new chord
 
-The strongest argument is short. Take the pitch class B and ask which triads of E natural minor contain it. The answer is three: Em (where B is the fifth), G (where it is the third) and Bm (where it is the root). So B2 by itself cannot tell you which chord you are in. Now take B1's *whole* pitch content, E and B together, and ask which triads of the collection contain both. There is exactly one: Em. Every bass note in B1 is compatible with Em, and E–B together point to nothing else.
+The strongest argument is short, and it is worth stating with its limits. Take the pitch class B and ask which triads of E natural minor contain it. The answer is three: Em (where B is the fifth), G (where it is the third) and Bm (where it is the root). So B2 by itself cannot tell you which chord you are in. Now take B1's *whole* pitch content, E and B together, and ask which of the seven triads of the collection contain both. There is exactly one: Em. Among these local diatonic triads, every bass note in B1 is compatible with Em, and E–B together point to nothing else.
+
+That argument is local, not universal. Outside the seven triads of our collection, other harmonies also contain E and B: E major does (with G♯), and so does a four-note chord built on C. E and B alone do not even settle the quality: a root and a fifth, with no third, could belong to E minor or E major. What settles root and quality is context: the collection we are in, and G4 in the melody, which supplies the minor third (section 2, *A bass with no third*).
 
 Context does the rest, as Lesson 2 showed for the tonal home. E2 begins the bar on beat 1, the main landmark. E2 returns on beat 4 and again on the next beat 1. The open E2 keeps ringing under beats 2 and 3. The melody starts on E4 and circles it. For B2 to be heard as the root of a new chord, something sounding with it would have to support B as a root: D and F♯ above it to make Bm, or, for the strong pull back to Em that the framework calls a cadential pull, a D♯ to make B major. None of those happens in B1. (In the optional combination of section 7, F♯4 does appear, but on beat 4, over E2, long after B2 has been released.) A single bass note sitting briefly on a chord member does not overturn everything around it.
+
+### Upper triad, total sound, implied harmony
+
+Three distinctions keep the description exact.
+
+- **The upper group and the total sound.** G3–B3–E4 on its own is an Em triad with its third, G, lowest: the upper Em/G voicing of Lesson 4, first inversion. Put E2 underneath and keep it ringing, and the lowest sounding note of the *whole* texture becomes E, the root: the total sound is Em in root position for as long as E2 sounds. The upper strings did not change; the total did.
+- **The lowest attacked note and the lowest sounding note.** The first is the bass note just plucked; the second is the lowest pitch still vibrating. In B1 as written they differ on beats 2 and 3: B2 and E3 are attacked, but E2 is still the lowest sound.
+- **Implied and fully voiced harmony.** B1 alone sounds only E and B. It *implies* Em in our context but never voices the complete triad, because G is missing. A complete Em sounds only when all three pitch classes vibrate together, as in the station below, or briefly in the optional combination of section 7.
 
 ### Harmonic rhythm
 
@@ -135,13 +153,13 @@ This section draws on three sources, all already met in this course, each taken 
 
 **Our Pitch and Harmony Navigation framework** (v1.3) organizes harmony around *Move · Color · Connect*, which Lesson 4 introduced. Today we use three of its statements. In the section on the universal pair code: the code refers to harmonic roots, not the lowest played notes. In its list of voice-leading operations: **oblique motion**, where one voice stays steady while another moves, is "particularly natural with a bass pedal"; B1 under a held melody note, and B1's moving line over the ringing E2, are both oblique motion. And in its outline of harmonic depth, the first rung is "pedals / intervals / partial harmony", before full diatonic triads. B1 sits on that first rung: it implies a triad without ever sounding one. The framework's E-minor network table (its §5) also lists B as a destination root only for the cadential pull to Em, and that chord needs D♯, which our music does not have. [Source note 2](#sources).
 
-**Brian Callipari's** distinction between chord identity and the lowest sounding note, which [Lesson 2](../day-02-textbook/lesson.md#pitch-class) introduced through AMF's review of *Magic Glue for Guitar Players* (recorded locators pp. 22–31 and 40–42), is the third root of this idea. The Zone 1 workshop in the topic guide applies it: add a low E2 under the open G3–B3–E4 group and the lowest note becomes E, so the whole sound is in root position, even though the upper strings did not change; "a fretboard shape alone does not determine the inversion of the full texture." Today the same logic runs in reverse: the bass changes while the chord does not. [Source note 3](#sources).
+**Brian Callipari's** *Magic Glue for Guitar Players*, which [Lesson 2](../day-02-textbook/lesson.md#pitch-class) introduced, is the third root of this idea. Its pp. 22–31 and 40–42 have now been checked by the owner against the supplied edition: they separate pitch class from octave and location, work on the upper strings, and treat a triad and its individual color tones. The step from there to chord identity versus the lowest sounding note is CGTS's. The Zone 1 workshop in the topic guide applies it: add a low E2 under the open G3–B3–E4 group and the lowest note becomes E, so the whole sound is in root position, even though the upper strings did not change; "a fretboard shape alone does not determine the inversion of the full texture." Today the same logic runs in reverse: the bass changes while the chord does not. [Source note 3](#sources).
 
 What CGTS adds is the specific use: a bass pattern that is allowed to move while the harmony is deliberately held still, so that you learn to hear motion and harmonic change as two independent dials. None of these sources claims that root, fifth and octave movement produces a particular emotion.
 
 ### Hear the difference
 
-The station below contrasts the two kinds of change. In the first example the upper Em/G group (G3, B3, E4) sounds for a whole bar while B1 moves beneath it, with E2 ringing as written. In the second, the low E is silent and the upper group changes from Em/G to C/G, Lesson 4's chord change. Both are listening examples, not patterns to play.
+The station below contrasts the two kinds of change. In the first example the upper Em triad (G3, B3, E4) sounds for a whole bar while B1 moves beneath it, with E2 ringing as written, so the total sound is a fully voiced Em in root position while the bass line moves. In the second, the low E is silent and the upper group changes from Em/G to C/G, Lesson 4's chord change. Both are listening examples, not patterns to play.
 
 ::: {.listen data-example="bass-or-chord"}
 :::
@@ -190,11 +208,11 @@ The syllabus is precise. Its words are: "In B1, let E2 ring under beats 2–3 as
 
 ### Open strings ring; fretted notes end when the finger lets go
 
-There is a physical asymmetry here that makes B1 work. An open string, once plucked, keeps sounding until something touches it. A fretted note sounds only while the finger presses the string to the fret. Lift the pressure, and the string is no longer stopped at fret 2; it is still lightly touched by the finger, which damps it.
+There is a physical asymmetry here that makes B1 work. An open string, once plucked, keeps sounding, more and more quietly, until it dies away on its own or something touches it. It does not ring forever: a low open string on a classical guitar can sustain for several seconds, but each second it is softer. A fretted note sounds only while the finger presses the string to the fret. Lift the pressure, and the string is no longer stopped at fret 2; it is still lightly touched by the finger, which damps it.
 
 That means:
 
-- **E2 on string 6** needs no left hand at all. If nothing touches string 6, it rings under beats 2 and 3, fading naturally. This is the pedal resonance.
+- **E2 on string 6** needs no left hand at all. If nothing touches string 6, it rings under beats 2 and 3, fading naturally. This is the pedal resonance. How much of it you actually hear by beat 3 depends on the instrument, the room, the tempo and how firmly the thumb played beat 1.
 - **B2 on string 5** lasts only as long as LH1 presses 5/2. When LH1 leaves string 5 to go to string 4, B2 ends. The move to E3 *is* the release of B2.
 - **E3 on string 4** ends when LH1 lifts at beat 4, just as the thumb returns to string 6.
 
@@ -202,9 +220,18 @@ So "release B2 before E3" is not an extra action to remember. It is what happens
 
 ### The lowest sounding pitch never changes
 
-Look again at the bottom row of the figure. On beat 2 the sounding pitches are E2 and B2. On beat 3 they are E2 and E3. Because the syllabus lets E2 ring under beats 2 and 3 and the thumb renews it on beat 4, the lowest *sounding* pitch is E2 all bar long, even though the lowest *new attack* changes. (It is fading, not constant: this is a statement about which pitch is lowest, not about loudness.) This is a second, very physical reason why B1 does not sound like a chord change: as written, the E pedal never actually stops. The moving line is heard over it, as a gesture above a sustained low anchor.
+Look again at the bottom row of the figure. On beat 2 the sounding pitches are E2 and B2. On beat 3 they are E2 and E3. Because the syllabus lets E2 ring under beats 2 and 3 and the thumb renews it on beat 4, the lowest *sounding* pitch is E2 all bar long, even though the lowest *attacked* note changes. (It is fading, not constant: this is a statement about which pitch is lowest, not about loudness.) This is a second, very physical reason why B1 does not sound like a chord change: as written, nothing stops the E pedal before the thumb renews it. The moving line is heard over it, as a gesture above a low anchor that is decaying but present.
 
-The deeper reading in Practice 10 points out the alternative: if you damp E2 before B2, "the lowest sounding pitch may actually become B2 for a time." The reading stops there; the next step is ours, in standard chord terminology rather than from a CGTS source. If the music around that moment is still heard as Em, an Em sound whose lowest note is its fifth, B, is called Em in **second inversion**, the third arrangement after root position and the first inversion you met as Em/G in [Lesson 2](../day-02-textbook/lesson.md#triad). In tonal practice second inversion is usually treated as less stable than root position; whether you hear it that way here is a listening question. That is a different texture, not a wrong one, and the station's "replaced" example in section 2 lets you hear the bass side of it. But it is not the written B1.
+Three things shape how much of that anchor is audible: the left hand's fretting and release, which decide exactly when B2 and E3 end; any damping, intended or accidental, which can stop E2 early; and natural decay, which makes E2 softer on beat 3 than on beat 1. The listening stations keep every note clearly audible until its written end and then stop it (an analytical sustain, so that you can hear exactly which notes overlap); a real string fades more. And the sounding notes are still not a full chord: E2 with B2, or E2 with E3, implies Em without voicing its third.
+
+The deeper reading in Practice 10 points out the alternative: if you damp E2 before B2, "the lowest sounding pitch may actually become B2 for a time." That is a different texture, not a wrong one, and the station's "replaced" example in section 2 lets you hear the bass side of it. But it is not the written B1.
+
+<details>
+<summary>Deeper study: when B2 becomes the lowest sound, and what inversion means then</summary>
+
+The reading stops at "the lowest sounding pitch may actually become B2"; the next step is ours, in standard chord terminology rather than from a CGTS source. Inversion depends on which chord member is the lowest *sounding* note. If the music around that moment is still heard as Em, an Em sound whose lowest note is its fifth, B, is called Em in **second inversion**, the third arrangement after root position and the first inversion you met as Em/G in [Lesson 2](../day-02-textbook/lesson.md#triad). With B1 alone the Em is only implied (E and B, no G), so the name describes the implied chord, not a fully voiced one. In tonal practice second inversion is usually treated as less stable than root position; whether you hear it that way here is a listening question.
+
+</details>
 
 ### When resonance becomes muddy
 
@@ -309,7 +336,7 @@ The matching [Practice 10](../sprint-01-daily-lessons.md#day-10--a-moving-bass-i
 
 Practice 10's readiness line is generous on purpose: hear the root/fifth/octave relationship and know the B0 fallback. There is no moving-bass coordination gate. B1 alone is a meaningful learning result.
 
-### Understanding check
+### Core checks
 
 <details>
 <summary>1. Write B1 exactly: pitch, string/fret, left-hand finger and right-hand finger for each beat.</summary>
@@ -328,7 +355,7 @@ Practice 10's readiness line is generous on purpose: hear the root/fifth/octave 
 
 <details>
 <summary>4. In Lesson 4's Em/G → C/G the lowest note stayed still. In B1 it moves. Which one is a chord change, and why?</summary>
-<p>Em/G → C/G is the chord change: the root moved from E to C and B was replaced by C, so every note's role changed. B1 is motion within one harmony: its pitch classes (E and B) belong only to Em among the collection's triads, and the root stays E. The lowest note and the root are different facts.</p>
+<p>Em/G → C/G is the chord change: the root moved from E to C and B was replaced by C, so every note's role changed. B1 is motion within one harmony: among the seven triads of the collection, its pitch classes (E and B) belong only to Em, and in context the root stays E. The lowest note and the root are different facts, and so is inversion: G3 stayed lowest in Lesson 4, but it is Em's third (first inversion) and C's fifth (second inversion).</p>
 </details>
 
 <details>
@@ -342,22 +369,29 @@ Practice 10's readiness line is generous on purpose: hear the root/fifth/octave 
 </details>
 
 <details>
-<summary>7. Which notes in B1 can ring without the left hand, and what could stop them by accident?</summary>
-<p>Only open E2 on string 6. It can be stopped by the flat pad of LH1 touching string 6 while fretting 5/2, or by the thumb coming to rest on string 6 before beat 4.</p>
+<summary>7. The upper group G3, B3, E4 alone is Em in first inversion. What is the whole sound when E2 rings beneath it, and why?</summary>
+<p>Em in root position. Inversion is decided by which chord member is the lowest sounding note. Alone, the lowest note is G3, the third; with E2 ringing underneath, the lowest sounding note is E, the root. The upper strings did not change, the total sound did, and only for as long as E2 is still sounding.</p>
+</details>
+
+### Further checks (optional)
+
+<details>
+<summary>8. Which notes in B1 can ring without the left hand, what could stop them by accident, and do they ring forever?</summary>
+<p>Only open E2 on string 6. It can be stopped by the flat pad of LH1 touching string 6 while fretting 5/2, or by the thumb coming to rest on string 6 before beat 4. Even untouched, it does not ring forever: it decays naturally, so it is softer on beat 3 than on beat 1.</p>
 </details>
 
 <details>
-<summary>8. Why can the bass and M never cross, even at B1's highest note?</summary>
+<summary>9. Why can the bass and M never cross, even at B1's highest note?</summary>
 <p>B1's highest note is E3; M's lowest note is E4. There is a full empty octave (12 semitones) between them.</p>
 </details>
 
 <details>
-<summary>9. Is B1 + M/R1 required? Which other B1 combinations are prescribed?</summary>
+<summary>10. Is B1 + M/R1 required? Which other B1 combinations are prescribed?</summary>
 <p>No. It is an optional, paper-checked trial with no middle voice, not physically play-tested. No other B1 combination is prescribed in this sprint. B1 alone is the required work, and returning to B0 is always available.</p>
 </details>
 
 <details>
-<summary>10. Why can you switch between B0 and B1 at any seam without a transition?</summary>
+<summary>11. Why can you switch between B0 and B1 at any seam without a transition?</summary>
 <p>Both patterns begin and end on E2. Whichever you play, beat 4 is E2 and the next beat 1 is E2.</p>
 </details>
 
@@ -371,6 +405,6 @@ These are references for understanding and attribution, not additional required 
 
 1. **CGTS topic guide —** [Sprint 01 teaching guide v2.2](../sprint-01-teaching-guide.md), chapter 2, *Anchor: how a tonal world and a bass pattern work*: the sections *A key is not a chord* (pedal as a sustained or recurring reference), *Bass notes are different relationships, not just a list* (E2 root, B2 perfect fifth, E3 octave; the fifth not "more tense" in a fixed measurable way; the octave not identical in sound), *Technique that serves this sound* (free stroke, avoiding unintended contact with string 6, fretted release without a sideways pull-off), and the optional readings *Why a pedal and a moving ostinato belong to the same family* (reading 2.2, assigned to Day 10 by the [sequencing audit](../sprint-01-sequencing-audit.md) and reproduced in Practice 10's deeper study) and *The classical-guitar sound: preparation, attack and release*. These are CGTS-authored teaching texts, not external sources; quotations here are from them.
 2. **CGTS Pitch and Harmony Navigation framework v1.3 —** [framework](../../../../framework/pitch-and-harmony-navigation.md), §0 (harmonic depth: "Pedals / intervals / partial harmony" before diatonic triads), §2.1 (the pair code "refers to harmonic roots, not the lowest played notes"), §4.3 (voice-leading operations: oblique motion "particularly natural with a bass pedal"; voicing, register and span), §5 (E-minor network: the cadential pull to Em through B requires raised 7, D♯). The framework is CGTS's own synthesis; the moving-bass/chord-change comparison and the B-triad membership argument in section 3 are original teaching built on it.
-3. **Brian Callipari —** *Magic Glue for Guitar Players*, as recorded in AMF's [Callipari synthesis](../../../../research/callipari-two-book-integration-proposal.md) and in the topic guide's Workshop C (recorded locators pp. 22–31, 40–42; *Illustrated Music from Scratch* pp. 26–31). Used here only for the distinction between chord identity and the lowest sounding note, already introduced in Lesson 2. The books are not available in this workspace; the page references are those recorded by AMF, not rechecked for this lesson. Callipari does not teach B1 or the CGTS moving-pedal comparison.
-4. **General music terminology and acoustics —** *pedal* (after the organ's pedal keyboard), *harmonic rhythm*, *oblique motion*, *second inversion* and the habit of wider spacing in the low register are standard terms and observations of tonal music theory, stated descriptively. The partial relationships (E2's second partial is E3; its third partial lies very close to B3, which is B2's second partial) are general acoustics of vibrating strings, not drawn from a CGTS source, and no measurement of a particular guitar is claimed. The resonance figure is schematic.
+3. **Brian Callipari —** *Magic Glue for Guitar Players*, pp. 22–31 and 40–42: owner-verified against the supplied edition (CGTS-01G independent audit, 20 December 2026, §4) for pitch class versus octave and location, the upper strings, and a triad plus individual color tones. The application to chord identity versus the lowest sounding note (the topic guide's Workshop C; AMF's [Callipari synthesis](../../../../research/callipari-two-book-integration-proposal.md)) is CGTS's own step, as is everything about B1. The same audit also verified *Magic Glue* pp. 55–63, 65–67 and 173–181, listing them together for approaches and targets, an E-minor upper triad over C, and the gradual removal of supports (in the original over a backing progression, where CGTS uses a pedal and an optional metronome); the audit does not assign each fact to a page, and this lesson does not use those passages. *Illustrated Music from Scratch* pp. 26–31, recorded by AMF for Workshop C, was not rechecked. No quotation from the books appears here. Callipari does not teach B1 or the CGTS moving-pedal comparison.
+4. **General music terminology and acoustics —** *pedal* (after the organ's pedal keyboard), *harmonic rhythm*, *oblique motion*, *root position*, *first* and *second inversion* (named by the chord member that sounds lowest), *implied* versus *fully voiced* harmony and the habit of wider spacing in the low register are standard terms and observations of tonal music theory, stated descriptively. The partial relationships (E2's second partial is E3; its third partial lies very close to B3, which is B2's second partial) and the natural decay of an open string are general acoustics of vibrating strings, not drawn from a CGTS source, and no measurement of a particular guitar is claimed. The resonance figure is schematic.
 5. **Musical authority —** [Sprint 01 syllabus v1.2](../sprint-01-establish.md), [§1 Fretboard territory](../sprint-01-establish.md#1-fretboard-territory-and-useful-relationships), [§2 bass family](../sprint-01-establish.md#2-anchor--bass-family) (B1, LH1 sequentially, release rules, muddy-resonance advice) and [§4 combined anchor + melody](../sprint-01-establish.md#combined-anchor--melody-paper-checked-core) (B1 + M/R1 fingering and the combination scope sentence), and [Practice 10](../sprint-01-daily-lessons.md#day-10--a-moving-bass-inside-the-same-world). Practice 10's own pitch-location figure (CG-08, Month 01 visual library) is referenced, not reproduced; the figures in this lesson are original and their pitches, strings, frets and fingers were checked against the syllabus. Fingerings are proposals; the combined trial is paper-checked and not physically tested. Synthesized audio is illustrative, not a recording of a guitarist.

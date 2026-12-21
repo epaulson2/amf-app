@@ -492,7 +492,7 @@
   },
   "triads": {
    "title": "Hear Em/G and C/G",
-   "desc": "Upper triads on strings 3–1, one note at a time and left ringing; no low E. Follow the kept E4 on top, then the one moving voice.",
+   "desc": "Upper triads on strings 3–1, one note at a time and left ringing; no low E. Follow the kept E4 on top, then the one moving voice. Each note here stays clearly audible until its written end and then stops (a reading tone holds level; a plucked note fades only gently): an analytical sustain, so that held, ringing and silent time can be told apart (a real string fades more).",
    "tempo": 60,
    "patterns": [
     {
@@ -556,7 +556,8 @@
        "E4",
        0.5
       ]
-     ]
+     ],
+     "sustain": true
     },
     {
      "key": "triads-voice",
@@ -583,7 +584,8 @@
        "B3",
        0.6
       ]
-     ]
+     ],
+     "sustain": true
     },
     {
      "key": "triads-reverse",
@@ -646,7 +648,8 @@
        "E4",
        0.5
       ]
-     ]
+     ],
+     "sustain": true
     }
    ]
   }
@@ -704,5 +707,11 @@
     "anchor": "code"
    }
   ]
+ },
+ "path": {
+  "optional": [
+   "compare"
+  ],
+  "practiceFrom": "code"
  }
 }

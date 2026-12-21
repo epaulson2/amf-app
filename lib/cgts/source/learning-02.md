@@ -98,13 +98,13 @@ That last point matters for today's melody. Because E4, G4 and F♯4 all live on
 
 ### Where this distinction comes from: Brian Callipari
 
-The habit of keeping pitch class, sounding pitch, chord role and fretboard location apart is central to two books by the guitarist and educator **Brian Callipari**: *Magic Glue for Guitar Players* and *Illustrated Music from Scratch*. AMF's source review of both books (the [Callipari synthesis](../../../../research/callipari-two-book-integration-proposal.md)) records the relevant passages as *Magic Glue* pp. 22–31 and 40–42 and *Illustrated Music from Scratch* pp. 26–31. [Source note 1](#sources).
+The habit of keeping pitch class, sounding pitch, chord role and fretboard location apart is central to two books by the guitarist and educator **Brian Callipari**: *Magic Glue for Guitar Players* and *Illustrated Music from Scratch*. AMF's source review of both books (the [Callipari synthesis](../../../../research/callipari-two-book-integration-proposal.md)) records the relevant passages as *Magic Glue* pp. 22–31 and 40–42 and *Illustrated Music from Scratch* pp. 26–31. The *Magic Glue* pages have since been checked directly: they separate a pitch class from its octave and its location, work on the upper strings, and treat a triad together with individual color tones added to it (owner-verified against the supplied edition, CGTS-01G independent audit, 20 December 2026, §4). [Source note 1](#sources).
 
-As AMF's review records it, Callipari's starting problem is that a guitarist who learns chords as six-string grips can lose sight of what a chord *is*. A full E-minor grip sounds six strings but only three pitch classes, E, G and B, several of them doubled in different octaves. If you think in grips, you tend to believe you need all six strings to "have" the chord. If you think in pitch classes and roles, you realise that a few well-chosen notes, even two or three spread across the texture and the time, can supply the same harmonic identity. The books pair several views of one example (an abstract pitch view, a fretboard view and an executable tablature) so that the reader learns to see the same notes from each angle, and they treat a few small upper-string triad shapes as *landmarks* for finding chord tones rather than as grips to collect.
+As AMF's review records it, Callipari's starting problem is that a guitarist who learns chords as six-string grips can lose sight of what a chord *is*. A full E-minor grip sounds six strings but only three pitch classes, E, G and B, several of them doubled in different octaves. If you think in grips, you tend to believe you need all six strings to "have" the chord. If you think in pitch classes and roles, you realize that a few well-chosen notes, even two or three spread across the texture and the time, can supply the same harmonic identity. The books pair several views of one example (an abstract pitch view, a fretboard view and an executable tablature) so that the reader learns to see the same notes from each angle, and they treat a few small upper-string triad shapes as *landmarks* for finding chord tones rather than as grips to collect.
 
 Why this matters for us: our music is built from a pedal bass and a single-line melody, not from strummed chords. The E-minor sound will come mostly from notes sounding one or two at a time. Without Callipari's distinction we would have no clear way to say "this is E minor" when no E-minor chord is ever struck.
 
-What CGTS keeps and changes. We keep the separation of the three levels and the idea of landmarks inside a small territory. We keep the territory smaller than the books do: everything stays in Zone 1, so the one upper-string E-minor landmark available is the open G3–B3–E4 group (the next one needs fret 5 and waits for a later zone). We do not adopt a chord-shape inventory, and we keep Callipari's diagrams out of this course entirely; the figures here are original. AMF's review also flags places where the books simplify (for example, reassurances that chord tones always sound consonant), so we treat them as a source of useful distinctions, not of rules. Our evidence has limits: the books are not available in this workspace, and the page references above are those recorded in AMF's review and in Practice 2's workshop, not rechecked for this lesson.
+What CGTS keeps and changes. We keep the separation of the three levels and the idea of landmarks inside a small territory. We keep the territory smaller than the books do: everything stays in Zone 1, so the one upper-string E-minor landmark available is the open G3–B3–E4 group (the next one needs fret 5 and waits for a later zone). We do not adopt a chord-shape inventory, and we keep Callipari's diagrams out of this course entirely; the figures here are original. AMF's review also flags places where the books simplify (for example, reassurances that chord tones always sound consonant), so we treat them as a source of useful distinctions, not of rules. The triad-plus-color-tone frame is the one [section 3](#triad) uses when it hears F♯ as a color over the E–G–B reference. Our evidence has two levels. The three *Magic Glue* facts named above (pitch class versus octave and location, the upper strings, triad plus individual color tones on pp. 22–31 and 40–42) are owner-verified. The rest of this account (the paired pitch, fretboard and tablature views, the "landmark" framing, the simplifications AMF's review flags, and the *Illustrated Music from Scratch* pages) comes from AMF's review and Practice 2's workshop and has not been rechecked against the books.
 
 The optional Workshop C in Practice 2 applies this source directly to Zone 1 if you want more.
 
@@ -132,9 +132,14 @@ The same three pitch classes can be arranged in many ways, and the arrangement h
 
 ### The second: F♯ as color
 
-F♯ is the second degree of E natural minor, a whole step (2 semitones) above E. It belongs to the collection but not to the reference triad. In a theory exercise it might be called a "non-chord tone", which can sound like a fault. It is not one. It is a deliberate **color**: a note whose job is to tint the harmony rather than define it.
+F♯ is the second degree of E natural minor, a whole step (2 semitones) above E. It belongs to the collection but not to the reference triad. In a theory exercise it might be called a "non-chord tone", which can sound like a fault. It is not one. It is a deliberate **color**: a note whose job is to tint the harmony rather than define it. Above a low E it can suggest the color chord symbols call a *ninth*, but that does not mean an "add9" chord is sounding: in M, F♯4 replaces G4 on the same string.
+
+<details>
+<summary>Deeper study: F♯ as a ninth, and why Em(add9) is not what sounds</summary>
 
 When F♯ sounds a long way above a low E, as F♯4 does above E2 (two octaves plus a whole step), the interval is a compound second. Chord names usually call that color a *ninth*, which is why you may know the sound as "add9". But be careful with that label. Calling something Em(add9) claims that E, G, B and F♯ are all present. In our melody, F♯4 *replaces* G4 on the same string, so at that instant the third of the chord is gone from the melody. What remains is the E context in memory and, from the next lesson on, a low E sounding beneath. The *color* of a ninth can be implied; the *chord* is not necessarily there.
+
+</details>
 
 | Melody note | Relation to E (the home) | Relation to the E–G–B reference triad |
 |---|---|---|
@@ -257,7 +262,7 @@ The essential point is what the half note does *not* say. It does not say "play 
 
 A half note's value is a statement about *intention*: the note lasts until beat 4. On a sustaining instrument (a voice, a bowed string) the sound would stay roughly level. A plucked string is different, as [Lesson 1 noted](../day-01-textbook/lesson.md#time): it is loudest at the attack and fades continuously. By beat 3 the G4 is quieter than it was on beat 2, and that is not a mistake. The meter keeps going even as the sound thins, which is one reason feeling beat 3 internally matters. Hearing the long note *fade across* a strong beat is part of the character of this rhythm.
 
-The station below lets you check this by ear. The first two examples are reading tones with a click on every beat: the R0 rhythm, then the fresh rhythm from the Practice session's notation plate. The last two are the musical comparison from the figure, with the click left on so you can hear beat 3 arrive.
+The station below isolates the timing rather than imitating that fade. Its notes keep an even, clearly audible level until their written end and then stop (an analytical sustain), so that one held G4 and a G4 played again on beat 3 cannot be confused; at the guitar, expect the held note to thin as it crosses beat 3. The first two examples are reading tones with a click on every beat: the R0 rhythm, then the fresh rhythm from the Practice session's notation plate. The last two are the musical comparison from the figure, with the click left on so you can hear beat 3 arrive.
 
 ::: {.listen data-example="half"}
 :::
@@ -343,7 +348,9 @@ The matching [Practice 2](../sprint-01-daily-lessons.md#day-02--a-small-melody-i
 
 Keep the bass and melody separate today, as the Practice session asks; combining them is the next lesson's work. If timing and fretting compete, speak and clap the rhythm, then play the three pitches slowly without rhythm, then join them.
 
-### Understanding check
+### Core checks
+
+These understanding checks retrieve what Practice 2 relies on. The further checks after them are optional.
 
 <details>
 <summary>1. The notes E F♯ G A B C D are also G major. So what makes E the home in our music?</summary>
@@ -356,33 +363,35 @@ Keep the bass and melody separate today, as the Practice session asks; combining
 </details>
 
 <details>
-<summary>3. Which member of the E–G–B reference triad never sounds in M?</summary>
-<p>B, the fifth. M plays the root and the minor third, then F♯, which is outside the triad. A reference triad describes the harmonic context, not a list of notes that must be played.</p>
-</details>
-
-<details>
-<summary>4. Is F♯4 a wrong note in E minor? What is it relative to E and to the triad?</summary>
+<summary>3. Is F♯4 a wrong note in E minor? What is it relative to E and to the triad?</summary>
 <p>No. It is degree 2 of E natural minor, a whole step above E, and not a member of the reference triad: a color. Above a low E it can suggest a ninth, but because it replaces G on the same string, an Em(add9) chord is not actually sounding.</p>
 </details>
 
 <details>
-<summary>5. Describe M's contour in semitones, and give two reasons it sounds open.</summary>
+<summary>4. Describe M's contour in semitones, and give two reasons it sounds open.</summary>
 <p>+3, then −1: it ends 2 semitones above its start. It ends on a non-triad note, and it stops between its start and its peak. Continuing downward by a whole step reaches E4, which is what happens when the loop repeats.</p>
 </details>
 
 <details>
-<summary>6. In M/R0, what happens on beat 3?</summary>
+<summary>5. In M/R0, what happens on beat 3?</summary>
 <p>No new attack and no right-hand stroke. G4, attacked on beat 2, is still sounding (fading naturally). The meter still marks beat 3: it is the secondary landmark, and the Lap Map taps it.</p>
 </details>
 
 <details>
-<summary>7. How does a half note on beat 2 differ from two quarter notes on beats 2 and 3, if both are G4?</summary>
+<summary>6. How does a half note on beat 2 differ from two quarter notes on beats 2 and 3, if both are G4?</summary>
 <p>Both fill two beats. The half note is one attack lasting through beat 3; the two quarters attack again on beat 3. On the guitar you hear one fading sound versus a fresh restart.</p>
 </details>
 
 <details>
-<summary>8. In "TA ka · TA ka di mi · TA ka", which beat does "di" fall on, and how does that differ from Takadimi?</summary>
+<summary>7. In "TA ka · TA ka di mi · TA ka", which beat does "di" fall on, and how does that differ from Takadimi?</summary>
 <p>Beat 3. Here <em>ta ka di mi</em> is a four-eighth group spanning beats 2 and 3, so <em>di</em> starts the second of those beats. In Takadimi, <em>ta-ka-di-mi</em> divides one beat and <em>di</em> marks its midpoint.</p>
+</details>
+
+### Further checks (optional)
+
+<details>
+<summary>8. Which member of the E–G–B reference triad never sounds in M?</summary>
+<p>B, the fifth. M plays the root and the minor third, then F♯, which is outside the triad. A reference triad describes the harmonic context, not a list of notes that must be played.</p>
 </details>
 
 <details>
@@ -398,7 +407,7 @@ You are ready to continue when you can find M's three pitches, play M/R0 by itse
 
 These are references for understanding and attribution, not additional required homework.
 
-1. **Brian Callipari —** *Magic Glue for Guitar Players* and *Illustrated Music from Scratch* (owner-supplied PDFs). Locators as recorded in AMF's [Callipari two-book synthesis](../../../../research/callipari-two-book-integration-proposal.md) and in Practice 2's Workshop C: *Magic Glue* pp. 22–31 (pitch class versus sounded pitches in chord grips), 40–42 (upper-string triad configurations as landmarks), 49–54; *Illustrated Music from Scratch* pp. 26–31, 89–91. The account of Callipari's approach in §2 is taken from that synthesis and the [visual teaching standard](../../../../visual-library/TEACHING-VISUAL-STANDARD.md); the books themselves were not available in this workspace and the page references were not rechecked for this lesson. The synthesis's own cautions about the books' simplifications are followed. All figures here are original CGTS diagrams; no book artwork or text is reproduced.
+1. **Brian Callipari —** *Magic Glue for Guitar Players* and *Illustrated Music from Scratch* (owner-supplied PDFs). Locators as recorded in AMF's [Callipari two-book synthesis](../../../../research/callipari-two-book-integration-proposal.md) and in Practice 2's Workshop C: *Magic Glue* pp. 22–31 (pitch class versus sounded pitches in chord grips), 40–42 (upper-string triad configurations as landmarks), 49–54; *Illustrated Music from Scratch* pp. 26–31, 89–91. **Owner-verified:** *Magic Glue* pp. 22–31 and 40–42 for pitch class as distinct from octave and location, the upper strings, and a triad treated together with individual color tones (owner-verified against the supplied edition, CGTS-01G independent audit, 20 December 2026, §4; the audit confirms these pages for this lesson and lists its *Magic Glue* facts for its whole checked set, pp. 22–31, 40–42, 55–63, 65–67 and 173–181, without pairing each fact to a page). **Not rechecked:** *Magic Glue* pp. 49–54, the *Illustrated Music from Scratch* pages, and the further details of the account in §2 (paired views, the landmark framing, the simplifications), which are taken from that synthesis and the [visual teaching standard](../../../../visual-library/TEACHING-VISUAL-STANDARD.md); the books themselves were not reopened for this lesson. The synthesis's own cautions about the books' simplifications are followed. All figures here are original CGTS diagrams; no book artwork or text is reproduced.
 2. **Konnakol / solkattu —** David P. Nelson, [*Solkattu Manual*](https://www.weslpress.org/9780819575234/solkattu-manual/), Wesleyan University Press (as in Lesson 1; the full book was not consulted). The subdivision syllables *tha ki ta* (tisra, three) and *tha ka dhi mi* (chatusra, four) are taken from the "Solkattu" list in the public [Wikipedia article on Konnakol](https://en.wikipedia.org/wiki/Konnakol) (rechecked 2026-12-20; it lists them among "common" subdivision syllables), which cites Rafael Reina, [*Applying Karnatic Rhythmical Techniques to Western Music*](https://www.routledge.com/Applying-Karnatic-Rhythmical-Techniques-to-Western-Music-1st-Edition/Reina/p/book/9781472451491) (Routledge, 2016); Reina's book was not consulted directly, so this is a secondary, encyclopedic attribution; spellings and usage vary between teachers and schools. The CGTS group-size convention and the table of 1–4-unit words are from the [Rhythm Navigation Framework](../../../../framework/rhythm-navigation.md) §3, which labels them course mnemonics; founder-supplied *Ultimate Rhythm Mastery* S01/S03 informs that convention as recorded there.
 3. **Takadimi —** [*Learning Rhythm with the Takadimi System of Rhythm Solfege*](https://www.takadimi.net/documents/Takadimi%20short%20guide%20for%20Web.pdf), p. 1, as cited in Lesson 1, for the beat-internal meaning of *ta-ka-di-mi*. Mentioned only to prevent confusion between the two systems.
 4. **Bodzsar's onset grid —** Tamas Bodzsar, *The Rhythm Code* (2022), owner-supplied. The description of its binary onset notation (a mark where a note begins, an empty slot where none does) follows the [Sprint 01 teaching guide](../sprint-01-teaching-guide.md) chapter 4 and Practice 2's reading on the rhythmic grid; AMF's [musical-foundations source reconciliation](../../../../research/r1-musical-foundations.md) records checked Rhythm Code pages (pp. 21–24, 33–38 and others) but does not pin the binary-grid explanation to a specific page, so no page is claimed here. The duration row (H/R) is a CGTS addition. The source's fuller method is taught in later lessons.

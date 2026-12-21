@@ -379,3 +379,74 @@ Units = every non-empty source line (table cells split), found on the lesson pag
 - **No physical playing validation** of any fingering, coordination or timing.
 - **Station endings.** The closing ending of Lesson 13's full-piece station rings for one beat, because the pattern is exactly 12 bars.
 - **Owner merge.** The AMF branch awaits owner merge into AMF main, together with release authorization.
+
+# CGTS-01H — bounded curriculum remediation of the independent audit, F01–F10 (2026-12-20)
+
+Owner approval (slk-C0CEW04C30V-1797793929.914319): "yes address the 10 findings and verify the corrections." Standard:
+[CGTS-01G independent curriculum audit](https://github.com/epaulson2/AMF/blob/546f24c34b236bcc70db0c7bdf6aa54c5881fc55/04-curriculum/classical-guitar-trance/implementation/CGTS-01G-INDEPENDENT-CURRICULUM-AUDIT-2026-12-20.md)
+(AMF `546f24c`, §4 owner-verified source observations, §5 F01–F10, §6 gate). Custody confirmed before edits: AMF candidate
+`f38d1b3` (ancestor of the audit commit), app candidate `c1d946e`, live `0949752` (unchanged; ancestor of this branch).
+Child branches: AMF `docs/cgts-01h-sprint-01-remediation` (from `f38d1b3`), app `feat/cgts-01h-sprint-01-remediation`
+(from `c1d946e`). Nothing merged, nothing deployed. The finding-to-evidence closure table is the pinned AMF receipt
+`04-curriculum/classical-guitar-trance/implementation/CGTS-01H-CLOSURE-RECEIPT.md`.
+
+## Canonical source first, then exact vendoring
+
+- AMF `1333baa` (authored pass: five authors, one per lesson group, under `textbook-tools/REMEDIATION-BRIEF.md`), then
+  `eb01f19` (three independent verifiers who did not author those lessons; 25+ residual defects fixed in place; sustain-note
+  wording; manifest). Every lesson REVIEW.md carries "CGTS-01H remediation" and "CGTS-01H independent verification".
+- Vendored with `docs/cgts-01/01h/tools/vendor_lessons.py eb01f19 1…14` (bytes via `git show`, so the snapshot equals the
+  commit): 28/28 lesson files equal their `eb01f19` blobs; 76/76 lesson figure assets equal their recorded blobs;
+  `PROVENANCE.json` `upstream_commit` = `eb01f19bc67194c5205ea6aa1db74af903aa2614`. Non-lesson snapshots (daily manual,
+  syllabus, guide, overviews, outlines) unchanged.
+- Lesson 1: only the owner-approved F04 provenance correction — blob `dab52dc` → `4df409c`, three passages, 3 lines; meta
+  `93db490` unchanged (unit test asserts both).
+- No station `events`/bars/timbre/click, Practice, syllabus, score or deep-link change (scripted comparison of all 14 metas
+  against `f38d1b3`: 0 changes).
+
+Per-lesson before/after (blobs, words, core-path words, check split, panels, recall cards, reading path):
+[01h/lesson-table.md](01h/lesson-table.md).
+
+## App changes (CGTS paths only)
+
+| Finding | Change |
+|---|---|
+| F05 | `lib/cgts/synth.ts` (new, pure, shared by player and offline verification): the default envelope is byte-for-byte the Lesson 1 code path; opt-in per pattern `sustain` (audible until a 60 ms release at the written end: reading tone holds level, pluck decays gently, never below ≈ −10.5 dB of attack), `returnBars` (bar 1 replayed after the pattern as an audible loop seam, labelled "Return to bar 1 … (loop seam)"), `tail` (unmetered closing ring, "Closing ring · outside the meter"). `Listen.tsx`: one station at a time (starting another stops the first). |
+| F08 | On ≤ 620 px every wide lesson/notation figure shows a "↔ swipe sideways … or open it full size" cue and scroll-edge shadows; figures stay keyboard-focusable scroll regions (arrow keys scroll). Learning page: more than four Practice deep links collapse into "Jump to a part of Practice N (k links)"; the primary Practice link stays visible. |
+| F09 | Reading-path box from `meta.path` (core reading minutes at 220 wpm excluding optional sections and Deeper study panels; optional sections linked; "You can begin Practice N after §…"; "Nothing here has to be finished before you pick up the guitar"); "Optional excursion" heading badges and "· optional" in the contents. Disclosures now say what they are: "Deeper study · optional" (summary prefix `Deeper study:` shown as kicker) vs "Check · answer inside" (Lesson 1's 7 checks were previously mislabelled "Deeper study · optional"). Print and both continuous views open everything. |
+| F10 | `::: {.recall #recall-… title="…"}` blocks render as "Recall card" asides; the Learning index lists all seven cards with deep links. |
+| Tests | Unit: Lesson 1 F04 blob + unchanged meta; per lesson reading path, recall-card shape, station flags; synth timeline/labels and "Lesson 1 uses no new flags". Browser inventory/walkthrough adapted to the kicker and the collapsed link list. |
+
+## Verification (local production standalone, port 3391, final content `eb01f19`)
+
+- `tsc` clean; build OK (the 2 pre-existing Turbopack warnings); unit tests **45/45**; lint OK for all 14 lessons.
+- Inventory: **64/64** routes 200; 10 invalid → 404; **166** internal paths/anchors; every lesson's source units on its page,
+  in Learning read-all and the complete manual (L1 192 … L14 472, 0 missing); complete manual 246/246 disclosures open; daily
+  text 1859/1859; **35** Practice readings; Practice/Learning continuous views separate.
+- Walkthrough: Practice 1→14, Learning 1→14 (figures/stations/images per meta, pairs both ways), 14/14 legacy day aliases,
+  first-use 0 violations, 320 px no overflow — pass.
+- Browser suite: **256** page×width runs, 0 failures; keyboard (skip link, summary Enter, focus outlines); JS-off; 200 % zoom;
+  print (246 readings open; Learning read-all 211/211 checks open).
+- CGTS-01H browser checks (`01h/browser-01h.json`): **185/185** — reading path on L2–14 (absent on locked L1) with resolving
+  links; badges = contents marks; every disclosure labelled check or deeper; 7 recall cards visible and indexed; long deep-link
+  lists collapsed; at 320 and 390 px every overflowing figure shows the cue and is focusable, no page overflow; Lesson 11 map
+  scrolls by keyboard (0 → 240 px at 320); desktop figures fully visible; second station stops the first; Lesson 14 looping
+  variant reaches "Return to bar 1 · beat 1 (loop seam)"; closing variant shows "Closing ring · outside the meter" then finishes.
+- Audio playback: all 42 stations, every pattern plays (`01h/stations-playback.json`).
+- **Waveform evidence** (`01h/F05-waveform.md`): offline Chromium renders of all 130 patterns with the baseline and candidate
+  synth. 75/75 unflagged patterns (incl. all 6 Lesson 1 patterns) have identical envelopes. Held/ringing/retained notes now
+  sit 2–23 dB below the pattern peak at the judged moment (before: 32–43 dB below, i.e. effectively inaudible under the bass),
+  while rests/released/absent states stay at −93 dBFS to digital silence; reattack and untied onsets show a ≈ 48 dB release dip
+  at the boundary that a tie/hold does not; the Lesson 13/7/14 closes ring ≈ 10–13 dB below attack 1.5 beats after the final
+  barline (before: silent) and the loops audibly return to bar 1 (before: silent).
+
+## Open limitations
+
+- Original books were not reopened by us; owner-verified locators/facts come from audit §4 only, and page-by-page pairing within
+  the owner-checked ranges follows AMF records (stated in each source note). Starer, Nelson, Ploger primary materials etc.
+  remain unchecked.
+- Waveform evidence measures the synthesized output; nobody listened on speakers for this receipt beyond automated playback, and
+  analytical sustain is deliberately less guitar-like (stated in each station description). No physical playing validation.
+- Core reading paths remain substantial (≈ 26–47 min per lesson); the remediation discloses and paths depth rather than cutting
+  it, as F09 requires. Lessons grew 104–1,562 words (source teaching, precision, panel/summary text).
+- Phone users must scroll wide figures sideways (now signposted); figures are not re-laid-out for phones.

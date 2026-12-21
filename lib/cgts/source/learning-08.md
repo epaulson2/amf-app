@@ -56,6 +56,8 @@ With the melody alone, the second reference was missing. With B0 under it, all t
 
 The first two rows never change: whatever you expect, R1's G is between beats and between bass attacks. Only the third row depends on order. That is why Practice 8 asks for the comparison in *both* directions. If you only ever heard R0 turn into R1, you could not tell how much of what you felt belonged to the offbeat itself and how much to the surprise of hearing it after the on-beat version.
 
+Notice also what never moves, in either order: E4 and E2 struck together on beat 1, and F♯4 and E2 together on beat 4. Those two coordinated attacks are the bar's landmarks. Only the middle attack changes its place, so only the middle of the bar is in question ([section 7](#predict) returns to why the landmarks keep the music recognizable).
+
 ### R0 then R1: the bass marks the moment of absence
 
 After three bars of B0 + M/R0, beat 2 has been a two-voice event three times: the thumb's E2 and the melody's G4 together. In the fourth bar, beat 2 arrives exactly as before, because the thumb plays it. But the G does not come with it. The expectation is not disappointed in silence, which might be mistaken for a lapse; it is disappointed at a moment that is clearly sounding. Then, half a beat later, the G enters on its own.
@@ -79,7 +81,14 @@ Now reverse the order. After three bars of R1, the ear has learned that G arrive
 
 The comparison is a CGTS teaching experiment, and it is worth knowing exactly what stands behind it. The Rhythm Emotional Map is AMF's own approved framework for expressive choices in time. Its starting instruction is: ask what the listener has learned to expect, change one relationship, hear what follows. It records any comparison as a chain, **established condition → rhythmic operation → new condition → experienced effect**, and insists that the last link is a record of what actually happened, including what came next. Its first worked comparison is the one you are doing today, with the same three pitches and the same two rhythms, and its section on carrying one question through the course names Day 8 as the day that compares R0→R1 and R1→R0 after establishing an expectation. The Rhythm Navigation framework's listening experiment *The Same Bar*, which [Lesson 5](../day-05-textbook/lesson.md#placement) pointed to for the melody alone, adds the step that matters today: repeat the exception until it is familiar, then restore the old opening, because "the listener's new expectation can make the return the surprise". It also lists a low E2 on the quarters as an optional reference, which is exactly what B0 now supplies. [Source notes 1 and 2](#sources).
 
-Why insist on both orders? The map's own evidence boundary cites a published comparison of syncopated melodic themes by Peter Keller and Emery Schubert as the motivation for testing both directions. We have not read that study for this lesson and draw nothing from it beyond the method: the order in which two versions are heard can shape how each is experienced, so a fair comparison swaps the order before drawing a conclusion. The map is explicit that neither that study nor any other validates its descriptions or prescribes an emotion for a pattern. The effects named in this section are listening hypotheses.
+Why insist on both orders? Because the order in which two versions are heard can shape how each is experienced, so a fair comparison swaps the order before drawing a conclusion. The effects named in this section are listening hypotheses.
+
+<details>
+<summary>Deeper study: the published comparison behind testing both orders</summary>
+
+The map's own evidence boundary cites a published comparison of syncopated melodic themes by Peter Keller and Emery Schubert as the motivation for testing both directions. We have not read that study for this lesson and draw nothing from it beyond the method of swapping the order. The map is explicit that neither that study nor any other validates its descriptions or prescribes an emotion for a pattern. [Source note 1](#sources).
+
+</details>
 
 The transferable habit is simple and lasts well beyond this sprint. Whenever you compare two musical versions, hear A then B *and* B then A, and keep both observations. If an effect appears in only one order, it belongs to the change, not to the pattern.
 
@@ -89,6 +98,14 @@ The transferable habit is simple and lasts well beyond this sprint. Whenever you
 | B0 + M/R1 heard three times | G4 moved from &2 back to beat 2 | B0 + M/R0 | Steadier footing, but the G sounds a little abrupt |
 
 The last column is one imagined listener's report. Yours may differ, and the map's instruction is to record it as it was, including "no difference".
+
+::: {.recall #recall-expectation-orders title="Expectation in both orders"}
+**To make it:** play a few bars of one placement (they set the expectation), then move only the middle attack: R0 bars (G4 on beat 2, with the thumb) then an R1 bar (G4 on &2, between bass attacks), or the reverse. Keep the bass, the pitches and the landmarks on 1 and 4.
+
+**To hear it:** find the landmarks first, then ask where G fell (with the thumb on 2, or alone on &2) and whether it came later or earlier than the recent bars.
+
+*Expectation, not law:* which order sounds like departure and which like return is a hypothesis to test; record what you heard.
+:::
 
 ## 3. Ground · Shape · Weave {#weave}
 
@@ -152,7 +169,14 @@ The third kind is new to the course. In Practice 8's words, this is independent 
 
 ![CGX-04 from Practice 8, titled One motif, three coordinated views, B0 + M/R1. Top: the pitch contour E4 up to G4 and down to F sharp 4, with string 1 frets 0, 3 and 2. Bottom: on an eight-slot count row, melody bars E4 from 1 to the and of 2, G4 from the and of 2 to 4, F sharp 4 from 4 to the end; bass bars E2 on each beat; right-hand row p plus m, p, m, p, p plus m.](../../../../visual-library/sprint-01-enrichment/CGX-04-coordinated-seed.svg){#fig-cgx04}
 
-**Read the figure.** This is Practice 8's own diagram of the bar, and it adds a view the grids above leave out: the pitch contour, drawn to scale, with the string and fret of each note. In its lower half the left edge of each bar is an onset and the length is the nominal duration, so you can see the melody's 3 + 3 + 2 lengths against the bass's 2 + 2 + 2 + 2. One caution about color. CGX-04 fills each note with the course's E-relative interval palette, which [Lesson 2](../day-02-textbook/lesson.md#home) used to identify pitch classes: the fill encodes the note's interval above E in semitones, so E (0) is gray in both voices, F♯ (2, a major second) is orange and G (3, a minor third) is violet. The figure itself carries no color key; the palette is documented in the enrichment library's notes. In this lesson's own figures, color marks *placement* instead: dark for an onset on a beat, copper for an onset between beats, as in Lesson 5's CGX-03. The two systems answer different questions (which pitch, and where in the beat); neither means louder.
+**Read the figure.** This is Practice 8's own diagram of the bar, and it adds a view the grids above leave out: the pitch contour, drawn to scale, with the string and fret of each note. In its lower half the left edge of each bar is an onset and the length is the nominal duration, so you can see the melody's 3 + 3 + 2 lengths against the bass's 2 + 2 + 2 + 2. One caution about color: CGX-04's fills encode *which pitch* (the course's E-relative interval palette from [Lesson 2](../day-02-textbook/lesson.md#home)), while this lesson's own figures color *placement*, dark for an onset on a beat and copper for an onset between beats. Neither means louder.
+
+<details>
+<summary>Deeper study: the two color systems in CGX-04 and this lesson's figures</summary>
+
+CGX-04 fills each note with the course's E-relative interval palette, which Lesson 2 used to identify pitch classes: the fill encodes the note's interval above E in semitones, so E (0) is gray in both voices, F♯ (2, a major second) is orange and G (3, a minor third) is violet. The figure itself carries no color key; the palette is documented in the enrichment library's notes. This lesson's own figures follow Lesson 5's CGX-03 convention instead, dark for an onset on a beat and copper for an onset between beats. The two systems answer different questions (which pitch, and where in the beat).
+
+</details>
 
 The contour at the top of CGX-04 is unchanged from Week 1: a rising minor third and a falling semitone. What the figure shows by putting the three views together is that R1 changes *only* the time axis. That is the formal meaning of "transform the groove without changing the motif".
 
@@ -191,7 +215,14 @@ The resultant tells you something the separate lines do not: the middle of the b
 
 ### What the bass does not change
 
-Adding the bass changes what you hear, but not the upper voice's own analysis. Lesson 5's [stop](../day-05-textbook/lesson.md#stop) is defined for one voice at a time, so all three melody onsets are still stops, exactly as when the melody was alone. And the onset condition for Bodzsar's anticipation, an offbeat with no new onset on the following beat *in the same part*, is still met: the bass attacks on beat 3, but the melody does not. Whether you actually hear the G as early for beat 3 or late for beat 2 still depends on what you expect, as [Lesson 5](../day-05-textbook/lesson.md#offbeat) said. The bass does not settle that question. It makes the question audible.
+Adding the bass changes what you hear, but not the upper voice's own analysis: stops and anticipation are still read one voice at a time, so the thumb's attack on beat 3 does not stop the melody's G4 on &2 from being a stop.
+
+<details>
+<summary>Deeper study: stops and anticipation with the bass sounding</summary>
+
+Lesson 5's [stop](../day-05-textbook/lesson.md#stop) is defined for one voice at a time, so all three melody onsets are still stops, exactly as when the melody was alone. And the onset condition for Bodzsar's anticipation, an offbeat with no new onset on the following beat *in the same part*, is still met: the bass attacks on beat 3, but the melody does not. Whether you actually hear the G as early for beat 3 or late for beat 2 still depends on what you expect, as [Lesson 5](../day-05-textbook/lesson.md#offbeat) said. The bass does not settle that question. It makes the question audible.
+
+</details>
 
 ## 6. Coordination as independence of timing {#independence}
 
@@ -285,9 +316,16 @@ Practice 8's guitar steps are a small, complete method for combining layers. Eac
 
 Practice 8 attaches three optional readings to this session, and each contributes part of the method. They come from the CGTS [v2.2 topic guide](../sprint-01-teaching-guide.md), chapters 3 and 8, and are CGTS-authored teaching texts, not summaries of an outside author. [Source note 3](#sources).
 
+In short: the first reading supplies the three event types and the open-string stage, the second the rule of one new thing at a time (new placement, familiar pitches, simple bass), and the third the diagnosis used in the table below.
+
+<details>
+<summary>Deeper study: what each of the three Practice 8 readings contributes</summary>
+
 - *Independent voices: simultaneous, separate and sustained events* (topic guide chapter 3) supplies the three event types and the reason for the open-string stage: you can keep the timing task while temporarily removing the left-hand task, and listen to sustain separately from the effort of reaching the fret. It also notes that what musicians call counterpoint is much larger than this, and that our voices need not follow the rules of strict species counterpoint; the goal is two recognizable voices coexisting with their own patterns.
 - *How to use a small musical vocabulary for two weeks* (chapter 8) supplies the rule of one new thing at a time: if the rhythmic placement is new, keep the pitches familiar and the bass simple. That is precisely why R1 arrives over unchanged B0 with unchanged pitches. It also sketches a session that moves from a familiar seed to one isolated relationship, its combination, a small choice and a miniature.
 - *Separate knowing, hearing and doing* (chapter 8) supplies the diagnosis. Understanding a rhythm, hearing it and executing it alongside another part are different skills that grow at different rates, so the next action depends on which one is missing.
+
+</details>
 
 The same idea runs through the CGTS [Rhythm Navigation framework](../../../../framework/rhythm-navigation.md), whose practice order for every sprint is *feel or map → speak → separate → play → weave → explore*, and whose diagnostic advice includes "If the voice succeeds and the hand slips, simplify the grip, pulse or string crossing. Keep the musical question." And it is the sentence with which [Lesson 1](../day-01-textbook/lesson.md#practice) ended: isolate the reference, recover it, then combine it again.
 
@@ -325,7 +363,9 @@ The matching [Practice 8](../sprint-01-daily-lessons.md#day-08--transform-the-tw
 
 Practice 8's readiness statement is generous and worth taking at its word: understand and attempt the R1 groove; B0 + M/R0 and a meaningful transformation remain valid foundational music; do not treat perfect R1 coordination as a deadline.
 
-### Understanding check
+### Core checks
+
+These six are the essential retrieval for the new bar and the comparison in both orders. Try each from memory first, then open the answer.
 
 <details>
 <summary>1. In B0 + M/R1, name the right-hand action on every slot of the bar.</summary>
@@ -333,48 +373,52 @@ Practice 8's readiness statement is generous and worth taking at its word: under
 </details>
 
 <details>
-<summary>2. What is sounding on beat 2, and what is sounding on the &2?</summary>
-<p>On beat 2, a fresh E2 from the thumb under E4, which is still ringing from beat 1. On &amp;2, a fresh G4 from m over E2, which is still ringing from beat 2. Each moment has one new sound and one continuing sound, in opposite voices.</p>
-</details>
-
-<details>
-<summary>3. Which two slots change their events between B0 + M/R0 and B0 + M/R1, and how?</summary>
+<summary>2. Which two slots change their events between B0 + M/R0 and B0 + M/R1, and how?</summary>
 <p>Beat 2 (slot 2) changes from p+m to p alone, because the upper voice holds E4 instead of attacking G4. The &amp;2 (slot 3) changes from no attack to m alone, because G4 now begins there. The other six slots are identical.</p>
 </details>
 
 <details>
-<summary>4. Give the combined onsets of both voices in each version, with their gaps.</summary>
-<p>B0 + M/R0: beats 1, 2, 3, 4, gaps 2 + 2 + 2 + 2 eighths, identical to B0 alone. B0 + M/R1: 1, 2, &amp;2, 3, 4, gaps 2 + 1 + 1 + 2 + 2. This resultant rhythm is played by neither voice on its own.</p>
-</details>
-
-<details>
-<summary>5. Why does the bass make the offbeat G easier to hear as an offbeat, even though the bass has not changed?</summary>
-<p>An offbeat is defined by the beats around it. Over B0 both neighbors sound: E2 is attacked one eighth before the G (beat 2) and one eighth after it (beat 3). The G is heard as the midpoint between two real attacks instead of being measured against a pulse you hold internally.</p>
-</details>
-
-<details>
-<summary>6. Predict R1 → R0 using the gap trade. What changes in durations, events and the combined rhythm?</summary>
+<summary>3. Predict R1 → R0 using the gap trade. What changes in durations, events and the combined rhythm?</summary>
 <p>Moving the middle onset one eighth earlier turns gaps (3, 3) into (2, 4); the last gap stays 2. E4 shrinks from 3 eighths to 2, G4 grows from 3 to 4, F♯4 stays 2. Beat 2 becomes p+m again and the &amp;2 has no attack. The combined rhythm returns to the four beats of B0. You should hear G arrive with the bass, an eighth earlier than the recent R1 bars.</p>
 </details>
 
 <details>
-<summary>7. Why does Practice 8 ask for the comparison in both orders?</summary>
+<summary>4. Why does Practice 8 ask for the comparison in both orders?</summary>
 <p>Because part of what you hear depends on what you were expecting. After R0 bars, R1's G is late; after R1 bars, R0's G is early, and the familiar version can itself sound like the surprise. Hearing both orders separates what belongs to the offbeat placement (which is always between beats and between bass attacks) from what belongs to the change of expectation.</p>
 </details>
 
 <details>
-<summary>8. Your G keeps landing on beat 2 with the thumb. Which clock slipped, and what does Practice 8 suggest?</summary>
+<summary>5. Your G keeps landing on beat 2 with the thumb. Which clock slipped, and what does Practice 8 suggest?</summary>
 <p>The middle finger has followed the thumb's clock, the Week 1 habit of a pinch on beat 2. Practice 8 says to go back to the open-string drill: p on 2, m on &amp;2 with open E4, p on 3, keeping the quarter pulse, then add 1 and 4 before restoring the pitches.</p>
 </details>
 
 <details>
-<summary>9. Explain Ground · Shape · Weave using today's bar, and say how this Ground differs from Lesson 5's.</summary>
-<p>Ground is establishing and keeping the reference: here the quarter pulse, made audible by B0 (or held in the Lap Map). Shape is choosing the placement of G, on 2 or on &amp;2. Weave is combining the stable bass with the distinct melody and hearing each line and their combination. In Lesson 5, Ground was Callipari's name for a location, the on-beat slots; the framework's Ground is the activity of grounding, wherever the reference lives.</p>
+<summary>6. What keeps M/R1 over B0 recognizably the same music as the Week 1 bar?</summary>
+<p>The bass is unchanged; the pitches, their order, string, frets and contour are unchanged; the coordinated attacks on beats 1 and 4 are unchanged, so the bar opens and ends exactly as before; and the last gap and the seam into the next E4 are unchanged. Only one onset moves.</p>
+</details>
+
+### Further checks (optional)
+
+These go further into what sounds at each moment, the combined rhythm and the mnemonic.
+
+<details>
+<summary>7. What is sounding on beat 2, and what is sounding on the &2?</summary>
+<p>On beat 2, a fresh E2 from the thumb under E4, which is still ringing from beat 1. On &amp;2, a fresh G4 from m over E2, which is still ringing from beat 2. Each moment has one new sound and one continuing sound, in opposite voices.</p>
 </details>
 
 <details>
-<summary>10. What keeps M/R1 over B0 recognizably the same music as the Week 1 bar?</summary>
-<p>The bass is unchanged; the pitches, their order, string, frets and contour are unchanged; the coordinated attacks on beats 1 and 4 are unchanged, so the bar opens and ends exactly as before; and the last gap and the seam into the next E4 are unchanged. Only one onset moves.</p>
+<summary>8. Give the combined onsets of both voices in each version, with their gaps.</summary>
+<p>B0 + M/R0: beats 1, 2, 3, 4, gaps 2 + 2 + 2 + 2 eighths, identical to B0 alone. B0 + M/R1: 1, 2, &amp;2, 3, 4, gaps 2 + 1 + 1 + 2 + 2. This resultant rhythm is played by neither voice on its own.</p>
+</details>
+
+<details>
+<summary>9. Why does the bass make the offbeat G easier to hear as an offbeat, even though the bass has not changed?</summary>
+<p>An offbeat is defined by the beats around it. Over B0 both neighbors sound: E2 is attacked one eighth before the G (beat 2) and one eighth after it (beat 3). The G is heard as the midpoint between two real attacks instead of being measured against a pulse you hold internally.</p>
+</details>
+
+<details>
+<summary>10. Explain Ground · Shape · Weave using today's bar, and say how this Ground differs from Lesson 5's.</summary>
+<p>Ground is establishing and keeping the reference: here the quarter pulse, made audible by B0 (or held in the Lap Map). Shape is choosing the placement of G, on 2 or on &amp;2. Weave is combining the stable bass with the distinct melody and hearing each line and their combination. In Lesson 5, Ground was Callipari's name for a location, the on-beat slots; the framework's Ground is the activity of grounding, wherever the reference lives.</p>
 </details>
 
 **Reflection.** After comparing the two orders, write one sentence for each in the Rhythm Emotional Map's form: what was established, what you changed, what the new condition was, and what you actually experienced. Then ask which of the three references you were listening to (the meter, the bass or your memory of recent bars). When you practiced, which isolated step helped most, and which obstacle from the diagnosis table was really yours: explaining, hearing, playing, varying or keeping the form?
@@ -386,8 +430,8 @@ You are ready to continue when you can explain where each finger plays in B0 + M
 These are references for understanding and attribution, not additional required homework.
 
 1. **Expectation in both orders —** CGTS [Rhythm Emotional Map](../../../../framework/rhythm-emotional-map.md) v1.0: introduction (*established condition → rhythmic operation → new condition → experienced effect*), §1 (the R0/R1 comparison over the same pitches, the two trial orders, and the three separate observations: against the meter, the other voice and remembered repetitions), §2 (the six experience questions, including togetherness), §4 (the *Context* lens: the same R1 bar after R0 or after R1), §6 (Day 8 compares R0→R1 and R1→R0 after establishing an expectation), §7 (record contradictions and no-change results) and its evidence boundary. That boundary cites Keller and Schubert's comparison of syncopated themes ([doi:10.2478/v10053-008-0094-0](https://doi.org/10.2478/v10053-008-0094-0)) as motivation for testing both orders. The study was not read for this lesson; nothing is claimed from it except that motivation. The map is a CGTS synthesis; it states that no cited study validates its descriptions, and all effects named here are listening hypotheses.
-2. **Ground · Shape · Weave and related tools —** CGTS [Rhythm Navigation framework](../../../../framework/rhythm-navigation.md) v2.2: §1 (Ground · Shape · Weave defined as an intention-first mnemonic inside ALTER; the table mapping Ploger's Lap Map, konnakol-inspired speech, Bodzsar's *Rhythm Code* and guitar coordination onto CGTS jobs), §4 (practice order *feel or map → speak → separate → play → weave → explore*; the S01 R0/R1 example), §6 (compare an event against the meter, the recent phrase and a companion voice; the listening experiment *The Same Bar*), §7 (*move one note, keep the landing*; *wait a little, still meet on four*), §8 (the combined-starts exercise, which the framework says adapts the idea of a resultant rhythm associated with Schillinger) and §9 (time available to decide; diagnostic advice). The mnemonic and experiments are CGTS's own; no external author is claimed to teach them. Schillinger's writings were not consulted; only the general idea of a combined rhythm is used. Callipari's *Ground* and *Air* are as recorded for [Lesson 5](../day-05-textbook/lesson.md#sources) (*Illustrated Music from Scratch*, pp. 54–64, per AMF's [Callipari synthesis](../../../../research/callipari-two-book-integration-proposal.md); not rechecked here).
+2. **Ground · Shape · Weave and related tools —** CGTS [Rhythm Navigation framework](../../../../framework/rhythm-navigation.md) v2.2: §1 (Ground · Shape · Weave defined as an intention-first mnemonic inside ALTER; the table mapping Ploger's Lap Map, konnakol-inspired speech, Bodzsar's *Rhythm Code* and guitar coordination onto CGTS jobs), §4 (practice order *feel or map → speak → separate → play → weave → explore*; the S01 R0/R1 example), §6 (compare an event against the meter, the recent phrase and a companion voice; the listening experiment *The Same Bar*), §7 (*move one note, keep the landing*; *wait a little, still meet on four*), §8 (the combined-starts exercise, which the framework says adapts the idea of a resultant rhythm associated with Schillinger) and §9 (time available to decide; diagnostic advice). The mnemonic and experiments are CGTS's own; no external author is claimed to teach them. Schillinger's writings were not consulted; only the general idea of a combined rhythm is used. The Lap Map named in that table comes from *The Plogger Method* (supplied PDF; title page names William Foster Walker III as author; the method is attributed to Marianne Ploger) — see Lesson 1, source note 1. Callipari's *Ground* and *Air* are as taught in [Lesson 5](../day-05-textbook/lesson.md#sources): *Illustrated Music from Scratch*, pp. 54–64, where "Ground" and "Air" as beat and offbeat terms are owner-verified against the supplied edition (CGTS-01G independent audit, 20 December 2026, §4); see also AMF's [Callipari synthesis](../../../../research/callipari-two-book-integration-proposal.md).
 3. **Practice methods —** Practice 8's three optional readings, *Independent voices: simultaneous, separate and sustained events*, *How to use a small musical vocabulary for two weeks* and *Separate knowing, hearing and doing*, reproduced from the CGTS [v2.2 topic guide](../sprint-01-teaching-guide.md), chapter 3 (*Deeper study*, second reading) and chapter 8 (*Deeper study*, first and second readings). They are CGTS-authored teaching texts with no external source cited; the diagnosis table in section 8 is an original application of the third reading to today's bar. Chapter 7's *The smallest combined pattern* gives the same coordination in the guide's own words. The topic guide states that no physical play-test has been performed.
-4. **Stop and anticipation —** Tamas Bodzsar, *The Rhythm Code* (2022): stop (pp. 45–46) and eighth-note anticipation (pp. 33–34), as recorded in the topic guide and AMF's [R1 musical-foundations record](../../../../research/r1-musical-foundations.md), §2, and as taught in Lesson 5. The book was not reopened for this lesson. The per-voice application here follows Lesson 5's definition, which looks for the next attack *in that voice*.
+4. **Stop and anticipation —** Tamas Bodzsar, *The Rhythm Code* (2022): stop (pp. 45–46 as AMF records it; the definition, an onset slot followed by no attack regardless of sustain, is owner-verified against the supplied edition at pp. 45–49 (CGTS-01G independent audit, 20 December 2026, §4)) and eighth-note anticipation (pp. 33–34, as recorded in the topic guide and AMF's [R1 musical-foundations record](../../../../research/r1-musical-foundations.md), §2, not owner-verified), as taught in Lesson 5. The book was not reopened for this lesson. The per-voice application here follows Lesson 5's definition, which looks for the next attack *in that voice*.
 5. **Related research record —** AMF's [R1 musical-foundations record](../../../../research/r1-musical-foundations.md), §6, lists a not-yet-executed comparison E01 (beat/offbeat interlock versus attacks together, asking whether rhythmic identity survives with a maintained pulse). Today's comparison is a classroom version of that question; no experimental result exists or is claimed.
 6. **Actual musical authority —** [Sprint 01 syllabus v1.2](../sprint-01-establish.md#4-transform--rhythm-derived-from-the-same-pitches), §2 (B0), §3 (M), §4 (R0, R1 and the *B0 + M with R1* grid; only its two-voice rows are used), §7 (the coordination sequence: p+m on open E strings on the beat, an upper note between bass attacks, then the full bar), and [Practice 8](../sprint-01-daily-lessons.md#day-08--transform-the-two-voice-groove), whose coordination table is reproduced above without change; the [Week 2 overview](../sprint-01-overviews.md) and the [sequencing audit](../sprint-01-sequencing-audit.md) (B0 + M/R1 first executed on Day 8; expectation in both orders and Ground · Shape · Weave on Days 5 and 8). CGX-04 is the approved CGTS enrichment figure from the [Sprint 01 enrichment library](../../../../visual-library/sprint-01-enrichment/README.md). The other four figures are original analytical diagrams derived from those data. Listening stations are synthesized illustrations at 60 beats per minute, not guitar recordings; fingerings remain syllabus proposals, not physically validated here.

@@ -62,9 +62,12 @@ That is the first lesson of independence: two voices can share every attack inst
 
 **Listening question.** Play B0 alone, then M/R0 alone, then the open-string rehearsal, then the combined bar. In the combined version, can you follow the upper line from beginning to end without the bass pulling your attention to each beat? Can you then switch and follow only the bass? Finally, try the version with a softer thumb. Notice whether your attention moves even though no pitch or timing changed. The playback is a synthesized demonstration, not a guitar recording.
 
-### Beat 1 on its own: one sound or two?
+<details>
+<summary>Deeper study: beat 1 on its own, one sound or two?</summary>
 
 Isolate the first instant of the bar: E2 and E4 struck together. These are the same pitch class two octaves apart. The higher E4 is the fourth harmonic of E2, so the two tones share a great deal of their spectrum and blend readily. Heard in isolation, you may well hear one rich E rather than two parts. What turns this into the meeting point of two voices is the next moment: one E is repeated as the beat continues, while the other leaps up to G4. A voice is recognized through its continuation, not by one vertical slice.
+
+</details>
 
 ## 2. Together and alone: coincident and individual attacks {#attacks}
 
@@ -104,7 +107,7 @@ This is why Practice 3 rehearses the relationship first on two open strings. Wit
 ::: {.listen data-example="beat-three"}
 :::
 
-**Listening question.** Before you play the station, predict: which version will sound most like two independent lines, and which most like a single repeated chord? Then listen. You may hear B as the most block-like, because both lines now share every attack, and C as the most open; others hear it differently. In A, the written version, listen for what happens on beat 3: the bass renews itself underneath an upper note that is already fading. There is no required answer; what you are training is the ability to hear that the three versions differ although their merged attacks do not.
+**Listening question.** Before you play the station, predict: which version will sound most like two independent lines, and which most like a single repeated chord? Then listen. You may hear B as the most block-like, because both lines now share every attack, and C as the most open; others hear it differently. In A, the written version, listen for what happens on beat 3: the bass renews itself underneath an upper note that simply continues. So that the three upper-voice states (held, struck again, silent) are easy to tell apart, the station keeps each note at an even, clearly audible level until its written end and then stops; it does not imitate a string's fade. At the guitar the held G4 will also be thinning by beat 3, which section 3 explains. There is no required answer; what you are training is the ability to hear that the three versions differ although their merged attacks do not.
 
 ### The onset grid revisited: what one merged row hides
 
@@ -128,9 +131,16 @@ Three different things can happen in a voice when there is no new attack. It is 
 
 ### The physics of a fading string
 
+A plucked string starts losing energy from the instant of attack, so its sound fades continuously: that is natural decay.
+
+<details>
+<summary>Deeper study: where a plucked string's energy goes</summary>
+
 A plucked string vibrates because you displaced it and let go. Its energy drains away gradually: some is passed through the bridge into the soundboard (which is what actually radiates most of the sound you hear), some is lost to the air and to friction within the string and its supports. Higher partials generally fade faster than lower ones, so a long note does not merely get quieter; its tone tends to darken as it rings. These are general acoustic facts about plucked strings, not CGTS claims. [Source note 6](#sources).
 
-Two practical consequences follow. First, a hold on the guitar is never a constant tone like an organ note. [Lesson 2](../day-02-textbook/lesson.md#half-note) already let you hear G4 thinning as it crosses beat 3; what is new today is that the bass attacks freshly *underneath* that fading note, so on beat 3 a loud new sound and a quiet continuing one coexist. When we write that G4 holds through beat 3, we mean the string continues to sound without a new attack, at a decreasing level. Practice 3 says it well: the nominal hold is a musical aim, not a demand for perfect sustain. Second, *not plucking again does not create silence*. If a rest is written but nothing stops the string, the previous note simply carries on fading into the rest. On many guitars an open bass string rings noticeably longer than a fretted treble note, so this is especially likely in the low register.
+</details>
+
+Two practical consequences follow. First, a hold on the guitar is never a constant tone like an organ note. [Lesson 2](../day-02-textbook/lesson.md#half-note) already described G4 thinning as it crosses beat 3; what is new today is that the bass attacks freshly *underneath* that fading note, so on beat 3 a loud new sound and a quiet continuing one coexist. When we write that G4 holds through beat 3, we mean the string continues to sound without a new attack, at a decreasing level. Practice 3 says it well: the nominal hold is a musical aim, not a demand for perfect sustain. Second, *not plucking again does not create silence*. If a rest is written but nothing stops the string, the previous note simply carries on fading into the rest. On many guitars an open bass string rings noticeably longer than a fretted treble note, so this is especially likely in the low register.
 
 ![Three schematic loudness curves for one open-string note attacked on beat 1. Hold: a half note that fades gradually until the next note is attacked on beat 3 and replaces it. Undamped: a quarter note followed by a quarter rest, where the string is not stopped and its sound leaks into the rest. Damped: the same notes, with the string touched on beat 2 so the sound ends when the rest begins.](figures/decay.svg){#fig-decay}
 
@@ -142,7 +152,12 @@ Two practical consequences follow. First, a hold on the guitar is never a consta
 
 Damping has a twin that you need to recognize too: **accidental damping**. Any contact with a sounding string stops it, whether you meant it or not. If, while playing beat 3, the middle finger or the side of the hand brushes string 1, the G4 stops: an unwritten rest. The same gesture that is a useful release in one place is a fault in another. Practice 3 asks you to keep these two ideas apart: damping is a physical action, and a rest is an element of rhythmic analysis. You decide the rest from the music; you produce the silence with your hand.
 
-A related subtlety: silence on one string is not always complete. An undamped open string can vibrate faintly in sympathy with another string that shares its pitches or harmonics. Open E4 is the fourth harmonic of E2, so a vigorous low E can set an untouched high E humming slightly. This is not something to fix today; it is simply part of why the guitar's resonance is rich, and why "silence" on the guitar is something you listen for rather than assume.
+<details>
+<summary>Deeper study: sympathetic resonance, or why silence is not always complete</summary>
+
+Silence on one string is not always complete. An undamped open string can vibrate faintly in sympathy with another string that shares its pitches or harmonics. Open E4 is the fourth harmonic of E2, so a vigorous low E can set an untouched high E humming slightly. This is not something to fix today; it is simply part of why the guitar's resonance is rich, and why "silence" on the guitar is something you listen for rather than assume.
+
+</details>
 
 ### Inside the bar: the left hand and the upper hold
 
@@ -195,7 +210,7 @@ If you want to speak the bar, keep using the [group words](../day-02-textbook/le
 ::: {.listen data-example="rest-bar"}
 :::
 
-**Listening question.** The first version damps the string on beat 4, so the counted rests are actually silent. The second leaves the string ringing, so the quarter on beat 3 fades across the written rest. Which one sounds like the notation? In the undamped version, can you still *feel* beat 4 and beat 1 as silent beats, or does the ringing sound blur them? Both versions have a click on every beat, so the pulse continues through the silence.
+**Listening question.** The first version damps the string on beat 4, so the counted rests are actually silent. The second leaves the string ringing, so the quarter on beat 3 carries on through the written rest on beat 4 (and, between the two bars, into the silent beat 1). As in the beat-3 station, each note keeps an even level until it ends and then stops, which makes the difference between a sounding beat and a silent one unmistakable; a real undamped string would carry a fading sound into the rest. Which one sounds like the notation? In the undamped version, can you still *feel* beat 4 and beat 1 as silent beats, or does the ringing sound blur them? Both versions have a click on every beat, so the pulse continues through the silence.
 
 This rest bar remains a single-voice reading and listening drill. Practice 3 uses it in place of one open-string warmup pass if time is short. It is not a new two-voice pattern and nothing is added to the bar you play with the bass.
 
@@ -238,7 +253,7 @@ CGTS keeps the principle and adapts the views. Callipari's books are not classic
 
 ### What actually sounds, beat by beat
 
-Two independent voices also create a succession of vertical intervals. [Lesson 2](../day-02-textbook/lesson.md#triad) separated the reference triad E–G–B from the notes that are physically sounding, and noted that F♯ far above a low E is the color usually called a ninth; until today that low E was only remembered. Now it sounds; here is what our two voices actually produce at each attack.
+When B0 and M/R0 sound together, as in sections 1 and 2, the two independent voices also create a succession of vertical intervals. [Lesson 2](../day-02-textbook/lesson.md#triad) separated the reference triad E–G–B from the notes that are physically sounding, and noted that F♯ far above a low E is the color usually called a ninth; until today that low E was only remembered. Now it sounds; here is what our two voices actually produce at each attack.
 
 | Beat | Upper | Bass | Sounding interval | Relation to the E-minor reference |
 |---|---|---|---|---|
@@ -275,7 +290,9 @@ The ideas above become useful when your ear and hands can keep two strands apart
 
 If coordination breaks down, Practice 3 offers the right fallback: return to the open strings, to one two-event pair, or to the bass alone. Those are not lesser versions. They isolate exactly the skill this lesson is about. Practice 3's second deeper reading, on preparation, attack and release, is a good companion to section 3 above.
 
-### Understanding check
+### Core checks
+
+These understanding checks retrieve what Practice 3 relies on. The further checks after them are optional.
 
 <details>
 <summary>1. In one bar of B0 + M/R0, at how many different moments does a new sound begin?</summary>
@@ -307,6 +324,8 @@ If coordination breaks down, Practice 3 offers the right fallback: return to the
 <p>No. It is still a hold: the intention is that the note continues, and no new attack or damping happens. Natural decay is what the string does; a rest is a written silence that the player produces, usually by damping.</p>
 </details>
 
+### Further checks (optional)
+
 <details>
 <summary>7. Are E2 and E4 struck together on beat 1 two voices?</summary>
 <p>Not by themselves. Two octaves apart, they blend readily and can be heard as one rich E. They become the starting points of two voices because of what follows: one E repeats with the beat, the other moves up to G4 and holds.</p>
@@ -327,8 +346,8 @@ These are references for understanding and attribution, not additional required 
 
 1. **Voice, register and role —** CGTS [Interchangeable Voice Roles](../../../../framework/voice-roles.md), section "Separate the line, its location and its job" (a voice is a line the ear can follow; a hand, finger or string is a means of playing it), and the [v2.2 topic guide](../sprint-01-teaching-guide.md), chapter 3, "What makes voices independent?" (two strings sounding together are not necessarily two voices). Both are original CGTS syntheses, not attributed to an external author. The coordination-versus-independence framing and the observation that this bar's melody adds no attack time of its own are this lesson's original analysis of the exact syllabus material.
 2. **Bodzsar's binary onset grid —** Tamas Bodzsar, *The Rhythm Code* (2022), private owner-supplied edition. AMF's research record on musical foundations, [§2 source reconciliation](../../../../research/r1-musical-foundations.md), records Rhythm Code pp. 21–24, 33–38, 45–46, 49, 61–64, 93–98 and 119–121, notes a direct check of the p. 94 image (two four-beat bars, each of eight eighth-note positions), and recommends an independent attack symbol with a separate hold/rest lane. The description of the grid as binary (a mark for a note beginning, an empty slot for no new beginning) is from the [v2.2 topic guide](../sprint-01-teaching-guide.md), chapter 4, "Pulse, subdivision and onset". AMF's records do not identify the specific page on which the binary notation is introduced; that locator is unverified. The book was not available while writing this lesson. The duration lane is a CGTS adaptation.
-3. **Paired representations —** Brian Callipari, *Illustrated Music from Scratch* and *Magic Glue for Guitar Players*, owner-supplied PDFs, as summarized in AMF's [Callipari two-book synthesis](../../../../research/callipari-two-book-integration-proposal.md) (principal synthesis, second item: IMS pp. 26–31, 36–48; MG pp. 22–31, 40–42, 49–63) and applied in the [visual teaching standard](../../../../visual-library/TEACHING-VISUAL-STANDARD.md). The page range covers several related ideas; the exact page of the paired-view presentation is not isolated in AMF's record. The books were not reopened for this lesson. No Callipari artwork or text is reproduced; the three-view figure is original.
+3. **Paired representations —** Brian Callipari, *Illustrated Music from Scratch* and *Magic Glue for Guitar Players*, owner-supplied PDFs, as summarized in AMF's [Callipari two-book synthesis](../../../../research/callipari-two-book-integration-proposal.md) (principal synthesis, second item: IMS pp. 26–31, 36–48; MG pp. 22–31, 40–42, 49–63) and applied in the [visual teaching standard](../../../../visual-library/TEACHING-VISUAL-STANDARD.md). The page range covers several related ideas; the exact page of the paired-view presentation is not isolated in AMF's record. The books were not reopened for this lesson. Lesson 2's starting point, pitch class kept distinct from octave and location (*Magic Glue* pp. 22–31, 40–42), has since been owner-verified against the supplied edition (CGTS-01G independent audit, 20 December 2026, §4); the paired-view presentation used here is not among the verified facts, so its locator remains AMF-recorded only. No Callipari artwork or text is reproduced; the three-view figure is original.
 4. **Classical-guitar technique —** Right-hand letters p, i, m, a, the free stroke, damping an open string by touch, releasing a fretted note by reducing pressure, and avoiding unintended hammer and pull-off effects are general classical-guitar practice as stated in the [Sprint 01 syllabus](../sprint-01-establish.md#7-guitar-technique--attached-to-the-music) and in Practice 3's deeper reading on preparation, attack and release. All fingerings and gestures remain proposals to test comfortably; no physical play-test has been performed for this lesson.
 5. **Rest notation —** Quarter and eighth rests are standard conventional rhythm notation. The rhythm plate is the unchanged CGN-02 from the [Sprint 01 notation library](../../../../visual-library/sprint-01-notation/README.md); its rest glyphs use Noto Music outlines (SIL Open Font License). The [sequencing audit](../sprint-01-sequencing-audit.md) assigns quarter and eighth rests, voice, coincident attack, independent sustain, TAB and damping to this lesson.
 6. **Acoustics of the plucked string —** The account of decay (energy passed through the bridge to the soundboard and lost to air and internal friction, with higher partials usually fading first) and of sympathetic resonance between open strings is general acoustics, stated at a descriptive level. It is not drawn from a CGTS source and makes no measured claim about any particular instrument. The decay figure is schematic.
-7. **Actual musical authority —** [Sprint 01 syllabus v1.2](../sprint-01-establish.md#2-anchor--bass-family) (B0) and [§3](../sprint-01-establish.md#3-layer--the-upper-motif-and-its-answer) (M), with R0 in [§4](../sprint-01-establish.md#4-transform--rhythm-derived-from-the-same-pitches), whose [notes on the combined anchor and melody](../sprint-01-establish.md#combined-anchor--melody-paper-checked-core) state that a coincident attack is coordinated, not rolled or equally accented; [Practice 3](../sprint-01-daily-lessons.md#day-03--two-voices-one-pulse), whose table and TAB are reproduced here in figure form without change; and [Practice 2](../sprint-01-daily-lessons.md#day-02--a-small-melody-inside-e-minor) for the rhythm plate. All new figures are original analytical diagrams derived from those data. Listening stations are synthesized illustrations, not recordings of a guitarist; their decay is a simple model scaled to each written duration, not a measured guitar envelope.
+7. **Actual musical authority —** [Sprint 01 syllabus v1.2](../sprint-01-establish.md#2-anchor--bass-family) (B0) and [§3](../sprint-01-establish.md#3-layer--the-upper-motif-and-its-answer) (M), with R0 in [§4](../sprint-01-establish.md#4-transform--rhythm-derived-from-the-same-pitches), whose [notes on the combined anchor and melody](../sprint-01-establish.md#combined-anchor--melody-paper-checked-core) state that a coincident attack is coordinated, not rolled or equally accented; [Practice 3](../sprint-01-daily-lessons.md#day-03--two-voices-one-pulse), whose table and TAB are reproduced here in figure form without change; and [Practice 2](../sprint-01-daily-lessons.md#day-02--a-small-melody-inside-e-minor) for the rhythm plate. All new figures are original analytical diagrams derived from those data. Listening stations are synthesized illustrations, not recordings of a guitarist. The *beat-three* and *rest-bar* stations use an analytical sustain (each note at an even, clearly audible level until its written end, then a short release) so that held, re-struck and silent time can be told apart; the *voices* station uses a simple plucked decay scaled to each written duration. Neither is a measured guitar envelope.

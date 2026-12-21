@@ -46,7 +46,7 @@
  "stations": {
   "space": {
    "title": "Ring or silence: CGN-06 on one open string",
-   "desc": "The same three onsets (1, &2, 4) with a soft beat click. A lets each note ring to the next attack, as in R1; B stops the sound on 2 and on 3. Then both on open low E, where the difference is larger.",
+   "desc": "The same three onsets (1, &2, 4) with a soft beat click. A lets each note ring to the next attack, as in R1; B stops the sound on 2 and on 3. Then both on open low E, where on a real guitar the difference is larger. Each note here stays clearly audible until its written end and then stops (a reading tone holds level; a plucked note fades only gently): an analytical sustain, so that held, tied, ringing and silent time can be told apart (a real string fades more).",
    "tempo": 60,
    "patterns": [
     {
@@ -92,7 +92,8 @@
        "E4",
        0.6
       ]
-     ]
+     ],
+     "sustain": true
     },
     {
      "key": "silence-e4",
@@ -137,7 +138,8 @@
        "E4",
        0.6
       ]
-     ]
+     ],
+     "sustain": true
     },
     {
      "key": "both-e2",
@@ -182,7 +184,8 @@
        "E2",
        0.55
       ]
-     ]
+     ],
+     "sustain": true
     }
    ]
   },
@@ -855,7 +858,7 @@
   },
   "withdraw": {
    "title": "Withdraw, restore, or keep one E2",
-   "desc": "Six bars of B0 + M/R1, an isolated comparison rather than the Still Current route. Only bars 3–4, and the bass note on beat 4 just before them, differ: unchanged, bass withdrawn (damped on the &4 before), residual E2 on beat 1, a softer thumb, and an undamped comparison in which the bass simply stops attacking.",
+   "desc": "Six bars of B0 + M/R1, an isolated comparison rather than the Still Current route. Only bars 3–4, and the bass note on beat 4 just before them, differ: unchanged, bass withdrawn (damped on the &4 before), residual E2 on beat 1, a softer thumb, and an undamped comparison in which the bass simply stops attacking. Each note here stays clearly audible until its written end and then stops (a reading tone holds level; a plucked note fades only gently): an analytical sustain, so that held, tied, ringing and silent time can be told apart (a real string fades more).",
    "tempo": 60,
    "patterns": [
     {
@@ -1117,7 +1120,8 @@
        "F#4",
        0.62
       ]
-     ]
+     ],
+     "sustain": true
     },
     {
      "key": "withdrawn",
@@ -1330,7 +1334,8 @@
        "F#4",
        0.62
       ]
-     ]
+     ],
+     "sustain": true
     },
     {
      "key": "residual",
@@ -1555,7 +1560,8 @@
        "F#4",
        0.62
       ]
-     ]
+     ],
+     "sustain": true
     },
     {
      "key": "softer",
@@ -1816,7 +1822,8 @@
        "F#4",
        0.62
       ]
-     ]
+     ],
+     "sustain": true
     },
     {
      "key": "undamped",
@@ -2029,7 +2036,8 @@
        "F#4",
        0.62
       ]
-     ]
+     ],
+     "sustain": true
     }
    ]
   }
@@ -2115,5 +2123,9 @@
     "anchor": "return"
    }
   ]
+ },
+ "path": {
+  "optional": [],
+  "practiceFrom": "withdraw"
  }
 }

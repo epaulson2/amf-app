@@ -20,7 +20,7 @@
    "file": "resonance.svg",
    "width": 720,
    "height": 484,
-   "caption": "Schematic, not measured. The open E2 rings all bar; B2 and E3 end when the left-hand finger lifts, so the lowest sounding pitch stays E2."
+   "caption": "Schematic, not measured. Nothing stops the open E2 before beat 4, though it fades; B2 and E3 end when the left-hand finger lifts, so the lowest sounding pitch stays E2 while the lowest attacked note moves."
   },
   "fig-b1-fretboard": {
    "title": "B1 on the fretboard",
@@ -40,7 +40,7 @@
  "stations": {
   "bass-pair": {
    "title": "B0 and B1, alone",
-   "desc": "Two bars each: B0; B1 with the low E left ringing, as written; B1 with each note replacing the last (comparison only); B0 and B1 alternating; and the optional reading's one-note variant E2–B2–E2–E2.",
+   "desc": "Two bars each: B0; B1 with the low E left ringing, as written; B1 with each note replacing the last (comparison only); B0 and B1 alternating; and the optional reading's one-note variant E2–B2–E2–E2. Each note here stays clearly audible until its written end and then stops (a reading tone holds level; a plucked note fades only gently): an analytical sustain, so that held, tied, ringing and silent time can be told apart (a real string fades more).",
    "tempo": 60,
    "patterns": [
     {
@@ -98,7 +98,8 @@
        "E2",
        0.5
       ]
-     ]
+     ],
+     "sustain": true
     },
     {
      "key": "b1",
@@ -155,7 +156,8 @@
        "E2",
        0.5
       ]
-     ]
+     ],
+     "sustain": true
     },
     {
      "key": "b1-replaced",
@@ -212,7 +214,8 @@
        "E2",
        0.5
       ]
-     ]
+     ],
+     "sustain": true
     },
     {
      "key": "alternate",
@@ -317,7 +320,8 @@
        "E2",
        0.5
       ]
-     ]
+     ],
+     "sustain": true
     },
     {
      "key": "one-note",
@@ -374,18 +378,19 @@
        "E2",
        0.5
       ]
-     ]
+     ],
+     "sustain": true
     }
    ]
   },
   "bass-or-chord": {
    "title": "A moving bass or a chord change?",
-   "desc": "Listening only. First, the upper Em/G group sustained while B1 moves beneath it. Second, no bass: Em/G changes to C/G, the Lesson 4 chord change.",
+   "desc": "Listening only. First, the upper Em triad (G3 B3 E4) sustained while B1 moves beneath it, so the whole sound is Em in root position. Second, no bass: Em/G changes to C/G, the Lesson 4 chord change. Each note here stays clearly audible until its written end and then stops (a reading tone holds level; a plucked note fades only gently): an analytical sustain, so that held, tied, ringing and silent time can be told apart (a real string fades more).",
    "tempo": 60,
    "patterns": [
     {
      "key": "bass-moves",
-     "label": "Bass moves, harmony stays (Em/G over B1)",
+     "label": "Bass moves, harmony stays (upper Em triad over B1)",
      "bars": 2,
      "timbre": "pluck",
      "click": false,
@@ -474,7 +479,8 @@
        "E2",
        0.5
       ]
-     ]
+     ],
+     "sustain": true
     },
     {
      "key": "chord-changes",
@@ -519,13 +525,14 @@
        "E4",
        0.33
       ]
-     ]
+     ],
+     "sustain": true
     }
    ]
   },
   "optional-combined": {
    "title": "Optional: B0 + M/R1 and B1 + M/R1",
-   "desc": "The familiar two-voice bar with B0, then the optional paper-checked trial with B1. Same melody, same rhythm; only the bass pitches change.",
+   "desc": "The familiar two-voice bar with B0, then the optional paper-checked trial with B1. Same melody, same rhythm; only the bass pitches change. Each note here stays clearly audible until its written end and then stops (a reading tone holds level; a plucked note fades only gently): an analytical sustain, so that held, tied, ringing and silent time can be told apart (a real string fades more).",
    "tempo": 60,
    "patterns": [
     {
@@ -619,7 +626,8 @@
        "F#4",
        0.62
       ]
-     ]
+     ],
+     "sustain": true
     },
     {
      "key": "b1-mr1",
@@ -712,7 +720,8 @@
        "F#4",
        0.62
       ]
-     ]
+     ],
+     "sustain": true
     }
    ]
   }
@@ -782,5 +791,11 @@
     "anchor": "fallback"
    }
   ]
+ },
+ "path": {
+  "optional": [
+   "optional"
+  ],
+  "practiceFrom": "resonance"
  }
 }

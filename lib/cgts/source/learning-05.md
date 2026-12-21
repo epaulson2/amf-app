@@ -11,7 +11,7 @@ Because so little moves, this is an ideal place to learn to name exactly *what* 
 **By the end of this lesson, you should be able to explain and hear:**
 
 - Why the same three pitches feel different at 1, 2, 4 and at 1, &2, 4, in terms of metric position, expectation, grouping and duration.
-- Brian Callipari's names **Ground** and **Air** for beat and offbeat locations, what they are for and what they do not claim.
+- Brian Callipari's names **Ground** and **Air** for beat and offbeat locations, the graduated method he builds on them, and what they do not claim.
 - The rhythm **R1**: three attacks on slots 0, 3 and 6, with cyclic gaps 3 + 3 + 2, compared with R0's 2 + 4 + 2, including the gap across the seam.
 - The difference between dividing a bar (divisive) and building a span from groups (additive), and why 3 + 3 + 2 eighths are not triplets.
 - How a **dot** and a **tie** each express a duration that crosses a beat, how to read R1 as dotted quarter, eighth tied to quarter, quarter, and how to tell a held note from a new attack.
@@ -62,13 +62,46 @@ Four different things happen at once when G4 moves, and it helps to keep them ap
 
 **Listening questions.** The first two examples are M/R0 and M/R1 over a soft click on every beat. Follow the click on beat 2 in the second example: can you feel beat 2 pass while E4 is still sounding? The third example plays M/R0 three times and then M/R1 once. Before the fourth bar, predict where G4 will fall, and notice what happens when it does not. The fourth example reverses the order: three bars of M/R1, then M/R0. Does the return to beat 2 sound like an arrival, an interruption, or something else? Describe what you hear before deciding what it means; the words *waiting*, *leaning*, *lifting* or *steadying* are possibilities, not answers. Practice 5's question is the right one: notice that the difference comes from onset placement and the duration relationships that follow, not from a new melodic pattern.
 
+::: {.recall #recall-r0-r1 title="R0 and R1: one moved attack"}
+**To make it:** establish one version until it is expected → move only the middle attack (beat 2 ↔ &2, slot 2 ↔ 3) → keep the landmarks: the attacks on 1 and 4, and the pitches. The gaps become 2 + 4 + 2 ↔ 3 + 3 + 2.
+
+**To hear it:** keep the pulse, check that 1 and 4 stayed, and ask where the middle attack fell against what you expected: later than R0 led you to expect is R1; earlier than R1 led you to expect is R0.
+
+*Expectation, not law:* "leaning" or "steadying" is a hypothesis to test by listening; it can flip with the order you heard.
+:::
+
 ## 2. Ground and Air: Callipari's names for beat and offbeat {#ground-air}
 
 ### Where the words come from
 
-The words **Ground** and **Air** come from the guitarist and educator **Brian Callipari**, whose two books you met in [Lesson 2](../day-02-textbook/lesson.md#pitch-class) as the source for separating pitch class, sounding pitch and fretboard location. In his *Illustrated Music from Scratch*, as AMF's source review and Practice 5 record it, Callipari calls the numbered beat positions **Ground** and the positions between them **Air** (*Illustrated Music from Scratch*, pp. 54–64, with related rhythm material on pp. 66–77). [Source note 1](#sources).
+The words **Ground** and **Air** come from the guitarist and educator **Brian Callipari**, whose two books you met in [Lesson 2](../day-02-textbook/lesson.md#pitch-class) as the source for separating pitch class, sounding pitch and fretboard location. In his *Illustrated Music from Scratch*, Callipari calls the numbered beat positions **Ground** and the positions between them **Air** (pp. 54–64, owner-verified against the supplied edition: CGTS-01G independent audit, 20 December 2026, §4). [Source note 1](#sources).
 
 The image is easy to feel. A note on the beat lands on something solid, the place where a foot would tap. A note between beats is in the air, off the floor, between two footfalls. For a guitarist whose thumb has been marking beats in B0, the picture is almost physical: Ground is where the thumb goes; Air is where it does not.
+
+### How the original works: one location at a time
+
+Callipari does not hand over the two words and move on. Across those pages he builds a graduated method. First each numbered beat is isolated in turn, a single Ground position on its own. Then the beats are combined in pairs, and then all the beats are used. The same progression follows for the offbeats: each Air position alone, then pairs of Air positions, then all of them. Then the method mixes beat and offbeat positions in one pattern, and it reaches (p. 64) anticipation across into the next bar, which section 7 takes up.
+
+**Why it helps (our reading).** The source's order makes each stage change one thing. While a single location is isolated, everything else in the bar is reference: the count fills the bar, and the one attack has to be placed against it. A pair adds a relationship between two locations; "all" turns a set of locations into an even stream you can check against the count. By the time Ground and Air are mixed, every location has already been heard on its own, so a mixed pattern is heard as a combination of familiar places rather than as an unfamiliar shape. That is exactly the skill R1 needs: the pulse stays put while one attack sits in Air.
+
+**How CGTS adapts it.** We keep the principle and compress it to what Practice 5 needs, on our eight-slot grid. Practice 5's first step, clapping beat 2 alone and then moving that single clap to &2, is one isolated location in each category. The CGX-03 chart below gives the next stages in miniature: one Ground and one Air location isolated, all Ground, all Air, and then our two motif rhythms: R0, which uses Ground only, and R1, which mixes Ground and Air. Our transfer then moves to a single note at the guitar: one open E4, then M on string 1. We do not reproduce the source's full sequence of single beats and pairs, and it is not a second set of assignments; Practice 5 is unchanged.
+
+<details>
+<summary>Deeper study: a graduated Ground and Air sequence for voice and body</summary>
+
+This is an original CGTS sequence that follows Callipari's principle. It is optional, uses no guitar, and adds nothing to Practice 5. Keep a quiet foot tap or the Lap Map on every beat and count *1 & 2 & 3 & 4 &* under your breath; repeat each line for a few bars before moving on.
+
+| Stage | Clap on Ground | Clap in Air |
+|---|---|---|
+| One location | 2 | &2 |
+| A pair | 2 and 4 | &2 and &4 |
+| All | 1, 2, 3, 4 | &1, &2, &3, &4 |
+
+Then mix the two: clap 1, &2 and 4, which is R1. Finally compare two spoken sounds on &4: a short *ta*, then a long *taaa* that carries through the next beat 1 with no new syllable there.
+
+**What to compare.** In each row the Ground and Air columns have the same number of claps with the same spacing; only their phase against your foot differs. Notice which column your foot wants to follow. If an Air line pulls the tap off the beat, return to counting only, as Practice 5's Workshop B advises. In the last comparison both versions begin on the same offbeat and neither has a new syllable on the next 1, so both meet Bodzsar's onset condition for an anticipation (section 7); only the long *taaa* carries sound across the barline, the "carried through the next 1" that Practice 5's Workshop B asks you to hear. Whether either sounds like an early arrival depends on what you expect.
+
+</details>
 
 ### How we use them, exactly
 
@@ -97,7 +130,7 @@ So "G4 moved into Air" tells you precisely one thing: its onset is now between b
 
 ### What CGTS keeps, changes, and does not know
 
-We keep Callipari's two words because they are memorable and because they describe exactly the distinction this lesson turns on. We restrict them in one way: in Sprint 01, Air means the single eighth-note position between two beats, because our grid has no finer subdivision. Our evidence has limits that you should know. The books are not available in this workspace; AMF's records give the term pair and its page ranges, but not Callipari's own exercises, diagrams or how he extends Air to finer subdivisions, so we do not reconstruct them. The page numbers are those recorded by AMF and have not been rechecked for this lesson. Practice 5 itself notes that Ground and Air change neither the Rhythm Code's definitions nor the exact slots of the syllabus.
+We keep Callipari's two words because they are memorable and because they describe exactly the distinction this lesson turns on. We restrict them in one way: in Sprint 01, Air means the single eighth-note position between two beats, because our grid has no finer subdivision. Our evidence has limits that you should know. The owner has checked pp. 54–64 of the supplied edition for the term pair and the graduated order described above, beats then offbeats, then mixtures, then anticipation across the bar. We do not quote the book or reproduce its diagrams, and we make no claim about details the check did not cover, such as how Callipari counts, how long each stage lasts, or how he extends Air to finer subdivisions. Practice 5 itself notes that Ground and Air change neither the Rhythm Code's definitions nor the exact slots of the syllabus.
 
 One more word of orientation. CGTS's own rhythm framework uses the word *Ground* in a related but wider sense, for establishing a felt pulse and cycle, alongside *Shape*, choosing the placement, grouping and duration of a gesture. The two uses agree in spirit: Ground is the reference you keep; today's work, moving one attack while the reference stays put, is a small exercise in Shape. [Source note 7](#sources).
 
@@ -196,7 +229,7 @@ The third row is a reading exercise only. Practice 5 is clear: contrast it off t
 ::: {.listen data-example="tie"}
 :::
 
-**Listening questions.** All three examples use a single open E4, as Practice 5 suggests for the untied row, with a click on every beat. The first is R1 as written: does beat 3 pass inside a sound that is already fading? The second removes the tie, so a new E4 begins on beat 3: does the bar now feel as if it has four events instead of three? The third keeps R1's attacks but makes every note short, an eighth followed by silence. Listen for which variable changed in each case: the attacks changed between the first two; only the durations changed between the first and third.
+**Listening questions.** All three examples use a single open E4, as Practice 5 suggests for the untied row, with a click on every beat. The first is R1 as written: does beat 3 pass inside a sound that simply continues, with no new attack? The second removes the tie, so a new E4 begins on beat 3: does the bar now feel as if it has four events instead of three? The third keeps R1's attacks but makes every note short, an eighth followed by silence. Listen for which variable changed in each case: the attacks changed between the first two; only the durations changed between the first and third.
 
 ## 6. Tresillo: a named cell and its honest context {#tresillo}
 
@@ -205,9 +238,16 @@ The one-bar pattern of attacks on 1, &2 and 4, heard as a repeating cell, has a 
 Several honest limits belong with that name.
 
 - **Tresillo is not the whole clave.** In Practice 5's words, the one-bar tresillo is also the three-attack side of a two-bar Afro-Cuban rhythmic pattern called son clave, which Lesson 6 teaches; it is not the entire clave. Repeating R1 bar after bar gives you a tresillo loop, not son clave.
-- **Similar spacing, many histories.** The topic guide records that Bodzsar discusses patterns with similar spacing in several traditions. Similar patterns need not share one origin or have the same function everywhere. We learn the relationship without claiming a universal origin story.
 - **Playing 3 + 3 + 2 does not make a piece Cuban.** CGTS borrows a rhythmic relationship and says so. It is not Afro-Cuban music and does not claim to be.
-- **It also lives in electronic dance music.** This matters for a trance course. AMF's research records analyses of 3 + 3 + 2 and related additive groupings in electronic dance music, including a 3 + 3 + 2 synthesizer pattern documented in Goa trance (Aittoniemi's thesis, §4.3.2) and Mark Butler's analysis of asymmetrical layering in electronic dance music. The research record is equally clear that this is not evidence that every trance rhythm is clave, or that any mapping of rhythm to emotion is universal. [Source note 4](#sources).
+
+<details>
+<summary>Deeper study: similar spacing in other traditions and in electronic dance music</summary>
+
+**Similar spacing, many histories.** The topic guide records that Bodzsar discusses patterns with similar spacing in several traditions. Similar patterns need not share one origin or have the same function everywhere. We learn the relationship without claiming a universal origin story.
+
+**It also lives in electronic dance music.** This matters for a trance course. AMF's research records analyses of 3 + 3 + 2 and related additive groupings in electronic dance music, including a 3 + 3 + 2 synthesizer pattern documented in Goa trance (Aittoniemi's thesis, §4.3.2) and Mark Butler's analysis of asymmetrical layering in electronic dance music. The research record is equally clear that this is not evidence that every trance rhythm is clave, or that any mapping of rhythm to emotion is universal. [Source note 4](#sources).
+
+</details>
 
 What makes tresillo useful for us is the coexistence it creates. A steady reference, whether felt, clicked or played by a thumb, marks every beat; above it an uneven cell of three attacks keeps its own grouping. Each can become familiar in its own right, and the listener can hold both.
 
@@ -222,6 +262,8 @@ An **offbeat** is simply an onset that begins between numbered beats, an Air att
 An **anticipation** is something narrower. In Bodzsar's *Rhythm Code* (pp. 33–34, as recorded in the topic guide), an eighth-note anticipation is an offbeat onset that arrives early relative to an expected following beat, with *no new onset on that beat* in the same part. The note may ring through the beat or be released before it; the onset condition is the same. [Source note 2](#sources).
 
 R1's G4 fits that onset condition: it begins on &2, and the melody has no new attack on beat 3. Whether you actually *hear* it as an anticipation of beat 3 is a separate question, and the answer depends on expectation. If your ear expected a G on beat 3, a G on &2 that carries through beat 3 can sound like an early arrival; after M/R0, as section 1 showed, the same G sounds late. And if you remove the tie and play another G on beat 3, as in CGN-03's third row, the &2 no longer meets the condition at all, because beat 3 now has its own onset. Not every offbeat is an anticipation, and the binary pattern alone cannot prove what you hear.
+
+Callipari's graduated method, described in [section 2](#ground-air), ends at this same idea: anticipation across into the next bar (*Illustrated Music from Scratch*, p. 64, owner-verified). In our terms, that is an Air attack late in one bar, such as &4, that can be heard as arriving early for the next bar's beat 1; Bodzsar's onset condition then asks that beat 1 bring no new attack in that part. In a loop the barline is also the [seam](../day-04-textbook/lesson.md#answer), so an anticipation across the bar is an anticipation across the seam. Practice 5's Workshop B offers exactly this comparison as optional exploration: a short note on &4 against one carried through the next 1. R1's G4 is the same relationship placed inside the bar, leading into beat 3 instead of beat 1.
 
 **Syncopation** is a broader family of effects in which a rhythm emphasizes a less expected metrical position, or carries across an expected point of arrival. R1 is syncopated in that broad sense: its middle onset sits between beats and its sound carries across beat 3. Syncopation is the broad, general musical concept; Bodzsar's anticipation is a narrower term with a precise onset condition.
 
@@ -256,7 +298,7 @@ As the CGTS topic guide records it, the book grew out of analyzing Cuban recordi
 
 ### The definition
 
-Bodzsar calls such an ending a **stop** (*The Rhythm Code*, pp. 45–46, as recorded in the topic guide; AMF's research record states the same definition). At the scope Practice 5 uses, the definition is:
+Bodzsar calls such an ending a **stop**. The owner has verified against the supplied edition (*The Rhythm Code*, pp. 45–49; CGTS-01G independent audit, 20 December 2026, §4) that the book ties a stop to an onset slot that is followed by no attack, whatever happens to the sound; the topic guide and AMF's research record give the same definition. At the scope Practice 5 uses, the definition is:
 
 > A **stop** is an attack whose immediately following eighth slot has no new attack in that voice.
 
@@ -300,7 +342,9 @@ The matching [Practice 5](../sprint-01-daily-lessons.md#day-05--ground-and-air--
 
 Practice 5 is explicit about one boundary, and so is this lesson: the full combination of B0 with M/R1 is not part of today's work. It does not demand independent thumb coordination; body, voice and one string are enough. Stopping after the body and voice work is a complete session if that is where your learning is.
 
-### Understanding check
+### Core checks
+
+These understanding checks retrieve what Practice 5 relies on. The further checks after them are optional.
 
 <details>
 <summary>1. Between M/R0 and M/R1, which things change and which stay the same?</summary>
@@ -318,38 +362,45 @@ Practice 5 is explicit about one boundary, and so is this lesson: the full combi
 </details>
 
 <details>
-<summary>4. Is R1 a triplet rhythm? Does it change the meter?</summary>
-<p>Neither. Every unit is an ordinary eighth and the bar still holds eight of them. Only the grouping is 3 + 3 + 2, laid additively over an unchanged 4/4 meter. A triplet would divide a span such as one beat into three equal parts.</p>
-</details>
-
-<details>
-<summary>5. Speaking TA ki ta · TA ki ta · TA ka over the Lap Map, which syllable falls on each tap?</summary>
-<p>Beat 1: the first TA. Beat 2: the last <em>ta</em> of the first group. Beat 3: <em>ki</em>, inside the second group. Beat 4: the final TA.</p>
-</details>
-
-<details>
-<summary>6. How long is a dotted quarter, and why is G4 written as an eighth tied to a quarter rather than as a dotted quarter on &2?</summary>
+<summary>4. How long is a dotted quarter, and why is G4 written as an eighth tied to a quarter rather than as a dotted quarter on &2?</summary>
 <p>A dotted quarter is a quarter plus half a quarter: three eighths. G4 also lasts three eighths, so a dotted quarter on &amp;2 would sound the same, but it would hide beat 3 inside one symbol. The eighth tied to the quarter shows where beat 3 falls while still producing one attack.</p>
 </details>
 
 <details>
-<summary>7. In CGN-03's third row, how many attacks are there, and is G4 on &2 still heard as held through beat 3?</summary>
-<p>Four attacks: 1, &amp;2, 3 and 4. Without the tie, the &amp;2 note lasts only an eighth and a new note begins on beat 3. That row is a reading exercise; in M/R1 the tie stays and G4 is held through beat 3.</p>
-</details>
-
-<details>
-<summary>8. Which attacks of R1 are stops? Does the answer change if every note is played short? If the tie is removed?</summary>
+<summary>5. Which attacks of R1 are stops? Does the answer change if every note is played short? If the tie is removed?</summary>
 <p>All three, on 1, &amp;2 and 4, because each is followed by an empty onset slot (counting &amp;4's neighbor across the seam). Playing the notes short does not change this: stops depend only on onsets. Removing the tie does: &amp;2 is then followed by an attack on 3, so it is not a stop, and beat 3 becomes one.</p>
 </details>
 
 <details>
-<summary>9. Is every offbeat an anticipation?</summary>
+<summary>6. Is every offbeat an anticipation?</summary>
 <p>No. An offbeat is any onset between beats. Bodzsar's eighth-note anticipation also requires no new onset on the following beat in that part, and whether it is heard as an early arrival depends on what the listener expects.</p>
+</details>
+
+### Further checks (optional)
+
+<details>
+<summary>7. Is R1 a triplet rhythm? Does it change the meter?</summary>
+<p>Neither. Every unit is an ordinary eighth and the bar still holds eight of them. Only the grouping is 3 + 3 + 2, laid additively over an unchanged 4/4 meter. A triplet would divide a span such as one beat into three equal parts.</p>
+</details>
+
+<details>
+<summary>8. Speaking TA ki ta · TA ki ta · TA ka over the Lap Map, which syllable falls on each tap?</summary>
+<p>Beat 1: the first TA. Beat 2: the last <em>ta</em> of the first group. Beat 3: <em>ki</em>, inside the second group. Beat 4: the final TA.</p>
+</details>
+
+<details>
+<summary>9. In CGN-03's third row, how many attacks are there, and is G4 on &2 still heard as held through beat 3?</summary>
+<p>Four attacks: 1, &amp;2, 3 and 4. Without the tie, the &amp;2 note lasts only an eighth and a new note begins on beat 3. That row is a reading exercise; in M/R1 the tie stays and G4 is held through beat 3.</p>
 </details>
 
 <details>
 <summary>10. Is a repeating R1 loop son clave?</summary>
 <p>No. It is a tresillo loop. The tresillo is the three-attack side of the two-bar son clave, which needs its contrasting second bar as well; that is Lesson 6.</p>
+</details>
+
+<details>
+<summary>11. In what order does Callipari's graduated Ground and Air method work, and how does CGTS adapt it?</summary>
+<p>Each numbered beat alone, then pairs of beats, then all beats; then each offbeat alone, then pairs, then all offbeats; then mixed beat and offbeat patterns; and finally anticipation across into the next bar (<em>Illustrated Music from Scratch</em>, pp. 54–64). CGTS keeps the principle on its eight-slot grid but compresses it: beat 2 alone moved to &amp;2 (Practice 5), the CGX-03 rows (isolated, all Ground, all Air, then R0 and R1), and a transfer to one note at the guitar. It is not a second set of assignments.</p>
 </details>
 
 **Reflection.** After clapping or singing R0 and R1 against your taps, try to say in one sentence what changed for you, and then check that sentence against the four variables: onset, duration, accent and tempo. If you wrote "the bar felt more off-balance", ask which variable caused that. Then ask whether the same feeling survives after ten repetitions of R1, when the &2 has become the expected place for G. A rhythm's effect is a relation between what sounds and what you expect, and that relation can change while the notes stay the same.
@@ -360,8 +411,8 @@ You are ready to continue when you can recognize and clap or speak 3 + 3 + 2 aga
 
 These are references for understanding and attribution, not additional required homework.
 
-1. **Brian Callipari, Ground and Air —** *Illustrated Music from Scratch* (owner-supplied PDF), pp. 54–64 for Ground and Air as names for beat and offbeat placements, with pp. 66–77 recorded for related rhythm material (Practice 5's Workshop B also cites pp. 73–77). Locators and the description are from AMF's [Callipari two-book synthesis](../../../../research/callipari-two-book-integration-proposal.md) (principal synthesis, rhythm item), Practice 5 and the [v2.2 topic guide](../sprint-01-teaching-guide.md), chapter 4, Workshop B. The synthesis records that the book treats Ground and Air as a metaphor for beat and offbeat and that CGTS must separately teach attack, duration, accent, stop and silence. AMF's records do not describe Callipari's own exercises or diagrams for these terms, or how he applies Air to finer subdivisions; nothing of the kind is claimed here. The books were not available in this workspace and the pages were not rechecked for this lesson. The lanes figure is original; CGX-03 is the approved CGTS enrichment figure, not book artwork.
-2. **Tamas Bodzsar, *The Rhythm Code* (2022), owner-supplied edition —** stop defined as an attack with no attack in the next grid slot, irrespective of the sound's length (pp. 45–46); eighth-note anticipation (pp. 33–34); the distinction between a fixed son-clave pattern and the wider system (p. 49); maximal evenness of 3 + 3 + 2 (p. 54); rhythmic identity without rests (pp. 61–64). These locators are as recorded in the [v2.2 topic guide](../sprint-01-teaching-guide.md), chapters 4–5 and its source notes (which report rechecks of pp. 33–38, 45–60 and 58–64), and AMF's [musical-foundations research record](../../../../research/r1-musical-foundations.md), §2 (stops are attacks followed by an empty attack slot whether the note sustains or not; an offbeat is not automatically an anticipation; counting across the seam is a CGTS convention). The book was not reopened for this lesson. The stop figure is an original application to the exact syllabus rhythms; the source's analyses across two bars are deferred to Lesson 9.
+1. **Brian Callipari, Ground and Air —** *Illustrated Music from Scratch* (owner-supplied PDF), pp. 54–64 for Ground and Air as names for beat and offbeat placements, with pp. 66–77 recorded for related rhythm material (Practice 5's Workshop B also cites pp. 73–77). Locators and the description are from AMF's [Callipari two-book synthesis](../../../../research/callipari-two-book-integration-proposal.md) (principal synthesis, rhythm item), Practice 5 and the [v2.2 topic guide](../sprint-01-teaching-guide.md), chapter 4, Workshop B. The synthesis records that the book treats Ground and Air as a metaphor for beat and offbeat and that CGTS must separately teach attack, duration, accent, stop and silence. **Owner-verified** against the supplied edition, pp. 54–64 (CGTS-01G independent audit, 20 December 2026, §4): Ground and Air as beat/offbeat terms, and the graduated method (each numbered beat in turn, then pairs of beats, then all beats; each offbeat in turn, then pairs, then all offbeats; then mixed beat/offbeat relationships; and anticipation across the next bar, p. 64). Not verified and not claimed: the source's exact counting, tempi, repetitions, diagrams, or extension of Air to finer subdivisions; the related-material ranges pp. 66–77 and 73–77 remain as AMF recorded them. No quotation or diagram is reproduced; the author of this lesson did not reopen the book. The lanes figure and the voice-and-body sequence in section 2's Deeper study panel are original CGTS material; CGX-03 is the approved CGTS enrichment figure, not book artwork.
+2. **Tamas Bodzsar, *The Rhythm Code* (2022), owner-supplied edition —** stop defined as an attack with no attack in the next grid slot, irrespective of the sound's length: **owner-verified** at pp. 45–49 (CGTS-01G independent audit, 20 December 2026, §4; earlier AMF locator pp. 45–46). The remaining locators are still as AMF recorded them: eighth-note anticipation (pp. 33–34); the distinction between a fixed son-clave pattern and the wider system (p. 49); maximal evenness of 3 + 3 + 2 (p. 54); rhythmic identity without rests (pp. 61–64). The unverified locators are as recorded in the [v2.2 topic guide](../sprint-01-teaching-guide.md), chapters 4–5 and its source notes (which report rechecks of pp. 33–38, 45–60 and 58–64), and AMF's [musical-foundations research record](../../../../research/r1-musical-foundations.md), §2 (stops are attacks followed by an empty attack slot whether the note sustains or not; an offbeat is not automatically an anticipation; counting across the seam is a CGTS convention). The author of this lesson did not reopen the book. The stop figure is an original application to the exact syllabus rhythms; the source's analyses across two bars are deferred to Lesson 9.
 3. **Tresillo and maximal evenness —** Godfried T. Toussaint, ["The Euclidean Algorithm Generates Traditional Musical Rhythms"](https://cgm.cs.mcgill.ca/~godfried/publications/banff.pdf) (BRIDGES, Banff, 2005), which identifies the evenly distributed 3-in-8 pattern with the Cuban tresillo; the public [Wikipedia article "Tresillo (rhythm)"](https://en.wikipedia.org/wiki/Tresillo_%28rhythm%29) for the name (Spanish for "triplet"), the 3 + 3 + 2 grouping, its wide African, African-diasporic, Latin American and Caribbean presence, and the habanera figure as tresillo plus an attack on the bar's second main beat, which the article also describes as tresillo combined with the backbeat (general orientation only, consulted 2026-12-20; a secondary encyclopedia, not a scholarly authority on history). The topic guide (chapter 5, deeper study) records Bodzsar's discussion of similarly spaced patterns in several traditions (pp. 47–57) and the caution against a single origin story. The cultural statements here are deliberately general.
 4. **Additive grouping in electronic dance music —** AMF [R1 musical-foundations record](../../../../research/r1-musical-foundations.md), §§1, 3 and 7: Mark J. Butler, [*Turning the Beat Around*](https://mtosmt.org/issues/mto.01.7.6/mto.01.7.6.butler.html) (*Music Theory Online* 7.6, 2001), on asymmetrical layering and 3 + 3 + 2 organization in electronic dance music; and Aittoniemi (2012), §4.3.2, whose thesis text AMF verified for a 3 + 3 + 2 synthesizer pattern in Goa trance (Shaolin Wooden Men, *Ohar*). Neither was reread for this lesson; no prevalence claim is made.
 5. **Notation —** Dots, ties and the convention of showing the middle of a 4/4 bar are standard Western rhythm notation. CGN-03 is reused unchanged from the [Sprint 01 notation library](../../../../visual-library/sprint-01-notation/README.md); CGX-03 from the [Sprint 01 enrichment library](../../../../visual-library/sprint-01-enrichment/README.md). The dotted-tie, gaps, cycle and additive figures are original.

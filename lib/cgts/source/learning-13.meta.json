@@ -27,7 +27,7 @@
  "stations": {
   "journey": {
    "title": "Hear the whole journey (core realization)",
-   "desc": "All twelve bars: B0 in bars 5–6, no middle voice, no bass in bars 9–10 (E2 damped on the &4 of bar 8). About 48 seconds each. Compare the looping and the closing endings.",
+   "desc": "All twelve bars: B0 in bars 5–6, no middle voice, no bass in bars 9–10 (E2 damped on the &4 of bar 8). The twelve bars last about 48 seconds; nothing is added to the score. Compare the looping and the closing endings. The looping version then plays bar 1 once more, so you hear the seam, the return to the beginning (the progress line says \"Return to bar 1\"). The closing version lets its final notes ring on for about three seconds after the last barline: a decay outside the meter, not an extra bar (the progress line says \"Closing ring\").",
    "tempo": 60,
    "patterns": [
     {
@@ -493,7 +493,8 @@
        "F#4",
        0.62
       ]
-     ]
+     ],
+     "returnBars": 1
     },
     {
      "key": "core-close",
@@ -958,13 +959,14 @@
        "E4",
        0.62
       ]
-     ]
+     ],
+     "tail": 3
     }
    ]
   },
   "seam-pair": {
    "title": "Bars 8–11: withdraw and return",
-   "desc": "Four bars across both prepared seams. The second version adds the residual E2 on beat 1 of bars 9 and 10 (here left ringing to the next attack; the damping on the &4 of bar 8 is kept). The third, clearly optional, keeps the middle B3 through bars 8–10.",
+   "desc": "Four bars across both prepared seams. The second version adds the residual E2 on beat 1 of bars 9 and 10 (here left ringing to the next attack; the damping on the &4 of bar 8 is kept). The third, clearly optional, keeps the middle B3 through bars 8–10. Each note here stays clearly audible until its written end and then stops (a reading tone holds level; a plucked note fades only gently): an analytical sustain, so that held, tied, ringing and silent time can be told apart (a real string fades more).",
    "tempo": 60,
    "patterns": [
     {
@@ -1094,7 +1096,8 @@
        "F#4",
        0.62
       ]
-     ]
+     ],
+     "sustain": true
     },
     {
      "key": "seam-residual",
@@ -1235,7 +1238,8 @@
        "F#4",
        0.62
       ]
-     ]
+     ],
+     "sustain": true
     },
     {
      "key": "seam-middle",
@@ -1382,13 +1386,14 @@
        "F#4",
        0.62
       ]
-     ]
+     ],
+     "sustain": true
     }
    ]
   },
   "options": {
    "title": "Bars 5–8: core and optional enrichments",
-   "desc": "The core keeps B0 + M/R1 for all four bars. The optional version uses B1 in bars 5–6, then B0 with the middle B3 in bars 7–8. Both options add the pitch B, never at the same time. In both, the last E2 is damped on the &4 of bar 8, as the route prepares bar 9.",
+   "desc": "The core keeps B0 + M/R1 for all four bars. The optional version uses B1 in bars 5–6, then B0 with the middle B3 in bars 7–8. Both options add the pitch B, never at the same time. In both, the last E2 is damped on the &4 of bar 8, as the route prepares bar 9. Each note here stays clearly audible until its written end and then stops (a reading tone holds level; a plucked note fades only gently): an analytical sustain, so that held, tied, ringing and silent time can be told apart (a real string fades more).",
    "tempo": 60,
    "patterns": [
     {
@@ -1566,7 +1571,8 @@
        "F#4",
        0.62
       ]
-     ]
+     ],
+     "sustain": true
     },
     {
      "key": "opt-enriched",
@@ -1755,7 +1761,8 @@
        "F#4",
        0.62
       ]
-     ]
+     ],
+     "sustain": true
     }
    ]
   }
@@ -1829,5 +1836,9 @@
     "anchor": "loop-close"
    }
   ]
+ },
+ "path": {
+  "optional": [],
+  "practiceFrom": "seams"
  }
 }

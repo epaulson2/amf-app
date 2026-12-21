@@ -1,7 +1,17 @@
 import Link from 'next/link'
 import { Breadcrumbs, Content, Masthead, PrevNext, SprintFrame } from '@/components/cgts/Shell'
-import { BASE, CHANNEL_NAME, days, isLearningPublished, LEARN, learnHref, learningStatus, PHASE, PRACTICE, practiceHref, SPRINT, TRACK } from '@/lib/cgts/registry'
+import { BASE, CHANNEL_NAME, days, isLearningPublished, LEARN, learnHref, learningStatus, PHASE, PRACTICE, practiceHref, publishedLearning, SPRINT, TRACK } from '@/lib/cgts/registry'
 import { metaFor } from '@/lib/cgts/meta'
+import { parseBlocks, Slugger, splitLesson, walk, type Block } from '@/lib/cgts/source'
+
+/** Every recall card in the published lessons, in lesson order (CGTS-01H F10: findable intent → operation cues). */
+function recallCards() {
+  return publishedLearning().flatMap(n => {
+    const out: { n: number; id: string; title: string }[] = []
+    walk(parseBlocks(splitLesson(n).body, new Slugger('')), (b: Block) => { if (b.kind === 'recall') out.push({ n, id: b.id, title: b.title }) })
+    return out
+  })
+}
 
 export const dynamic = 'force-static'
 export const metadata = metaFor(LEARN)
@@ -52,6 +62,21 @@ export default function LearningIndex() {
               </ol>
             </section>
           ))}
+          {recallCards().length > 0 && (
+            <section aria-labelledby="recall-cards">
+              <h2 className="cg-h cg-h2" id="recall-cards">Recall cards</h2>
+              <p>
+                Short, reusable cues that turn an intention into a musical operation, and a sound you hear back into a name.
+                Each sits inside the lesson section that teaches it; the feelings they mention are expectations to test by
+                listening, not rules.
+              </p>
+              <ul className="cg-recall-index">
+                {recallCards().map(c => (
+                  <li key={c.id}><Link href={`${learnHref(c.n)}#${c.id}`}>{`Lesson ${c.n} — ${c.title}`}</Link></li>
+                ))}
+              </ul>
+            </section>
+          )}
           <p className="cg-note">
             To print one lesson, open it and use your browser’s Print command; it prints with its figures (open any check you
             want printed). <Link href={`${LEARN}/read-all`}>All Learning lessons on one page</Link> prints every lesson with its

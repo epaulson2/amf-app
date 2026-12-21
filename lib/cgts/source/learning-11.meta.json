@@ -13,7 +13,7 @@
    "file": "map.svg",
    "width": 720,
    "height": 636,
-   "caption": "Our layout of Bodzsar’s two coordinates, not the book’s diagram. The columns stay fixed; changing the chord moves notes between rows."
+   "caption": "Our layout of Bodzsar’s two coordinates, not the book’s diagram. The columns stay fixed; changing the chord moves notes between rows: B drops from region 1 to 2 and C rises from region 4 to 3, while A and F♯ stay in region 4."
   },
   "fig-em-cmaj7": {
    "title": "Optional: Em and Cmaj7 on the strings",
@@ -40,7 +40,7 @@
  "stations": {
   "contexts": {
    "title": "Endings and contexts",
-   "desc": "M/R1 and M-home/R1 over B0; E4 and G3 held while Em/G becomes C/G; then, optionally, Practice 11's four region examples, one bar each: G4 over Em, B3 over C, F♯4 over D (D3 and A3, from Practice 11), F♯4 over Em. The Em (E3 G3 B3) and C (C3 E3 G3) supports are this lesson's own synthesized listening illustrations, not voicings to learn.",
+   "desc": "M/R1 and M-home/R1 over B0; E4 and G3 held while Em/G becomes C/G; then, optionally, Practice 11's four region examples, one bar each: G4 over Em, B3 over C, F♯4 over D (D3 and A3, from Practice 11), F♯4 over Em. The Em (E3 G3 B3) and C (C3 E3 G3) supports are this lesson's own synthesized listening illustrations, not voicings to learn. The two ending examples use the guitar-like plucked decay. In the held-E and region examples each note stays clearly audible until its written end and then stops (a reading tone holds level; a plucked note fades only gently): an analytical sustain, so that held, tied, ringing and silent time can be told apart (a real string fades more).",
    "tempo": 60,
    "patterns": [
     {
@@ -260,7 +260,8 @@
        "C4",
        0.5
       ]
-     ]
+     ],
+     "sustain": true
     },
     {
      "key": "regions",
@@ -359,13 +360,14 @@
        "F#4",
        0.6
       ]
-     ]
+     ],
+     "sustain": true
     }
    ]
   },
   "cmaj7": {
    "title": "Optional: Em and Cmaj7",
-   "desc": "Optional listening comparison from syllabus §6. Slow arpeggios: Em (E2 E3 G3 B3), Cmaj7 (C3 E3 G3 B3), Em again; Cmaj7 with B3 ringing, then with B3 released on the & of 3; and B3 alone over E2, then over C3.",
+   "desc": "Optional listening comparison from syllabus §6. Slow arpeggios: Em (E2 E3 G3 B3), Cmaj7 (C3 E3 G3 B3), Em again; Cmaj7 with B3 ringing, then with B3 released on the & of 3; and B3 alone over E2, then over C3. Each note here stays clearly audible until its written end and then stops (a reading tone holds level; a plucked note fades only gently): an analytical sustain, so that held, tied, ringing and silent time can be told apart (a real string fades more).",
    "tempo": 60,
    "patterns": [
     {
@@ -447,7 +449,8 @@
        "B3",
        0.45
       ]
-     ]
+     ],
+     "sustain": true
     },
     {
      "key": "b-ring-release",
@@ -504,7 +507,8 @@
        "B3",
        0.5
       ]
-     ]
+     ],
+     "sustain": true
     },
     {
      "key": "b-over-bass",
@@ -537,13 +541,14 @@
        "B3",
        0.5
       ]
-     ]
+     ],
+     "sustain": true
     }
    ]
   },
   "middle": {
    "title": "The seed with and without the middle voice",
-   "desc": "Optional M-middle, open B3 attacked on the & of 1 and released at the & of 4: alone with a click; over B0; then B0 + M/R1 without and with B3.",
+   "desc": "Optional M-middle, open B3 attacked on the & of 1 and released at the & of 4: alone with a click; over B0; then B0 + M/R1 without and with B3. Each note here stays clearly audible until its written end and then stops (a reading tone holds level; a plucked note fades only gently): an analytical sustain, so that held, tied, ringing and silent time can be told apart (a real string fades more).",
    "tempo": 60,
    "patterns": [
     {
@@ -565,7 +570,8 @@
        "B3",
        0.38
       ]
-     ]
+     ],
+     "sustain": true
     },
     {
      "key": "b0-b3",
@@ -634,7 +640,8 @@
        "E2",
        0.42
       ]
-     ]
+     ],
+     "sustain": true
     },
     {
      "key": "seed",
@@ -727,7 +734,8 @@
        "F#4",
        0.6
       ]
-     ]
+     ],
+     "sustain": true
     },
     {
      "key": "seed-b3",
@@ -832,7 +840,8 @@
        "F#4",
        0.6
       ]
-     ]
+     ],
+     "sustain": true
     }
    ]
   }
@@ -922,5 +931,13 @@
     "anchor": "three-voices"
    }
   ]
+ },
+ "path": {
+  "optional": [
+   "cmaj7",
+   "middle",
+   "three-voices"
+  ],
+  "practiceFrom": "pillars"
  }
 }

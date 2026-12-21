@@ -100,7 +100,7 @@ def norm(s):
 def strip_md(line):
     line = re.sub(r'^#+ ', '', line)
     line = re.sub(r'^> ', '', line)
-    line = re.sub(r'^<summary>(.*)</summary>$', r'\1', line)
+    line = re.sub(r'^<summary>(?:Deeper study: )?(.*)</summary>$', r'\1', line)  # 'Deeper study:' renders as the panel kicker (CGTS-01H)
     # Private research-record links render as text plus an explicit note; every other link keeps its text.
     if line.startswith('![') or line.startswith('[[figure:'):
         return ''  # Markdown images and figure markers are checked separately as <img>/<figure> elements
@@ -283,7 +283,7 @@ for n, title, body in daily_days():
         report['failures'].append(f'practice {n} mismatch')
 pra = pages[SP + '/practice/read-all']
 lra = pages[SP + '/learn/read-all']
-report['learning'] = {}
+report['learning'] = {}  # checks exclude the collapsed Practice deep-link list (CGTS-01H F08)
 for n in PUBLISHED:
     lp = pages[f'{SP}/learn/lesson-{n:02d}']
     units = source_units(pandoc_to_md(LESSONS[n].split('\n', 3)[3]))
@@ -291,7 +291,7 @@ for n in PUBLISHED:
            'manual_missing': [u for u in units if u not in ra.plain][:5], 'learning_manual_missing': [u for u in units if u not in lra.plain][:5],
            'figures': lp.raw.count('class="cg-lfig"'), 'figures_meta': len(LMETA[n]['figures']),
            'stations': lp.raw.count('class="cg-listen"'), 'stations_meta': len(LMETA[n]['stations']),
-           'checks': lp.tags.get('details', 0) - 1, 'checks_src': len(re.findall(r'^<details>$', LESSONS[n], flags=re.M)),
+           'checks': lp.tags.get('details', 0) - 1 - lp.raw.count('class="cg-pair__more"'), 'checks_src': len(re.findall(r'^<details>$', LESSONS[n], flags=re.M)),
            'practice_link_top': 0 <= lp.raw.find(f'{SP}/practice/lesson-{n:02d}') < lp.raw.find('class="cg-ontoc"')}
     report['learning'][n] = rec
     if rec['missing'] or rec['manual_missing'] or rec['learning_manual_missing'] or rec['figures'] != rec['figures_meta'] \

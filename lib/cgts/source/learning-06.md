@@ -15,7 +15,7 @@ That makes this lesson a new kind of listening problem. You will need to keep a 
 - Why 3–2 and 2–3 are the same cycle started from different sides, and how the starting side changes what feels like the beginning.
 - Why the full clave is not the one-bar tresillo played twice, and what the two patterns do share.
 - How to read the clave in a short percussion-style transcription, echo it, and identify its orientation.
-- What "being in clave" means in its tradition, how Bodzsar's Rhythm Code relates to the clave, and how CGTS adapts the idea as a listening tool.
+- How Bodzsar's Rhythm Code relates to the clave, and, in an optional section, what "being in clave" means in its tradition and how CGTS adapts the idea as a listening tool.
 
 This Learning lesson pairs with **Practice 6**. Its main task is rhythmic and uses only body and voice: clap, tap and vocalize both orientations. A single open string is an optional next step. Nothing here asks you to combine the clave with the bass or the melody.
 
@@ -29,7 +29,7 @@ There is no rule that a musical pattern has to be one bar long. A melody can tak
 
 ### Extending the slot numbers
 
-In [Lesson 2](../day-02-textbook/lesson.md#r0) we numbered the eight eighth slots of a bar from 0 to 7, so that beats 1, 2, 3 and 4 are slots 0, 2, 4 and 6 and each "&" is an odd number. For a two-bar cycle we simply keep counting: the second bar's slots are 8 to 15. Beat 1 of the second bar is slot 8, its beat 2 is slot 10, its beat 3 is slot 12. You still *say* "1 & 2 & 3 & 4 &" in each bar; the numbers 0–15 are a filing system for writing positions down exactly.
+Recall the slot numbers 0–7 from [Lesson 2](../day-02-textbook/lesson.md#r0) (beats on the even slots). For a two-bar cycle we simply keep counting: the second bar's slots are 8 to 15. Beat 1 of the second bar is slot 8, its beat 2 is slot 10, its beat 3 is slot 12. You still *say* "1 & 2 & 3 & 4 &" in each bar; the numbers 0–15 are a filing system for writing positions down exactly.
 
 Lesson 2 also gave us *cyclic gaps*: the distance, in eighths, from each attack to the next, counting the last one round the end of the cycle back to the first. R0's gaps are 2 + 4 + 2 and, as [Lesson 5](../day-05-textbook/lesson.md#r1) showed, R1's are 3 + 3 + 2, each adding up to 8, the length of one bar. Today's gaps will add up to 16.
 
@@ -51,7 +51,7 @@ The third meaning is the deepest, and it is the reason the word is "key". Ethnom
 
 ### The son tradition
 
-The son clave takes its name from **son**, a Cuban genre of song and dance music. The Smithsonian glossary describes son as a highly syncretic genre of dance music created by musicians in eastern Cuba toward the end of the 1800s, reflecting a fusion of African and European elements in its form, lyrics and instrumentation, and notes that since first achieving national recognition in the 1920s it has become a powerful symbol of Afro-Hispanic cultural fusion and of Cuban nationalism. [Source note 1](#sources). From son and related Cuban styles the clave travelled into salsa, Latin jazz and many other kinds of music.
+The son clave takes its name from **son**, a Cuban genre of song and dance music. The Smithsonian glossary describes son as a highly syncretic genre of dance music created by musicians in eastern Cuba toward the end of the 1800s, reflecting a fusion of African and European elements in its form, lyrics and instrumentation, and notes that since first achieving national recognition in the 1920s it has become a powerful symbol of Afro-Hispanic cultural fusion and of Cuban nationalism. [Source note 1](#sources). From son and related Cuban styles the clave traveled into salsa, Latin jazz and many other kinds of music.
 
 That history matters for how we use the pattern. The son clave is not a generic exercise that happens to have a Spanish name: it is a central element of a living, African-diasporic musical practice with its own expert performers, repertoire and ways of hearing. CGTS borrows one relationship from it, a two-bar timeline, because that relationship teaches something we need. Our guitar music is not Cuban son and does not become son by using 3 + 3 + 2. [Source note 2](#sources).
 
@@ -61,7 +61,9 @@ There are other claves as well. The best known is the rumba clave, which differs
 
 *The Rhythm Code* by Tamas Bodzsar, whose onset grid Lessons 2 and 3 used and whose stop you met in [Lesson 5](../day-05-textbook/lesson.md#stop), grew out of the author's analysis of Cuban recordings and of how the different parts of an ensemble relate to a common rhythmic reference, as AMF's topic guide records. AMF's records of the book note several things that bear on today's lesson. On p. 49 Bodzsar explicitly distinguishes the fixed son clave pattern from his own wider Rhythm Code system. In pp. 47–57 he discusses rhythms with similar spacing in several musical traditions. On p. 57 he points out a proportional relationship inside the clave that we will look at in section 5. And in pp. 58–60 and p. 93 he explains that his motivation for the wider system was to understand the *other* positions in the two-bar span, where real parts place their attacks, rather than assume every part plays the same five attacks as the sticks. [Source note 3](#sources).
 
-That last point is the key to how the two ideas relate. The clave is one fixed pattern. The Rhythm Code is a way of describing *any* rhythm's placement against a two-bar reference, built on the **stop** from [Lesson 5](../day-05-textbook/lesson.md#stop) (an attack whose next eighth slot has no new attack in that voice, ringing or not). Bodzsar's fuller account of where parts tend to place their stops on each side of the two-bar span is a separate, later topic, which Lesson 9 takes up. Today we need only the literal clave and the fact that it is not the whole system.
+That last point is the key to how the two ideas relate. The clave is one fixed pattern. The Rhythm Code is a way of describing *any* rhythm's placement against a two-bar reference, built on the **stop** from [Lesson 5](../day-05-textbook/lesson.md#stop) (an attack whose next eighth slot has no new attack in that voice, ringing or not).
+
+The parts of this account that matter most for today have now been checked directly in the book (owner-verified against the supplied edition, CGTS-01G independent audit, 20 December 2026, §4). The stop definition just given, tied to the onset slot whatever the sound does afterwards, is the book's own (pp. 45–49). On pp. 93–98 Bodzsar describes the two-bar span through the relationship between its two-side and its three-side, sorts its positions into three classes by how often parts tend to place a stop there, and makes clear that this chart is not a literal clave: it describes tendencies across the whole span, not the five strokes of the sticks. That chart, and how to read it, is a separate, later topic, which Lesson 9 takes up. Today we need only the literal clave and the fact that it is not the whole system. The other claims in this section (the p. 49 distinction, the similar-spacing discussion, the p. 57 proportion and the motivation on p. 93) are still as AMF's records give them.
 
 ## 3. The two sides {#sides}
 
@@ -136,7 +138,14 @@ Orientation also changes what each side sounds like *in context*. In 3–2 the b
 
 A loop of clave strokes with nothing else around it is, in a sense, ambiguous: it is one circle, and nothing in the strokes themselves says where to enter it. What fixes the orientation in real music is everything else: where the song's phrases begin, where the melody and harmony change, and how the other parts are organized. In clave-based music a phrase can even start on the "other" side partway through a song, for instance after an odd number of bars, while the underlying timeline continues without a break. Practice 6 and Bodzsar (pp. 58–59, as recorded by AMF) both discuss this turning of a phrase against a continuing cycle. [Source note 3](#sources).
 
-The labels "3–2" and "2–3" are themselves a piece of musical vocabulary with a history. The Wikipedia article on clave states that the 3–2/2–3 concept and terminology were developed in New York in the 1940s by the Cuban-born Mario Bauzá, then music director of Machito and his Afro-Cubans, and records that not every musician accepted them: it quotes the Cuban conga player and bandleader Mongo Santamaría (via a 2008 book by Christopher Washburne) dismissing the labels with "In Cuba, we just play." These are second-hand reports, not sources we have checked ourselves. The labels are useful for teaching, and Practice 6 uses them, but they describe how a phrase lines up with the timeline rather than two different rhythms. [Source note 4](#sources).
+The labels "3–2" and "2–3" are useful for teaching, and Practice 6 uses them, but they describe how a phrase lines up with the timeline rather than two different rhythms.
+
+<details>
+<summary>Deeper study: where the labels 3–2 and 2–3 come from</summary>
+
+The labels "3–2" and "2–3" are themselves a piece of musical vocabulary with a history. The Wikipedia article on clave states that the 3–2/2–3 concept and terminology were developed in New York in the 1940s by the Cuban-born Mario Bauzá, then music director of Machito and his Afro-Cubans, and records that not every musician accepted them: it quotes the Cuban conga player and bandleader Mongo Santamaría (via a 2008 book by Christopher Washburne) dismissing the labels with "In Cuba, we just play." These are second-hand reports, not sources we have checked ourselves. [Source note 4](#sources).
+
+</details>
 
 ::: {.listen data-example="orientations"}
 :::
@@ -151,17 +160,20 @@ In Lesson 5 you met [R1](../day-05-textbook/lesson.md#r1), our name for the one-
 
 ![Three rows on a two-bar 4/4 grid of sixteen eighth slots. Tresillo (R1) repeated twice attacks slots 0, 3, 6, 8, 11 and 14, with gaps 3, 3, 2, 3, 3, 2. Son clave 3–2 attacks slots 0, 3, 6, 10 and 12, with gaps 3, 3, 4, 2, 4. The first bars are identical; in bar 2 the tresillo attacks 1, and of 2 and 4 while the clave attacks 2 and 3. The bottom row shows the clave's first, third and fifth attacks, slots 0, 6 and 12, with gaps 6, 6, 4.](figures/tresillo-clave.svg){#fig-tresillo-clave}
 
-**Read the figure.** In bar 1 the top two rows are identical. In bar 2 they share nothing. Tresillo twice keeps renewing itself: six attacks, every bar beginning on its downbeat, the gaps 3 3 2 | 3 3 2. The clave has five attacks; its second bar starts with *space* and places its two strokes in the middle of the bar. The tresillo's short gap of 2 sits at the end of each bar, from beat 4 to the next beat 1, so each bar runs straight into the next downbeat. In the clave the gap after beat 4 grows to 4, because the next downbeat is empty. A pattern that kept arriving on every beat 1 has become a pattern that withholds one.
+**Read the figure.** In bar 1 the top two rows are identical. In bar 2 they share nothing. Tresillo twice keeps renewing itself: six attacks, every bar beginning on its downbeat, the gaps 3 3 2 | 3 3 2. The clave has five attacks; its second bar starts with *space* and places its two strokes in the middle of the bar. The tresillo's short gap of 2 sits at the end of each bar, from beat 4 to the next beat 1, so each bar runs straight into the next downbeat. In the clave the gap after beat 4 grows to 4, because the next downbeat is empty. A pattern that kept arriving on every beat 1 has become a pattern that withholds one. This is also why orientation belongs only to the two-bar pattern: a one-bar pattern such as R1, repeated, has no intrinsic two-bar orientation, because every bar is the same and there is no "three-side first" or "two-side first" to choose. Orientation appears only when two different bars alternate.
 
 ### What they share: a proportion at two sizes
 
 The bottom row shows something Bodzsar points out on p. 57, as recorded by AMF. Take only the clave's first, third and fifth attacks: slots 0, 6 and 12. Their gaps round the sixteen-slot cycle are **6, 6 and 4**. That is the 3 + 3 + 2 proportion of the tresillo, doubled in size and stretched across two bars. [Source note 3](#sources). So the clave contains its own three-side's shape at a larger scale, one level up. This is an observation to hear, not a new pattern to memorize, and it does not mean every rhythm hides a copy of itself in this way.
 
-### A note on the word "tresillo"
+<details>
+<summary>Deeper study: what other writers mean by tresillo, and where the one-bar 3 + 3 + 2 is documented</summary>
 
 Sources do not use "tresillo" in exactly one way. CGTS, following Practice 5 and the Wikipedia article on clave, uses it for the three-attack 3 + 3 + 2 cell, the first three strokes of the son clave. The University of Puget Sound's open music-theory text shows the 3–2 son clave, points out that the rhythm under its first bar is 3 + 3 + 2, and reserves the name *tresillo* for the version written in sixteenth notes. [Source note 5](#sources). The underlying proportion is the same; the notated speed differs. When you meet the word elsewhere, check which version the writer means.
 
 [Lesson 5](../day-05-textbook/lesson.md#tresillo) also mentioned Mark J. Butler's analysis of electronic dance music. Read directly, his article discusses one-bar 3 + 3 + 2 patterns in electronic tracks and the debate, drawing on scholarship about African music, over whether such groupings are metrical. It does not mention the son clave, the tresillo or Cuban music. [Source note 6](#sources). That distinction is worth keeping: the one-bar 3 + 3 + 2 is documented in the dance-music research we draw on, while the *two-bar* timeline is specifically what we are learning from the Cuban tradition.
+
+</details>
 
 ::: {.listen data-example="tresillo-clave"}
 :::
@@ -259,7 +271,9 @@ The matching [Practice 6](../sprint-01-daily-lessons.md#day-06--son-clave--a-two
 
 Practice 6 also shows CG-13, an existing illustration of the two sides. Use its exact attack positions together with the tables here and in the Practice session.
 
-### Understanding check
+### Core checks
+
+These understanding checks retrieve what Practice 6 relies on. The further checks after them are optional.
 
 <details>
 <summary>1. Give the beats and the global slots (0–15) of the 3–2 son clave.</summary>
@@ -277,23 +291,25 @@ Practice 6 also shows CG-13, an existing illustration of the two sides. Use its 
 </details>
 
 <details>
-<summary>4. Why does the spoken group after beat 4 of the three-side become ta ka di mi in the full clave, when R1 alone ends with ta ka?</summary>
-<p>A group lasts from one attack to the next. In R1 the next attack is the following beat 1, two eighths later. In the clave the following beat 1 is empty (the two-side begins with space), so the next attack is beat 2, four eighths later.</p>
-</details>
-
-<details>
-<summary>5. Is son clave a three-against-two polyrhythm?</summary>
+<summary>4. Is son clave a three-against-two polyrhythm?</summary>
 <p>No. "Three" and "two" count the attacks in each side. Both bars are ordinary 4/4 bars with the same quarter pulse and the same eight eighth slots.</p>
 </details>
 
 <details>
-<summary>6. In a 2–3 phrase, what happens on the very first beat, and what keeps your place?</summary>
+<summary>5. In a 2–3 phrase, what happens on the very first beat, and what keeps your place?</summary>
 <p>Nothing sounds: the two-side's first attack is on beat 2. Your internal meter (the Lap Map, a foot tap, or the count) has to mark beat 1 in silence. Without it, the first clap is easily misheard as beat 1.</p>
 </details>
 
 <details>
-<summary>7. You hear a continuous clave loop with no click and no other instruments. Can you tell whether it is 3–2 or 2–3?</summary>
+<summary>6. You hear a continuous clave loop with no click and no other instruments. Can you tell whether it is 3–2 or 2–3?</summary>
 <p>Not from the strokes alone. The loop is one cycle and both orientations contain it. The orientation is fixed by a reference outside the pattern: where the bar and phrase begin, which in real music comes from the melody, harmony and other parts.</p>
+</details>
+
+### Further checks (optional)
+
+<details>
+<summary>7. Why does the spoken group after beat 4 of the three-side become ta ka di mi in the full clave, when R1 alone ends with ta ka?</summary>
+<p>A group lasts from one attack to the next. In R1 the next attack is the following beat 1, two eighths later. In the clave the following beat 1 is empty (the two-side begins with space), so the next attack is beat 2, four eighths later.</p>
 </details>
 
 <details>
@@ -306,6 +322,11 @@ Practice 6 also shows CG-13, an existing illustration of the two sides. Use its 
 <p>No. Crossed clave describes parts whose phrasing implies the opposite orientation. A plain quarter-note pulse does not imply either side. In CGTS, moreover, our familiar music does not have to follow the clave at all.</p>
 </details>
 
+<details>
+<summary>10. Does R1, repeated bar after bar, have a 3–2 or a 2–3 orientation?</summary>
+<p>Neither. Every bar of a repeated one-bar pattern is the same, so it has no intrinsic two-bar orientation: there is no side to start from. Orientation exists only when two different bars, such as the clave's three-side and two-side, alternate.</p>
+</details>
+
 **Reflection.** After clapping both orientations, describe what actually changed for you when you started on the two-side. Was it harder to find beat 1? Did the three-side start to feel like an arrival rather than a beginning? Did one orientation feel more natural, and can you say why? Notice, too, whether you could keep the quarter pulse going through the empty beats, or whether it tended to follow the claps.
 
 You are ready to continue when you can explain the two sides and clap or vocalize both orientations at a comfortable pace, revisiting as needed. You do not need to play the clave on the guitar, or combine it with anything, before moving on. In the next lesson we return to the familiar B0, M and M-home and build your first complete four-bar piece from them. The clave does not have to appear in it; what carries over is the habit you practiced today of hearing a phrase as a relationship between bars.
@@ -316,7 +337,7 @@ These are references for understanding and attribution, not additional required 
 
 1. **Smithsonian National Museum of American History —** [Latin jazz glossary](https://americanhistory.si.edu/explore/projects/smithsonian-jazz/collections-and-archives/latin-jazz/glossary), entries *Clave*, *Claves* and *Son*. The live page refused automated access when checked for this lesson (2026-12-20); its text was read from the [Internet Archive copy of 19 August 2026](https://web.archive.org/web/20260819182527/https://americanhistory.si.edu/explore/projects/smithsonian-jazz/collections-and-archives/latin-jazz/glossary). The lesson paraphrases the three entries (Clave, Claves, Son) and quotes only the phrase "five-note, bi-measure pattern"; "Cuban nationalism" and "highly syncretic" are the glossary's own words. A glossary is a starting point, not a history of the tradition.
 2. **CGTS adaptation and cultural framing —** [Practice 6](../sprint-01-daily-lessons.md#day-06--son-clave--a-two-bar-rhythmic-relationship), its Learn section and the optional reading *The role of clave in a musical ensemble*; the [v2.2 topic guide](../sprint-01-teaching-guide.md), chapter 5; [Rhythm Navigation](../../../../framework/rhythm-navigation.md) and the [Master Research & Design Plan](../../../../master-research-plan.md) (both son-clave orientations kept; Cuban-derived relationships preserved, not stripped out; clave not conflated with the Rhythm Code). The statement that CGTS music is not Cuban son, and the use of clave as a listening tool rather than a stylistic obligation, are our own positions.
-3. **Tamas Bodzsar —** *The Rhythm Code* (2022, owner-supplied edition): p. 49 (son clave distinguished from the Rhythm Code), pp. 47–57 (similar spacing in several traditions), p. 50 (*El Cuarto de Tula* by Buena Vista Social Club named as a 2–3 example), p. 57 (attacks 1, 3 and 5 of 3–2 spaced 6 + 6 + 4), pp. 58–59 (phrase turning and crossed clave), pp. 58–60 and 93 (motivation for the wider system). These locators are taken from AMF's records: Practice 6's two optional readings, the [v2.2 topic guide](../sprint-01-teaching-guide.md), chapter 5 and its source notes (which record a recheck of pp. 33–38, 45–60 and 93–95), the [musical-foundations research record](../../../../research/r1-musical-foundations.md), §2, and [syllabus v1.2](../sprint-01-establish.md#5-rhythm-code--source-and-practical-application), §5. The book was not reopened for this lesson. Bodzsar's fuller placement model is deliberately left to Lesson 9. If you listen to *El Cuarto de Tula*, no timestamp or transcription is supplied; listen for the two-bar organization rather than trying to identify every part.
+3. **Tamas Bodzsar —** *The Rhythm Code* (2022, owner-supplied edition): p. 49 (son clave distinguished from the Rhythm Code), pp. 47–57 (similar spacing in several traditions), p. 50 (*El Cuarto de Tula* by Buena Vista Social Club named as a 2–3 example), p. 57 (attacks 1, 3 and 5 of 3–2 spaced 6 + 6 + 4), pp. 58–59 (phrase turning and crossed clave), pp. 58–60 and 93 (motivation for the wider system). **Owner-verified** against the supplied edition (CGTS-01G independent audit, 20 December 2026, §4): pp. 45–49 (a stop is tied to an onset slot followed by no attack, regardless of sustain) and pp. 93–98, including the p. 94 diagram (the two-side/three-side relationship, three frequency classes, and a placement chart that is not a literal clave). No diagram is reproduced here. **Not rechecked:** the other claims in this note (the p. 49 distinction between son clave and the Rhythm Code, the similar-spacing discussion on pp. 47–57, the p. 50 example, the p. 57 proportion, the phrase-turning and crossed-clave discussion on pp. 58–59, and the motivation on p. 93), which are taken from AMF's records: Practice 6's two optional readings, the [v2.2 topic guide](../sprint-01-teaching-guide.md), chapter 5 and its source notes (which record a recheck of pp. 33–38, 45–60 and 93–95), the [musical-foundations research record](../../../../research/r1-musical-foundations.md), §2, and [syllabus v1.2](../sprint-01-establish.md#5-rhythm-code--source-and-practical-application), §5. The book was not reopened by the authors of this lesson. Bodzsar's fuller placement model is deliberately left to Lesson 9. If you listen to *El Cuarto de Tula*, no timestamp or transcription is supplied; listen for the two-bar organization rather than trying to identify every part.
 4. **General reference on clave —** Wikipedia, ["Clave (rhythm)"](https://en.wikipedia.org/wiki/Clave_%28rhythm%29), consulted 2026-12-20 (wikitext rechecked in review) for: the meanings of the word (key, clef, code, keystone); the terms key pattern, guide pattern and timeline; "in clave" and "out of clave"; Kevin Moore's *cruzado* shoe analogy (the article does not itself use the phrase "crossed clave"); the tresillo as the first three strokes; the development of the 3–2/2–3 concept and terminology by Mario Bauzá in New York in the 1940s (the article cites Bobby Sanabria quoted by Peñalosa 2009, p. 252); Mongo Santamaría's objection (cited there from Washburne, *Sounding Salsa*, 2008, p. 190); Emilio Grenet's "antecedent, strong … consequent, weak" (*Popular Cuban Music*, trans. R. Phillips, New York: Bourne, 1939); and the statement, cited to David Peñalosa, *The Clave Matrix: Afro-Cuban Rhythm: Its Principles and African Origins* (Bembe, 2009), p. 81, that the pattern need not be played for music to be in clave. All of these are secondary reports as the article presents them; Grenet's, Peñalosa's, Washburne's and Moore's books were not consulted. For depth, Peñalosa's book is the natural next step.
 5. **Robert Hutchinson —** [*Music Theory for the 21st-Century Classroom*](https://musictheory.pugetsound.edu/mt21c/ThreeTwoClave.html), University of Puget Sound, §14.6 "The 3–2 Son Clave", consulted 2026-12-20: notated 3–2 son clave, three attacks in the first measure and two in the second, 3 + 3 + 2 under the first bar, and *tresillo* used for the sixteenth-note version. The page mentions 2–3 only in passing and does not discuss cultural context.
 6. **Mark J. Butler —** ["Turning the Beat Around: Reinterpretation, Metrical Dissonance, and Asymmetry in Electronic Dance Music"](https://mtosmt.org/issues/mto.01.7.6/mto.01.7.6.butler.html), *Music Theory Online* 7.6 (December 2001), consulted 2026-12-20: ¶¶21–27, Example 4 (Everything But the Girl, "Compression") and note 39 discuss 3 + 3 + 2 patterns in EDM and, with reference to scholarship on African music, the metrical status of asymmetric groupings. The article does not mention clave, tresillo, Cuban or Latin music; it is cited here only for the one-bar grouping's presence in dance music, as in AMF's [research record](../../../../research/r1-musical-foundations.md).

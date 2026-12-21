@@ -38,7 +38,7 @@ In our music it helps to keep four layers apart, because they are easy to blur.
 | Felt home (tonic) | The pitch the ear treats as the point of rest | Repetition, low register, metric position, beginnings, endings and returns (Lesson 2) | E |
 | Reference chord | The chord we choose to measure a note against, which may or may not sound complete | A decision about the implied harmony, supported by what sounds | Em (E–G–B); C in the comparison |
 | Sounding notes | What is physically vibrating at this instant | Attacks, holds, releases and damping | For example E2 and G4 on beat 3 of M/R1 |
-| The moment | Duration, onset, accent, position in the phrase | Rhythm and performance | For example G4's long note across beat 3 |
+| The moment | Duration, onset, accent, position in the phrase | Rhythm and performance | For example G4 in M/R1, held three eighths across beat 3 |
 
 The first two are **references**: things the listener holds. The third is a **fact of vibration**. The fourth describes how a note is presented. [Lesson 3](../day-03-textbook/lesson.md#texture) already pointed out that no complete Em chord sounds at any instant of B0 + M/R0, and the syllabus agrees: the pedal and the melody *imply* an E-minor environment; do not claim a complete simultaneous Em or Em(add9) chord from every instant of the loop. A reference can include notes the music leaves out, and the sounding notes at a given moment can include notes the reference does not.
 
@@ -104,9 +104,9 @@ Practice 11 asks you to sing or play E4 as a held point above each chord. The st
 
 ### What it is, and where AMF's knowledge of it comes from
 
-*The Emotional Map of Melody* is a 2026 book by Tamas Bodzsar, the author of *The Rhythm Code*, whose definition of a stop you met in [Lesson 5](../day-05-textbook/lesson.md#stop). CGTS works from an owner-supplied private edition. The book itself is not available in the workspace where this lesson was written, so everything below comes from AMF's own records of it: the topic guide's chapter 6 and its source notes, AMF's musical-foundations research record (R1, §2), and Practice 11's readings. The research record says that the diagrams on p. 38 and pp. 58–60 were reopened during AMF's research reconciliation. The page references in this section are the ones those records give. [Source note 1](#sources).
+*The Emotional Map of Melody* is a 2026 book by Tamas Bodzsar, the author of *The Rhythm Code*, whose definition of a stop you met in [Lesson 5](../day-05-textbook/lesson.md#stop). CGTS works from an owner-supplied private edition. The owner has checked selected passages directly against that edition (CGTS-01G independent audit, 20 December 2026, §4): pp. 27–39, 57–61 and 94–97, including the diagrams on pp. 39, 58 and 60. That check confirms the points this lesson relies on most: the axis DO SO MI, LA, RE TI FA with LA central; relative-major solmization kept in minor; the four numbered categories crossed with a chord-tone axis; rhythm as an additional dimension; and the deliberate choice of important notes, especially at chord changes and including notes outside the chord, before the line around them is elaborated. Further details come from AMF's records (the topic guide's chapter 6, the musical-foundations research record R1 §2, and Practice 11's readings) and are labeled as such. [Source note 1](#sources).
 
-As AMF's records describe it, the book addresses a question every melodist meets: why does the same melody note feel different in different places? Its answer has three parts. A note has a relationship to the **key**, and a relationship to the **current chord**; the book places these two on a visual map. It treats **rhythm** as a further dimension. And it uses this map practically, as a way to choose important melodic notes on purpose. [Lesson 4](../day-04-textbook/lesson.md#roles) used only the first idea, that the two relationships exist. Today we look at how the book actually measures the first one, because that is where its method is most distinctive and where CGTS must be most careful.
+As the verified passages and AMF's records describe it, the book addresses a question every melodist meets: why does the same melody note feel different in different places? Its answer has three parts. A note has a relationship to the **key**, and a relationship to the **current chord**; the book places these two on a visual map. It treats **rhythm** as a further dimension. And it uses this map practically, as a way to choose important melodic notes on purpose. [Lesson 4](../day-04-textbook/lesson.md#roles) used only the first idea, that the two relationships exist. Today we look at how the book actually measures the first one, because that is where its method is most distinctive and where CGTS must be most careful.
 
 ### Relative-major solmization
 
@@ -122,7 +122,14 @@ Our collection is the one [Lesson 2](../day-02-textbook/lesson.md#home) numbered
 
 So the syllables are names for the G-major numbers. G is DO. Our home, E, is LA.
 
-This is not the only way to sing minor. Teachers of movable solfège disagree about it: some keep the relative-major syllables and call the minor tonic LA (often called a *la-based* minor), others rename the minor tonic DO so that the home always has the same syllable. The two conventions answer different questions. Bodzsar's map, as AMF's records describe it, uses the first, and the axis below is written in that convention. [Source note 4](#sources).
+Bodzsar keeps these relative-major syllables in minor (owner-verified), so the axis below is written in that convention.
+
+<details>
+<summary>Deeper study: la-based and do-based minor</summary>
+
+This is not the only way to sing minor. Teachers of movable solfège disagree about it: some keep the relative-major syllables and call the minor tonic LA (often called a *la-based* minor), others rename the minor tonic DO so that the home always has the same syllable. The two conventions answer different questions: the first keeps one name per position in the collection, the second keeps one name for whatever is home. Bodzsar's map uses the first. [Source note 4](#sources).
+
+</details>
 
 ### The stability axis
 
@@ -133,11 +140,11 @@ Bodzsar then orders the seven syllables along a horizontal axis that runs from a
 | Pitch in our collection | G | D | B | E | A | F♯ | C |
 | Degree from E | ♭3 | ♭7 | 5 | 1 | 4 | 2 | ♭6 |
 
-AMF's research record, which reopened the p. 38 diagram, states that LA is explicitly the central position, with three labels on either side, and warns against silently forcing LA into one side. The three syllables on the more stable side, DO, SO and MI, are the pitch classes of the relative-major triad, G–B–D. Practice 11 shows the axis as its figure S01-AXIS. Our records preserve the order; they do not preserve the book's full argument for why the less stable side runs RE, TI, FA in that sequence, and we do not reconstruct one.
+The owner's check of the source's axis diagram confirms that LA is the central position, with three labels on either side, and AMF's research record warns against silently forcing LA into one side. The three syllables on the more stable side, DO, SO and MI, are the pitch classes of the relative-major triad, G–B–D. Practice 11 shows the axis as its figure S01-AXIS. Our records preserve the order; they do not preserve the book's full argument for why the less stable side runs RE, TI, FA in that sequence, and we do not reconstruct one.
 
 ### The claim about minor, and the tension it creates
 
-The important point for us is what the source says about minor keys. According to Practice 11's reading on the axis, Bodzsar argues on pp. 37–39 that this ordering persists even when LA is the minor tonal center, or when another degree acts as a modal center. AMF's research record calls this an assertion of the source and asks that it be treated as a heuristic to test by listening, not as a validated perceptual law.
+The important point for us is what the source says about minor keys. Bodzsar keeps the relative-major labels in minor (owner-verified), and, according to Practice 11's reading on the axis, argues on pp. 37–39 that the ordering persists even when LA is the minor tonal center, or when another degree acts as a modal center. AMF's research record calls this an assertion of the source and asks that it be treated as a heuristic to test by listening, not as a validated perceptual law. Keep two things apart: the source's **stability model** (the axis, in which LA is central) and CGTS's **heard-tonic interpretation** (in our music LA = E is the felt home). The second is our reading of our music, not a claim the book makes about it.
 
 That creates a real tension with our music. Our home is E. In a phrase that has strongly established E as home, you may well hear E as the most settled note there is, more settled than G or D. The source axis puts E in the middle, not at the stable end. Practice 11 is clear that this is not an error in your listening: the source provides one framework for thinking about note qualities, while the actual tonal center, harmony and phrasing are also perceptually important.
 
@@ -154,7 +161,12 @@ So CGTS keeps both, side by side, and uses each for what it measures:
 - **The relative-major syllable** tells you where a note sits in the collection's own major-scale structure, and where Bodzsar's model places it on his stability axis. It does not change when the felt home changes, as long as the collection stays the same.
 - **The E-relative degree** tells you where the note sits relative to the home you are actually hearing. It changes if the home changes.
 
+<details>
+<summary>Deeper study: the two-context listening test with G2</summary>
+
 Practice 11's reading on the axis gives a listening test that shows why both are useful. Over the familiar E pedal, sing or play E4, G4 and B3 one at a time and return to the low E. Then establish G as a reference with G2 (string 6, fret 3) and compare the same three pitches. The syllables do not change: E is LA, G is DO, B is MI in both. The degrees do: E goes from 1 to 6 and G from ♭3 to 1. Notice how much context you need before you actually hear G as the center; the reading warns that one G bass note does not necessarily establish G major. That demonstration is optional and separate from our music, which keeps E as home.
+
+</details>
 
 The deeper reason to keep both is that they are two different predictions. Where the syllable and the degree agree, you can expect a fairly consistent impression. Where they pull apart, as they do for E itself, the disagreement becomes a precise listening question. Practice 11 puts it simply: compare the source labels and your hearing rather than force an answer.
 
@@ -166,7 +178,7 @@ The book attaches qualitative descriptions to its regions: as our topic guide re
 
 ### Crossing the axis with the chord
 
-Bodzsar's second coordinate is the one Lesson 4 introduced: is the note a member of the chosen chord? The source crosses the two. Its stability axis runs horizontally; membership in the chosen chord divides each side into two. The result, according to AMF's records of pp. 58–60, is four numbered regions:
+Bodzsar's second coordinate is the one Lesson 4 introduced: is the note a member of the chosen chord? The source crosses the two. Its stability axis runs horizontally; membership in the chosen chord divides each side into two. The result is four numbered regions (the category numbers and the chord-tone axis are owner-verified, pp. 57–61 with the diagrams on pp. 58 and 60):
 
 | Source region | Side of the axis | Relation to the reference triad | Practice 11's example |
 |---|---|---|---|
@@ -177,9 +189,21 @@ Bodzsar's second coordinate is the one Lesson 4 introduced: is the note a member
 
 LA, at the center of the axis, belongs to none of the four. Practice 11 and AMF's research record are both explicit: do not force E into a region just to complete the chart.
 
-![Seven columns in the order of Bodzsar's relative-major axis: DO = G (flat 3 from E), SO = D (flat 7), MI = B (5), LA = E (1) in the center, RE = A (4), TI = F sharp (2), FA = C (flat 6). Two panels sort the seven pitch classes into rows: member of the reference triad, or outside it. Over Em: G, B and E are members; D, A, F sharp and C are outside. Over C: G, E and C are members; D, B, A and F sharp are outside. Region 1 is more stable side and member, 2 more stable side and outside, 3 less stable side and member, 4 less stable side and outside. The center column belongs to no region.](figures/map.svg){#fig-map}
+![Seven columns in the order of Bodzsar's relative-major axis, left to right: DO = G (flat 3 from E), SO = D (flat 7), MI = B (5), then LA = E (1) in the center, then RE = A (4), TI = F sharp (2), FA = C (flat 6). The left three are bracketed as the source's more stable side, the right three as its less stable side. Two panels, one per triad, each with a member row above an outside row; region 1 is left side and member, region 2 left side and outside, region 3 right side and member, region 4 right side and outside, and the center column belongs to no region. Over Em: region 1 holds G and B; region 2 holds D; region 3 is empty; region 4 holds A, F sharp and C; E is a member in the center. Over C: region 1 holds G; region 2 holds D and B; region 3 holds C; region 4 holds A and F sharp; E is again a member in the center. Between the panels B moves down from region 1 to region 2 and C moves up from region 4 to region 3; nothing changes column.](figures/map.svg){#fig-map}
 
 **Read the figure.** This is our own layout, not the book's diagram. The columns are the axis, in the source's order, with each column's syllable, pitch class and degree from E printed once at the top; the columns never move. Each panel answers one question: which of the seven pitch classes are members of the triad named in that panel? A filled circle is a member; an outlined circle is not. Compare the two panels column by column. G stays in region 1 and E stays in the center, because both are members of both triads. B drops from region 1 to region 2: it belongs to Em but not to C. C rises from region 4 to region 3: it is outside Em but is the root of C. Nothing about the columns changed. Only the chord did.
+
+Here is the whole figure in words, region by region, including the right half and the lower right corner that a narrow screen may cut off:
+
+| Region | Side, row | Over Em (E–G–B) | Over C (C–E–G) |
+|---|---|---|---|
+| 1 | more stable, member | G, B | G |
+| 2 | more stable, outside | D | D, B |
+| center | LA, no region | E (member) | E (member) |
+| 3 | less stable, member | none | C |
+| 4 | less stable, outside | A, F♯, C | A, F♯ |
+
+Read the right half down the columns: A and F♯ stay in region 4 under both chords, because neither belongs to Em or to C; region 3 is empty over Em, because no note of the less stable side belongs to Em; and C is the only note that crosses into region 3, as the root of C.
 
 That is the map's central lesson, and it is the same lesson as section 2 seen from above. The first coordinate (the column) is fixed by the collection. The second (the row) is fixed by the chord. Change the chord and notes move between rows without moving between columns.
 
@@ -199,34 +223,61 @@ One refinement matters for section 6. The regions are defined against a **refere
 
 ### Not every note carries equal weight
 
-A map that gives every note two coordinates could tempt you to analyze every attack. Bodzsar's own method does the opposite. As AMF's records describe it, his discussion of important notes (pp. 27–30) singles out starts, endings, long notes, repeated static notes and notes associated with chord changes as more perceptually significant than brief connecting notes. A **pillar note** is such a salient target: a note that matters in the phrase because of its duration, accent, position or repetition. It is close to what [Lesson 4](../day-04-textbook/lesson.md#paths) called a structural note; the pillar name is the source's, and it carries the source's further idea of choosing such notes on purpose. Practice 11 adds that G or F♯ can be pillars too, not only the home pitch.
+A map that gives every note two coordinates could tempt you to analyze every attack. Bodzsar's own method does the opposite. In the passages the owner has verified, the source treats some notes as more important than others and singles out, in particular, notes at chord changes; AMF's records of its discussion of important notes (pp. 27–30) add starts, endings, long notes and repeated static notes, all more perceptually significant than brief connecting notes. A **pillar note** is such a salient target: a note that matters in the phrase because of its duration, accent, position or repetition. It is close to what [Lesson 4](../day-04-textbook/lesson.md#paths) called a structural note; the pillar name is the source's, and it carries the source's further idea of choosing such notes on purpose. Practice 11 adds that G or F♯ can be pillars too, not only the home pitch.
 
-His later practical approach (pp. 91–97 in Practice 11 and the topic guide; AMF's research record lists pp. 94–97 within its range) turns this into a compositional method. You choose the important melodic destinations first, deliberately, including notes outside the chord, and then fill the space around them. The records note that the source treats this as a way to create deliberate melodic variety, not as an automatic guarantee of quality.
+### The source's procedure: pillars first, then the line
 
-### How a pillar works
+The owner-verified passages (pp. 27–39 and 94–97) show that pillars are a working order, not just a definition: important notes, especially at chord changes, are chosen deliberately, including notes outside the chord, and the line is elaborated around them afterward. Set out as three steps (the numbering is ours, not the book's):
 
-The two coordinates describe what a note *is* relative to home and chord. Pillar status describes how much the listener *weighs* it. Put together, they tell you where a note's context will be most audible. A non-triad F♯ in a quick passing figure is a connection; the same F♯ held at the end of a phrase is a statement about where the phrase stopped.
+1. **Notice the moments of change.** Where the chord changes, every note's row on the map is re-measured (section 4), so a melody note placed there is heard against new support. These are the moments the source singles out.
+2. **Choose the important destination there, deliberately.** It may be a chord tone. It may equally be a note outside the new chord: the source includes non-chord-tone pillars as a deliberate choice, not as an accident to be corrected.
+3. **Only then build the line** around the chosen pillars: the approach to each one and the motion away from it.
 
-Our motif already has three candidate pillar positions, the opening, the long note and the ending, each made salient in a different way (the ending has two versions):
+Why work in that order? Our reading of the method: because the most exposed notes of a melody are then decisions rather than by-products of whatever the fingers did between them. AMF's records add that the source presents this as a way to create deliberate melodic variety, not as an automatic guarantee of quality.
 
-| Note in M/R1 | What makes it salient | Syllable | Degree from E | Over Em |
-|---|---|---|---|---|
-| E4 on beat 1 | position (first note, beat 1), repetition every bar | LA | 1 | root (center, no region) |
-| G4 on the & of 2 | the longest note, held across beat 3 | DO | ♭3 | third (region 1) |
-| F♯4 on beat 4 (M) | ending, last note before the seam | TI | 2 | outside (region 4) |
-| E4 on beat 4 (M-home) | ending, and return to the opening pitch | LA | 1 | root (center, no region) |
+### What changes in our fixed-Em loop
+
+Our music has no chord changes. Em is the reference triad of every bar, so the source's main cue, the moment of a new chord, never occurs in the loop. Our candidate pillars are made salient by the other cues instead: position, duration, repetition and the seam. The seam is the nearest thing we have to a moment of change, but it is a return to the bar's beginning, not a new chord. So CGTS adapts the procedure to the one decision our loop offers: choose the ending pillar first (F♯ or E) and keep the rest of the motif fixed. Applying the full procedure to real chord changes belongs to later work, when the backdrop itself changes.
+
+Here are the candidates in M/R1, with their exact lengths from the R1 grid (slots 0, 3 and 6 of eight eighth-note slots; each note lasts until the next attack, across the seam for the last one):
+
+| Note in M/R1 | Onset and length | What makes it salient | Syllable | Degree from E | Over Em |
+|---|---|---|---|---|---|
+| E4 on beat 1 | slot 0, three eighths, held across beat 2 | first note, on beat 1, repeated every bar; joint-longest | LA | 1 | root (center, no region) |
+| G4 on the & of 2 | slot 3, three eighths, held across beat 3 | joint-longest with E4; begins off the beat and is held through beat 3 | DO | ♭3 | third (region 1) |
+| F♯4 on beat 4 (M) | slot 6, two eighths, to the seam | ending, last note before the seam | TI | 2 | outside (region 4) |
+| E4 on beat 4 (M-home) | slot 6, two eighths, to the seam | ending, and return to the opening pitch | LA | 1 | root (center, no region) |
+
+Notice the second row carefully. G4 is not the longest note of M/R1: it shares that length with the opening E4, three eighths each. What G4 has that E4 does not is placement: it begins on the & of 2 and is still sounding when beat 3 arrives. Whether that makes G4 seem longer or more prominent than E4 to you is a listening question.
+
+### Rhythm can raise or lower a pillar
+
+The source recognizes rhythm as an additional dimension of melody (owner-verified). Duration and placement can change how strongly a pillar is perceived without changing either of its coordinates. You have already met the evidence. In [Lesson 5](../day-05-textbook/lesson.md#placement), moving one onset turned R0 into R1: in M/R0, G4 starts on beat 2 and lasts four eighths, the single longest note of the bar; in M/R1 it starts on the & of 2 and lasts three, the same length as E4. Same pitches, same coordinates, different weights. [Lesson 8](../day-08-textbook/lesson.md#orders) showed that an established pattern sets an expectation, so a change of placement is heard against it. [Lesson 9](../day-09-textbook/lesson.md#accents) separated attacks, durations and accents: an accent adds weight without moving a note. And the next lesson, *Presence, space and return*, looks at a further way to make a moment salient: withdrawing a voice so that its return is noticed.
 
 ### The ending comparison in two coordinates
 
 This gives us a precise description of the core comparison of Practice 11, which you first met in [Lesson 4](../day-04-textbook/lesson.md#answer). M and M-home share every attack and their first two notes. Only the last pillar changes. M ends on a region-4 note: less stable side of the source axis, outside the reference triad, a whole step above home. M-home ends on the central LA, which is also our home and the triad's root. [Lesson 7](../day-07-textbook/lesson.md#loop-close) used the first to keep a loop circling and the second to close a piece.
 
-What the map does not tell you is how either ending feels. Lesson 4 described the F♯ ending as open and the E ending as closed, structurally; the map adds that the open ending is the one whose two coordinates both point away from rest. Whether you hear that as suspension, brightness, longing or simply color is yours to observe. Practice 11 also suggests changing only how much time you give the important note, keeping the opening E–G, and listening again: duration and emphasis can make a pitch important regardless of whether it belongs to the chord.
+What the map does not tell you is how either ending feels. Lesson 4 described the F♯ ending as open and the E ending as closed, structurally; the map adds that the open ending is the one whose two coordinates both point away from the source's stable side and from triad membership. That predicts a less settled ending, but a prediction is a hypothesis, not a fact about your ear. Whether you hear suspension, brightness, longing or simply color is yours to observe. Practice 11 also suggests changing only how much time you give the important note, keeping the opening E–G, and listening again: duration and emphasis can make a pitch important regardless of whether it belongs to the chord.
 
 ### Choosing a pillar first
 
-The source's method reverses the usual order of composing. Instead of writing notes and then noticing which ones stand out, decide first what the important moment should do. Should the last event of the bar arrive, or leave room for the next cycle? Then pick the pitch whose two coordinates match the intention: E for arrival, F♯ for continuation, in our first reading of the map. If your ear prefers the opposite in a particular texture, Practice 11's reading tells you to use that observation. The point is to make the choice intentional, not to prescribe the result.
+In our loop the source's procedure reduces to one decision, made before anything else: what should the ending do? Instead of playing the bar and then noticing which note stands out, decide first. Should the last event of the bar arrive, or leave room for the next cycle? Then pick the pitch whose two coordinates match the intention. A reasonable first hypothesis from the map is E for arrival and F♯ for continuation. If your ear prefers the opposite in a particular texture, Practice 11's reading tells you to use that observation. The point is to make the choice intentional, not to prescribe the result.
 
-Practice 11's pillar reading also previews something the source treats later (pp. 99–108): four behaviors of a melody note at a chord change, such as landing on a chord tone and staying, or moving from a non-chord tone to a chord tone. These belong to Phase 02, and they are not the same as the four regions. Our loop's F♯ moving to the next bar's E resembles one of them, but there is no chord change in our fixed-harmony loop, so the reading warns against giving it that label.
+::: {.recall #recall-two-coordinates title="Two coordinates and a pillar"}
+**To make it:** pick the moment that should matter (an ending, a held note, a change) → choose its column (syllable on the DO–SO–MI–LA–RE–TI–FA axis, plus its degree from E) and its row (member of the reference chord or outside) → give it weight with duration or placement.
+
+**To hear it:** notice which note stands out (first, last, long, off the beat) → name its degree from E and its syllable → ask whether it belongs to the reference chord.
+
+*Expectation, not law:* the region predicts a quality to listen for, such as arrival or openness; your ear tests the prediction.
+:::
+
+<details>
+<summary>Deeper study: four behaviors at a chord change (a Phase 02 preview)</summary>
+
+Practice 11's pillar reading also previews something the source treats later (pp. 99–108, as AMF records it; not part of the owner's check): four behaviors of a melody note at a chord change, such as landing on a chord tone and staying, or moving from a non-chord tone to a chord tone. These belong to Phase 02, and they are not the same as the four regions. Our loop's F♯ moving to the next bar's E resembles one of them, but there is no chord change in our fixed-harmony loop, so the reading warns against giving it that label.
+
+</details>
 
 ### Hear the endings and the contexts
 
@@ -235,7 +286,9 @@ The station gathers this lesson's core listening. The first two examples are M/R
 ::: {.listen data-example="contexts"}
 :::
 
-**Listening questions.** In the first two examples, which ending makes you expect the next bar more strongly? In the held-E example, does the E seem to change when C arrives, even though it is not replayed? If you play the optional four-region example, compare the two F♯ bars: same pitch, opposite rows of the map. Which difference is larger to your ear, the change of row or the change of column? There is no correct answer. The facts are the pitch, the chord and the duration; the impression is yours.
+**Listening questions.** In the first two examples, which ending makes you expect the next bar more strongly? In the held-E example, does the E seem to change when C arrives, even though it is not replayed? If you play the optional four-region example, compare the two F♯ bars (the third and the fourth) and sort the facts first. What stayed? The pitch, F♯4; the syllable, TI; the degree from E, 2; and so the column. What changed? The support, D against Em, and with it the row: a member of D (region 3), outside Em (region 4). Then ask whether F♯4 sounds different to you over the two supports, and describe the difference before naming a feeling; any feeling you name is a hypothesis about this sound, not a property of region 3 or 4.
+
+That pair changes the row and holds the column. To hear a column change with the chord held, keep one support and change the note. Over the D support of the third bar (D3 and A3, open string 4 and string 3 fret 2, plucked or simply imagined), sing D (SO, the more stable side, the root of D: region 1) and then F♯ (TI, the less stable side, the third of D: region 3). Both are members of D; the chord and the row stay; only the column and the side change. This is an optional sung comparison, not a new grip. (The first and fourth bars, G4 and F♯4 over Em, change both column and row at once, so they cannot tell you which coordinate made the difference.)
 
 ## 6. Optional: Em and Cmaj7, the same upper notes over a new bass {#cmaj7}
 
@@ -243,7 +296,7 @@ This section describes an **optional listening comparison**, exactly as the syll
 
 ### A different way to change the harmony
 
-In Lesson 4's Em/G → C/G, the harmony changed because one upper voice moved: B up to C. There is a second way to change harmony, and this comparison isolates it: keep the upper notes exactly where they are and change the bass. Practice 11, following Brian Callipari, calls a familiar pitch collection supported by another bass or chord an **upper structure**. AMF's records note that the example of Em contained within Cmaj7 appears in both of his books (*Illustrated Music from Scratch*, p. 153; *Magic Glue for Guitar Players*, p. 65). [Source note 2](#sources).
+In Lesson 4's Em/G → C/G, the harmony changed because one upper voice moved: B up to C. There is a second way to change harmony, and this comparison isolates it: keep the upper notes exactly where they are and change the bass. Practice 11, following Brian Callipari, calls a familiar pitch collection supported by another bass or chord an **upper structure**. An E-minor upper triad over C, yielding Cmaj7, is owner-verified in *Magic Glue for Guitar Players* (the owner's check includes pp. 65–67, where AMF's records place upper structures; Practice 11 gives p. 65); AMF's records also place the example in *Illustrated Music from Scratch* (p. 153, not rechecked). [Source note 2](#sources).
 
 A **seventh chord** is a triad with a fourth note added a seventh above the root. **Cmaj7** is C–E–G–B: the C major triad plus B, a **major seventh** (eleven semitones) above C. Its upper three notes, E–G–B, are exactly the Em triad.
 
@@ -273,7 +326,7 @@ Follow B3 through the comparison: section 1's worked example, now on the strings
 
 ### Triad or seventh chord: the sustain decides
 
-There is a guitar-specific twist. B3 is an open string. As [Lesson 10](../day-10-textbook/lesson.md#resonance) showed for E2, an open string keeps sounding until something touches it. So over C3, whether you hear a C major triad or a Cmaj7 can be decided not by your left-hand shape but by whether B3 is still ringing. Keep B ringing, and C–E–G–B sounds: a seventh chord. Release it, and C–E–G remains: the triad. Practice 11 says exactly this: keeping or releasing B changes the sonority.
+There is a guitar-specific twist. B3 is an open string. As [Lesson 10](../day-10-textbook/lesson.md#resonance) showed for E2, an open string keeps sounding, fading gradually, until it dies away or something touches it. So over C3, whether you hear a C major triad or a Cmaj7 can be decided not by your left-hand shape but by whether B3 is still ringing. Keep B ringing, and C–E–G–B sounds: a seventh chord. Release it, and C–E–G remains: the triad. Practice 11 says exactly this: keeping or releasing B changes the sonority.
 
 The same reasoning explains why m8M is not a complete name for this comparison. The directed chord code describes the move between two triads: Em → C is m8M whatever the voicing. It does not describe the four-note Cmaj7 color, and it does not know whether B is still sounding. The code tells you the root moved from E to C and the quality from minor to major; the voicing and the sustain tell you the rest.
 
@@ -349,7 +402,7 @@ Two limits apply throughout. **Do not combine the middle voice with B1** in Spri
 
 ### Three responsibilities
 
-[Lesson 1](../day-01-textbook/lesson.md#alter) introduced three voice responsibilities: **trance** (continuity), **color** (atmosphere) and **engagement** (attention). With a middle voice there are, for the first time, three lines to share them. One natural allocation is the obvious one: B0 carries continuity, M carries identity and engagement, and B3 adds color. But [Lesson 3](../day-03-textbook/lesson.md#texture) insisted that roles are not attached to registers, and our voice-roles framework lists a different allocation among its starting examples: the upper voice carries trance as a fixed high refrain, the middle line carries engagement by answering it, and the low voice supplies color as resonances come and go. After several repetitions the B3 itself becomes familiar, and its absence in a bar could become the thing a listener notices. That possibility belongs to the next lesson.
+This optional section looks at the three-voice texture that the optional middle voice of section 7 creates; skip it on a first pass if you are not using B3. [Lesson 1](../day-01-textbook/lesson.md#alter) introduced three voice responsibilities: **trance** (continuity), **color** (atmosphere) and **engagement** (attention). With a middle voice there are, for the first time, three lines to share them. One natural allocation is the obvious one: B0 carries continuity, M carries identity and engagement, and B3 adds color. But [Lesson 3](../day-03-textbook/lesson.md#texture) insisted that roles are not attached to registers, and our voice-roles framework lists a different allocation among its starting examples: the upper voice carries trance as a fixed high refrain, the middle line carries engagement by answering it, and the low voice supplies color as resonances come and go. After several repetitions the B3 itself becomes familiar, and its absence in a bar could become the thing a listener notices. That possibility belongs to the next lesson.
 
 ### Internal voices, and the isolation test
 
@@ -380,7 +433,7 @@ The matching [Practice 11](../sprint-01-daily-lessons.md#day-11--harmonic-contex
 
 Practice 11's readiness line is modest on purpose: hear one meaningful difference between endings or contexts, and hear the core Em/C upper-triad relationship, sequential or sung. The Cmaj7 bass voicing and the middle voice remain optional.
 
-### Understanding check
+### Core checks
 
 <details>
 <summary>1. Name the two questions Practice 11 asks of an important note, and answer them for E4 over a C major triad.</summary>
@@ -403,38 +456,50 @@ Practice 11's readiness line is modest on purpose: hear one meaningful differenc
 </details>
 
 <details>
-<summary>5. Write the source axis in order with our pitches. Where is E, and what should you not do with it?</summary>
-<p>DO G, SO D, MI B, LA E, RE A, TI F♯, FA C. E (LA) is at the center, with three labels on either side. Do not force it into the more stable or less stable side, or into one of the four regions, to complete the chart.</p>
-</details>
-
-<details>
-<summary>6. Why does CGTS keep both the source syllable and the E-relative degree?</summary>
-<p>They measure different things. The syllable places a note in the collection's relative-major structure and on the source's stability axis; it stays the same if the heard home changes. The degree measures from the home we actually hear, E. Rewriting the axis around E would misrepresent the source; dropping the degrees would hide our tonic. Where the two disagree, as for E itself, the disagreement is a listening question.</p>
-</details>
-
-<details>
-<summary>7. Place each in a source region: G over Em; B over a C triad; F♯ over D major; F♯ over Em.</summary>
+<summary>5. Place each in a source region: G over Em; B over a C triad; F♯ over D major; F♯ over Em.</summary>
 <p>G over Em: region 1 (more stable side, member). B over C: region 2 (more stable side, outside the triad). F♯ over D: region 3 (less stable side, member, the major third). F♯ over Em: region 4 (less stable side, outside, the second or ninth color).</p>
 </details>
 
 <details>
-<summary>8. Describe the M and M-home endings in both coordinates. Does that tell you how they feel?</summary>
+<summary>6. Describe the M and M-home endings in both coordinates. Does that tell you how they feel?</summary>
 <p>M ends on F♯4: TI, degree 2, outside the Em triad, region 4. M-home ends on E4: LA, degree 1, the triad's root, at the center of the axis. The coordinates describe the structure; how either ending feels is a listening observation, not a fixed emotion.</p>
 </details>
 
 <details>
-<summary>9. Over C3 in the optional voicing, B3 rings, then is released. What sounds before and after?</summary>
+<summary>7. In M/R1, which notes are the longest, how long are they, and which beats do they cross?</summary>
+<p>E4 and G4, three eighths each (E4 from slot 0, G4 from slot 3); neither is longer than the other. E4 is held across beat 2 and G4 across beat 3. F♯4 (or the M-home E4) lasts two eighths, to the seam. In M/R0, by contrast, G4 lasts four eighths and is the single longest note.</p>
+</details>
+
+### Further checks (optional)
+
+<details>
+<summary>8. Write the source axis in order with our pitches. Where is E, and what should you not do with it?</summary>
+<p>DO G, SO D, MI B, LA E, RE A, TI F♯, FA C. E (LA) is at the center, with three labels on either side. Do not force it into the more stable or less stable side, or into one of the four regions, to complete the chart.</p>
+</details>
+
+<details>
+<summary>9. Why does CGTS keep both the source syllable and the E-relative degree?</summary>
+<p>They measure different things. The syllable places a note in the collection's relative-major structure and on the source's stability axis; it stays the same if the heard home changes. The degree measures from the home we actually hear, E. Rewriting the axis around E would misrepresent the source; dropping the degrees would hide our tonic. Where the two disagree, as for E itself, the disagreement is a listening question.</p>
+</details>
+
+<details>
+<summary>10. Over C3 in the optional voicing, B3 rings, then is released. What sounds before and after?</summary>
 <p>Before: C3, E3, G3, B3, which is Cmaj7, with B as the major seventh and a chord member. After: C3, E3, G3, the C major triad. B is outside that triad. On the open string, the right hand's release, not the left-hand shape, decides which one you hear.</p>
 </details>
 
 <details>
-<summary>10. Give M-middle exactly. Why is it released at the &amp; of 4?</summary>
+<summary>11. Give M-middle exactly. Why is it released at the &amp; of 4?</summary>
 <p>Open B3 on string 2, right-hand i, attacked on the &amp; of 1 (slot 1), allowed to ring until the &amp; of 4 (slot 7), then released by touching the string, for example with i. The release leaves a seam: the bar ends and the next one begins with two voices. It is optional, practiced alone first, then over B0, and never combined with B1 in this sprint.</p>
 </details>
 
 <details>
-<summary>11. Does adding B3 change the reference harmony of the seed?</summary>
+<summary>12. Does adding B3 change the reference harmony of the seed?</summary>
 <p>No. B is already a member of the Em reference triad and degree 5 from E. B3 changes the sounding notes (from the &amp; of 2 until beat 4, E, G and B all sound together) but not the home or the reference chord.</p>
+</details>
+
+<details>
+<summary>13. In the optional four-region station, compare the two F♯ bars. What stayed, and what changed?</summary>
+<p>Stayed: the pitch F♯4, the syllable TI, the degree 2 from E, and so the column. Changed: the support chord (D, then Em) and with it the row, member of D (region 3) versus outside Em (region 4). Whether F♯4 sounds different to you over the two supports is a listening observation; any feeling is a hypothesis, not a property of the region.</p>
 </details>
 
 **Reflection.** After the ending comparison, write down what you noticed first: the pitch, the sense of arrival or continuation, the seam, or the duration of the last note. Then, if you tried the optional comparisons, describe what changed when C3 replaced E2 under the same B3, and what B3 added to the seed. Was the change in pitch, context, voice presence or movement? Describing the relationship before the feeling is the habit this lesson is trying to build.
@@ -445,8 +510,8 @@ You are ready to continue when you can hear one meaningful difference between th
 
 These are references for understanding and attribution, not additional required homework.
 
-1. **Tamas Bodzsar —** *The Emotional Map of Melody* (2026, owner-supplied private edition). Not available in this workspace and not reopened for this lesson; every statement about it here comes from AMF records. Locators as those records give them: the [v2.2 topic guide](../sprint-01-teaching-guide.md), chapter 6, pp. 31–39 and 57–61 (two relationships, relative-major labels, axis order with LA central, the minor claim, the coordinate idea), and its source notes (the p. 58 diagram; additional direct checks pp. 27–30 and 91–108); AMF's [musical-foundations research record](../../../../research/r1-musical-foundations.md), §2, listing pp. 27–30, 37–39, 57–61, 94–97, 99–108 and 109–115, recording that the p. 38 and pp. 58–60 diagrams were reopened during reconciliation, giving the source's region numbering, and stating that the cross-mode claim is to be treated as a heuristic to test by listening; §1 of the same record notes that one of its two research passes studied the PDFs directly and the other used summaries. Practice 11's six readings (topic guide readings 6.1–6.5 and 7.1) give pp. 37–39 for the minor claim, pp. 58–60 for the four regions, pp. 27–30 for important notes, pp. 91–97 for the pillar-note approach and pp. 99–108 for the four chord-change behaviors. The pillar-note range differs between records (pp. 91–97 in Practice 11 and the guide; R1 lists pp. 94–97 within its range); we report both rather than choose. The axis order and LA's central position are restated in words and in our own figure; the book's diagrams are not reproduced, and the reason for the order's right-hand sequence is not recorded and not reconstructed. The sweet/bitter descriptions are the author's qualitative language as the guide records it, not validated emotional labels. Practice 11's figure S01-AXIS restates the same axis.
-2. **Brian Callipari —** *Illustrated Music from Scratch*, p. 153, and *Magic Glue for Guitar Players*, p. 65 (Em within Cmaj7 as an upper structure); *Magic Glue*, pp. 19 and 117–123 (external melody versus internal voices) and pp. 2 and 20 (isolation test). Locators as given in Practice 11's *Workshop E* (topic guide reading 6.5); AMF's [Callipari synthesis](../../../../research/callipari-two-book-integration-proposal.md) groups *Magic Glue* pp. 2, 19–20 and 117–123 with other pages for independent voices and pp. 65–67 for upper structures and related topics. The books are not available in this workspace and were not rechecked for this lesson. Callipari does not teach M-middle or this exact voicing; the guitar realization is the CGTS syllabus's.
+1. **Tamas Bodzsar —** *The Emotional Map of Melody* (2026, owner-supplied private edition). **Owner-verified** against the supplied edition (CGTS-01G independent audit, 20 December 2026, §4): pp. 27–39, 57–61 and 94–97, with the diagrams on pp. 39, 58 and 60, for the axis DO SO MI, LA, RE TI FA with LA central; the four category numbers and the chord-tone axis; relative-major solmization retained in minor; rhythm as an additional dimension; and the deliberate choice of important notes, especially at chord changes and including non-chord-tone pillars, before the line is elaborated around them. Not reopened by us; no quotation or diagram is reproduced. **Still as AMF records it, not rechecked:** the [v2.2 topic guide](../sprint-01-teaching-guide.md), chapter 6, and its source notes; AMF's [musical-foundations research record](../../../../research/r1-musical-foundations.md), §2, listing pp. 27–30, 37–39, 57–61, 94–97, 99–108 and 109–115, recording the axis diagram as p. 38 (the owner's check gives p. 39; we report both) and the region diagrams as pp. 58–60, and stating that the cross-mode claim is to be treated as a heuristic to test by listening; and Practice 11's six readings (topic guide readings 6.1–6.5 and 7.1), which give pp. 37–39 for the minor-persistence claim, pp. 27–30 for the list of important-note cues, pp. 91–97 for the pillar-note approach and pp. 99–108 for the four chord-change behaviors. The pp. 99–108 material and pp. 91–93 lie outside the owner's check. The reason for the axis order's right-hand sequence is not recorded and not reconstructed. The sweet/bitter descriptions are the author's qualitative language as the guide records it, not validated emotional labels. The heard-tonic interpretation (LA = E as our felt home) and the fixed-loop adaptation of the pillar procedure are CGTS's, not the source's. Practice 11's figure S01-AXIS restates the same axis.
+2. **Brian Callipari —** *Magic Glue for Guitar Players*, pp. 65–67, owner-verified against the supplied edition (CGTS-01G independent audit, 20 December 2026, §4) for an E-minor upper triad over C yielding Cmaj7 (Practice 11 cites p. 65); *Illustrated Music from Scratch*, p. 153, for the same example, as AMF records it, not rechecked; *Magic Glue*, pp. 19 and 117–123 (external melody versus internal voices) and pp. 2 and 20 (isolation test). Locators as given in Practice 11's *Workshop E* (topic guide reading 6.5); AMF's [Callipari synthesis](../../../../research/callipari-two-book-integration-proposal.md) groups *Magic Glue* pp. 2, 19–20 and 117–123 with other pages for independent voices and pp. 65–67 for upper structures and related topics. Apart from pp. 65–67, these locators were not rechecked. Callipari does not teach M-middle or this exact voicing; the guitar realization is the CGTS syllabus's.
 3. **CGTS frameworks —** [Pitch and Harmony Navigation framework](../../../../framework/pitch-and-harmony-navigation.md), §4.1 ("Every important melodic pitch has two coordinates"; "In E minor, E is the actual tonic even if labeled LA in a G-major-relative representation. Track the heard center"; the held-pitch table) and its small working card ("tonic degree + chord role"; "held note − role interval = chord root"); [Interchangeable voice roles](../../../../framework/voice-roles.md) (a middle line answering a high refrain). These are CGTS's own syntheses, not external authorities.
 4. **General terminology —** *solmization*, movable solfège, and the distinction between la-based and do-based minor are standard music-education terms, stated descriptively here; no external source was consulted for them. That Bodzsar's map calls the minor tonic LA is taken from AMF's records (note 1). *Seventh chord*, *major seventh* and *upper structure* are used in their ordinary senses (the last as AMF's records attribute it to Callipari).
 5. **Actual musical authority —** [Sprint 01 syllabus v1.2](../sprint-01-establish.md), [§3 Layer](../sprint-01-establish.md#3-layer--the-upper-motif-and-its-answer) (M-middle definition), [§4 combined anchor + melody](../sprint-01-establish.md#combined-anchor--melody-paper-checked-core) (three-lane grid, release at & of 4, scope of combinations), [§6 Emotional Map](../sprint-01-establish.md#6-emotional-map--hear-the-relationships) (the axis, the four core pitches, the Em and Cmaj7 listening voicings) and §7 (optional middle technique), and [Practice 11](../sprint-01-daily-lessons.md#day-11--harmonic-context-and-a-possible-middle-voice). The same data appear in the app's `lib/cgts/music.ts`. All pitches, strings, frets, fingers and slots above were copied from these sources. The figures are original CGTS diagrams; the map figure is our own layout, not the book's. Synthesized audio is illustrative, not a recording of a guitarist; in the four-region station only the D support (D3, A3) comes from Practice 11's reading; the Em (E3 G3 B3) and C (C3 E3 G3) supports are this lesson's own synthesized listening illustrations, drawn from the syllabus §6 voicings, not voicings to learn. Fingerings are proposals; nothing in this lesson has been physically play-tested.

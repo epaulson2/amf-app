@@ -1,0 +1,930 @@
+{
+ "checks": [
+  {
+   "check": "L1 reading path box absent (locked Lesson 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L1 optional badges match contents marks",
+   "ok": true,
+   "detail": "0 badges"
+  },
+  {
+   "check": "L1 disclosures labelled (checks 7, deeper 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L2 reading path box present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L2 path names Practice start and no-mandate sentence",
+   "ok": true,
+   "detail": "READING PATH\n\nThe core path is about 30 minutes of reading. Panels marked Deeper study are optional too; panels marked Check hold a question and its answer.\n\nYo"
+  },
+  {
+   "check": "L2 path link #hands resolves",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L2 optional badges match contents marks",
+   "ok": true,
+   "detail": "0 badges"
+  },
+  {
+   "check": "L2 disclosures labelled (checks 10, deeper 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L2 long Practice deep-link list collapsed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L3 reading path box present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L3 path names Practice start and no-mandate sentence",
+   "ok": true,
+   "detail": "READING PATH\n\nThe core path is about 30 minutes of reading. Panels marked Deeper study are optional too; panels marked Check hold a question and its answer.\n\nYo"
+  },
+  {
+   "check": "L3 path link #attacks resolves",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L3 optional badges match contents marks",
+   "ok": true,
+   "detail": "0 badges"
+  },
+  {
+   "check": "L3 disclosures labelled (checks 9, deeper 3)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L3 long Practice deep-link list collapsed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L4 reading path box present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L4 path names Practice start and no-mandate sentence",
+   "ok": true,
+   "detail": "READING PATH\n\nThe core path is about 30 minutes of reading; one section is an optional excursion (7. Back to the melody: hearing the whole comparison), to read "
+  },
+  {
+   "check": "L4 path link #compare resolves",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L4 path link #code resolves",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L4 optional badges match contents marks",
+   "ok": true,
+   "detail": "1 badges"
+  },
+  {
+   "check": "L4 disclosures labelled (checks 9, deeper 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L4 recall cards visible (1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L4 long Practice deep-link list collapsed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L5 reading path box present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L5 path names Practice start and no-mandate sentence",
+   "ok": true,
+   "detail": "READING PATH\n\nThe core path is about 35 minutes of reading. Panels marked Deeper study are optional too; panels marked Check hold a question and its answer.\n\nYo"
+  },
+  {
+   "check": "L5 path link #dots-ties resolves",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L5 optional badges match contents marks",
+   "ok": true,
+   "detail": "0 badges"
+  },
+  {
+   "check": "L5 disclosures labelled (checks 12, deeper 3)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L5 recall cards visible (1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L5 long Practice deep-link list collapsed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L6 reading path box present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L6 path names Practice start and no-mandate sentence",
+   "ok": true,
+   "detail": "READING PATH\n\nThe core path is about 30 minutes of reading; one section is an optional excursion (7. Being in clave, and what CGTS borrows), to read now or on a"
+  },
+  {
+   "check": "L6 path link #in-clave resolves",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L6 path link #orientation resolves",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L6 optional badges match contents marks",
+   "ok": true,
+   "detail": "1 badges"
+  },
+  {
+   "check": "L6 disclosures labelled (checks 11, deeper 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L6 long Practice deep-link list collapsed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L7 reading path box present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L7 path names Practice start and no-mandate sentence",
+   "ok": true,
+   "detail": "READING PATH\n\nThe core path is about 35 minutes of reading. Panels marked Deeper study are optional too; panels marked Check hold a question and its answer.\n\nYo"
+  },
+  {
+   "check": "L7 path link #loop-close resolves",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L7 optional badges match contents marks",
+   "ok": true,
+   "detail": "0 badges"
+  },
+  {
+   "check": "L7 disclosures labelled (checks 18, deeper 3)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L7 long Practice deep-link list collapsed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L8 reading path box present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L8 path names Practice start and no-mandate sentence",
+   "ok": true,
+   "detail": "READING PATH\n\nThe core path is about 40 minutes of reading. Panels marked Deeper study are optional too; panels marked Check hold a question and its answer.\n\nYo"
+  },
+  {
+   "check": "L8 path link #coordination resolves",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L8 optional badges match contents marks",
+   "ok": true,
+   "detail": "0 badges"
+  },
+  {
+   "check": "L8 disclosures labelled (checks 10, deeper 4)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L8 recall cards visible (1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L8 long Practice deep-link list collapsed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L9 reading path box present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L9 path names Practice start and no-mandate sentence",
+   "ok": true,
+   "detail": "READING PATH\n\nThe core path is about 35 minutes of reading; one section is an optional excursion (5. Analyzing a seam), to read now or on a later visit. Panels "
+  },
+  {
+   "check": "L9 path link #seam resolves",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L9 path link #map-clave resolves",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L9 optional badges match contents marks",
+   "ok": true,
+   "detail": "1 badges"
+  },
+  {
+   "check": "L9 disclosures labelled (checks 14, deeper 5)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L9 recall cards visible (1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L9 long Practice deep-link list collapsed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L10 reading path box present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L10 path names Practice start and no-mandate sentence",
+   "ok": true,
+   "detail": "READING PATH\n\nThe core path is about 35 minutes of reading; one section is an optional excursion (7. Optional: B1 with M/R1), to read now or on a later visit. P"
+  },
+  {
+   "check": "L10 path link #optional resolves",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L10 path link #resonance resolves",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L10 optional badges match contents marks",
+   "ok": true,
+   "detail": "1 badges"
+  },
+  {
+   "check": "L10 disclosures labelled (checks 11, deeper 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L10 long Practice deep-link list collapsed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L11 reading path box present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L11 path names Practice start and no-mandate sentence",
+   "ok": true,
+   "detail": "READING PATH\n\nThe core path is about 35 minutes of reading; 3 sections are optional excursions (6. Optional: Em and Cmaj7, the same upper notes over a new bass;"
+  },
+  {
+   "check": "L11 path link #cmaj7 resolves",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L11 path link #middle resolves",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L11 path link #three-voices resolves",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L11 path link #pillars resolves",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L11 optional badges match contents marks",
+   "ok": true,
+   "detail": "3 badges"
+  },
+  {
+   "check": "L11 disclosures labelled (checks 13, deeper 3)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L11 recall cards visible (1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L11 long Practice deep-link list collapsed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L12 reading path box present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L12 path names Practice start and no-mandate sentence",
+   "ok": true,
+   "detail": "READING PATH\n\nThe core path is about 40 minutes of reading. Panels marked Deeper study are optional too; panels marked Check hold a question and its answer.\n\nYo"
+  },
+  {
+   "check": "L12 path link #withdraw resolves",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L12 optional badges match contents marks",
+   "ok": true,
+   "detail": "0 badges"
+  },
+  {
+   "check": "L12 disclosures labelled (checks 12, deeper 4)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L12 recall cards visible (1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L12 long Practice deep-link list collapsed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L13 reading path box present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L13 path names Practice start and no-mandate sentence",
+   "ok": true,
+   "detail": "READING PATH\n\nThe core path is about 40 minutes of reading. Panels marked Deeper study are optional too; panels marked Check hold a question and its answer.\n\nYo"
+  },
+  {
+   "check": "L13 path link #seams resolves",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L13 optional badges match contents marks",
+   "ok": true,
+   "detail": "0 badges"
+  },
+  {
+   "check": "L13 disclosures labelled (checks 11, deeper 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L13 long Practice deep-link list collapsed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L14 reading path box present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L14 path names Practice start and no-mandate sentence",
+   "ok": true,
+   "detail": "READING PATH\n\nThe core path is about 45 minutes of reading; 3 sections are optional excursions (2. The sprint in one map; 5. Phrase, role and movement; 10. The "
+  },
+  {
+   "check": "L14 path link #sprint-map resolves",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L14 path link #roles resolves",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L14 path link #toolkit resolves",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L14 path link #variation resolves",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L14 optional badges match contents marks",
+   "ok": true,
+   "detail": "3 badges"
+  },
+  {
+   "check": "L14 disclosures labelled (checks 25, deeper 3)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L14 recall cards visible (1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L14 long Practice deep-link list collapsed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Learning index lists recall cards",
+   "ok": true,
+   "detail": "7 cards"
+  },
+  {
+   "check": "recall link lesson-04#recall-chord-move lands on a card",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "recall link lesson-05#recall-r0-r1 lands on a card",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "recall link lesson-08#recall-expectation-orders lands on a card",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "recall link lesson-09#recall-rotate-accent lands on a card",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "recall link lesson-11#recall-two-coordinates lands on a card",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "recall link lesson-12#recall-withdraw-return lands on a card",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "recall link lesson-14#recall-one-change lands on a card",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L2 @320: every overflowing figure shows the swipe cue and is keyboard focusable (8 figs)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L2 @320: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "L3 @320: every overflowing figure shows the swipe cue and is keyboard focusable (8 figs)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L3 @320: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "L4 @320: every overflowing figure shows the swipe cue and is keyboard focusable (5 figs)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L4 @320: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "L5 @320: every overflowing figure shows the swipe cue and is keyboard focusable (8 figs)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L5 @320: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "L6 @320: every overflowing figure shows the swipe cue and is keyboard focusable (5 figs)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L6 @320: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "L7 @320: every overflowing figure shows the swipe cue and is keyboard focusable (4 figs)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L7 @320: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "L8 @320: every overflowing figure shows the swipe cue and is keyboard focusable (5 figs)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L8 @320: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "L9 @320: every overflowing figure shows the swipe cue and is keyboard focusable (6 figs)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L9 @320: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "L10 @320: every overflowing figure shows the swipe cue and is keyboard focusable (5 figs)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L10 @320: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "L11 @320: every overflowing figure shows the swipe cue and is keyboard focusable (5 figs)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L11 @320: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "L12 @320: every overflowing figure shows the swipe cue and is keyboard focusable (6 figs)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L12 @320: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "L13 @320: every overflowing figure shows the swipe cue and is keyboard focusable (3 figs)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L13 @320: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "L14 @320: every overflowing figure shows the swipe cue and is keyboard focusable (7 figs)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L14 @320: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "L11 @320: wide figure scrolls with the keyboard",
+   "ok": true,
+   "detail": "cg-lfig__media: 0->240"
+  },
+  {
+   "check": "L2 @390: every overflowing figure shows the swipe cue and is keyboard focusable (8 figs)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L2 @390: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "L3 @390: every overflowing figure shows the swipe cue and is keyboard focusable (8 figs)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L3 @390: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "L4 @390: every overflowing figure shows the swipe cue and is keyboard focusable (5 figs)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L4 @390: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "L5 @390: every overflowing figure shows the swipe cue and is keyboard focusable (8 figs)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L5 @390: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "L6 @390: every overflowing figure shows the swipe cue and is keyboard focusable (5 figs)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L6 @390: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "L7 @390: every overflowing figure shows the swipe cue and is keyboard focusable (4 figs)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L7 @390: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "L8 @390: every overflowing figure shows the swipe cue and is keyboard focusable (5 figs)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L8 @390: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "L9 @390: every overflowing figure shows the swipe cue and is keyboard focusable (6 figs)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L9 @390: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "L10 @390: every overflowing figure shows the swipe cue and is keyboard focusable (5 figs)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L10 @390: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "L11 @390: every overflowing figure shows the swipe cue and is keyboard focusable (5 figs)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L11 @390: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "L12 @390: every overflowing figure shows the swipe cue and is keyboard focusable (6 figs)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L12 @390: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "L13 @390: every overflowing figure shows the swipe cue and is keyboard focusable (3 figs)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L13 @390: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "L14 @390: every overflowing figure shows the swipe cue and is keyboard focusable (7 figs)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L14 @390: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "L11 @390: wide figure scrolls with the keyboard",
+   "ok": true,
+   "detail": "cg-lfig__media: 0->216"
+  },
+  {
+   "check": "L9 fig 0 @1280: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "L9 fig 1 @1280: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "L9 fig 2 @1280: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "L9 fig 3 @1280: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "L9 fig 4 @1280: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "L9 fig 5 @1280: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "L11 fig 0 @1280: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "L11 fig 1 @1280: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "L11 fig 2 @1280: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "L11 fig 3 @1280: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "L11 fig 4 @1280: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "L13 fig 0 @1280: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "L13 fig 1 @1280: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "L13 fig 2 @1280: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "L14 fig 0 @1280: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "L14 fig 1 @1280: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "L14 fig 2 @1280: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "L14 fig 3 @1280: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "L14 fig 4 @1280: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "L14 fig 5 @1280: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "starting a second station stops the first (no overlapping playback)",
+   "ok": true,
+   "detail": "Stopped because another example started. 60 quarter beats/mi | Playing Original: looping A A B A \u00b7 60 q"
+  },
+  {
+   "check": "L14 looping variant: progress reaches \"Return to bar 1 (loop seam)\" after bar 4",
+   "ok": true,
+   "detail": "['Bar 4 \u00b7 beat 3', 'Bar 4 \u00b7 beat 4', 'Return to bar 1 \u00b7 beat 1 (loop seam)']"
+  },
+  {
+   "check": "L14 closing variant: progress shows \"Closing ring \u00b7 outside the meter\" after bar 4",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L14 closing variant finishes after the ring",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no page errors",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "failures": []
+}

@@ -17,7 +17,7 @@ To use that well you need some precise distinctions that are easy to blur on a g
 - Trance, Color and Engagement as responsibilities that any line can carry, including a line that is silent, and how they move during a withdrawal and a return.
 - How to keep expected time through absence, what to do when the pulse wobbles without the bass, and why a return can be an event rather than a repeat.
 
-This Learning lesson pairs with **Practice 12**. Nothing here changes its music. The six-bar comparisons in this lesson are isolated listening and playing comparisons, as Practice 12's are; the exact route of *Still Current*, including where its withdrawal falls, belongs to Lesson 13.
+This Learning lesson pairs with **Practice 12**. Nothing here changes its music. The six-bar comparisons in this lesson are isolated listening and playing comparisons, as Practice 12's are; the exact route of *Still Current*, including where its withdrawal falls, belongs to Lesson 13. You do not need to read the whole lesson before playing: sections 1 to 5 are enough to begin Practice 12, and the rest, along with the Deeper study panels, can wait for a later sitting.
 
 **What you bring.** [Lesson 1](../day-01-textbook/lesson.md#anchor) argued that repetition creates expectation and that an anchor "can also persist without being sounded"; its [first glimpse of voice roles](../day-01-textbook/lesson.md#alter) named trance, color and engagement as responsibilities rather than parts. Lesson 1 also gave you the [Lap Map](../day-01-textbook/lesson.md#lap-map), a bodily reference you can keep while something else changes. [Lesson 3](../day-03-textbook/lesson.md#duration) separated hold, rest and natural decay, taught damping and accidental damping, and showed in [two voices in one texture](../day-03-textbook/lesson.md#texture) that balance can change with no change of notes. [Lesson 5](../day-05-textbook/lesson.md#stop) introduced Bodzsar's stop, an onset idea that ignores duration. [Lesson 7](../day-07-textbook/lesson.md#presence) used presence as form across repetitions and, in [its section on seams](../day-07-textbook/lesson.md#seams), gave the recovery rule: keep the open bass, rejoin on a certain beat 1, do not cram. Lesson 7 also promised that removing a voice entirely "is a different operation with its own technique and listening questions". [Lesson 8](../day-08-textbook/lesson.md#audible) showed what the bass makes audible in B0 + M/R1, and [Lesson 10](../day-10-textbook/lesson.md#resonance) showed that the open E2 rings until something touches it. [Lesson 9](../day-09-textbook/lesson.md#stops) (*Rhythm Code — stops, rotations and accents*) extended the stop to voices and seams and kept stop, hold, rest and damping apart; [Lesson 11](../day-11-textbook/lesson.md#middle) (*Harmonic context and a possible middle voice*) added the optional middle voice and [a first look at three lines sharing responsibilities](../day-11-textbook/lesson.md#three-voices). Today these threads meet.
 
@@ -45,7 +45,14 @@ This is what Practice 12 means when it says that the familiar bass "can be audib
 
 Our course takes its compositional functions from trance music, and this one has a well-documented source. Practice 12's first optional reading cites **Devin Iler**, whose 2011 thesis *Formal Devices of Trance and House Music* (University of North Texas) analyzes the form of trance and house tracks through transcriptions. AMF's research record describes it as 22 transcribed tracks and 53 examples and notes that Iler documents many devices for **breakdown**, **buildup** and **anthem**. Practice 12's reading defines the three functions in its own words: a breakdown often reduces or alters a familiar texture; a buildup can increase the expectation of a significant arrival; and the arrival (the "anthem") restores or presents a strong musical identity. AMF's record of one of Iler's examples, DJ Sammy's *Heaven*, reports a breakdown starting at a local measure 1, a buildup at measure 9 and the return of the regular percussion and ostinato at measure 17. That is AMF's report of Iler's transcription, not a fresh listening analysis by this course. [Source note 1](#sources).
 
-Two of Iler's points, as AMF records them, matter for us. First, breakdowns are not all alike: a reduced pulse may remain through a breakdown, and AMF's notes record that Iler observes a residual kick drum can persist. That is the electronic counterpart of the choice you will meet in section 5 between a fully withdrawn bass and a residual E2 on beat 1. AMF's research plan turned it into a controlled comparison: the same breakdown and the same return, with residual pulse and with no audible pulse. Second, the energy of an arrival and the release of suspense are different things. AMF's research record cites Iler together with Solberg and Dibben's study of peak experiences with electronic dance music and Grosz and colleagues' outline of a "narrative grammar" of the genre as supporting a separation of buildup suspense, arrival and energetic core; from that, AMF draws its own design rule of keeping harmonic color, tension, activation and presence conceptually distinct. Section 4 returns to this with Practice 12's own examples. [Source note 2](#sources).
+One of Iler's points, as AMF records them, matters directly for us: a breakdown need not remove all pulse, and a residual kick drum can persist. That is the electronic counterpart of the choice you will meet in section 5 between a fully withdrawn bass and a residual E2 on beat 1. [Source note 2](#sources).
+
+<details>
+<summary>Deeper study: residual pulse, arrival and release in AMF's record of Iler</summary>
+
+The residual-pulse point above has a research follow-up: breakdowns are not all alike, and AMF's research plan turned Iler's observation into a controlled comparison, the same breakdown and the same return, with residual pulse and with no audible pulse. A second of Iler's points, as AMF records them, also matters for us: the energy of an arrival and the release of suspense are different things. AMF's research record cites Iler together with Solberg and Dibben's study of peak experiences with electronic dance music and Grosz and colleagues' outline of a "narrative grammar" of the genre as supporting a separation of buildup suspense, arrival and energetic core; from that, AMF draws its own design rule of keeping harmonic color, tension, activation and presence conceptually distinct. Section 4 returns to this with Practice 12's own examples. [Source note 2](#sources).
+
+</details>
 
 What CGTS adapts, and what it does not. We take the *functions*: reduce or alter a familiar texture, sustain expectation, restore an identity. We do not take the production methods: there are no filters, risers or drum fills on a nylon-string guitar, and Practice 12 is explicit that these are "functions, not electronic production instructions or a fixed form". On the guitar we can create the same functions with voice balance, duration, the presence or absence of the bass, or an upper-register gesture. The research record is also honest about its limits. Iler's work describes a repertoire; it does not prove that a withdrawal will produce a particular feeling, and nobody has tested these ideas on a solo guitar. The thesis was not reread for this lesson; the details above are AMF's record of it.
 
@@ -78,11 +85,14 @@ When a voice makes no new attack, beginners often describe the result with one w
 
 Held and absent are opposites on both questions. The instructive comparisons are between the absent cell and its two neighbors, because each shares one answer with it. A rest and an absence both produce actual silence; the difference is whether the silence is part of a continuing pattern or the removal of the pattern. Ringing and absent both involve a line that has stopped attacking; the difference is whether anybody stopped the string. If you want the listener to hear "the bass has gone", you need the bottom-right cell, not the bottom-left one. [Lesson 9](../day-09-textbook/lesson.md#stops) separated stop, hold, rest and damping within one voice; the four states add the question of whether the voice is still part of the texture at all, and none of them changes a stop analysis.
 
-The station in section 5 includes an undamped comparison for exactly this reason: the bass stops attacking after bar 2 but string 6 is left to ring. Listen to how much less decisive the change sounds.
+The station in section 5 includes an undamped comparison for exactly this reason: the bass stops attacking after bar 2 but string 6 is left to ring through bar 3. In that synthesized example the leftover E2 holds at an even level and then stops, so it is easy to pick out; a real string fades gradually, which makes the leftover sound subtler but no less real. Listen to how much less decisive the change sounds.
 
-### A note on sympathetic resonance
+<details>
+<summary>Deeper study: sympathetic resonance in a withdrawn bass</summary>
 
 Even a withdrawn bass is not always perfectly silent, because once the thumb leaves string 6 after the damping touch, the string is free to vibrate again. [Lesson 3](../day-03-textbook/lesson.md#duration) noted that open E4 is the fourth harmonic of E2, so a vigorous low E can set an untouched high E humming faintly. The relation also runs the other way: every E4 the melody plays shares a frequency with one of string 6's own modes of vibration, so the free string 6 can respond faintly while the bass is supposedly absent. The syllabus is relaxed about this: damp sympathetic resonance "only if needed". If a faint low hum bothers you, a thumb resting lightly on string 6 settles it; otherwise ignore it.
+
+</details>
 
 > **Keep this relationship in mind:** "no new attack" describes onsets; "silence" describes sound; "absent" describes the texture. You choose them separately.
 
@@ -122,7 +132,7 @@ Practice 12 is also clear about the status of row B: it is "an isolated articula
 ::: {.listen data-example="space"}
 :::
 
-**Listening questions.** In the first two examples, the soft click marks the beats so that you can hear the onsets staying put. Which row makes the &2 feel more like a separate event? In row B, do the silences make the beat clearer or less clear? In the third example, the same comparison is on open E2: does the difference grow in the low register, where the string rings longer? Treat the synthesized tone as a diagram you can hear, not as a guitar.
+**Listening questions.** In the first two examples, the soft click marks the beats so that you can hear the onsets staying put. Which row makes the &2 feel more like a separate event? In row B, do the silences make the beat clearer or less clear? In the third example, the same comparison is on open E2: does the same silence sound different in the low register? On a real guitar the low string rings longest, so the contrast there is usually larger. The station uses an analytical sustain: each note holds at an even level until its written end and then stops, so ring and silence are clearly separate in both registers, where a real string would fade. Treat it as a diagram you can hear, not as a guitar.
 
 ### From one line to a whole layer
 
@@ -213,7 +223,7 @@ In [Lesson 11](../day-11-textbook/lesson.md#middle) you met the optional middle 
 ::: {.listen data-example="withdraw"}
 :::
 
-**Listening questions.** The first example keeps the bass throughout, as a reference. In the second, notice the downbeat of bar 3: is the absence heard as soon as beat 1 arrives, or only on beat 2, where for two bars there has always been a low E? In the third, the residual E2: does one low note per bar keep the bar's frame clear while still sounding like a contrast? The fourth keeps every bass note but softens them, the partial withdrawal Practice 12 offers in *Create and reflect*. The last example lets the bass stop without damping; compare its bar 3 with the second example's. Which version made the return in bar 5 feel most like an arrival?
+**Listening questions.** The first example keeps the bass throughout, as a reference. In the second, notice the downbeat of bar 3: is the absence heard as soon as beat 1 arrives, or only on beat 2, where for two bars there has always been a low E? In the third, the residual E2: does one low note per bar keep the bar's frame clear while still sounding like a contrast? The fourth keeps every bass note but softens them, the partial withdrawal Practice 12 offers in *Create and reflect*. The last example lets the bass stop without damping: its last E2 keeps sounding through bar 3 and only then stops, the ringing cell of section 2. Compare its bar 3 with the second example's, where bar 3 is already silent below the melody. Which version made the return in bar 5 feel most like an arrival?
 
 ### Two routes, both valid
 
@@ -258,13 +268,26 @@ The Color row is shared by the whole texture, because color in this framework is
 
 Practice 12 asks for a specific exercise before any withdrawal: "listen to the upper repetition as a source of Trance; briefly change low-voice presence as Engagement. Then reverse your listening focus." This is the framework's point made practical. With the same two voices and the same notes, you can hear either one as the continuity and the other as the interest. In the first focus, the melody's repeated E–G–F♯ is the cycle, and a slightly louder or softer thumb becomes the thing you notice. In the second, the steady E2 is the cycle and the melody's &2 is the event. Nothing has changed except where you put your attention. That is why the roles cannot be attached to a register: they depend on what the listener is following.
 
+<details>
+<summary>Deeper study: listening in passes and four textural positions</summary>
+
 Practice 12's second reading suggests a related method it calls listening in passes. Play the bass and melody, and listen first only to the thumb's regularity; then repeat and listen only to the treble's contour; then repeat and listen to the whole sound. The same reading offers a different, complementary vocabulary of textural positions: **foreground** (the melody you can sing back), **ground** (the low pulse or recurring reference), **response** (a small event that answers or colors a familiar gesture) and **space** (a gap that allows an existing event to be heard clearly). These describe where a strand sits in the texture; Trance, Color and Engagement describe what it does for the listener. Both sets are "descriptions of what a strand is doing at a particular moment", in the reading's words, "not permanent assignments to specific strings or registers." Notice that *space* appears there as a role in its own right. That is today's lesson in one word.
+
+</details>
 
 ### Allocation is a choice
 
 The framework's practical advice is to sketch "who or what carries continuity, color and interest at the entrance, change and return", and then compose "a second route that relocates one job". You do not have to do that today, but the idea explains Practice 12's last creative question: name one change you want to use in tomorrow's piece. Before choosing, ask which responsibility you want to move, and to where. If you want the upper motif to carry the cycle on its own for a moment, withdraw the bass. If you want the bass to remain the cycle while the listener's interest moves, keep it and change something above it.
 
 The framework also has an instruction for recovery that we will use in the next section: "If one part falters, keep the remembered gesture wherever it can continue, imagine the missing line and rejoin at a known arrival."
+
+::: {.recall #recall-withdraw-return title="Withdraw and return, or move a job"}
+**To make it:** name the expected feature (E2 on every beat) → withdraw it, damping on the &4 before, and return on a certain beat 1; or move a job (let the upper motif carry Trance) → name the feeling you intend → play, listen back, and choose: full withdrawal, residual E2, softer thumb or no change.
+
+**To hear it:** notice what you miss or what now draws attention → name what was withdrawn, restored or moved, and which line carries Trance, Color or Engagement.
+
+*Expectation, not law:* the intended feeling is a hypothesis about expectation; listening decides.
+:::
 
 ## 7. Keeping time through absence {#time}
 
@@ -323,9 +346,12 @@ Practice 12's first reading lists intentions and simple actions; three concern t
 
 And one choice is always available: not to withdraw at all. Practice 12 is explicit that "an unchanged repetition may be musically more effective than constant development." The point of today is not that every piece needs a breakdown. It is that you understand what a breakdown does, so that when you use one, it is a decision.
 
-### Withdrawal and return inside ALTER
+<details>
+<summary>Deeper study: withdrawal and return inside ALTER</summary>
 
 In ALTER terms, today's operation is an **Evolve**: in Lesson 1's table, developing the experience over a longer span "through changing presence, density, tension or other relationships". And the restoration is a **Return** in the plainest sense, restoring a recognizable point of reference. Notice that the return depends on the **Anchor**: it can only be a return because the bass was established first. The functions are not steps in a fixed order, as Lesson 1 said, but here you can hear them lean on each other.
+
+</details>
 
 *Still Current*, which Lesson 13 assembles, also withdraws and restores the bass with this technique, and Practice 12 notes that the piece's actual withdrawal uses M/R1. Where it falls, and what surrounds it, belongs to that lesson. Today's comparisons illustrate the principle; they are not rehearsals of a section of the score.
 
@@ -347,7 +373,9 @@ The matching [Practice 12](../sprint-01-daily-lessons.md#day-12--presence-space-
 
 Practice 12's readiness line is deliberately modest: you can describe and attempt a contrast and a recovery cue. Bass-free playing and optional layers are not required for every realization. A clear residual-E2 contrast, or a softer bass, is a complete result.
 
-### Understanding check
+### Core checks
+
+These six are the essential retrieval: the four states, the CGN-06 comparison, the withdrawal and return technique, recovery, and a silent line's job.
 
 <details>
 <summary>1. Classify each situation as held, silent, ringing or absent: (a) G4 sounding on beat 3 of M/R0; (b) the bass in a bar after p damped string 6 on the previous and of 4; (c) the bass in a bar after the thumb simply stopped playing; (d) beat 3 of CGN-06 row B.</summary>
@@ -365,33 +393,37 @@ Practice 12's readiness line is deliberately modest: you can describe and attemp
 </details>
 
 <details>
-<summary>4. Does the residual E2 on beat 1 add an onset to the combined rhythm of the contrast bars?</summary>
-<p>No. The melody already attacks E4 on beat 1, so the resultant is still 1, &amp;2, 4. What the residual E2 adds is a low pitch, a register and a renewed resonance under the downbeat, not density.</p>
-</details>
-
-<details>
-<summary>5. Is playing a softer thumb a withdrawal?</summary>
-<p>No. It changes balance, and probably tone, while keeping every attack. Practice 12 offers it as an alternative contrast. Withdrawal changes density and register; a softer thumb changes balance only.</p>
-</details>
-
-<details>
-<summary>6. How can the bass carry Engagement while it is not sounding?</summary>
+<summary>4. How can the bass carry Engagement while it is not sounding?</summary>
 <p>After it has been established, the listener expects it. Its absence is heard against that memory, and the question of when it will return holds attention. The voice roles framework lists a withdrawal and a sudden return among the ways to create Engagement.</p>
 </details>
 
 <details>
-<summary>7. Why is the pulse usually harder to keep without the bass in M/R1 than in M/R0?</summary>
-<p>M/R1 has no upper attack on beat 2 or beat 3, so without the bass those beats are inaudible and the &amp;2 has no sounding neighbors. M/R0 still attacks on beat 2 with G4, so only beat 3 is silent.</p>
-</details>
-
-<details>
-<summary>8. You lose the count halfway through the first bass-free bar. What do you do?</summary>
+<summary>5. You lose the count halfway through the first bass-free bar. What do you do?</summary>
 <p>Do not try to catch up missed notes. Keep or recover the simple E anchor, and rejoin at a beat 1 you are sure of. If the bass-free contrast keeps disturbing your pulse, use the residual E2 on beat 1, or a softer bass instead.</p>
 </details>
 
 <details>
-<summary>9. What happens on the last and of 4 before the return, and what happens on the next beat 1?</summary>
+<summary>6. What happens on the last and of 4 before the return, and what happens on the next beat 1?</summary>
 <p>On &amp;4 the thumb gets ready over string 6 without sounding while F♯4 rings. On the next certain beat 1, p and m attack open E2 and E4 together, the same coordinated sound that opens every bar.</p>
+</details>
+
+### Further checks (optional)
+
+These reach further into presence, density and pulse. Use them when you return to the lesson; they are not needed to begin Practice 12.
+
+<details>
+<summary>7. Does the residual E2 on beat 1 add an onset to the combined rhythm of the contrast bars?</summary>
+<p>No. The melody already attacks E4 on beat 1, so the resultant is still 1, &amp;2, 4. What the residual E2 adds is a low pitch, a register and a renewed resonance under the downbeat, not density.</p>
+</details>
+
+<details>
+<summary>8. Is playing a softer thumb a withdrawal?</summary>
+<p>No. It changes balance, and probably tone, while keeping every attack. Practice 12 offers it as an alternative contrast. Withdrawal changes density and register; a softer thumb changes balance only.</p>
+</details>
+
+<details>
+<summary>9. Why is the pulse usually harder to keep without the bass in M/R1 than in M/R0?</summary>
+<p>M/R1 has no upper attack on beat 2 or beat 3, so without the bass those beats are inaudible and the &amp;2 has no sounding neighbors. M/R0 still attacks on beat 2 with G4, so only beat 3 is silent.</p>
 </details>
 
 <details>
@@ -417,6 +449,6 @@ These are references for understanding and attribution, not additional required 
 3. **Brian Callipari —** *Illustrated Music from Scratch*, pp. 161–168 (composition app; one constraint at a time), and *Magic Glue for Guitar Players*, pp. 109–110, 170, as recorded in AMF's [Callipari synthesis](../../../../research/callipari-two-book-integration-proposal.md) and in Practice 12's Workshop F (topic guide reading 7.4), whose optional figures CGX-04 and CGX-06 are referenced, not reproduced, here. The books are not available in this workspace; page references are AMF's, not rechecked. Callipari does not teach CGTS withdrawal or the voice roles.
 4. **CGTS frameworks —** [Interchangeable Voice Roles v1.0](../../../../framework/voice-roles.md) (motto; voice, register, role and hand; role table; exchange, overlap, distribution and transformation; "a withdrawal or the sudden return of something familiar"; improvisation and recovery row; "a hypothesis until heard"), [Rhythm Emotional Map v1.0](../../../../framework/rhythm-emotional-map.md) (§3 suspense and release rows; §4 lenses *Duration and space* and *Development*; §6 ring 1, "carry a beat through silence"), [Rhythm Navigation](../../../../framework/rhythm-navigation.md) (Ground: "Know where you are even through silence") and the [master plan](../../../../master-research-plan.md) (§§1, 4 ALTER). These are CGTS's own syntheses, not external authorities; their emotional descriptions are listening hypotheses. Practice 12's reading *Presence, balance and complementary roles* (topic guide reading 3.3) supplies the foreground / ground / response / space vocabulary and the listening-in-passes method; the [sequencing audit](../sprint-01-sequencing-audit.md) assigns readings 1.3, 3.3 and 7.4 to Day 12.
 5. **CGTS vocal phrasing framework —** [Vocal Phrasing and Rhythmic Expression v1.0](../../../../framework/vocal-phrasing.md), table *Give the guitar a speaking voice* ("Breathe or interrupt"). Used only for the breath-versus-cut image.
-6. **Earlier sources revisited —** Tamas Bodzsar's stop (*The Rhythm Code*, pp. 45–46 as recorded in the topic guide; see [Lesson 5](../day-05-textbook/lesson.md#stop)) and Marianne Ploger's Lap Map (see [Lesson 1](../day-01-textbook/lesson.md#lap-map)) are used here only as already taught; no new claim is made about either source.
+6. **Earlier sources revisited —** Tamas Bodzsar's stop (*The Rhythm Code*, pp. 45–49; the definition used here, a stop tied to an onset slot followed by no attack regardless of sustain, is owner-verified against the supplied edition, CGTS-01G independent audit, 20 December 2026, §4; see [Lesson 5](../day-05-textbook/lesson.md#stop)) and Marianne Ploger's Lap Map (see [Lesson 1](../day-01-textbook/lesson.md#lap-map)) are used here only as already taught; no new claim is made about either source. *The Plogger Method* (supplied PDF; title page names William Foster Walker III as author; the method is attributed to Marianne Ploger) — see Lesson 1, source note 1. The original map, exercise sequence and tempo are not asserted as verified.
 7. **General acoustics and terminology —** damping, decay and sympathetic resonance of strings, the resultant rhythm and the general observation that the open low string rings longest are standard musical and acoustic knowledge, stated descriptively. The envelopes in the figures are schematic; no measurement of a guitar was made.
 8. **Musical authority —** [Sprint 01 syllabus v1.2](../sprint-01-establish.md): [§2 bass family](../sprint-01-establish.md#2-anchor--bass-family) (the withdrawal rule), [§4 combined anchor + melody](../sprint-01-establish.md#combined-anchor--melody-paper-checked-core) (the B0 + M/R1 grid, the middle voice's &4 release, "damp sympathetic resonance only if needed"), [§7 technique](../sprint-01-establish.md#7-guitar-technique--attached-to-the-music) (presence) and [§8 Evolve and Return](../sprint-01-establish.md#8-evolve-and-return--complete-musical-study) (residual E2 fallback, return on a certain downbeat); [Practice 12](../sprint-01-daily-lessons.md#day-12--presence-space-and-return); CGN-06 from the [Sprint 01 notation library](../../../../visual-library/sprint-01-notation/README.md), reused unchanged. All other figures are original, and their onsets, strings and right-hand fingers were checked against the syllabus. The damping timing rationale in section 5 is our explanation of the syllabus rule, not a physically tested prescription. Synthesized audio is illustrative, not a recording of a guitarist.

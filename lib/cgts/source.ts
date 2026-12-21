@@ -71,6 +71,8 @@ export type Block =
   | { kind: 'listen'; example: string }
   /** Learning-lesson standalone figure (`![alt](src){#fig-…}`). */
   | { kind: 'lfig'; id: string; key: string; alt: string; src: string }
+  /** Learning-lesson recall card (`::: {.recall #recall-… title="…"}` … `:::`): a compact reusable operation cue. */
+  | { kind: 'recall'; id: string; title: string; text: string }
 
 const ENTITIES: Record<string, string> = { '&amp;': '&', '&lt;': '<', '&gt;': '>', '&quot;': '"', '&#39;': "'" }
 const decode = (t: string) => t.replace(/&(amp|lt|gt|quot|#39);/g, m => ENTITIES[m])
@@ -123,7 +125,16 @@ export function parseBlocks(md: string, slugger: Slugger): Block[] {
       out.push({ kind: 'figure', figure: fm[1] })
       continue
     }
-    // Pandoc fenced div: only the listening station is supported; anything else fails the build.
+    // Pandoc fenced divs: listening stations and recall cards are supported; anything else fails the build.
+    const rc = fence ? null : /^::: \{\.recall #(recall-[a-z0-9-]+) title="([^"]+)"\}$/.exec(line.trim())
+    if (rc) {
+      flush()
+      const body: string[] = []
+      for (i++; i < lines.length && lines[i].trim() !== ':::'; i++) body.push(lines[i])
+      if (i >= lines.length) throw new Error(`CGTS: unclosed recall card ${rc[1]}`)
+      out.push({ kind: 'recall', id: slugger.fixed(rc[1]), title: decode(rc[2]), text: body.join('\n').trim() })
+      continue
+    }
     if (!fence && line.startsWith(':::')) {
       const lm = /^::: \{\.listen data-example="([a-z0-9-]+)"\}$/.exec(line.trim())
       if (!lm || lines[i + 1]?.trim() !== ':::') throw new Error(`CGTS: unsupported fenced div: ${line.slice(0, 80)}`)

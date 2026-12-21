@@ -272,7 +272,7 @@
   },
   "half": {
    "title": "Hear the half note",
-   "desc": "Reading tones mark attacks over a beat click: R0, then CGN-02 row 2. Then the motif as written, and with G4 played again on beat 3.",
+   "desc": "Reading tones mark attacks over a beat click: R0, then CGN-02 row 2. Then the motif as written, and with G4 played again on beat 3. Each note here stays clearly audible until its written end and then stops (a reading tone holds level; a plucked note fades only gently): an analytical sustain, so that held, ringing and silent time can be told apart (a real string fades more).",
    "tempo": 60,
    "patterns": [
     {
@@ -354,7 +354,8 @@
        "F#4",
        0.6
       ]
-     ]
+     ],
+     "sustain": true
     },
     {
      "key": "half-quarters",
@@ -387,7 +388,8 @@
        "F#4",
        0.6
       ]
-     ]
+     ],
+     "sustain": true
     }
    ]
   }
@@ -453,5 +455,9 @@
     "anchor": "groups"
    }
   ]
+ },
+ "path": {
+  "optional": [],
+  "practiceFrom": "hands"
  }
 }

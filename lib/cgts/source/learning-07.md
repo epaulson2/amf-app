@@ -71,9 +71,21 @@ Here is a CGTS analogy that makes the idea concrete. On the [Lap Map](../day-01-
 
 ### Where the hypermeter idea comes from
 
-The word *hypermeasure* is credited to the composer and theorist Edward T. Cone, who coined it in *Musical Form and Musical Performance* (1968); the music theorist Alan Dodson, writing in *Music Theory Online* in 2002, gives that attribution with a page reference, and derives *hypermeter* from it. We have checked Dodson's note, not Cone's book. [Source note 2](#sources). For us the useful core is modest and well established: bars can group into larger units that have their own sense of beginning, middle and arrival, and composers can place events to support or contradict those groupings. CGTS adopts the idea for listening and planning only. We do not adopt any rule that phrases must be four or eight bars, and the reading is explicit that a sequence of two-bar sections in our first exercise is a teaching convenience, not a law of performance.
+The word *hypermeasure* is credited to the composer and theorist Edward T. Cone, in *Musical Form and Musical Performance* (1968). [Source note 2](#sources). For us the useful core is modest and well established: bars can group into larger units that have their own sense of beginning, middle and arrival, and composers can place events to support or contradict those groupings. CGTS adopts the idea for listening and planning only. We do not adopt any rule that phrases must be four or eight bars, and the reading is explicit that a sequence of two-bar sections in our first exercise is a teaching convenience, not a law of performance.
 
-### What trance research does and does not tell us
+<details>
+<summary>Deeper study: how the hypermeter attribution was checked</summary>
+
+The attribution to Cone comes through the music theorist Alan Dodson, writing in *Music Theory Online* in 2002, who gives it with a page reference and derives *hypermeter* from Cone's *hypermeasure*. We have checked Dodson's note, not Cone's book, and we make no claim about the finer history of either word. [Source note 2](#sources) gives the exact locators.
+
+</details>
+
+### What trance research adds
+
+Research on electronic trance, as AMF's records summarize it, supports treating repetition, varied repetition and nested phrase levels as genuine musical resources, and it prescribes no loop count or form length. That is all the four-bar piece needs from it; the panel below gives the detail and its limits. [Source note 3](#sources).
+
+<details>
+<summary>Deeper study: what trance research does and does not tell us about four-bar form</summary>
 
 Our course draws on electronic trance for its compositional principles, so it is fair to ask what research says about four-bar thinking. The [master plan](../../../../master-research-plan.md) (§3.1) lists the devices worth investigating: a regular 4/4 pulse, one-, two- and four-bar patterns and longer phrase cycles, layered motifs, pedals, entrances, withdrawals, builds, breakdowns and returns. It treats the subgenre labels (progressive, uplifting, Balearic, Goa/psytrance) as provisional influences, not a fixed stylistic sequence, and it calls the named studies "research leads to verify". AMF's [R1 musical-foundations record](../../../../research/r1-musical-foundations.md) is where those leads were actually read. What it records, and only that, is relevant here. [Source note 3](#sources).
 
@@ -82,6 +94,8 @@ Our course draws on electronic trance for its compositional principles, so it is
 - **Nested timescales.** R1 records that Grosz and colleagues (2025) propose hierarchical narrative categories for electronic dance music, and that Iler (2011) documents local and larger formal units, including breakdown and buildup devices, in trance and house. R1's conclusion is cautious: consider multiple timescales and decision boundaries, but do not assume one local operation works identically at every scale.
 
 R1 is equally clear about limits. No genre-wide optimal repetition count, ideal form length or guaranteed trance state follows from this research. Agres et al. tested 20 experienced listeners on 56 short rendered excerpts made from a single production template. Nothing in these studies tells you how many times to loop our four bars, or that four bars is the right length. They tell you that repetition, varied repetition and nested phrase levels are genuine musical resources, which is all we need to take the piece seriously.
+
+</details>
 
 ## 3. The piece, bar by bar {#piece}
 
@@ -144,7 +158,7 @@ As section 2 described, bar 3 occupies the hypermetric position that corresponds
 ::: {.listen data-example="form"}
 :::
 
-**Listening questions.** In the first example, the looping version is played twice through. Can you hear the third bar arrive as an event even though only one note is different? In the second example, the closing version: where do you first feel the phrase settling, in bar 3 or only in bar 4? Do you hear bar 3's beat 4 differently once you know that a second E is coming? There are no required answers. The observable facts are the pitch on beat 4 of each bar and the position of that bar in the four-bar group.
+**Listening questions.** In the first example, the looping version is played twice through and then bar 1 sounds once more (the progress line says "Return to bar 1"), so you hear the last F♯4 fall across the seam into the next E4. That returning bar 1 only demonstrates the seam and the loop continuing; it is not a new bar of the piece. Can you hear the third bar arrive as an event even though only one note is different? In the second example, the closing version plays its four bars once and then lets the final E4 and E2 ring for about three seconds (the progress line says "Closing ring"): a decay outside the meter, not an extra bar. Where do you first feel the phrase settling, in bar 3 or only in bar 4? Do you hear bar 3's beat 4 differently once you know that a second E is coming? There are no required answers. The observable facts are the pitch on beat 4 of each bar and the position of that bar in the four-bar group.
 
 ## 5. Same bar, two destinies: loop or close {#loop-close}
 
@@ -256,7 +270,7 @@ The syllabus calls the whole piece "already a complete tiny ALTER journey: estab
 ::: {.listen data-example="anchor-layer"}
 :::
 
-**Listening question.** Practice 7 and the syllabus suggest playing the bass alone first, then adding the melody. In this example B0 sounds alone for four bars, then the upper voice enters for the closing version. When the melody enters in bar 5, does the bass sound different even though it has not changed? That shift of attention, with no change in the bass's notes, is Layer at work.
+**Listening question.** Practice 7 and the syllabus suggest playing the bass alone first, then adding the melody. In this example B0 sounds alone for four bars, then the upper voice enters for the closing version, whose last E4 and E2 ring on for about three seconds after the final barline (the progress line says "Closing ring"): that ring lies outside the meter and is not a ninth bar. When the melody enters in bar 5, does the bass sound different even though it has not changed? That shift of attention, with no change in the bass's notes, is Layer at work.
 
 > **Keep this relationship in mind:** a form is not more material. It is the same material placed so that the listener can hear what stays, what changes and where it is going.
 
@@ -276,6 +290,11 @@ Workshop A's reflection asks three things that are easy to blur: what you intend
 
 ### A vocabulary for what you heard
 
+A record of what you heard can be one word or gesture per version: how sure your footing was at the end of bar 4, and how strongly you were pulled toward the next bar. For a fuller record, CGTS's [Rhythm Emotional Map](../../../../framework/rhythm-emotional-map.md) writes any comparison as a four-part chain, *established condition → operation → new condition → experienced effect*: for loop versus close, the established condition is the familiar seed, the operation is the one changed note on beat 4 of bar 4, and the last link is what you actually heard. The panel works this through with an example.
+
+<details>
+<summary>Deeper study: recording what you heard with the Rhythm Emotional Map</summary>
+
 CGTS's [Rhythm Emotional Map](../../../../framework/rhythm-emotional-map.md) records any comparison as *established condition → operation → new condition → experienced effect*, and offers six questions for the last part: activation, stability, momentum, spaciousness, continuity and togetherness. Two of them suit loop-versus-close especially well. **Stability:** how sure am I of my footing at the end of bar 4? **Momentum:** how strongly am I pulled toward the next event? A worked example, written as a listener might note it:
 
 | Established condition | Operation | New condition | Experienced effect (example only) |
@@ -284,6 +303,8 @@ CGTS's [Rhythm Emotional Map](../../../../framework/rhythm-emotional-map.md) rec
 | Seed heard twice, answer heard once | Bar 4 ends on E4 | No seam; E4 over E2 rings | Less pull onward; more stable footing |
 
 The last column is an example of one listener's report, not the right answer. Your column may read differently, and the framework's instruction is to record what actually happened, including counterexamples. A single word or gesture is enough.
+
+</details>
 
 ## 10. From understanding to internalization {#practice}
 
@@ -301,31 +322,33 @@ The matching [Practice 7](../sprint-01-daily-lessons.md#day-07--make-your-first-
 
 The Week 1 milestone in the [Sprint and week overviews](../sprint-01-overviews.md) is this piece and its comparison: the first two bars establish the seed, the third answers with an E ending, the fourth continues or closes, and a second version changes one aspect of presence. The milestone is the four-bar piece, not mastery of every optional study. If the two-voice coordination is still difficult, the Week 1 review recommends repeating Days 2–3 (Practices 2–3) with short separate movements and rehearsing the form slowly in pieces.
 
-### Understanding check: the piece
+### Core checks
+
+These seven are the essential retrieval for playing and explaining the piece. Try each from memory first, then open the answer.
 
 <details>
-<summary>1. How many notes differ between the looping and the closing version?</summary>
+<summary>1. Locate E2, E4, G4 and F♯4, with fingers.</summary>
+<p>E2: string 6 open (6/0), RH p. E4: string 1 open (1/0), RH m. G4: string 1 fret 3, LH3, RH m. F♯4: string 1 fret 2, LH2, RH m.</p>
+</details>
+
+<details>
+<summary>2. In one bar of B0 + M/R0, where do p and m play together and where does p play alone?</summary>
+<p>p+m together on beats 1, 2 and 4; p alone on beat 3, while G4 continues to ring from beat 2.</p>
+</details>
+
+<details>
+<summary>3. How many notes differ between the looping and the closing version?</summary>
 <p>One: the upper note on beat 4 of bar 4, F♯4 (1/2, LH2) when looping and E4 (1/0) when closing. Bars 1–3, the whole bass and every attack position are identical.</p>
 </details>
 
 <details>
-<summary>2. List the seam intervals of each version, in semitones.</summary>
+<summary>4. List the seam intervals of each version, in semitones.</summary>
 <p>Looping: −2 (bar 1 to 2), −2 (2 to 3), 0 (3 to 4, E4 reattacked), −2 (bar 4 back to bar 1). Closing: −2, −2, 0, then the piece ends on E4 with no further seam.</p>
 </details>
 
 <details>
-<summary>3. Give four reasons bar 3 can be heard as an answer rather than a new idea.</summary>
+<summary>5. Give four reasons bar 3 can be heard as an answer rather than a new idea.</summary>
 <p>It begins exactly like the seed (E4–G4, same rhythm), so it is recognizably related; only its ending changes, toward the home pitch E, closing a symmetrical +3/−3 arch; it follows two statements, so an expectation has been established for it to answer; and it begins the second pair of bars, the hypermetric position corresponding to beat 3 on the Lap Map. Whether you hear it as an answer is still a listening judgment.</p>
-</details>
-
-<details>
-<summary>4. Write the bar-letter pattern of each version, and say what the looping version sounds like when it repeats.</summary>
-<p>Looping A A B A; closing A A B B. Repeated, the looping version gives … B A | A A B A | A A B …: three seed bars in a row across each repeat, with the answer recurring every four bars. The answer is what makes the four-bar unit audible.</p>
-</details>
-
-<details>
-<summary>5. On beat 4 of bar 4, what two pitches sound together in each version?</summary>
-<p>Looping: F♯4 over E2, two octaves and a whole step apart. Closing: E4 over E2, two octaves apart, the same sonority as beat 1 of bar 1.</p>
 </details>
 
 <details>
@@ -338,62 +361,62 @@ The Week 1 milestone in the [Sprint and week overviews](../sprint-01-overviews.m
 <p>All pitches, attack positions, holds and the route stay. Only the intended attack strength of one voice changes on the repeat (for example a quieter thumb), and a later pass rebalances. Tone may also change with attack strength on a real string.</p>
 </details>
 
+### Further checks (optional)
+
+The first three extend the analysis of the piece. Checks 11–18 complete the Week 1 retrieval set that core checks 1 and 2 begin, following the Week 1 review in the [Sprint and week overviews](../sprint-01-overviews.md): locate and explain, feel and read, hear and compare, play, create. If checks 15–17 feel shaky, revisit [Lesson 5](../day-05-textbook/lesson.md#r1) for R1, its [spoken form](../day-05-textbook/lesson.md#speak) and [dots and ties](../day-05-textbook/lesson.md#dots-ties), Lesson 5's [Ground and Air](../day-05-textbook/lesson.md#ground-air), and [Lesson 6](../day-06-textbook/lesson.md#sides) for the two sides of the clave, its [orientations](../day-06-textbook/lesson.md#orientation) and why it is [not just tresillo twice](../day-06-textbook/lesson.md#tresillo).
+
 <details>
-<summary>8. Which ALTER function does bar 4 serve in each version?</summary>
+<summary>8. Write the bar-letter pattern of each version, and say what the looping version sounds like when it repeats.</summary>
+<p>Looping A A B A; closing A A B B. Repeated, the looping version gives … B A | A A B A | A A B …: three seed bars in a row across each repeat, with the answer recurring every four bars. The answer is what makes the four-bar unit audible.</p>
+</details>
+
+<details>
+<summary>9. On beat 4 of bar 4, what two pitches sound together in each version?</summary>
+<p>Looping: F♯4 over E2, two octaves and a whole step apart. Closing: E4 over E2, two octaves apart, the same sonority as beat 1 of bar 1.</p>
+</details>
+
+<details>
+<summary>10. Which ALTER function does bar 4 serve in each version?</summary>
 <p>In both it is a Return. Looping, it returns to the seed and reconnects to bar 1, renewing the Anchor as the cycle continues. Closing, it confirms the answer's arrival on E and ends on the opening sonority. One bar can serve more than one function.</p>
 </details>
 
-### Week 1 retrieval set
-
-Try these from memory first, then open each answer. They follow the Week 1 review in the [Sprint and week overviews](../sprint-01-overviews.md): locate and explain, feel and read, hear and compare, play, create. If F–H feel shaky, revisit [Lesson 5](../day-05-textbook/lesson.md#r1) for R1, its [spoken form](../day-05-textbook/lesson.md#speak) and [dots and ties](../day-05-textbook/lesson.md#dots-ties), Lesson 5's [Ground and Air](../day-05-textbook/lesson.md#ground-air), and [Lesson 6](../day-06-textbook/lesson.md#sides) for the two sides of the clave, its [orientations](../day-06-textbook/lesson.md#orientation) and why it is [not just tresillo twice](../day-06-textbook/lesson.md#tresillo).
-
 <details>
-<summary>A. Locate E2, E4, G4 and F♯4, with fingers.</summary>
-<p>E2: string 6 open (6/0), RH p. E4: string 1 open (1/0), RH m. G4: string 1 fret 3, LH3, RH m. F♯4: string 1 fret 2, LH2, RH m.</p>
-</details>
-
-<details>
-<summary>B. What are E, G and F♯ relative to the E home and the Em triad?</summary>
+<summary>11. What are E, G and F♯ relative to the E home and the Em triad?</summary>
 <p>E is degree 1, the home pitch and root of Em. G is degree ♭3, the minor third and third of Em. F♯ is degree 2, inside E natural minor but outside the Em triad: a color note, not a wrong note. (B, degree 5, is the triad's fifth.)</p>
 </details>
 
 <details>
-<summary>C. Em/G to C/G on strings 3–1: what stays, what moves, and what are the codes?</summary>
+<summary>12. Em/G to C/G on strings 3–1: what stays, what moves, and what are the codes?</summary>
 <p>G3 (3/0) and E4 (1/0) stay as common tones; B3 (2/0) moves up a semitone to C4 (2/1). Em→C is m8M (minor, up 8 semitones from E to C, major); C→Em is M4m.</p>
 </details>
 
 <details>
-<summary>D. Write R0 three ways: slots, note values and spoken groups.</summary>
+<summary>13. Write R0 three ways: slots, note values and spoken groups.</summary>
 <p>Slots 0, 2, 6 (attacks on beats 1, 2 and 4). Quarter, half, quarter. Spoken TA ka · TA ka di mi · TA ka, with the capitals on 1, 2 and 4.</p>
 </details>
 
 <details>
-<summary>E. Distinguish an attack, a hold, a rest and a tie.</summary>
+<summary>14. Distinguish an attack, a hold, a rest and a tie.</summary>
 <p>An attack is the moment a note begins. A hold is its continuation with no new attack. A rest is intended silence in that voice, which on guitar may need damping. A tie joins two written notes of the same pitch so that only the first is attacked; it adds duration, not a new attack.</p>
 </details>
 
 <details>
-<summary>F. What changes from R0 to R1, and how is R1 written and spoken?</summary>
+<summary>15. What changes from R0 to R1, and how is R1 written and spoken?</summary>
 <p>The second attack moves from beat 2 to &amp;2: R1 is slots 0, 3, 6, gaps 3+3+2. Written: dotted quarter, eighth tied to a quarter, quarter. Spoken TA ki ta · TA ki ta · TA ka. The pitches and the bar length do not change. R1 is not used in today's piece.</p>
 </details>
 
 <details>
-<summary>G. Which slots are Ground and which are Air?</summary>
+<summary>16. Which slots are Ground and which are Air?</summary>
 <p>Ground: the numbered beats, slots 0, 2, 4, 6. Air: the &amp;s between them, slots 1, 3, 5, 7. These are Callipari's names for beat and offbeat locations. They say where an attack begins, not how loud, long or accented it is. R0 is all Ground; R1's &amp;2 is its one Air attack.</p>
 </details>
 
 <details>
-<summary>H. Clap son clave 3–2 and 2–3. Why is the one-bar 3+3+2 pattern not the whole clave?</summary>
+<summary>17. Clap son clave 3–2 and 2–3. Why is the one-bar 3+3+2 pattern not the whole clave?</summary>
 <p>3–2: bar 1 slots 0, 3, 6 (1, &amp;2, 4), bar 2 slots 2, 4 (beats 2 and 3). 2–3 is the same two-bar cycle starting from the two-side. Son clave is a two-bar timeline of five attacks with cyclic gaps 3, 3, 4, 2, 4; the one-bar 3+3+2 cell (tresillo, the attacks of R1) is only its three-side. Tresillo repeated has six attacks and lands on every beat 1; the clave's two-side leaves its beat 1 empty.</p>
 </details>
 
 <details>
-<summary>I. In one bar of B0 + M/R0, where do p and m play together and where does p play alone?</summary>
-<p>p+m together on beats 1, 2 and 4; p alone on beat 3, while G4 continues to ring from beat 2.</p>
-</details>
-
-<details>
-<summary>J. Create: which ending did you choose, what presence change did you try, and what remained familiar?</summary>
+<summary>18. Create: which ending did you choose, what presence change did you try, and what remained familiar?</summary>
 <p>Any honest answer is correct. A complete answer names the ending (loop or close), the one presence change (for example a quieter thumb on the repeat), and what stayed: the bass, the E4–G4 opening, the rhythm and the answer in bar 3.</p>
 </details>
 

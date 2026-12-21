@@ -304,3 +304,41 @@
   .cg-lfig__media { border: 0; padding: 0; overflow: visible; }
   .cg-lfig__media img { min-width: 0; max-height: 240px; width: auto; max-width: 100%; margin: auto; }
 }
+
+/* CGTS-01H: reading path, optional sections, check vs deeper disclosures, recall cards, wide-figure affordance. */
+.cg-h__badge { margin: 0 0 0 10px; vertical-align: 4px; font-family: system-ui, sans-serif; font-size: 12px; }
+.cg-ontoc__opt { color: var(--cg-ink-2); font-size: 14px; font-style: italic; }
+.cg-path { border: 1px solid var(--cg-rule); border-left: 3px solid var(--cg-ink-2); border-radius: 0 10px 10px 0; background: var(--cg-card); padding: 10px 16px; margin: 0 0 1.2em; max-width: 74ch; font-size: 16px; }
+.cg-path p { margin: 0 0 .45em; }
+.cg-path p:last-child { margin-bottom: 0; }
+.cg-path__kicker, .cg-recall__kicker { font-size: 12.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--cg-ink-2); font-weight: 700; margin: 0 0 4px !important; }
+.cg-deeper--check { border-style: dashed; }
+.cg-deeper--check > summary::before { content: '?'; font-size: 14px; }
+.cg-deeper--check[open] > summary::before { content: '−'; }
+.cg-recall { border: 1.5px solid var(--cg-copper); border-radius: 10px; background: var(--cg-soft); padding: 10px 16px; margin: 1.2em 0; max-width: 70ch; font-size: 16px; }
+.cg-recall__title { font-family: Georgia, serif; font-weight: 700; font-size: 18px; margin: 0 0 .4em; }
+.cg-recall p { margin: 0 0 .5em; }
+.cg-recall > :last-child, .cg-recall p:last-child { margin-bottom: 0; }
+.cg-recall ul, .cg-recall ol { margin: 0 0 .5em; padding-left: 1.3em; }
+.cg-pair__more > summary { cursor: pointer; font-size: 15px; color: var(--cg-link); min-height: 32px; display: flex; align-items: center; }
+.cg-pair__more .cg-pair__links { margin-top: 4px; }
+.cg-lfig__hint, .cg-inline-fig__hint { display: none; }
+@media (max-width: 620px) {
+  .cg-lfig__media, .cg-inline-fig__media {
+    /* scroll shadows: a visible edge cue that more of the figure lies to the right (or left) */
+    background:
+      linear-gradient(to right, #fffefa 30%, rgba(255,254,250,0)) left / 28px 100% no-repeat local,
+      linear-gradient(to left, #fffefa 30%, rgba(255,254,250,0)) right / 28px 100% no-repeat local,
+      radial-gradient(farthest-side at 0 50%, rgba(25,35,51,.28), rgba(25,35,51,0)) left / 12px 100% no-repeat scroll,
+      radial-gradient(farthest-side at 100% 50%, rgba(25,35,51,.28), rgba(25,35,51,0)) right / 12px 100% no-repeat scroll,
+      #fffefa;
+  }
+  .cg-lfig__hint { display: block; margin: 6px 0 0; font-size: 14px; color: var(--cg-ink-2); }
+  .cg-lfig__hint::before, .cg-inline-fig__hint::before { content: '↔ '; font-weight: 700; color: var(--cg-link); }
+  .cg-inline-fig__hint { display: inline; font-size: 14px; color: var(--cg-ink-2); }
+}
+@media print {
+  .cg-path, .cg-lfig__hint, .cg-inline-fig__hint { display: none !important; }
+  .cg-recall { break-inside: avoid; background: none; }
+  .cg-pair__more { display: none; }
+}

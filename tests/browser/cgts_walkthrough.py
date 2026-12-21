@@ -138,7 +138,7 @@ with sync_playwright() as pw:
     page.click('.cg-pair__links >> text=Ploger’s Lap Map'); page.wait_for_url(BASE + SP + '/learn/lesson-01#lap-map'); L['steps'].append('exercise→concept anchor')
     # Learning index: Lesson 1 only clickable; 2–14 honestly unpublished; no link to an unpublished Learning page.
     page.goto(BASE + SP + '/learn', wait_until='networkidle')
-    L['index_learning_links'] = page.locator('#cg-content a[href*="/learn/lesson-"]').evaluate_all('els => [...new Set(els.map(e => e.getAttribute("href")))]')
+    L['index_learning_links'] = page.locator('#cg-content a[href*="/learn/lesson-"]').evaluate_all('els => [...new Set(els.map(e => e.getAttribute("href").split("#")[0]))]')  # recall-card links (#recall-…) point into the same pages
     L['index_pending'] = page.locator('.cg-daylist--pending').count()
     # Practice directly, without Learning: index → Practice 3 → Next → back; then reopen Learning 1 by URL.
     page.goto(BASE + SP + '/practice', wait_until='networkidle')

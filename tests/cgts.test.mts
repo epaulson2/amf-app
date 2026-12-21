@@ -11,6 +11,7 @@ import {
 import { parseBlocks, readSource, Slugger, splitDaily, splitGuide, splitLesson, lessonFile, orientationBlocks, walk, section, type Block } from '../lib/cgts/source'
 import { chapterBlocks, chapterDays, chapterReadingDays, chapters, dayBlocks, days, routes, syllabusExcerpt, mapHref, weekDays, learnHref, practiceHref, isLearningPublished, publishedLearning, learningStatus } from '../lib/cgts/registry'
 import { lessonFigureSrc, lessonMeta } from '../lib/cgts/learning'
+import { freqOf, positionLabel, timeline } from '../lib/cgts/synth'
 import { FIGURES, ASSET_IDS, PLACEMENTS, DAILY_NOTES, FIGURE_BY_ID } from '../lib/cgts/figures'
 import provenance from '../lib/cgts/source/PROVENANCE.json'
 import { phase01Sprints, plannedSprints, sprintProgression } from '../lib/cgts/track'
@@ -45,7 +46,10 @@ test('vendored sources match provenance hashes and the upstream blobs named in t
     '4a96cce0abe0c558c80a8ac09caa87f5317874b5', 'b6c676e443021e8d611d8394cd61c89e9e1b2e8c',
     '654faa70cc7f95c1a22c1ac20721468672cc519b',
   ].sort())
-  assert.equal(provenance.files.find(f => f.file === 'learning-01.md')!.upstream_blob, 'dab52dcd385bdd087d63cc5ff2c0d252ca8edd50', 'Lesson 1 locked')
+  // Lesson 1 stays locked; CGTS-01H applied only the owner-approved F04 provenance correction (dab52dc → 4df409c:
+  // three citation passages; no instruction, figure, music, station, check or heading changed).
+  assert.equal(provenance.files.find(f => f.file === 'learning-01.md')!.upstream_blob, '4df409cb512342fe2fb8ff03abe53386851cf72f', 'Lesson 1 locked (F04 provenance only)')
+  assert.equal(provenance.files.find(f => f.file === 'learning-01.meta.json')!.upstream_blob, '93db49005c0af4dded2e7e6de55f4ce08d2b2720', 'Lesson 1 presentation data unchanged')
   // Every published Learning lesson is a text + presentation-data pair from AMF day-NN-textbook/.
   for (const n of publishedLearning()) {
     const nn = String(n).padStart(2, '0')
@@ -516,8 +520,8 @@ test('orientation: sprint overview, both week overviews and both week reviews pa
 
 const LESSON = splitLesson(1)
 const LB = parseBlocks(LESSON.body, new Slugger(''))
-const lessonText = (bs: Block[]): string => bs.map(b => (b.kind === 'md' ? b.text : b.kind === 'heading' ? b.text : b.kind === 'details' ? b.summary + '\n' + lessonText(b.blocks) : '')).join('\n')
-const idsOf = (bs: Block[]) => { const out: string[] = []; walk(bs, b => { if (b.kind === 'heading' || b.kind === 'details' || b.kind === 'lfig') out.push(b.id) }); return out }
+const lessonText = (bs: Block[]): string => bs.map(b => (b.kind === 'md' || b.kind === 'recall' ? b.text : b.kind === 'heading' ? b.text : b.kind === 'details' ? b.summary + '\n' + lessonText(b.blocks) : '')).join('\n')
+const idsOf = (bs: Block[]) => { const out: string[] = []; walk(bs, b => { if (b.kind === 'heading' || b.kind === 'details' || b.kind === 'lfig' || b.kind === 'recall') out.push(b.id) }); return out }
 const PITCH = /^[A-G](#|♯)?[1-6]$/
 // First lesson in which each identifier may be named (sequencing audit v3.1 + CGTS-01G contract §3).
 const FIRST_USE: [RegExp, number][] = [
@@ -548,7 +552,7 @@ test('Learning · Lesson 1 (locked): sections, figures, stations, checks exactly
 test('Lesson 1 teaches the contract concepts before Practice 1 uses them, with no early assignments', () => {
   const text = lessonText(LB)
   for (const rx of [/\*\*pulse\*\*/, /\*\*Meter\*\*/, /\*\*Subdivision\*\*/, /\*\*attack\*\*/, /\*\*hold\*\*/, /\*\*rest\*\*/, /\*\*quarter note\*\*/, /\*\*eighth note\*\*/,
-    /Marianne Ploger/, /Starer/, /left leg and weak beats on the right|Strong beats are tapped on the left leg/, /solkattu/, /[Kk]onnakol/, /Takadimi/, /\*\*ta ka\*\*/,
+    /Marianne Ploger/, /William Foster Walker III/, /Starer/, /left leg and weak beats on the right|Strong beats are tapped on the left leg/, /solkattu/, /[Kk]onnakol/, /Takadimi/, /\*\*ta ka\*\*/,
     /\*\*6\/0\*\*/, /E2/, /thumb free stroke/, /\*\*B0\*\*/, /\| Anchor \|/, /\| Layer \|/, /\| Transform \|/, /\| Evolve \|/, /\| Return \|/]) assert.match(text, rx)
   const t = tableAfter(LESSON.body, '| Count | 1 | & | 2 | & | 3 | & | 4 | & |')
   assert.deepEqual(t[0].slice(1), ['E2', 'hold', 'E2', 'hold', 'E2', 'hold', 'E2', 'hold'])
@@ -603,7 +607,23 @@ for (const n of publishedLearning()) {
         assert.ok(PITCH.test(pitch), `${k}/${p.key} pitch ${pitch}`)
         assert.ok(b >= 0 && du > 0 && b + du <= p.bars * 4 + 1e-9 && lv > 0 && lv <= 1, `${k}/${p.key} event ${b},${du}`)
       }
+      // CGTS-01H F05 flags: analytical sustain, seam return (shorter than the pattern), unmetered ring (≤ 4 beats).
+      assert.ok(p.sustain === undefined || p.sustain === true, `${k}/${p.key} sustain`)
+      assert.ok((p.returnBars ?? 0) >= 0 && (p.returnBars ?? 0) < p.bars && (p.tail ?? 0) >= 0 && (p.tail ?? 0) <= 4, `${k}/${p.key} return/tail`)
     }
+    // CGTS-01H F09: a reading path (optional excursions are real sections, never the first, Practice can start
+    // from a core section); F10 recall cards are short Markdown cues.
+    const h2ids = h2.map(h => h.id)
+    if (n > 1) {
+      assert.ok(meta.path, 'reading path')
+      assert.ok(h2ids.includes(meta.path!.practiceFrom) && !(meta.path!.optional ?? []).includes(meta.path!.practiceFrom))
+      for (const o of meta.path!.optional ?? []) assert.ok(h2ids.includes(o) && o !== h2ids[0] && o !== 'sources', `optional ${o}`)
+    }
+    walk(B, b => {
+      if (b.kind !== 'recall') return
+      const w = b.text.split(/\s+/).length
+      assert.ok(w >= 30 && w <= 140 && !/^#|<|!\[/m.test(b.text), `recall ${b.id}: ${w} words`)
+    })
     // deep links resolve; relative links go to Practice ≤ n or earlier Learning lessons with real anchors
     const practiceIds = idsOf(dayBlocks(d.slug))
     for (const l of meta.links.toPractice) assert.ok(practiceIds.includes(l.anchor), `Practice ${n} anchor ${l.anchor}`)
@@ -642,4 +662,21 @@ test('independent streams: Practice 1–14 real and ordered, Learning published 
   assert.equal(publishedLearning()[0], 1)
   const st = learningStatus()
   assert.equal(st.all, publishedLearning().length === 14)
+})
+
+// ---- CGTS-01H F05: listening-station timeline (seam return, unmetered closing ring) and the preserved Lesson 1 sound --
+test('station synth: Lesson 1 keeps the default envelope; seam return and closing ring sit outside the written bars', () => {
+  for (const st of Object.values(lessonMeta(1).stations)) for (const p of st.patterns) {
+    assert.equal(p.sustain ?? p.tail ?? p.returnBars, undefined, `Lesson 1 ${p.key} unchanged`)
+  }
+  assert.ok(Math.abs(freqOf('A4') - 440) < 1e-9 && Math.abs(freqOf('E2') - 82.4069) < 1e-3 && Math.abs(freqOf('F#4') - freqOf('F♯4')) < 1e-12)
+  const loop = lessonMeta(13).stations.journey.patterns.find(p => p.key === 'core-loop')!
+  const close = lessonMeta(13).stations.journey.patterns.find(p => p.key === 'core-close')!
+  assert.deepEqual(timeline(loop), { metered: 48, returnBeats: 4, tailBeats: 0, total: 52 })
+  assert.deepEqual(timeline(close), { metered: 48, returnBeats: 0, tailBeats: 3, total: 51 })
+  assert.equal(positionLabel(loop, 47.5), 'Bar 12 · beat 4')
+  assert.equal(positionLabel(loop, 48.2), 'Return to bar 1 · beat 1 (loop seam)')
+  assert.equal(positionLabel(close, 49), 'Closing ring · outside the meter')
+  // the written score is untouched: the closing version still ends on beat 4 of bar 12
+  assert.ok(close.events.every(([b, d]) => b + d <= 48 + 1e-9) && close.events.some(([b, d, p]) => b === 47 && d === 1 && p === 'E4'))
 })

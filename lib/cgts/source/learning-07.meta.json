@@ -33,7 +33,7 @@
  "stations": {
   "form": {
    "title": "Loop or close: the whole piece",
-   "desc": "Two examples, B0 throughout and upper attacks on 1, 2, 4: the looping version played twice through (bar 4 = M, so F♯4 leads back to bar 1), and the closing version once (bar 4 = M-home).",
+   "desc": "Two examples, B0 throughout and upper attacks on 1, 2, 4: the looping version played twice through (bar 4 = M, so F♯4 leads back to bar 1), and the closing version once (bar 4 = M-home). The looping version then plays bar 1 once more, so you hear the seam, the return to the beginning (the progress line says \"Return to bar 1\"). The closing version lets its final notes ring on for about three seconds after the last barline: a decay outside the meter, not an extra bar (the progress line says \"Closing ring\").",
    "tempo": 60,
    "patterns": [
     {
@@ -379,7 +379,8 @@
        "F#4",
        0.62
       ]
-     ]
+     ],
+     "returnBars": 1
     },
     {
      "key": "form-close",
@@ -556,7 +557,8 @@
        "E4",
        0.62
       ]
-     ]
+     ],
+     "tail": 3
     }
    ]
   },
@@ -1259,7 +1261,7 @@
   },
   "anchor-layer": {
    "title": "Anchor first, then the layer",
-   "desc": "The order Practice 7 suggests for playing: B0 alone for four bars, then the upper voice joins for the closing version. Nothing in the bass changes when the melody enters.",
+   "desc": "The order Practice 7 suggests for playing: B0 alone for four bars, then the upper voice joins for the closing version. Nothing in the bass changes when the melody enters. The closing version lets its final notes ring on for about three seconds after the last barline: a decay outside the meter, not an extra bar (the progress line says \"Closing ring\").",
    "tempo": 60,
    "patterns": [
     {
@@ -1533,7 +1535,8 @@
        "E4",
        0.62
       ]
-     ]
+     ],
+     "tail": 3
     }
    ]
   }
@@ -1611,5 +1614,9 @@
     "anchor": "listen"
    }
   ]
+ },
+ "path": {
+  "optional": [],
+  "practiceFrom": "loop-close"
  }
 }

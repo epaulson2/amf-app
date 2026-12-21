@@ -14,6 +14,20 @@
       "height": 470,
       "caption": "Practice 9's three fresh bars, reused here as Practice 14 suggests for a reading transfer. Count through the rests and keep all four beats."
     },
+    "fig-fresh-bar": {
+      "title": "A fresh bar",
+      "file": "fresh-bar.svg",
+      "width": 720,
+      "height": 170,
+      "caption": "An original 4/4 bar you have not met before, built only from values taught in this sprint. Count through the rest and keep all four beats, then open the answer."
+    },
+    "fig-fresh-bar-alt": {
+      "title": "A second fresh bar",
+      "file": "fresh-bar-alt.svg",
+      "width": 720,
+      "height": 170,
+      "caption": "A second original bar for a later visit, once the first is no longer new. Follow the tie: it joins two written notes into one sound."
+    },
     "fig-variation-map": {
       "title": "Designing a variation: one dimension at a time",
       "file": "variation-map.svg",
@@ -33,13 +47,13 @@
       "file": "readiness.svg",
       "width": 720,
       "height": 596,
-      "caption": "The syllabus §10 readiness criteria and its learning evidence, the kind of evidence each asks for, and the lessons to revisit. Developing is a normal answer after two weeks."
+      "caption": "The syllabus §10 readiness criteria and its learning evidence, the kind of evidence each asks for, and the lessons to revisit. Developing is a normal answer at this stage."
     }
   },
   "stations": {
     "echo": {
       "title": "Echo and dictate: two fresh bars",
-      "desc": "Two original one-bar rhythms from familiar values, each played twice on one reading tone with a click on every beat. Echo, locate the starts, decide hold or rest, then write the values before checking.",
+      "desc": "Two original one-bar rhythms from familiar values, each played twice on one reading tone with a click on every beat. Echo, locate the starts, decide hold or rest, then write the values before checking. Each note here stays clearly audible until its written end and then stops (a reading tone holds level; a plucked note fades only gently): an analytical sustain, so that held, tied, ringing and silent time can be told apart (a real string fades more).",
       "tempo": 60,
       "patterns": [
         {
@@ -97,7 +111,8 @@
               "E4",
               0.7
             ]
-          ]
+          ],
+          "sustain": true
         },
         {
           "key": "echo-2",
@@ -154,13 +169,14 @@
               "E4",
               0.7
             ]
-          ]
+          ],
+          "sustain": true
         }
       ]
     },
     "variants": {
       "title": "One piece, three one-dimension variants",
-      "desc": "The looping four-bar piece (B0 throughout; upper E4, G4, F♯4 on 1, 2, 4; bar 3 ends on E4), then three variants that each change one thing: bar 2 in R1, bar 4 closing on E4, or a softer thumb in bars 3–4.",
+      "desc": "The looping four-bar piece (B0 throughout; upper E4, G4, F♯4 on 1, 2, 4; bar 3 ends on E4), then three variants that each change one thing: bar 2 in R1, bar 4 closing on E4, or a softer thumb in bars 3–4. The looping version then plays bar 1 once more, so you hear the seam, the return to the beginning (the progress line says \"Return to bar 1\"). The closing version lets its final notes ring on for about three seconds after the last barline: a decay outside the meter, not an extra bar (the progress line says \"Closing ring\").",
       "tempo": 60,
       "patterns": [
         {
@@ -338,7 +354,8 @@
               "F#4",
               0.62
             ]
-          ]
+          ],
+          "returnBars": 1
         },
         {
           "key": "placement",
@@ -692,7 +709,8 @@
               "E4",
               0.62
             ]
-          ]
+          ],
+          "tail": 3
         },
         {
           "key": "presence",
@@ -875,7 +893,7 @@
     },
     "recover": {
       "title": "Recovery: keep the anchor, rejoin on beat 1",
-      "desc": "First, the looping piece with the melody lost after beat 1 of bar 2 (E4 rings, G4 and F♯4 are not played); the bass continues and the melody rejoins at bar 3 with M-home. Second, Still Current bars 9–12 with the source fallback: E2 on beat 1 only under M/R1, then B0 + M/R0 and a closing M-home/R0.",
+      "desc": "First, the looping piece with the melody lost after beat 1 of bar 2 (E4 rings, G4 and F♯4 are not played); the bass continues and the melody rejoins at bar 3 with M-home. Second, Still Current bars 9–12 with the source fallback: E2 on beat 1 only under M/R1, then B0 + M/R0 and a closing M-home/R0. Each note here stays clearly audible until its written end and then stops (a reading tone holds level; a plucked note fades only gently): an analytical sustain, so that held, tied, ringing and silent time can be told apart (a real string fades more).",
       "tempo": 60,
       "patterns": [
         {
@@ -1041,7 +1059,8 @@
               "F#4",
               0.62
             ]
-          ]
+          ],
+          "sustain": true
         },
         {
           "key": "fallback",
@@ -1182,7 +1201,8 @@
               "E4",
               0.62
             ]
-          ]
+          ],
+          "sustain": true
         }
       ]
     }
@@ -1272,5 +1292,13 @@
         "anchor": "next"
       }
     ]
+  },
+  "path": {
+    "optional": [
+      "sprint-map",
+      "roles",
+      "toolkit"
+    ],
+    "practiceFrom": "variation"
   }
 }

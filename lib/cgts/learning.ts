@@ -9,7 +9,16 @@ export { LEARN, PRACTICE, learnHref, practiceHref, publishedLearning, isLearning
 export type LessonFigure = { title: string; caption: string; file?: string; width: number; height: number }
 /** One synthesized event: [beat from 0 in quarter notes, duration in beats, sounding pitch e.g. "F#4", level 0–1]. */
 export type StationEvent = [number, number, string, number]
-export type StationPattern = { key: string; label: string; bars: number; timbre?: 'pluck' | 'tone'; click?: boolean; events: StationEvent[] }
+/**
+ * `sustain`: analytical sustain — each note keeps a stable audible level until a short release at its written end
+ * (used where held-vs-silent or tied-vs-reattacked must be heard). `tail`: an unmetered closing ring in beats after the
+ * last bar (outside the meter, not a score bar). `returnBars`: after the full pattern, replay its first 1–2 bars so the
+ * listener hears the loop seam (the return to bar 1). All optional; absent = the Lesson 1 sound.
+ */
+export type StationPattern = {
+  key: string; label: string; bars: number; timbre?: 'pluck' | 'tone'; click?: boolean; events: StationEvent[]
+  sustain?: boolean; tail?: number; returnBars?: number
+}
 export type Station = { title: string; desc: string; tempo?: number; patterns: StationPattern[] }
 export type DeepLink = { label: string; anchor: string }
 export type LessonMeta = {
@@ -17,6 +26,8 @@ export type LessonMeta = {
   figures: Record<string, LessonFigure>
   stations: Record<string, Station>
   links: { toPractice: DeepLink[]; toLearning: DeepLink[] }
+  /** Reading path (CGTS-01H F09): `##` section ids that are optional excursions, and where Practice can begin. */
+  path?: { optional?: string[]; practiceFrom: string }
 }
 
 const cache = new Map<number, LessonMeta>()

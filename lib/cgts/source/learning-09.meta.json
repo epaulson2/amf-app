@@ -13,7 +13,7 @@
    "file": "stop-map.svg",
    "width": 720,
    "height": 500,
-   "caption": "Bodzsar's frequent, occasional and rare stop positions, restated in words, against the five clave attacks. Two places disagree: three-side beat 1 and two-side &4."
+   "caption": "Bodzsar's frequent, occasional and rare stop positions (all sixteen owner-verified against the source's p. 94 map), restated in an original CGTS layout against the five clave attacks. Two places disagree: three-side beat 1 and two-side &4."
   },
   "fig-seam": {
    "title": "Moving one attack across a seam",
@@ -1150,5 +1150,11 @@
     "anchor": "family"
    }
   ]
+ },
+ "path": {
+  "optional": [
+   "seam"
+  ],
+  "practiceFrom": "map-clave"
  }
 }

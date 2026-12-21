@@ -17,7 +17,7 @@ That is a question about **order**. In [Lesson 7](../day-07-textbook/lesson.md#p
 - What each hand does at every seam, especially the prepared withdrawal at the end of bar 8 and the prepared return at the end of bar 10.
 - How to practice a long form in small sections, how to recover with the fallbacks the syllabus provides, and what changes when you loop the whole piece instead of closing it.
 
-This Learning lesson pairs with **Practice 13**. Nothing here changes Practice 13's music: the route, the identifiers, the options and the fallbacks are reproduced exactly. Practice 13 holds the step-by-step session; this lesson explains why the steps are the right ones.
+This Learning lesson pairs with **Practice 13**. Nothing here changes Practice 13's music: the route, the identifiers, the options and the fallbacks are reproduced exactly. Practice 13 holds the step-by-step session; this lesson explains why the steps are the right ones. You do not need to read all of it before playing: sections 1 to 5 are enough to begin Practice 13, and the rest, with the Deeper study panels, can wait for a later sitting.
 
 **What you bring.** Every identifier in the piece has already been taught, and this lesson recalls rather than re-teaches them. **B0** comes from [Lesson 1](../day-01-textbook/lesson.md#guitar). **M** and the even-beat rhythm **R0**, together written **M/R0**, come from [Lesson 2](../day-02-textbook/lesson.md#motif) and its [rhythm section](../day-02-textbook/lesson.md#r0). Two voices sharing one hand come from [Lesson 3](../day-03-textbook/lesson.md#texture). The answer **M-home** and the idea of a seam come from [Lesson 4](../day-04-textbook/lesson.md#answer). The additive rhythm **R1** comes from [Lesson 5](../day-05-textbook/lesson.md#r1), and its two-voice coordination over B0 from [Lesson 8](../day-08-textbook/lesson.md#coordination). Form, loop and close come from [Lesson 7](../day-07-textbook/lesson.md#loop-close). The moving bass **B1** comes from [Lesson 10](../day-10-textbook/lesson.md#family). The optional middle voice **M-middle**, open B3, comes from [Lesson 11](../day-11-textbook/lesson.md#middle), together with the rule that it is never combined with B1 in this sprint. The withdrawal and return of the bass come from [Lesson 12](../day-12-textbook/lesson.md#withdraw), and the Trance, Color and Engagement responsibilities from its [section on roles](../day-12-textbook/lesson.md#roles). [Lesson 9](../day-09-textbook/lesson.md#stops) showed where groups of attacks end; its ideas sit in the background today.
 
@@ -77,7 +77,7 @@ That compressed view reveals something the six-row table hides. In the core real
 ::: {.listen data-example="journey"}
 :::
 
-**Listening questions.** Both examples are the core realization, all twelve bars. Where do you first notice a change? Do bars 9 and 10 sound like a different piece, or like the same piece with something missing? When the bass returns in bar 11, do you hear it arrive on the first beat, or only after a beat or two? Compare the last bar of the two examples. There are no required answers; the observable facts are in the table.
+**Listening questions.** Both examples are the core realization, all twelve bars, and neither adds a bar to the score. The looping example, after bar 12, plays bar 1 once more: that is not a thirteenth bar of the piece but the loop's seam made audible, F♯4 falling to the next E4 as the piece begins again. The closing example ends with E2 and E4 together on the last beat and then lets them ring for about three seconds after the final barline: a decay outside the meter, not more music in time. Where do you first notice a change? Do bars 9 and 10 sound like a different piece, or like the same piece with something missing? When the bass returns in bar 11, do you hear it arrive on the first beat, or only after a beat or two? Compare the two endings: does the return to bar 1 sound like continuing, and does the ring sound like arriving? There are no required answers; the observable facts are in the table.
 
 ## 2. Reading the score as comparisons {#comparisons}
 
@@ -131,9 +131,12 @@ Practice 13 summarizes the arrangement in six verbs: **establish, change rhythm,
 
 **Restore (bars 11–12).** The bass and the original rhythm come back together, and the opening's sound returns exactly. As Practice 13's reading says, the sense of a return depends on the opening being recognizable enough for the contrast to matter. That is why the withdrawal comes *late*, after eight bars of the bass have made it part of the music's identity, and why the return restores R0 as well as B0: the listener is given back not just a pulse but the precise sound of bars 1–2.
 
-### Twelve bars as three spans of four
+<details>
+<summary>Deeper study: twelve bars as three spans of four</summary>
 
 [Lesson 7](../day-07-textbook/lesson.md#timescales) introduced hypermeter: bars can group into larger units with their own beginnings and arrivals. If you hear *Still Current* in units of four bars, the route falls into three spans with clearly different jobs: bars 1–4 state the seed and transform it; bars 5–8 develop it (optionally in bass and texture); bars 9–12 contrast and return. On this hearing, the withdrawal begins the last span, so the largest contrast and the return share one four-bar unit, much as the answer and the ending shared the second pair of bars in the four-bar piece. This is a listening hypothesis, not a rule of the route. The topic guide's reading on timescales calls a sequence of two-bar sections useful for a first exercise because the sections are easy to compare, and adds: "It does not mean that a real performance must be organized into two-bar modules."
+
+</details>
 
 ### The breakdown, recalled at the scale of a piece
 
@@ -143,7 +146,12 @@ Practice 13 summarizes the arrangement in six verbs: **establish, change rhythm,
 - **Arrival and release are different things.** R1 advises keeping suspense, arrival and energetic core separate rather than merged into one "tension" score; a high-energy return can be a *release* of expectation. Bar 11 is that arrival: the bass raises activity and relieves the waiting at once, as Practice 12 already noted.
 - **A buildup need not mean faster notes.** R1 lists a presence-only buildup as a comparison worth testing. *Still Current* has no separate buildup section at all; its only lead-in is the preparation on the & of 4 of bar 10 and whatever presence you give the last bars of the contrast.
 
+<details>
+<summary>Deeper study: the breakdown at a new scale, and the limits of the comparison</summary>
+
 What is new is the scale, and it is a CGTS adaptation. Two bars of withdrawal last about eight seconds at quarter = 60, inside a twelve-bar piece; and the "beat" removed is not a drum but the thumb's open E, which is also the tonal home, so its absence removes a pitch reference as well as a time reference. R1's own caution applies: do not assume a local operation works identically at every timescale. Nothing here claims that *Still Current* is trance. R1 lists the comparison of the same breakdown with and without a residual pulse (its experiment E06) as planned, not done; the two versions of bars 9–10 that the syllabus allows are an informal first run of it, with you as the listener.
+
+</details>
 
 ### One realization of ALTER, not a recipe
 
@@ -316,9 +324,9 @@ Knowing the form tells you *what* to rejoin with; the following are CGTS suggest
 
 The last row of the route gives bar 12 two possible melodies: M/R0 if the piece is to continue, M-home/R0 if it is to close. This is exactly the choice [Lesson 7](../day-07-textbook/lesson.md#loop-close) taught for the four-bar piece, and the mechanics are identical: bar 12 begins the same way in both versions, and the decision lives on beat 4, where the left hand either places LH2 on fret 2 (F♯4) or places nothing (open E4).
 
-**Looping.** F♯4 falls a whole step into the next bar 1's E4, the −2 seam you know, and the piece begins again. Something new happens at this scale. Bars 11–12 and bars 1–2 are the same material, B0 + M/R0. So when the piece loops, the return and the next opening merge into four bars of the seed (11, 12, 1, 2), and the listener hears the familiar world settle for twice as long before the rhythm changes again at bar 3. The syllabus suggests repeating once or twice if musically useful, and says it is not compulsory.
+**Looping.** F♯4 falls a whole step into the next bar 1's E4, the −2 seam you know, and the piece begins again. Something new happens at this scale. Bars 11–12 and bars 1–2 are the same material, B0 + M/R0. So when the piece loops, the return and the next opening merge into four bars of the seed (11, 12, 1, 2), and the listener hears the familiar world settle for twice as long before the rhythm changes again at bar 3. The syllabus suggests repeating once or twice if musically useful, and says it is not compulsory. The looping example of the journey station in [section 1](#route) lets you hear exactly this seam: after bar 12 it replays bar 1, so you hear F♯4 step down into the opening E4 and the seed begin again.
 
-**Closing.** Bar 12 becomes B0 + M-home/R0, the answer bar of the four-bar piece. On the final beat, E2 and E4 sound together, the two-octave E that began bar 1, and the syllabus asks you to release other ringing notes as appropriate and allow a resonant ending. The piece ends where it began, on the home pitch in both voices. One difference from the four-bar piece is worth noticing: there, the answer had been heard in bar 3 before it closed in bar 4. Here, M-home appears for the first time in the whole piece only on the last bar, so in the core realization the closing note is the only change of pitch in 48 seconds.
+**Closing.** Bar 12 becomes B0 + M-home/R0, the answer bar of the four-bar piece. On the final beat, E2 and E4 sound together, the two-octave E that began bar 1, and the syllabus asks you to release other ringing notes as appropriate and allow a resonant ending. The piece ends where it began, on the home pitch in both voices. In the closing example of the journey station, that final E2 and E4 keep ringing for a few seconds after bar 12's barline. The ring is resonance outside the meter: the piece is still exactly twelve bars, and the synthesized ring is only a picture of the resonant ending the syllabus asks for. On the guitar, how long the two open strings sound is yours to judge before you release them. One difference from the four-bar piece is worth noticing: there, the answer had been heard in bar 3 before it closed in bar 4. Here, M-home appears for the first time in the whole piece only on the last bar, so in the core realization the closing note is the only change of pitch in 48 seconds.
 
 ### Which ending
 
@@ -345,7 +353,9 @@ The matching [Practice 13](../sprint-01-daily-lessons.md#day-13--still-current--
 
 Practice 13's readiness line is deliberately generous: you have attempted a complete recognizable journey, *or manageable sections with a recovery path*. The [Sprint and week overviews](../sprint-01-overviews.md) say the same in the Week 2 review: the moving bass and middle response can be omitted, keeping the familiar bass or changing tone instead is legitimate, and the withdrawal can be simplified to an E anchor at the start of each bar. "The important contrast is that something familiar changes and recognizably returns."
 
-### Understanding check
+### Core checks
+
+These six are the essential retrieval: the core route, what carries recognition, the return seam, the withdrawal touch, the beats nobody plays and the two fallbacks.
 
 <details>
 <summary>1. Write the core realization of all twelve bars.</summary>
@@ -363,28 +373,32 @@ Practice 13's readiness line is deliberately generous: you have attempted a comp
 </details>
 
 <details>
-<summary>4. Where can B1 appear, where can the middle B3 appear, and why never together?</summary>
-<p>B1 only in bars 5–6 (as an alternative to B0). B3 only in bars 7–8 and, optionally, 9–10. The syllabus treats them as separate options and does not combine the moving bass with the middle voice in this sprint; the route gives each its own section. Both add the pitch class B, the fifth of the reference triad: once as a moving low line, once as a sustained middle color.</p>
-</details>
-
-<details>
-<summary>5. What exactly happens on the last eighth of bar 8?</summary>
+<summary>4. What exactly happens on the last eighth of bar 8?</summary>
 <p>The thumb touches string 6 to stop E2, with no new attack. If B3 was used in bars 7–8, i releases it at the same moment (its normal release on the &amp; of 4), which makes a dual damping; if that is difficult, B3 is omitted in the contrast. The upper F♯4 keeps ringing, so for one eighth it sounds alone.</p>
 </details>
 
 <details>
-<summary>6. Why is bar 9, beat 1 a new coordination problem?</summary>
-<p>m plays E4 alone. Since Week 1, every beat 1 has been a coordinated p+m attack, so the thumb is in the habit of joining it. In bars 9–10 it must stay still on every beat (unless you use the residual E2 fallback on beat 1).</p>
-</details>
-
-<details>
-<summary>7. In bars 9–10 of the core version, which beats have no attack in any voice?</summary>
+<summary>5. In bars 9–10 of the core version, which beats have no attack in any voice?</summary>
 <p>Beats 2 and 3. The upper voice attacks on 1, the and of 2, and 4, and there is no bass. Beats 2 and 3 must be kept internally, by count, map or spoken groups.</p>
 </details>
 
 <details>
-<summary>8. What are the two fallbacks the syllabus gives, and when do you use each?</summary>
+<summary>6. What are the two fallbacks the syllabus gives, and when do you use each?</summary>
 <p>If you lose the pulse while the bass is absent in bars 9–10, play E2 on beat 1 of each bar as a residual reference; this is a valid contrasting route. If you lose your place anywhere, use the home fallback: open E2 on each quarter, optionally a single E4, then rejoin at a known seam, continuing with B0 rather than stopping.</p>
+</details>
+
+### Further checks (optional)
+
+These reach further into the options, coordination, looping and the form's logic. Use them on a later visit; they are not needed to begin Practice 13.
+
+<details>
+<summary>7. Where can B1 appear, where can the middle B3 appear, and why never together?</summary>
+<p>B1 only in bars 5–6 (as an alternative to B0). B3 only in bars 7–8 and, optionally, 9–10. The syllabus treats them as separate options and does not combine the moving bass with the middle voice in this sprint; the route gives each its own section. Both add the pitch class B, the fifth of the reference triad: once as a moving low line, once as a sustained middle color.</p>
+</details>
+
+<details>
+<summary>8. Why is bar 9, beat 1 a new coordination problem?</summary>
+<p>m plays E4 alone. Since Week 1, every beat 1 has been a coordinated p+m attack, so the thumb is in the habit of joining it. In bars 9–10 it must stay still on every beat (unless you use the residual E2 fallback on beat 1).</p>
 </details>
 
 <details>

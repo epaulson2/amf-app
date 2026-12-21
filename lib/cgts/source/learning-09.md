@@ -25,7 +25,7 @@ This Learning lesson pairs with **Practice 9**. Its core playing remains what yo
 
 ### What Lesson 5 settled, and what is still open
 
-[Lesson 5](../day-05-textbook/lesson.md#stop) gave you Bodzsar's stop (*The Rhythm Code*, pp. 45–46, as AMF records it): an attack whose next eighth slot has no new attack in that voice, ringing or not, with the slot after &4 read across the seam in a loop. It also showed the consequences in one bar: R1's three stops stay put whether its notes ring or are short, removing the tie moves a stop from &2 to beat 3, and R0 has as many stops as R1 in different places. None of that changes today. What Lesson 5 left open are three questions that matter only once rhythms become busier, longer or layered: what a stop *marks* inside a run of attacks, how the definition behaves when more than one voice sounds, and what happens at the boundary of a two-bar cycle. [Source note 1](#sources).
+[Lesson 5](../day-05-textbook/lesson.md#stop) gave you Bodzsar's stop (*The Rhythm Code*, pp. 45–49; the definition is owner-verified against the supplied edition (CGTS-01G independent audit, 20 December 2026, §4)): an attack whose next eighth slot has no new attack in that voice, ringing or not, with the slot after &4 read across the seam in a loop. It also showed the consequences in one bar: R1's three stops stay put whether its notes ring or are short, removing the tie moves a stop from &2 to beat 3, and R0 has as many stops as R1 in different places. None of that changes today. What Lesson 5 left open are three questions that matter only once rhythms become busier, longer or layered: what a stop *marks* inside a run of attacks, how the definition behaves when more than one voice sounds, and what happens at the boundary of a two-bar cycle. [Source note 1](#sources).
 
 > A **stop** is an attack whose next eighth slot has no new attack **in the same voice**, with the slot after the cycle's last slot read across the seam as the cycle's first.
 
@@ -79,9 +79,16 @@ A **rotation**, in this course, is exactly this: the same cyclic gap sequence be
 
 ### Rotation as a shift you can name
 
+A rotation can also be described as a shift: move every attack of R1 later by the same amount, wrapping round the bar. Every shift keeps the gaps; only the shifts that leave an attack on beat 1 are rotations in this course's sense, and a rotation re-anchors the gap sequence at beat 1 while a general phase shift lets the pattern float against the meter.
+
+<details>
+<summary>Deeper study: eight shifts, three rotations and a pattern that floats</summary>
+
 There is a second, equally exact way to say the same thing. Shift every attack of R1 later by the same amount and wrap round the bar. There are eight possible shifts, because there are eight slots, and all eight keep the gaps 3, 3, 2 in cyclic order. But only three of the eight put an attack on beat 1: no shift (R1), a shift of five eighths (slots 0, 3, 6 become 5, 0, 3, which is R2) and a shift of two eighths (slots 0, 3, 6 become 2, 5, 0, which is R3). The other five shifts leave beat 1 empty. One of them is the shift by one eighth that Practice 9's deeper reading describes, slots 1, 4, 7: same gaps, but the bar no longer begins with an attack, and the whole pattern now floats against the meter.
 
 That reading draws a careful distinction, and it is worth keeping. A rotation re-anchors the gap sequence at beat 1; a general phase shift moves the pattern against an unchanged meter wherever it lands. Both preserve the gaps. They do not preserve the relationship to the beat, and that relationship is most of what you hear.
+
+</details>
 
 ### What maximal evenness does not decide
 
@@ -123,7 +130,9 @@ His answer builds on the stop. Instead of asking where every attack falls, look 
 
 ### How the original map works
 
-On pp. 93–94, as AMF records them (the research record notes a check of the actual p. 94 image), Bodzsar presents a map of all sixteen eighth positions of a two-bar clave span, in three categories: positions where stops are **frequent**, **occasional** or **rare**. The book marks the rare category with X. The diagram presents the two-side first, that is, in 2–3 orientation. Practice 9 and the topic guide restate it in words rather than reproduce the artwork, using F, O and R as plain abbreviations; we do the same.
+On pp. 93–94 Bodzsar presents a map of all sixteen eighth positions of a two-bar clave span, in three categories: positions where stops are **frequent**, **occasional** or **rare**. The book marks the rare category with X (as AMF records it; the owner's check below concerns the categories, not the symbol). The diagram presents the two-side first, that is, in 2–3 orientation. Practice 9 and the topic guide restate it in words rather than reproduce the artwork, using F, O and R as plain abbreviations; we do the same.
+
+This restatement is no longer second-hand. The owner compared the p. 94 diagram directly with this lesson's restatement, position by position, and all sixteen positions match the source 2–3 map (two-side O O F R F O O F; three-side O O R F O O F O); the three frequency classes, the two-side/three-side relationship and the point that the map is not a literal clave were checked on pp. 93–98 as well. All of this is owner-verified against the supplied edition (CGTS-01G independent audit, 20 December 2026, §4). Two things do not change. The categories remain the author's tendencies, not restrictions; and our table and figure are an original CGTS layout, not a reproduction of his diagram, which we do not publish.
 
 | Side | 1 | &1 | 2 | &2 | 3 | &3 | 4 | &4 |
 |---|---|---|---|---|---|---|---|---|
@@ -148,7 +157,7 @@ Three cautions come with the map, and all three are in AMF's records of the sour
 
 We keep the source's definitions exactly: the binary onset grid, the stop, the two-bar map with its three categories and the source orientation. We add two things and label them: the cyclic seam convention for one-bar loops, and a separate duration lane so that holds and rests are never confused with stops (Lesson 3's adaptation). We change the scale of use: in this sprint the map is a reference for understanding and a few meaningful comparisons, not sixteen entries to memorize. The topic guide states that a later phase studies the full map more deeply, including different anticipations and interactions with harmony. And we make no claim that the map governs trance: AMF's research found additive groupings in trance, but has no evidence that Bodzsar's exact stop preferences hold there.
 
-The honest limit on all of this is that the book is not in this workspace. Every page number above is the one AMF's topic guide and research record give, and the restated map comes from the diagram those records checked. We have not reproduced the book's artwork and could not reopen it for this lesson.
+The book is still not in this workspace, and we did not reopen it. Beyond those owner-verified points, which include the stop definition (pp. 45–49), every other locator in this lesson (pp. 33–34, 37–38, 49, 54, 58–60, 61–64, and the listening emphasis of pp. 96–98) remains as AMF's topic guide and research record give it. [Source note 1](#sources).
 
 ## 4. The map and the clave: related, not identical {#map-clave}
 
@@ -159,11 +168,16 @@ Lesson 6 established that the son clave is one fixed five-attack timeline. Run t
 They are not the same object, and the two disagreements show why.
 
 1. **The three-side's beat 1 is a clave attack but only an occasional stop position.** The timeline begins its busier side on the downbeat; parts organized against it, in the author's model, do not especially tend to *end* their groups there.
-2. **The two-side's &4 is a frequent stop position with no clave attack at all.** Practice 9 and the topic guide record only that Bodzsar accounts for this difference through anticipation (pp. 94–98); his detailed argument is not in AMF's records. The geometry shows why the explanation is plausible: in 2–3, the two-side's &4 is the eighth just before the three-side's beat 1, so a part that arrives there early and does not attack beat 1 places its stop on &4. Section 5 works through exactly that move.
+2. **The two-side's &4 is a frequent stop position with no clave attack at all.** The owner's check of p. 94 confirms the difference itself. Practice 9 and the topic guide record only that Bodzsar accounts for it through anticipation (pp. 94–98); his detailed argument is not in AMF's records and was not part of the owner's check. The geometry shows why the explanation is plausible: in 2–3, the two-side's &4 is the eighth just before the three-side's beat 1, so a part that arrives there early and does not attack beat 1 places its stop on &4. The optional section 5 works through exactly that move.
 
-So the map is not "the clave, again". It is a description of where groups in *other* parts tend to land, which is why it covers all sixteen positions while the clave occupies five. In the tradition, as [Lesson 6](../day-06-textbook/lesson.md#in-clave) described, the clave need not even be played for the music to be organized by it; the map is one analyst's account of what that organization looks like in the stops of the parts.
+So the map is not "the clave, again". It is a description of where groups in *other* parts tend to land, which is why it covers all sixteen positions while the clave occupies five. In the tradition, as Lesson 6's optional section on [being in clave](../day-06-textbook/lesson.md#in-clave) described, the clave need not even be played for the music to be organized by it; the map is one analyst's account of what that organization looks like in the stops of the parts.
+
+<details>
+<summary>Deeper study: a memory aid for the rare positions</summary>
 
 There is one more pattern in the table that you may notice. Each side's rare position is a position where the *other* side has a clave attack and a frequent stop: the three-side's rare beat 2 is the two-side's first clave stroke, and the two-side's rare &2 is the three-side's offbeat stroke. That is our observation from the restated table, not an explanation AMF's records attribute to Bodzsar, and we do not know whether he would accept it as a reason. It is, at least, a convenient way to remember which positions are marked rare.
+
+</details>
 
 ### R1 against R3 in a three-side context
 
@@ -177,6 +191,8 @@ What follows from that is a listening question, not a verdict. Practice 9's inst
 </details>
 
 ## 5. Analyzing a seam {#seam}
+
+This section works through one of Practice 9's optional readings: a step-by-step way to find stops across the boundary of a two-bar cycle, applied to the son clave from [Lesson 6](../day-06-textbook/lesson.md#sides) and the stop map of section 3. You can skip it on a first pass and still play Practice 9.
 
 ### A procedure
 
@@ -236,11 +252,24 @@ Practice 9 and syllabus §5 describe an optional experiment. Play eight even eig
 
 Practice 9's deeper reading gives the rule: **state which object you are analyzing.** The whole surface has no stops. The extracted accent layer has three. Both statements are true, about different objects, and neither claims that an actual silence follows an accent. A louder attack is not an extra onset, and an accent is not a rest.
 
+::: {.recall #recall-rotate-accent title="Rotate or accent"}
+**To make it:** to *rotate*, start the same cyclic gaps at one of its attacks, placed on beat 1: R1 slots 0, 3, 6 (3 + 3 + 2), R2 slots 0, 3, 5 (3 + 2 + 3), R3 slots 0, 2, 5 (2 + 3 + 3). To *accent*, keep every attack and change only which ones are emphasized.
+
+**To hear it:** if onsets moved, name the gap order from beat 1; if only emphasis moved, it is an accent, and the surface's stops are unchanged.
+
+*Expectation, not law:* whether a change feels like a lean, a lift or nothing new is a hypothesis to test by ear.
+:::
+
 ### Where this idea comes from, and why a guitarist needs it
 
 AMF's records place this in *The Rhythm Code*'s discussion of rhythmic identity when every subdivision is occupied (pp. 61–64, as recorded), which Bodzsar illustrates with register and accent: salient upper or accented notes can be treated as an independent rhythmic layer. [Source note 1](#sources). For a guitarist this is not abstract. A continuous arpeggio fills every slot, yet its top notes, or the notes you lean on, can form a recognizable rhythm of their own. The open strings you already use make this easy to imagine; the sprint does not ask you to play it.
 
+<details>
+<summary>Deeper study: additive layers in electronic dance music and trance</summary>
+
 The same idea connects to dance music. AMF's research record cites Mark Butler's analysis of electronic dance music for asymmetric and displaced rhythmic layers (including one non-trance track dominated by 3 + 3 + 2 organization), and Aittoniemi's thesis (§4.3.2), additive patterns in Goa trance itself, including a 3 + 3 + 2 synthesizer pattern and a bass described as 3 + 2 + 3, which is R2's gap order. The record is equally clear about the limits: AMF has not transcribed those tracks, does not know how those patterns sit against beat 1, and makes no claim that Bodzsar's map governs trance or that every asymmetric rhythm is clave. A regular pulse and a recognizable uneven group can coexist; that is all we need to borrow. [Source note 3](#sources).
+
+</details>
 
 ::: {.listen data-example="accents"}
 :::
@@ -288,7 +317,7 @@ Notice what the syllables are doing here. In *ta | ta ka*, every syllable is an 
 
 ### Ploger's chart and our family
 
-The family is generated "in the spirit of" Marianne Ploger's rhythm method, whose [Lap Map](../day-01-textbook/lesson.md#lap-map) you have used since Lesson 1. AMF's summary of her Chapter 4 describes a spoken chart in which each beat of an n-beat cycle takes one of a set of subdivisions, so that each chart grows as 2ⁿ, with its own syllables (recorded there as *ta* for a quarter and *ta-te* for two eighths). The same summary records the method's way of using it: speak through all the lines without stopping, so the pulse never breaks, and think rather than speak dots and rests. AMF's records disagree over the chart's name, as Lesson 1 noted. [Source note 4](#sources).
+The family is generated "in the spirit of" Marianne Ploger's rhythm method, whose [Lap Map](../day-01-textbook/lesson.md#lap-map) you have used since Lesson 1. As Lesson 1 explained, AMF knows the method through a supplied text, *The Plogger Method*, whose title page names William Foster Walker III as its author; the method itself is attributed to Ploger. Chapter 4 belongs to that text. AMF's summary of the chapter describes a spoken chart in which each beat of an n-beat cycle takes one of a set of subdivisions, so that each chart grows as 2ⁿ, with its own syllables (recorded there as *ta* for a quarter and *ta-te* for two eighths). The same summary records the method's way of using it: speak through all the lines without stopping, so the pulse never breaks, and think rather than speak dots and rests. AMF's records disagree over the chart's name, as Lesson 1 noted. The owner's check of the supplied text (its title page and pp. 24–32) confirmed the authorship and supports chapter-level descriptions of grouping and the Lap Map only; it did not cover this chart, so everything said here about the chart rests on AMF's summary, and its exact printed content, numbering and tempo are unverified. [Source note 4](#sources).
 
 CGTS keeps the principle, a systematic sweep through every combination over an unbroken pulse, and changes the material. Our cells, our syllables and our examples are original; CGTS's rhythm framework states plainly that this generated sequence is "separate from any claim about the original printed charts". The framework also builds the family the way a chart would: to get the three-beat family, prefix every two-beat pattern with A, then every two-beat pattern with B.
 
@@ -310,7 +339,9 @@ The matching [Practice 9](../sprint-01-daily-lessons.md#day-09--rhythm-code--sto
 
 Practice 9's readiness sentence is the one that matters: you can identify a stop even if a note rings, distinguish R1 from the complete son clave, and keep or recover the familiar bass pulse. R2, R3, the accent surface and the seam example are not on that list.
 
-### Understanding check
+### Core checks
+
+These seven are the essential retrieval: rotations, stops, the source map and accent. Try each from memory first, then open the answer.
 
 <details>
 <summary>1. Give the onset slots and cyclic gaps of R1, R2 and R3. Which are core guitar patterns?</summary>
@@ -318,53 +349,57 @@ Practice 9's readiness sentence is the one that matters: you can identify a stop
 </details>
 
 <details>
-<summary>2. Why is R0 not a rotation of R1?</summary>
-<p>Its gaps are 2 + 4 + 2. Rotation keeps the cyclic gap sequence (3, 3, 2) and changes only where it starts. No starting point of 3, 3, 2 gives 2, 4, 2.</p>
-</details>
-
-<details>
-<summary>3. R1 shifted one eighth later gives slots 1, 4, 7. Is that a rotation in this course's sense?</summary>
-<p>No. The gaps are still 3, 3, 2, but no attack is on beat 1. A rotation begins the gap sequence at one of its attacks and places that attack on beat 1. Of the eight possible shifts of R1, only three do that: R1, R2 (a shift of five eighths) and R3 (a shift of two).</p>
-</details>
-
-<details>
-<summary>4. Attacks on 1, &amp;1, 2 and 4, as a loop. Which are stops? Does the answer change if every note is damped after one eighth?</summary>
+<summary>2. Attacks on 1, &amp;1, 2 and 4, as a loop. Which are stops? Does the answer change if every note is damped after one eighth?</summary>
 <p>Beat 2 and beat 4. Beat 1 is followed by an attack on &amp;1, and &amp;1 by an attack on 2; beat 2 is followed by an empty &amp;2, beat 4 by an empty &amp;4. Damping changes the sound, not the onsets, so the stops are the same.</p>
 </details>
 
 <details>
-<summary>5. A bar ends with an attack on &amp;4 and the next bar begins with an attack on 1 in the same voice. Is the &amp;4 a stop? What if the music does not repeat?</summary>
-<p>In a loop, no: its next slot, across the seam, has an attack. If the phrase genuinely ends there, there is no following slot to check, and the boundary has to be decided in context; do not assume an attack that is not present.</p>
-</details>
-
-<details>
-<summary>6. Is every rest preceded by a stop? Is every stop followed by a rest?</summary>
+<summary>3. Is every rest preceded by a stop? Is every stop followed by a rest?</summary>
 <p>Every rest in a voice that has already played comes after a stop, because that voice's most recent attack has no attack in its next slot. But a stop need not be followed by a rest: in R1 as written, all three stops are followed by held sound.</p>
 </details>
 
 <details>
-<summary>7. Restate the source map's frequent and rare positions for each side. In which orientation does the source present it?</summary>
+<summary>4. Restate the source map's frequent and rare positions for each side. In which orientation does the source present it?</summary>
 <p>Two-side: frequent on 2, 3 and &amp;4; rare on &amp;2. Three-side: frequent on &amp;2 and 4; rare on 2. All others occasional. The source presents the two-side first (2–3); in 3–2 the rows swap order in time, but each side keeps its categories.</p>
 </details>
 
 <details>
-<summary>8. Name two ways in which the stop map differs from the literal son clave.</summary>
+<summary>5. Name two ways in which the stop map differs from the literal son clave.</summary>
 <p>The three-side's beat 1 is a clave attack but only an occasional stop position; the two-side's &amp;4 is a frequent stop position with no clave attack (explained in the source through anticipation). More generally, the clave is a fixed five-attack timeline; the map describes tendencies of stops in other parts across all sixteen positions.</p>
 </details>
 
 <details>
-<summary>9. In a three-side context, why might R3 stand out against R1? Is R3 therefore wrong?</summary>
+<summary>6. In a three-side context, why might R3 stand out against R1? Is R3 therefore wrong?</summary>
 <p>R3 places a stop on beat 2, the three-side's rare position; R1's stops are on 1 (occasional), &amp;2 and 4 (both frequent). It is not wrong: the map records the author's tendencies, not prohibitions, and Practice 9 asks you to listen and keep a rare placement deliberately if you like it.</p>
 </details>
 
 <details>
-<summary>10. In the early-arrival version of 2–3 clave, what are the global slots and gaps, and what does the move change on the map?</summary>
-<p>Slots 2, 4, 7, 11, 14; gaps 2, 3, 4, 3, 4 (from 2, 4, 3, 3, 4). The three-side's beat-1 attack (an occasional position) moves to the two-side's &amp;4 (frequent), so all five stops now sit on frequent positions. The length and the number of attacks are unchanged.</p>
+<summary>7. Eight even attacks with accents on 1, &amp;2 and 4: how many stops? How many if you analyze only the accented layer?</summary>
+<p>None in the whole surface, since every slot is followed by an attack. The accented layer, treated as its own strand, has three onsets and three stops, on 1, &amp;2 and 4. State which object you are analyzing.</p>
+</details>
+
+### Further checks (optional)
+
+These go further into rotation and shift, seams, the early-arrival example, the fresh-reading plate and the rhythm family.
+
+<details>
+<summary>8. Why is R0 not a rotation of R1?</summary>
+<p>Its gaps are 2 + 4 + 2. Rotation keeps the cyclic gap sequence (3, 3, 2) and changes only where it starts. No starting point of 3, 3, 2 gives 2, 4, 2.</p>
 </details>
 
 <details>
-<summary>11. Eight even attacks with accents on 1, &amp;2 and 4: how many stops? How many if you analyze only the accented layer?</summary>
-<p>None in the whole surface, since every slot is followed by an attack. The accented layer, treated as its own strand, has three onsets and three stops, on 1, &amp;2 and 4. State which object you are analyzing.</p>
+<summary>9. R1 shifted one eighth later gives slots 1, 4, 7. Is that a rotation in this course's sense?</summary>
+<p>No. The gaps are still 3, 3, 2, but no attack is on beat 1. A rotation begins the gap sequence at one of its attacks and places that attack on beat 1. Of the eight possible shifts of R1, only three do that: R1, R2 (a shift of five eighths) and R3 (a shift of two).</p>
+</details>
+
+<details>
+<summary>10. A bar ends with an attack on &amp;4 and the next bar begins with an attack on 1 in the same voice. Is the &amp;4 a stop? What if the music does not repeat?</summary>
+<p>In a loop, no: its next slot, across the seam, has an attack. If the phrase genuinely ends there, there is no following slot to check, and the boundary has to be decided in context; do not assume an attack that is not present.</p>
+</details>
+
+<details>
+<summary>11. In the early-arrival version of 2–3 clave, what are the global slots and gaps, and what does the move change on the map?</summary>
+<p>Slots 2, 4, 7, 11, 14; gaps 2, 3, 4, 3, 4 (from 2, 4, 3, 3, 4). The three-side's beat-1 attack (an occasional position) moves to the two-side's &amp;4 (frequent), so all five stops now sit on frequent positions. The length and the number of attacks are unchanged.</p>
 </details>
 
 <details>
@@ -373,8 +408,8 @@ Practice 9's readiness sentence is the one that matters: you can identify a stop
 </details>
 
 <details>
-<summary>13. What is the difference between the A/B family and Ploger's Chapter 4 chart?</summary>
-<p>Both sweep every combination of a choice per beat over an unbroken pulse, growing as 2ⁿ. The chart is the source's own material with its own syllables, known to us only through AMF's summary; the A/B family (cell A a quarter, cell B two eighths, CGTS syllables) is an original CGTS generated sequence in that spirit, previewed now and developed in Sprint 02.</p>
+<summary>13. What is the difference between the A/B family and the Chapter 4 chart of Ploger's method?</summary>
+<p>Both sweep every combination of a choice per beat over an unbroken pulse, growing as 2ⁿ. The chart is the supplied method text's own material (Chapter 4 of <em>The Plogger Method</em>, whose title page names William Foster Walker III as author, presenting the method attributed to Ploger) with its own syllables, known to us only through AMF's summary; the A/B family (cell A a quarter, cell B two eighths, CGTS syllables) is an original CGTS generated sequence in that spirit, previewed now and developed in Sprint 02.</p>
 </details>
 
 **Reflection.** Choose one timing comparison from today that you can explain: R1 against R2 or R3, the literal against the early-arrival clave, or sparse attacks against an accented surface. Practice 9 asks you to say precisely which of these changed: literal onset, hold, physical release, stop, or accent. Then describe what you heard, in your own words, and check whether the words you chose belong to the variable that actually changed.
@@ -385,10 +420,10 @@ You are ready to continue when you can find the stops in a familiar pattern whet
 
 These are references for understanding and attribution, not additional required homework.
 
-1. **Tamas Bodzsar, *The Rhythm Code* (2022), owner-supplied edition —** stop defined as an onset with no new onset in the next grid position, irrespective of duration (pp. 45–46); eighth-note anticipation (pp. 33–34) and quarter-note anticipation of the next bar (pp. 37–38); the son clave distinguished from the wider system (p. 49); motivation for the wider system in the other positions of the two-bar span (pp. 58–60, 93); the stop-placement map with frequent, occasional and rare (X) categories over sixteen positions, presented in 2–3 order (pp. 93–94); anticipation as the explanation of differences between the map and the literal clave (pp. 94–98); listening and context over mechanical enforcement (pp. 96–98); rhythmic identity when every subdivision is occupied (pp. 61–64). All locators are as recorded in [Practice 9](../sprint-01-daily-lessons.md#day-09--rhythm-code--stops-rotations-and-accents) (its five optional readings), the [v2.2 topic guide](../sprint-01-teaching-guide.md), chapter 5 and its source notes (which report rechecks of pp. 33–38, 45–64 and 93–98), and [syllabus v1.2](../sprint-01-establish.md#5-rhythm-code--source-and-practical-application), §5. The book was not available in this workspace and was not reopened for this lesson. The map is restated in words from those records; no source artwork is reproduced. The map figure, the seam figure and all other figures are original CGTS diagrams.
-2. **AMF research record —** [R1 musical foundations](../../../../research/r1-musical-foundations.md), §2: check of the actual p. 94 image; stops as attacks followed by an empty attack slot whether the note sustains or not; the restated categories per side; "source facts about the authored map, not measured stop probabilities in trance"; the cyclic seam convention as a CGTS adaptation; the use of a separate hold/rest lane; and the legacy reconciliation that found earlier AMF documents conflating stop with rest, colliding on the X symbol and wrongly describing rare placements as strong. CG-14 in Practice 9 is the corrected figure (its registry records the correction of an archive caption that called a stop "the last note before a rest").
+1. **Tamas Bodzsar, *The Rhythm Code* (2022), owner-supplied edition —** stop defined as an onset with no new onset in the next grid position, irrespective of duration (pp. 45–46); eighth-note anticipation (pp. 33–34) and quarter-note anticipation of the next bar (pp. 37–38); the son clave distinguished from the wider system (p. 49); motivation for the wider system in the other positions of the two-bar span (pp. 58–60, 93); the stop-placement map with frequent, occasional and rare (X) categories over sixteen positions, presented in 2–3 order (pp. 93–94); anticipation as the explanation of differences between the map and the literal clave (pp. 94–98); listening and context over mechanical enforcement (pp. 96–98); rhythmic identity when every subdivision is occupied (pp. 61–64). All locators are as recorded in [Practice 9](../sprint-01-daily-lessons.md#day-09--rhythm-code--stops-rotations-and-accents) (its five optional readings), the [v2.2 topic guide](../sprint-01-teaching-guide.md), chapter 5 and its source notes (which report rechecks of pp. 33–38, 45–64 and 93–98), and [syllabus v1.2](../sprint-01-establish.md#5-rhythm-code--source-and-practical-application), §5. **Owner-verified:** the owner checked pp. 45–49 and 93–98, including the p. 94 diagram, directly against the supplied edition (CGTS-01G independent audit, 20 December 2026, §4): a stop is tied to an onset slot followed by no attack, regardless of sustain; the map has three frequency classes over a two-side/three-side relationship and is not a literal clave; and all sixteen positions of the source 2–3 map match this lesson's restatement (two-side O O F R F O O F; three-side O O R F O O F O). The categories are presented as tendencies, not restrictions. **Still as recorded, not owner-verified:** pp. 33–34, 37–38, 49, 54, 58–60 and 61–64, the anticipation explanation of the map's differences from the clave, and the listening-and-context emphasis of pp. 96–98. The book was not available in this workspace and was not reopened for this lesson. The map is restated in words; no source artwork is reproduced. The map figure, the seam figure and all other figures are original CGTS layouts and diagrams.
+2. **AMF research record —** [R1 musical foundations](../../../../research/r1-musical-foundations.md), §2: check of the actual p. 94 image (since confirmed by the owner's own position-by-position comparison; see note 1); stops as attacks followed by an empty attack slot whether the note sustains or not; the restated categories per side; "source facts about the authored map, not measured stop probabilities in trance"; the cyclic seam convention as a CGTS adaptation; the use of a separate hold/rest lane; and the legacy reconciliation that found earlier AMF documents conflating stop with rest, colliding on the X symbol and wrongly describing rare placements as strong. CG-14 in Practice 9 is the corrected figure (its registry records the correction of an archive caption that called a stop "the last note before a rest").
 3. **Additive grouping in dance music —** the same R1 record, §§1, 3, 4 and 7: Mark J. Butler, ["Turning the Beat Around"](https://mtosmt.org/issues/mto.01.7.6/mto.01.7.6.butler.html) (*Music Theory Online* 7.6, 2001); Aittoniemi (2012), §4.3.2, as verified by AMF for a 3 + 3 + 2 synthesizer pattern (Shaolin Wooden Men, *Ohar*), a 3 + 2 + 3 bass (Juno Reactor, *High Energy Protons*) and a repeating mixed additive rhythm (Astral Projection, *Enlightened Evolution*). AMF has not transcribed or listened to these; their alignment with beat 1 is unknown, and no prevalence or stop-map claim is made. Neither source was reread for this lesson.
-4. **Marianne Ploger, Chapter 4 —** AMF's [concise Chapter 4–5 summary](https://github.com/epaulson2/amf-app/blob/main/app/plogger/page.tsx#L502-L642) (the 2ⁿ chart structure, syllables *ta* and *ta-te*, speaking through all lines without stopping, thinking rather than speaking dots and rests), with the name discrepancy noted in Lesson 1's source note 1; the [Rhythm Navigation Framework](../../../../framework/rhythm-navigation.md), §7 ("Pattern study before and across the Lap Map": A/B families of 4, 8, 16 and 32, built by prefixing; "separate from any claim about the original printed charts") and its illustrative extension with a quarter-rest cell. The printed chart has not been compared; the A/B family and its syllables are CGTS material.
+4. **Ploger's method, Chapter 4 —** *The Plogger Method* (supplied PDF; title page names William Foster Walker III as author; the method is attributed to Marianne Ploger) — see Lesson 1, source note 1. The owner checked the title page and PDF pp. 24–32 against the supplied edition (CGTS-01G independent audit, 20 December 2026, §4); they support chapter-level descriptions of grouping and the Lap Map only, and the Chapter 4 chart's exact content, exercise numbering and tempo are not verified. Details of the chart used here come from AMF's [concise Chapter 4–5 summary](https://github.com/epaulson2/amf-app/blob/main/app/plogger/page.tsx#L502-L642) (the 2ⁿ chart structure, syllables *ta* and *ta-te*, speaking through all lines without stopping, thinking rather than speaking dots and rests), with the chart-name discrepancy noted in Lesson 1, section 3; the [Rhythm Navigation Framework](../../../../framework/rhythm-navigation.md), §7 ("Pattern study before and across the Lap Map": A/B families of 4, 8, 16 and 32, built by prefixing; "separate from any claim about the original printed charts") and its illustrative extension with a quarter-rest cell. The printed chart has not been compared; the A/B family and its syllables are CGTS material.
 5. **Rotation, shift and maximal evenness —** Rotations R1–R3 and their status from [syllabus v1.2](../sprint-01-establish.md#4-transform--rhythm-derived-from-the-same-pitches), §4, and Practice 9 (*Learn* and the reading on additive grouping, maximal evenness and cyclic phase, including the one-eighth shift to slots 1, 4, 7 and the continuous three-eighth cell of CG-15); rotation as an operation in the [Rhythm Navigation Framework](../../../../framework/rhythm-navigation.md), §7 ("Begin at another point in the cycle while retaining the cyclic order"); spoken forms of R2 and R3 from the [Sprint 01 rhythm companion](../sprint-01-rhythm-companion.md). Maximal evenness of 3 + 3 + 2 is Bodzsar p. 54 as recorded and taught in [Lesson 5](../day-05-textbook/lesson.md#r1). The counting of eight shifts, the reversal observation, the "rare positions mirror the other side's clave strokes" observation and the stop/rest logic of section 1 are our own derivations from the exact data, checked by computation, and are not attributed to any source.
 6. **Notation and spoken rhythm —** CGN-05 reused unchanged from the [Sprint 01 notation library](../../../../visual-library/sprint-01-notation/README.md); answers from Practice 9, checked against the plate. Syllable use for attacks per beat versus units between attacks from Practice 9 and the framework's §3 ("group size ≠ subdivision rate ≠ meter").
 7. **Actual musical authority and audio —** [Sprint 01 syllabus v1.2](../sprint-01-establish.md#5-rhythm-code--source-and-practical-application), §§4–5, and [Practice 9](../sprint-01-daily-lessons.md#day-09--rhythm-code--stops-rotations-and-accents). Every slot, stop set, rotation and map position in this lesson was recomputed from those data (the checks are in this lesson's `figures.py`). The listening stations are original synthesized illustrations at 60 beats per minute, not guitar recordings; listening descriptions are hypotheses, not rules. No physical play-test is claimed.

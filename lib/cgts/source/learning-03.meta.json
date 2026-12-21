@@ -448,7 +448,7 @@
   },
   "beat-three": {
    "title": "Beat 3: hold, reattack or rest",
-   "desc": "The same B0 bass in all three. Only the upper voice changes on beat 3. A is the written music; B and C are comparisons.",
+   "desc": "The same B0 bass in all three. Only the upper voice changes on beat 3. A is the written music; B and C are comparisons. Each note here stays clearly audible until its written end and then stops (a reading tone holds level; a plucked note fades only gently): an analytical sustain, so that held, ringing and silent time can be told apart (a real string fades more).",
    "tempo": 60,
    "patterns": [
     {
@@ -542,7 +542,8 @@
        "F#4",
        0.62
       ]
-     ]
+     ],
+     "sustain": true
     },
     {
      "key": "b3-reattack",
@@ -647,7 +648,8 @@
        "F#4",
        0.62
       ]
-     ]
+     ],
+     "sustain": true
     },
     {
      "key": "b3-rest",
@@ -740,13 +742,14 @@
        "F#4",
        0.62
       ]
-     ]
+     ],
+     "sustain": true
     }
    ]
   },
   "rest-bar": {
    "title": "Counted rests on one open string",
-   "desc": "The third row of the rhythm plate, two bars on open high E with a click on each beat. First with a damping touch on beat 4, then left ringing.",
+   "desc": "The third row of the rhythm plate, two bars on open high E with a click on each beat. First with a damping touch on beat 4, then left ringing. Each note here stays clearly audible until its written end and then stops (a reading tone holds level; a plucked note fades only gently): an analytical sustain, so that held, ringing and silent time can be told apart (a real string fades more).",
    "tempo": 60,
    "patterns": [
     {
@@ -792,7 +795,8 @@
        "E4",
        0.6
       ]
-     ]
+     ],
+     "sustain": true
     },
     {
      "key": "rest-ringing",
@@ -837,7 +841,8 @@
        "E4",
        0.6
       ]
-     ]
+     ],
+     "sustain": true
     }
    ]
   }
@@ -895,5 +900,9 @@
     "anchor": "texture"
    }
   ]
+ },
+ "path": {
+  "optional": [],
+  "practiceFrom": "attacks"
  }
 }
