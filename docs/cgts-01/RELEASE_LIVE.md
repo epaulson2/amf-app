@@ -89,3 +89,25 @@
 - Assets: 43/43 served `/cgts/` files byte-identical (incl. 10 Lesson 1 figures); publication holds 55/55 → 403, absent from release.
 - Regression vs pre-cutover snapshot: home, /curriculum, soundscape path + weeks 1–2, semester-1, ted-greene, systems, musical-universe, materials identical.
 - Reports: `docs/cgts-01/live-01f/`.
+
+---
+
+# CGTS-01H — live release (Sprint 1 Learning Lessons 1–14, audit findings F01–F10 remediated)
+
+**Released:** 2026-12-20 23:08 EST · **Live SHA:** `f5403f1f2fe9afcb186db30030d16f316d604612` (exact reviewed candidate, branch `feat/cgts-01h-sprint-01-remediation`) · owner approval slk-C0CEW04C30V-1797825503.103039 / retry slk-C0CEW04C30V-1797825884.523169.
+**Canonical source:** AMF `main` = `beef59211a5c375486e43a7c302db3c880177c5a` (PR #2), contains closure receipt `3c16108`; phase-01 tree identical to vendored source `eb01f19`.
+**Previous live / rollback target:** `0949752a6c98e669f4b2c5ee166466e377592cbc` (`sudo ln -sfn /srv/amf-site/releases/0949752a6c98e669f4b2c5ee166466e377592cbc /srv/amf-site/current && sudo systemctl restart amf-site.service`). Not needed.
+**App main:** not merged. **Physical guitar validation:** outstanding.
+
+## Preflight
+- Live was `0949752` (ancestor of candidate); no release in progress; remote ref = local = `f5403f1`, worktree clean. Diff vs live: 156 files, all CGTS paths/tests/docs; no dependency, config, deploy, `.github/` or hook change; Actions untouched.
+- `deploy/release.sh` from a fresh clean clone at the exact SHA (`core.hooksPath=/dev/null`). No production data or infrastructure change.
+
+## Live acceptance (https://amf.queencityredline.com)
+- Service active, NRestarts 0, process cwd = release `f5403f1`, no warning-level journal entries.
+- All 28 Learning/Practice lesson pages 200. Inventory: 64/64 routes 200, 166 internal paths, failures []; Learning L1 192 units (locked exemplar unchanged) … all 14 lessons complete, figures/stations/checks = meta; read-all 1859/1859 text units, 246/246 disclosures open, 35 readings; Learning/Practice streams separate.
+- Walkthrough passes (Learning ↔ Practice links, legacy day routes). Browser: 256 page×width runs, 0 failures; keyboard, JS-off, 200% zoom, print (246 open; Learning manual 211/211).
+- CGTS-01H targeted checks 185/185 (reading paths, optional marks, Deeper study / Check labels, recall cards + index, phone swipe cue + keyboard scroll, one station at a time, loop-seam return, closing ring then finish).
+- Assets: 109/109 served `/cgts/` files byte-identical to the commit. Publication holds 55/55 → 403 and absent from the release.
+- Regression: `/`, `/curriculum`, soundscape path + week 1, semester-1, ted-greene, systems, musical-universe, materials — main text identical to pre-cutover snapshot.
+- Reports: `docs/cgts-01/live-01h/`.
