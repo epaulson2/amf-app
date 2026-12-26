@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>PR-01-L01 media stage</title>
+<!-- Offline media stage for build_media.py: engraves the canonical ABC with abcjs (copied from node_modules at
+     build time) for static score SVGs and the 1280×720 video frames. Not served by the site. -->
+<style>
+  :root { --paper: #f8f3ea; --ink: #192333; --ink2: #4a5566; --copper: #a04a1f; --rule: #dccdb5; --explore: #f1e2cf; }
+  html, body { margin: 0; background: var(--paper); }
+  #stage { position: relative; width: 1280px; height: 720px; overflow: hidden; background: var(--paper); color: var(--ink); font-family: Georgia, 'Times New Roman', serif; }
+  #kicker { position: absolute; left: 72px; top: 40px; font: 600 17px system-ui, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--ink2); }
+  #title { position: absolute; left: 72px; top: 68px; right: 72px; font-size: 40px; line-height: 1.15; }
+  #attrib { position: absolute; left: 72px; top: 120px; right: 72px; font: 18px system-ui, sans-serif; color: var(--ink2); }
+  #scorebox { position: absolute; left: 72px; right: 72px; top: 170px; height: 330px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  #labels { position: relative; width: 100%; height: 34px; margin-bottom: 10px; }
+  .mark { position: absolute; top: 0; box-sizing: border-box; text-align: center; font: 700 18px system-ui, sans-serif; padding: 4px 0; border-radius: 6px; border: 1.5px solid #8b95a3; background: #fff; color: var(--ink); white-space: nowrap; }
+  .mark.explore { background: var(--explore); border-color: var(--copper); border-style: dashed; }
+  .mark.now { box-shadow: 0 0 0 3px var(--copper); }
+  #score svg .pr-on, #score svg .pr-on path { fill: var(--copper); stroke: var(--copper); }
+  #keyline { position: absolute; left: 72px; right: 72px; top: 520px; text-align: center; font-size: 30px; color: var(--ink); opacity: 0; transition: none; }
+  #keyline.on { opacity: 1; }
+  #big { position: absolute; left: 72px; right: 72px; top: 250px; text-align: center; font-size: 46px; line-height: 1.3; }
+  #big small { display: block; font: 22px system-ui, sans-serif; color: var(--ink2); margin-top: 14px; }
+  #flow { display: flex; gap: 18px; justify-content: center; margin-top: 28px; font: 700 26px system-ui, sans-serif; }
+  #flow span { border: 2px solid #8b95a3; border-radius: 10px; padding: 8px 18px; background: #fff; }
+  #flow span.explore { border-style: dashed; border-color: var(--copper); background: var(--explore); }
+  #flow i { font-style: normal; color: var(--ink2); align-self: center; }
+  /* bottom 120 px stay empty: captions are drawn there by the player and never cover the staff */
+</style>
+<script src="abcjs-basic-min.js"></script>
+</head><body>
+<div id="stage"><div id="kicker"></div><div id="title"></div><div id="attrib"></div>
+  <div id="scorebox"><div id="labels"></div><div id="score"></div></div>
+  <div id="big"></div><div id="keyline"></div></div>
+<div id="static"></div>
+</body></html>

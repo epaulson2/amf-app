@@ -1,0 +1,381 @@
+{
+ "scores": {
+  "E01": {
+   "width": 888,
+   "height": 175,
+   "sha256": "f6ccf97d12d5b50e34613a62592512439771bbf6e36078186f6468d47886801d",
+   "abc_sha256": "3b41e615c8e206b965979e65377c31ea04756b19fc2a16ba067f55f7d9650724"
+  },
+  "E02": {
+   "width": 888,
+   "height": 175,
+   "sha256": "c40e4762d929a112c2d51f8a65ac3129812e16c54a4db6905f433ea77004bb65",
+   "abc_sha256": "250742b3e3e1302b28b558a9ca929678c3fff40dc4b252e4dc25a6c369b0cff5"
+  },
+  "E03": {
+   "width": 888,
+   "height": 175,
+   "sha256": "f293ba952e5b0f73177236e2033a7e1fcfdcec1d5baebbde41d42ef0cb8ddf9f",
+   "abc_sha256": "e1491620331c42ea8aed54802c89e783899714231ddbadce97ca2fd2707975f6"
+  },
+  "E04": {
+   "width": 888,
+   "height": 175,
+   "sha256": "3f765f6b91a15bdc896444e779fde4f5bc95d42c9c2e9ef310dfaf99b9d6e829",
+   "abc_sha256": "f0d1c2ff65ccba5207cdc630ed44fc48995edb0d3e38da8582f1b67451aee4df"
+  },
+  "E05": {
+   "width": 1088,
+   "height": 196,
+   "sha256": "254b50972e16b1a31249257e6b73341336ad244f78a632c9703df22142bd1819",
+   "abc_sha256": "832fdd09fa8d07b2c5a2beaf99f38282bcf8998c17bfa6b0f43c3bedb896a04c"
+  },
+  "REF01": {
+   "width": 888,
+   "height": 220,
+   "sha256": "a959b907a8dc9b972767362ab3beac7b8a3d13f3e922e99ee983c6bbbe234c3b",
+   "abc_sha256": "9847e254f4d1661d94cebbf5de9c738da50fabdcf28255d0523a2c1666ab1c47"
+  }
+ },
+ "workbook": {
+  "pages": 2,
+  "bytes": 136982,
+  "sha256": "8e97e12a3adb7ea7ae7d3fa8c4f4e0ce967d85dd260582a8ceb3b11412942df7",
+  "mediabox": [
+   "0 0 612 792"
+  ]
+ },
+ "video": {
+  "duration_s": 166.91,
+  "bytes": 3803189,
+  "sha256": "19424754f3e6352c257f71e2a01fb0bcfefe6a9d4a1efbcf3f5950ea5f698989",
+  "vtt_sha256": "2538e9e8bdf6e41e96cb0391560602311dd95c7ae3dc58a8319183260072c635",
+  "poster_sha256": "3945d0d5fa1e3073db319d9e717f32b74f98db89587ceee1387d5420ee75dd14",
+  "streams": [
+   {
+    "type": "video",
+    "codec": "h264",
+    "width": 1280,
+    "height": 720
+   },
+   {
+    "type": "audio",
+    "codec": "aac"
+   },
+   {
+    "type": "subtitle",
+    "codec": "mov_text"
+   }
+  ],
+  "fps": 30,
+  "audio_peak": 0.75,
+  "music_gain": 2.4,
+  "narration": "ffmpeg libflite voice \"slt\" (synthesized placeholder), tempo 0.93",
+  "transcript": [
+   {
+    "t": 0.8,
+    "kind": "speech",
+    "text": "You already know how to read music. Today, let's use a written phrase as a place to begin, not a limit on what you can play. We will make one small musical choice, then find our way home."
+   },
+   {
+    "t": 14.51,
+    "kind": "speech",
+    "text": "A pulse is a steady beat. An ostinato is a short pattern that repeats. First, hear four steady C notes."
+   },
+   {
+    "t": 21.81,
+    "kind": "music",
+    "text": "[Piano: E01 Model A — four steady low Cs.]"
+   },
+   {
+    "t": 26.91,
+    "kind": "speech",
+    "text": "Now the same pulse, a little more movement. Use only the single C if this is more comfortable."
+   },
+   {
+    "t": 33.42,
+    "kind": "music",
+    "text": "[Piano: E01 Model B — low C, upper C, G, upper C.]"
+   },
+   {
+    "t": 39.72,
+    "kind": "speech",
+    "text": "Our C-major chord tones are C, E and G. Listen to the same left hand with a different upper note. Only that note changes."
+   },
+   {
+    "t": 47.68,
+    "kind": "music",
+    "text": "[Piano: E02 — the same left hand with right-hand C, then E.]"
+   },
+   {
+    "t": 56.78,
+    "kind": "speech",
+    "text": "Which sound do you prefer? Try one yourself, or leave space."
+   },
+   {
+    "t": 62.61,
+    "kind": "speech",
+    "text": "The first phrase begins on C and ends on E. The next begins the same way but ends on G. That is a variation. You have kept enough of the idea to recognize it."
+   },
+   {
+    "t": 72.21,
+    "kind": "music",
+    "text": "[Piano: E03 — C–E, then the variation C–G.]"
+   },
+   {
+    "t": 82.51,
+    "kind": "speech",
+    "text": "Home is the part we know. Explore is a small space to choose. Return is where we recognize the original again. In this example, one visit changes an ending; the next leaves the ending quiet. Listen to the entire musical loop."
+   },
+   {
+    "t": 97.11,
+    "kind": "music",
+    "text": "[Piano: E05 — Home, Explore B1, Return, Explore B2, Return.]"
+   },
+   {
+    "t": 118.21,
+    "kind": "speech",
+    "text": "Now pause and replace one of those choices with one of your own. You can stop briefly and find the start of Home again. The goal is musical choice, not a perfect performance."
+   },
+   {
+    "t": 130.28,
+    "kind": "speech",
+    "text": "Beethoven establishes a musical atmosphere at the very start of the Moonlight Sonata: a sustained lower C-sharp octave and a repeating C-sharp-minor figure. This is more intricate than the pattern we used, but the principle is similar. A familiar foundation makes room for more music."
+   },
+   {
+    "t": 148.11,
+    "kind": "music",
+    "text": "[Piano: Beethoven, measure 1 — low C-sharp octave under the repeating triplet figure.]"
+   },
+   {
+    "t": 153.21,
+    "kind": "speech",
+    "text": "You don't need to master this original texture today."
+   },
+   {
+    "t": 157.99,
+    "kind": "speech",
+    "text": "Try one small loop at your own pace. What did you choose? What did you hear? What would you try next? Finish with something you enjoyed."
+   }
+  ],
+  "timeline": [
+   {
+    "kind": "speech",
+    "scene": 1,
+    "start": 0.8,
+    "end": 12.812
+   },
+   {
+    "kind": "speech",
+    "scene": 2,
+    "start": 14.512,
+    "end": 21.109
+   },
+   {
+    "kind": "music",
+    "scene": 2,
+    "score": "E01",
+    "bars": [
+     1,
+     1
+    ],
+    "start": 21.809,
+    "end": 25.809,
+    "onsets": [
+     21.8085,
+     22.8085,
+     23.8085,
+     24.8085
+    ]
+   },
+   {
+    "kind": "speech",
+    "scene": 2,
+    "start": 26.909,
+    "end": 32.717
+   },
+   {
+    "kind": "music",
+    "scene": 2,
+    "score": "E01",
+    "bars": [
+     2,
+     2
+    ],
+    "start": 33.417,
+    "end": 37.417,
+    "onsets": [
+     33.4171,
+     34.4171,
+     35.4171,
+     36.4171
+    ]
+   },
+   {
+    "kind": "speech",
+    "scene": 3,
+    "start": 39.717,
+    "end": 46.98
+   },
+   {
+    "kind": "music",
+    "scene": 3,
+    "score": "E02",
+    "bars": [
+     1,
+     2
+    ],
+    "start": 47.68,
+    "end": 55.68,
+    "onsets": [
+     47.6805,
+     47.6805,
+     48.6805,
+     49.6805,
+     50.6805,
+     51.6805,
+     51.6805,
+     52.6805,
+     53.6805,
+     54.6805
+    ]
+   },
+   {
+    "kind": "speech",
+    "scene": 3,
+    "start": 56.78,
+    "end": 60.906
+   },
+   {
+    "kind": "speech",
+    "scene": 4,
+    "start": 62.606,
+    "end": 71.514
+   },
+   {
+    "kind": "music",
+    "scene": 4,
+    "score": "E03",
+    "bars": [
+     1,
+     2
+    ],
+    "start": 72.214,
+    "end": 80.214,
+    "onsets": [
+     72.2144,
+     72.2144,
+     73.2144,
+     74.2144,
+     74.2144,
+     75.2144,
+     76.2144,
+     76.2144,
+     77.2144,
+     78.2144,
+     78.2144,
+     79.2144
+    ]
+   },
+   {
+    "kind": "speech",
+    "scene": 5,
+    "start": 82.514,
+    "end": 96.407
+   },
+   {
+    "kind": "music",
+    "scene": 5,
+    "score": "E05",
+    "bars": [
+     1,
+     5
+    ],
+    "start": 97.107,
+    "end": 117.107,
+    "onsets": [
+     97.107,
+     97.107,
+     98.107,
+     99.107,
+     99.107,
+     100.107,
+     101.107,
+     101.107,
+     102.107,
+     103.107,
+     103.107,
+     104.107,
+     105.107,
+     105.107,
+     106.107,
+     107.107,
+     107.107,
+     108.107,
+     109.107,
+     109.107,
+     110.107,
+     111.107,
+     112.107,
+     113.107,
+     113.107,
+     114.107,
+     115.107,
+     115.107,
+     116.107
+    ]
+   },
+   {
+    "kind": "speech",
+    "scene": 5,
+    "start": 118.207,
+    "end": 128.576
+   },
+   {
+    "kind": "speech",
+    "scene": 6,
+    "start": 130.276,
+    "end": 147.413
+   },
+   {
+    "kind": "music",
+    "scene": 6,
+    "score": "REF01",
+    "bars": [
+     1,
+     1
+    ],
+    "start": 148.113,
+    "end": 152.113,
+    "onsets": [
+     148.1129,
+     148.1129,
+     148.1129,
+     148.4462,
+     148.7795,
+     149.1129,
+     149.4462,
+     149.7795,
+     150.1129,
+     150.4462,
+     150.7795,
+     151.1129,
+     151.4462,
+     151.7795
+    ]
+   },
+   {
+    "kind": "speech",
+    "scene": 6,
+    "start": 153.213,
+    "end": 156.288
+   },
+   {
+    "kind": "speech",
+    "scene": 7,
+    "start": 157.988,
+    "end": 166.008
+   }
+  ]
+ }
+}

@@ -99,6 +99,23 @@ function ThirdsChainTile() {
   )
 }
 
+function PianoRediscoveryTile() {
+  return (
+    <div className="rounded-2xl border bg-white p-6 sm:p-8 mb-12 shadow-sm" style={{ borderColor: '#d8c7ad' }}>
+      <p className="text-xs font-semibold uppercase tracking-widest mb-2" style={{ color: '#874620' }}>New track · Piano Rediscovery</p>
+      <h2 className="text-2xl font-bold mb-2" style={{ color: '#192333', fontFamily: 'Georgia, serif' }}>Making Music Without a Script</h2>
+      <p className="text-slate-600 text-sm mb-5">For pianists who read music and want to make musical choices: a steady pulse, one small choice, and a way back home. Track 01, Lesson 1 is available now with playable scores, a printable workbook and a short video; later lessons are planned.</p>
+      <Link
+        href="/curriculum/piano-rediscovery"
+        className="inline-flex items-center gap-2 px-5 py-3 rounded-lg font-semibold text-sm transition-all hover:opacity-90"
+        style={{ backgroundColor: '#192333', color: '#fff' }}
+      >
+        Open Track 01 →
+      </Link>
+    </div>
+  )
+}
+
 const semester1Docs = [
   {
     slug: 'core-curriculum',
@@ -141,6 +158,7 @@ export default async function CurriculumPage() {
         <AjourneTile />
         <CgtsTile />
         <ThirdsChainTile />
+        <PianoRediscoveryTile />
 
         <div className="max-w-3xl">
           <MarkdownContent source={content} />

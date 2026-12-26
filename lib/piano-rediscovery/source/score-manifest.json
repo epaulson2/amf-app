@@ -1,0 +1,763 @@
+{
+  "version": "1.0",
+  "lesson_id": "PR-01-L01",
+  "track": "piano-rediscovery",
+  "sprint": "S01",
+  "units": "ticks per quarter = 480; [start tick within bar,duration ticks,MIDI pitch]; omitted events are rests; middle C MIDI 60; tempo only suggested; event data are independent expected timing oracle for validating ABC score/playback/video",
+  "engraving": "Readable conventional grand staff with brace and both aligned staves; no fingerings claimed; exact note durations including rests and beams; ABC is canonical notation, expected events must match ABC realization; no implicit pitch changes; prefer verified native ABCjs, not generative visual notation. Scores should have optional single-note C lower alternative instructions rather than forcing the octave pattern. No score or playback generation from external protected material.",
+  "scores": [
+    {
+      "id": "E01",
+      "title": "The steady foundation",
+      "source": "original",
+      "meter": "4/4",
+      "key": "C major",
+      "tempo_quarter_bpm": 60,
+      "labels": [
+        "Model A: low C",
+        "Model B: optional pattern"
+      ],
+      "description": "Model A (one low C), then Model B (optional low C, upper C, G between, upper C). Both one bar. Compare separately; no RH playing.",
+      "abc": "X:1\nT:The steady foundation\nM:4/4\nL:1/4\nQ:1/4=60\n%%score { RH LH }\nV:RH clef=treble\nV:LH clef=bass\nK:C\n[V:RH] z4 | z4 |]\n[V:LH] C, C, C, C, | C, C G, C |]\n",
+      "events_per_bar": {
+        "rh": [
+          [],
+          []
+        ],
+        "lh": [
+          [
+            [
+              0,
+              480,
+              48
+            ],
+            [
+              480,
+              480,
+              48
+            ],
+            [
+              960,
+              480,
+              48
+            ],
+            [
+              1440,
+              480,
+              48
+            ]
+          ],
+          [
+            [
+              0,
+              480,
+              48
+            ],
+            [
+              480,
+              480,
+              60
+            ],
+            [
+              960,
+              480,
+              55
+            ],
+            [
+              1440,
+              480,
+              60
+            ]
+          ]
+        ]
+      },
+      "expected_midi_pitches_per_bar": {
+        "rh": [
+          [],
+          []
+        ],
+        "lh": [
+          [
+            48,
+            48,
+            48,
+            48
+          ],
+          [
+            48,
+            60,
+            55,
+            60
+          ]
+        ]
+      }
+    },
+    {
+      "id": "E02",
+      "title": "One choice at a time",
+      "source": "original",
+      "meter": "4/4",
+      "key": "C major",
+      "tempo_quarter_bpm": 60,
+      "labels": null,
+      "description": "C5 then E5, whole notes; LH unchanged. Repeat with G5 or rest, and use simplified LH if helpful.",
+      "abc": "X:2\nT:One choice at a time\nM:4/4\nL:1/4\nQ:1/4=60\n%%score { RH LH }\nV:RH clef=treble\nV:LH clef=bass\nK:C\n[V:RH] c4 | e4 |]\n[V:LH] C, C G, C | C, C G, C |]\n",
+      "events_per_bar": {
+        "rh": [
+          [
+            [
+              0,
+              1920,
+              72
+            ]
+          ],
+          [
+            [
+              0,
+              1920,
+              76
+            ]
+          ]
+        ],
+        "lh": [
+          [
+            [
+              0,
+              480,
+              48
+            ],
+            [
+              480,
+              480,
+              60
+            ],
+            [
+              960,
+              480,
+              55
+            ],
+            [
+              1440,
+              480,
+              60
+            ]
+          ],
+          [
+            [
+              0,
+              480,
+              48
+            ],
+            [
+              480,
+              480,
+              60
+            ],
+            [
+              960,
+              480,
+              55
+            ],
+            [
+              1440,
+              480,
+              60
+            ]
+          ]
+        ]
+      },
+      "expected_midi_pitches_per_bar": {
+        "rh": [
+          [
+            72
+          ],
+          [
+            76
+          ]
+        ],
+        "lh": [
+          [
+            48,
+            60,
+            55,
+            60
+          ],
+          [
+            48,
+            60,
+            55,
+            60
+          ]
+        ]
+      }
+    },
+    {
+      "id": "E03",
+      "title": "A tiny phrase",
+      "source": "original",
+      "meter": "4/4",
+      "key": "C major",
+      "tempo_quarter_bpm": 60,
+      "labels": null,
+      "description": "Two half notes C5 E5; change E5 to G5. LH unchanged. Each version one bar.",
+      "abc": "X:3\nT:A tiny phrase\nM:4/4\nL:1/4\nQ:1/4=60\n%%score { RH LH }\nV:RH clef=treble\nV:LH clef=bass\nK:C\n[V:RH] c2 e2 | c2 g2 |]\n[V:LH] C, C G, C | C, C G, C |]\n",
+      "events_per_bar": {
+        "rh": [
+          [
+            [
+              0,
+              960,
+              72
+            ],
+            [
+              960,
+              960,
+              76
+            ]
+          ],
+          [
+            [
+              0,
+              960,
+              72
+            ],
+            [
+              960,
+              960,
+              79
+            ]
+          ]
+        ],
+        "lh": [
+          [
+            [
+              0,
+              480,
+              48
+            ],
+            [
+              480,
+              480,
+              60
+            ],
+            [
+              960,
+              480,
+              55
+            ],
+            [
+              1440,
+              480,
+              60
+            ]
+          ],
+          [
+            [
+              0,
+              480,
+              48
+            ],
+            [
+              480,
+              480,
+              60
+            ],
+            [
+              960,
+              480,
+              55
+            ],
+            [
+              1440,
+              480,
+              60
+            ]
+          ]
+        ]
+      },
+      "expected_midi_pitches_per_bar": {
+        "rh": [
+          [
+            72,
+            76
+          ],
+          [
+            72,
+            79
+          ]
+        ],
+        "lh": [
+          [
+            48,
+            60,
+            55,
+            60
+          ],
+          [
+            48,
+            60,
+            55,
+            60
+          ]
+        ]
+      }
+    },
+    {
+      "id": "E04",
+      "title": "Optional: a different entrance",
+      "source": "original",
+      "meter": "4/4",
+      "key": "C major",
+      "tempo_quarter_bpm": 60,
+      "labels": null,
+      "description": "Quarter rest then E5 half note then quarter rest; same with G5. This is optional.",
+      "abc": "X:4\nT:Optional: a different entrance\nM:4/4\nL:1/4\nQ:1/4=60\n%%score { RH LH }\nV:RH clef=treble\nV:LH clef=bass\nK:C\n[V:RH] z e2 z | z g2 z |]\n[V:LH] C, C G, C | C, C G, C |]\n",
+      "events_per_bar": {
+        "rh": [
+          [
+            [
+              480,
+              960,
+              76
+            ]
+          ],
+          [
+            [
+              480,
+              960,
+              79
+            ]
+          ]
+        ],
+        "lh": [
+          [
+            [
+              0,
+              480,
+              48
+            ],
+            [
+              480,
+              480,
+              60
+            ],
+            [
+              960,
+              480,
+              55
+            ],
+            [
+              1440,
+              480,
+              60
+            ]
+          ],
+          [
+            [
+              0,
+              480,
+              48
+            ],
+            [
+              480,
+              480,
+              60
+            ],
+            [
+              960,
+              480,
+              55
+            ],
+            [
+              1440,
+              480,
+              60
+            ]
+          ]
+        ]
+      },
+      "expected_midi_pitches_per_bar": {
+        "rh": [
+          [
+            76
+          ],
+          [
+            79
+          ]
+        ],
+        "lh": [
+          [
+            48,
+            60,
+            55,
+            60
+          ],
+          [
+            48,
+            60,
+            55,
+            60
+          ]
+        ]
+      }
+    },
+    {
+      "id": "E05",
+      "title": "Home, explore, return",
+      "source": "original",
+      "meter": "4/4",
+      "key": "C major",
+      "tempo_quarter_bpm": 60,
+      "labels": [
+        "Home A",
+        "Explore B1 (example)",
+        "Home A",
+        "Explore B2 (example)",
+        "Home A"
+      ],
+      "description": "A, B1, A, B2, A; B1 and B2 are illustrative choices. During personal exploration, choose endings independently; A stays written. Start each at first quarter pulse. E03 in this context is the first variation.",
+      "abc": "X:5\nT:Home, explore, return\nM:4/4\nL:1/4\nQ:1/4=60\n%%score { RH LH }\nV:RH clef=treble\nV:LH clef=bass\nK:C\n[V:RH] \"^A\" c2 e2 | \"^B1\" c2 g2 | \"^A\" c2 e2 | \"^B2\" c2 z2 | \"^A\" c2 e2 |]\n[V:LH] C, C G, C | C, C G, C | C, C G, C | C, C G, C | C, C G, C |]\n",
+      "events_per_bar": {
+        "rh": [
+          [
+            [
+              0,
+              960,
+              72
+            ],
+            [
+              960,
+              960,
+              76
+            ]
+          ],
+          [
+            [
+              0,
+              960,
+              72
+            ],
+            [
+              960,
+              960,
+              79
+            ]
+          ],
+          [
+            [
+              0,
+              960,
+              72
+            ],
+            [
+              960,
+              960,
+              76
+            ]
+          ],
+          [
+            [
+              0,
+              960,
+              72
+            ]
+          ],
+          [
+            [
+              0,
+              960,
+              72
+            ],
+            [
+              960,
+              960,
+              76
+            ]
+          ]
+        ],
+        "lh": [
+          [
+            [
+              0,
+              480,
+              48
+            ],
+            [
+              480,
+              480,
+              60
+            ],
+            [
+              960,
+              480,
+              55
+            ],
+            [
+              1440,
+              480,
+              60
+            ]
+          ],
+          [
+            [
+              0,
+              480,
+              48
+            ],
+            [
+              480,
+              480,
+              60
+            ],
+            [
+              960,
+              480,
+              55
+            ],
+            [
+              1440,
+              480,
+              60
+            ]
+          ],
+          [
+            [
+              0,
+              480,
+              48
+            ],
+            [
+              480,
+              480,
+              60
+            ],
+            [
+              960,
+              480,
+              55
+            ],
+            [
+              1440,
+              480,
+              60
+            ]
+          ],
+          [
+            [
+              0,
+              480,
+              48
+            ],
+            [
+              480,
+              480,
+              60
+            ],
+            [
+              960,
+              480,
+              55
+            ],
+            [
+              1440,
+              480,
+              60
+            ]
+          ],
+          [
+            [
+              0,
+              480,
+              48
+            ],
+            [
+              480,
+              480,
+              60
+            ],
+            [
+              960,
+              480,
+              55
+            ],
+            [
+              1440,
+              480,
+              60
+            ]
+          ]
+        ]
+      },
+      "expected_midi_pitches_per_bar": {
+        "rh": [
+          [
+            72,
+            76
+          ],
+          [
+            72,
+            79
+          ],
+          [
+            72,
+            76
+          ],
+          [
+            72
+          ],
+          [
+            72,
+            76
+          ]
+        ],
+        "lh": [
+          [
+            48,
+            60,
+            55,
+            60
+          ],
+          [
+            48,
+            60,
+            55,
+            60
+          ],
+          [
+            48,
+            60,
+            55,
+            60
+          ],
+          [
+            48,
+            60,
+            55,
+            60
+          ],
+          [
+            48,
+            60,
+            55,
+            60
+          ]
+        ]
+      }
+    },
+    {
+      "id": "REF01",
+      "title": "Beethoven: first movement, measure 1",
+      "source": "PD first edition Gio. Cappi e Comp. 1802 plate 879, printed and PDF p. 2 system 1 m.1, https://commons.wikimedia.org/wiki/File:Sonata_quasi_una_fantasia.pdf, IMSLP #15808",
+      "meter": "2/2",
+      "key": "C-sharp minor",
+      "tempo_quarter_bpm": 60,
+      "tempo_note": "A slow demonstration pace, not a claim of the original indicated tempo.",
+      "description": "Exact first measure pitch and rhythmic reduction (treble four eighth-note triplets G#3 C#4 E4, LH sustained C#2 plus C#3 whole notes); observe/listen only. Add pp marking for delicate touch, preserve source notation in actual engraving; no modern editorial fingering. Original damper instruction discussed in lesson, not prescribed literally.",
+      "abc": "X:6\nT:Beethoven — Adagio sostenuto, m. 1\nM:2/2\nL:1/8\nQ:1/4=60\n%%score { RH LH }\nV:RH clef=treble\nV:LH clef=bass\nK:C#m\n[V:RH] !pp!(3G,CE (3G,CE (3G,CE (3G,CE |]\n[V:LH] [C,,C,]8 |]\n",
+      "events_per_bar": {
+        "rh": [
+          [
+            [
+              0,
+              160,
+              56
+            ],
+            [
+              160,
+              160,
+              61
+            ],
+            [
+              320,
+              160,
+              64
+            ],
+            [
+              480,
+              160,
+              56
+            ],
+            [
+              640,
+              160,
+              61
+            ],
+            [
+              800,
+              160,
+              64
+            ],
+            [
+              960,
+              160,
+              56
+            ],
+            [
+              1120,
+              160,
+              61
+            ],
+            [
+              1280,
+              160,
+              64
+            ],
+            [
+              1440,
+              160,
+              56
+            ],
+            [
+              1600,
+              160,
+              61
+            ],
+            [
+              1760,
+              160,
+              64
+            ]
+          ]
+        ],
+        "lh": [
+          [
+            [
+              0,
+              1920,
+              37
+            ],
+            [
+              0,
+              1920,
+              49
+            ]
+          ]
+        ]
+      },
+      "expected_midi_pitches_per_bar": {
+        "rh": [
+          [
+            56,
+            61,
+            64,
+            56,
+            61,
+            64,
+            56,
+            61,
+            64,
+            56,
+            61,
+            64
+          ]
+        ],
+        "lh": [
+          [
+            37,
+            49
+          ]
+        ]
+      }
+    }
+  ]
+}

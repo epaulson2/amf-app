@@ -1,0 +1,117 @@
+/* Piano Rediscovery additions to the CGTS teaching stylesheet (scoped under .pr-root). Calm studio surface: ivory
+   paper, slate ink, one copper accent for sounding notes and Explore choices. */
+.pr-root { --pr-on: #a04a1f; --pr-explore: #f3e6d6; --pr-home: #eef0f3; }
+.pr-root .pr-lead { font-size: 20px; line-height: 1.6; max-width: 63ch; color: var(--cg-ink-2); }
+.pr-root .pr-byline { font-size: 15px; color: var(--cg-ink-2); margin: -6px 0 18px; }
+.pr-root .pr-byline p { margin: 0; }
+.pr-root .pr-ex { border-left: 3px solid var(--cg-copper); padding: 2px 0 2px 14px; margin: 1.2em 0 .6em; }
+.pr-root .pr-ex p { margin: 0; }
+
+/* Scores */
+.pr-root .pr-score { margin: 1.2em 0 1.8em; max-width: 860px; }
+.pr-root .pr-score__title { margin: 0 0 6px; font-family: Georgia, 'Times New Roman', serif; font-size: 19px; font-weight: 700; }
+.pr-root .pr-score__id { display: inline-block; font: 700 12.5px system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--cg-ink-2); border: 1px solid var(--cg-rule); border-radius: 999px; padding: 1px 9px; margin-right: 6px; vertical-align: 3px; }
+.pr-root .pr-score__media { background: #fffdf8; border: 1px solid var(--cg-rule); border-radius: 10px; padding: 10px 8px; overflow-x: auto; }
+.pr-root .pr-score__media .pr-static { display: block; width: 100%; height: auto; min-width: 560px; }
+.pr-root .pr-live svg { display: block; max-width: 100%; height: auto; }
+.pr-root .pr-live svg .pr-on, .pr-root .pr-live svg .pr-on path { fill: var(--pr-on); stroke: var(--pr-on); }
+.pr-root .pr-score figcaption { margin-top: 8px; font-size: 16px; color: var(--cg-ink-2); max-width: 70ch; }
+.pr-root .pr-score figcaption p { margin: 0 0 .3em; }
+.pr-root .pr-score__links { font-size: 14.5px; }
+.pr-root .pr-controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0 2px; }
+.pr-root .pr-controls button { font: 600 15.5px system-ui, sans-serif; min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1.5px solid var(--cg-ink); background: var(--cg-ink); color: #fff; cursor: pointer; }
+.pr-root .pr-controls button[aria-pressed='true'] { background: var(--pr-on); border-color: var(--pr-on); }
+.pr-root .pr-controls button.pr-stop { background: transparent; color: var(--cg-ink); }
+.pr-root .pr-controls button:disabled { opacity: .5; cursor: default; }
+.pr-root .pr-tempo { display: inline-flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; border: 0; margin: 0 0 0 4px; padding: 0; font-size: 15px; }
+.pr-root .pr-tempo legend { float: left; font-weight: 700; margin-right: 8px; padding: 0; }
+.pr-root .pr-tempo label { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; cursor: pointer; }
+.pr-root .pr-tempo input { width: 18px; height: 18px; accent-color: var(--cg-ink); }
+.pr-root .pr-pos { margin: 2px 0 0; font-size: 14px; color: var(--cg-ink-2); font-variant-numeric: tabular-nums; }
+.pr-root .pr-status { margin: 0; font-size: 14px; color: var(--cg-ink-2); }
+.pr-root .pr-roles { list-style: none; padding: 0 !important; margin: 10px 0 4px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; max-width: 860px; }
+.pr-root .pr-roles li { margin: 0; border: 1px solid var(--cg-rule); border-radius: 8px; padding: 6px 8px; background: var(--pr-home); font-weight: 700; font-size: 15px; text-align: center; }
+.pr-root .pr-roles li.is-explore { background: var(--pr-explore); border-color: var(--cg-copper); }
+.pr-root .pr-roles li span { display: block; font-weight: 400; font-size: 13px; color: var(--cg-ink-2); }
+@media (max-width: 560px) { .pr-root .pr-roles { grid-template-columns: 1fr 1fr; } }
+
+/* Practice */
+.pr-root .pr-badge { margin-left: 10px; font: 700 12px system-ui, sans-serif; letter-spacing: .06em; text-transform: uppercase; border: 1px solid var(--cg-rule); border-radius: 999px; padding: 2px 9px; vertical-align: 5px; color: var(--cg-ink-2); }
+.pr-root .pr-choices { display: grid; gap: 10px; margin: 1em 0; max-width: 74ch; }
+@media (min-width: 760px) { .pr-root .pr-choices { grid-template-columns: 1fr 1fr; } }
+.pr-root .pr-choice { border: 1.5px solid var(--cg-copper); background: var(--pr-explore); border-radius: 10px; padding: 10px 14px; }
+.pr-root .pr-choice p { margin: 0 0 .3em; }
+.pr-root .pr-choice__t { font-weight: 700; }
+.pr-root .pr-print-first { border: 1px solid var(--cg-rule); background: var(--cg-card); border-radius: 10px; padding: 10px 16px; max-width: 74ch; }
+.pr-root .pr-print-first p { margin: 0 0 .3em; }
+.pr-root .pr-downloads { margin: .4em 0 0; }
+.pr-root .pr-lesson-card { border: 1px solid var(--cg-rule); border-left: 4px solid var(--cg-copper); background: var(--cg-card); border-radius: 10px; padding: 14px 18px; max-width: 74ch; }
+.pr-root .pr-lesson-card__k { margin: 0; font-size: 12.5px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--cg-ink-2); }
+.pr-root .pr-lesson-card__t { margin: 2px 0 6px; font-family: Georgia, serif; font-size: 22px; font-weight: 700; }
+
+/* Video */
+.pr-root .pr-video__player { display: block; width: 100%; max-width: 860px; height: auto; border-radius: 10px; border: 1px solid var(--cg-rule); background: #f6f1e7; }
+.pr-root .pr-video__meta { font-size: 15px; margin: 8px 0; }
+.pr-root .pr-transcript { max-width: 74ch; border: 1px solid var(--cg-rule); border-radius: 10px; background: var(--cg-card); padding: 8px 14px; }
+.pr-root .pr-transcript summary { cursor: pointer; min-height: 40px; display: flex; align-items: center; font-weight: 700; }
+.pr-root .pr-transcript ol { list-style: none; padding: 0 !important; margin: .4em 0; }
+.pr-root .pr-transcript li { margin: .45em 0; font-size: 16px; }
+.pr-root .pr-transcript li.is-music { color: var(--cg-ink-2); font-style: italic; }
+.pr-root .pr-transcript__t { display: inline-block; min-width: 3.2em; font: 600 13px ui-monospace, monospace; color: var(--cg-ink-2); font-style: normal; }
+
+@media print {
+  .pr-root .pr-controls, .pr-root .pr-pos, .pr-root .pr-status, .pr-root .pr-video, .pr-root .pr-score__links, .pr-root .pr-print-first, .pr-root .pr-next { display: none !important; }
+  .pr-root .pr-score { break-inside: avoid; }
+  .pr-root .pr-score__media { border: 0; padding: 0; overflow: visible; }
+  .pr-root .pr-score__media .pr-static { min-width: 0; }
+}
+
+/* ---- Workbook print view (two US Letter pages, mirrored spiral-binding margins) ---------------------------- */
+@page wb-left { size: letter portrait; margin: 0.55in 1in 0.55in 0.6in; }   /* left-hand page: binding on the right */
+@page wb-right { size: letter portrait; margin: 0.55in 0.6in 0.55in 1in; }  /* right-hand page: binding on the left */
+.pr-root .wb { font-family: Georgia, 'Times New Roman', serif; color: #111; }
+.pr-root .wb-screen-note { max-width: 7.5in; margin: 16px auto; font: 15px system-ui, sans-serif; }
+.pr-root .wb-page { box-sizing: border-box; background: #fff; width: 8.5in; min-height: 11in; margin: 0 auto 24px; padding: 0.55in 0.6in; box-shadow: 0 1px 6px rgba(0, 0, 0, .15); display: flex; flex-direction: column; }
+.pr-root .wb-page--discover { padding-right: 1in; }
+.pr-root .wb-page--explore { padding-left: 1in; }
+.pr-root .wb-head { display: flex; justify-content: space-between; gap: 12px; font: 600 9.5pt system-ui, sans-serif; color: #333; border-bottom: 1px solid #999; padding-bottom: 4px; }
+.pr-root .wb-h1 { font-size: 22pt; margin: 10px 0 4px; line-height: 1.15; font-weight: 700; }
+.pr-root .wb-h1 span { font-size: 13pt; font-weight: 400; color: #333; margin-left: 8px; }
+.pr-root .wb-intro p { font-size: 11.5pt; line-height: 1.4; margin: 0 0 4px; max-width: none; }
+.pr-root .wb-ex { margin: 10px 0 2px; break-inside: avoid; }
+.pr-root .wb-h2 { font-size: 14pt; margin: 6px 0 2px; font-weight: 700; border: 0; padding: 0; }
+.pr-root .wb-ex p { font-size: 11.5pt; line-height: 1.4; margin: 0 0 4px; max-width: none; }
+.pr-root .wb-small { font-size: 10.5pt !important; color: #222; }
+.pr-root .wb-score { position: relative; margin: 2px 0 2px; }
+.pr-root .wb-score__labels { position: relative; height: 22px; }
+.pr-root .wb-mark { position: absolute; top: 0; box-sizing: border-box; text-align: center; font: 700 9pt system-ui, sans-serif; padding: 2px 0; border-radius: 4px; border: 1px solid #555; background: #fff; white-space: nowrap; overflow: hidden; }
+.pr-root .wb-mark--explore { background: #ececec; border-style: dashed; }
+.pr-root .wb-mark--model { border-color: #999; font-weight: 600; }
+.pr-root .wb-score svg { display: block; }
+.pr-root .wb-pick { display: flex; flex-wrap: wrap; gap: 4px 18px; align-items: center; font: 11pt system-ui, sans-serif; margin: 4px 0 0 !important; }
+.pr-root .wb-pick__k { font-weight: 700; }
+.pr-root .wb-pick span { display: inline-flex; align-items: center; gap: 6px; }
+.pr-root .wb-box { display: inline-block; width: 14px; height: 14px; border: 1.5px solid #111; border-radius: 2px; }
+.pr-root .wb-choices { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 8px 0 4px; }
+.pr-root .wb-choice { border: 1.5px dashed #444; border-radius: 8px; padding: 6px 10px; }
+.pr-root .wb-choice p { font-size: 10.5pt; margin: 0 0 3px; line-height: 1.35; }
+.pr-root .wb-choice__t { font: 700 11pt system-ui, sans-serif !important; }
+.pr-root .wb-ex--optional { border-top: 1px dotted #777; padding-top: 4px; }
+.pr-root .wb-reflect { margin-top: 8px; }
+.pr-root .wb-reflect ul { list-style: none; margin: 4px 0 0; padding: 0; }
+.pr-root .wb-reflect li { display: flex; align-items: flex-end; gap: 8px; font-size: 11pt; margin: 6px 0; }
+.pr-root .wb-line { flex: 1; border-bottom: 1px solid #555; height: 1px; }
+.pr-root .wb-foot { margin-top: auto; padding-top: 6px; border-top: 1px solid #999; display: flex; justify-content: space-between; gap: 12px; font: 9pt system-ui, sans-serif; color: #333; }
+@media print {
+  .pr-root:has(.wb) { background: #fff; }
+  .pr-root .wb-page { width: auto; min-height: 0; height: 9.9in; margin: 0; padding: 0; box-shadow: none; }
+  .pr-root .wb-page--discover { page: wb-left; break-after: page; }
+  .pr-root .wb-page--explore { page: wb-right; }
+}
+.pr-root .wb-optional { border-top: 1px dotted #777; padding-top: 6px; margin-top: 10px !important; }
+@media print {
+  body:has(.wb), body:has(.wb) main, .pr-root:has(.wb), .pr-root .wb { background: #fff !important; }
+}
+/* Numbered steps and bulleted lists in the lesson text keep their markers (the site's base styles remove them). */
+.pr-root .pr-content ol:not([class]) { list-style: decimal; }
+.pr-root .pr-content ul:not([class]) { list-style: disc; }

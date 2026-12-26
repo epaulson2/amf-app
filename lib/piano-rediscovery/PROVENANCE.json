@@ -1,0 +1,36 @@
+{
+ "lesson": "PR-01-L01 — Making Music Without a Script (Piano Rediscovery, Track 01, Sprint 01)",
+ "upstream_repo": "epaulson2/AMF (private)",
+ "upstream_branch": "docs/piano-rediscovery-master-plan-2026-12-26",
+ "upstream_commit": "29a6a87f344c82a3b951debaeb48a59502d7beba",
+ "upstream_path": "04-curriculum/piano-rediscovery/track-01/sprint-01/lesson-01",
+ "read_not_vendored": [
+  {
+   "source": "04-curriculum/piano-rediscovery/track-01/sprint-01/lesson-01/production-contract.md",
+   "git_blob": "d4a1ef181f1674750ccb1202511968dcf130e914",
+   "sha256": "ef085ac624d402e7700a93f67cdc6f49ad0f140eb63a606d45fafed9ad38cd62"
+  },
+  {
+   "source": "04-curriculum/piano-rediscovery/master-learning-track-plan.md (private planning record)"
+  },
+  {
+   "source": "04-curriculum/piano-rediscovery/moonlight-sonata-passage-map.md (private analysis record)"
+  }
+ ],
+ "files": [
+  {
+   "source": "04-curriculum/piano-rediscovery/track-01/sprint-01/lesson-01/lesson.md",
+   "app_path": "lib/piano-rediscovery/source/lesson.md",
+   "git_blob": "2b987048910fa4c12566fac54b4053f7fc049d17",
+   "sha256": "af9ddc5dfd2d31b6a85a4065000aae124d4a1aa28b8024527de47439d6796e38",
+   "bytes": 14613
+  },
+  {
+   "source": "04-curriculum/piano-rediscovery/track-01/sprint-01/lesson-01/score-manifest.json",
+   "app_path": "lib/piano-rediscovery/source/score-manifest.json",
+   "git_blob": "76f00eac971e963e9e6f9347eefb01d9145cdf9c",
+   "sha256": "7c3a55216b7c62f9f74e84f236d863c4469cb6e401a2db58847ceac3f80bf8a3",
+   "bytes": 15509
+  }
+ ]
+}

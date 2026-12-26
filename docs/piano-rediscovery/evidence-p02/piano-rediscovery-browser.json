@@ -1,0 +1,1766 @@
+{
+ "checks": 352,
+ "failures": [],
+ "results": [
+  {
+   "check": "404 /curriculum/piano-rediscovery/nope",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "404 /curriculum/piano-rediscovery/track-01/sprint-01/learn/lesson-02",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "404 /curriculum/piano-rediscovery/track-01/sprint-01/practice/lesson-02",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "asset PR-01-L01-video.mp4",
+   "ok": true,
+   "detail": "200 video/mp4 3803189"
+  },
+  {
+   "check": "asset PR-01-L01-video.en.vtt",
+   "ok": true,
+   "detail": "200 text/vtt; charset=UTF-8 2870"
+  },
+  {
+   "check": "asset PR-01-L01-practice-workbook.pdf",
+   "ok": true,
+   "detail": "200 application/pdf 136982"
+  },
+  {
+   "check": "asset PR-01-L01-video-poster.png",
+   "ok": true,
+   "detail": "200 image/png 34803"
+  },
+  {
+   "check": "200 hub@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "one h1 hub@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no page overflow hub@1280",
+   "ok": true,
+   "detail": "0px"
+  },
+  {
+   "check": "no console/page errors hub@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no failed requests hub@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "images loaded hub@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "privacy hub@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "200 learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "one h1 learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no page overflow learn@1280",
+   "ok": true,
+   "detail": "0px"
+  },
+  {
+   "check": "no console/page errors learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no failed requests learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "images loaded learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "privacy learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e01 engraved grand staff learn@1280",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 815, \"regw\": 858, \"scale\": 1.4198606271777003, \"sw\": 858, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e01 fits without cropping learn@1280",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 815, \"regw\": 858, \"scale\": 1.4198606271777003, \"sw\": 858, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e01 readable size (>= staff spacing 7.7px) learn@1280",
+   "ok": true,
+   "detail": "scale 1.42"
+  },
+  {
+   "check": "e01 controls learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e02 engraved grand staff learn@1280",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 815, \"regw\": 858, \"scale\": 1.4198606271777003, \"sw\": 858, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e02 fits without cropping learn@1280",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 815, \"regw\": 858, \"scale\": 1.4198606271777003, \"sw\": 858, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e02 readable size (>= staff spacing 7.7px) learn@1280",
+   "ok": true,
+   "detail": "scale 1.42"
+  },
+  {
+   "check": "e02 controls learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e03 engraved grand staff learn@1280",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 815, \"regw\": 858, \"scale\": 1.4198606271777003, \"sw\": 858, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e03 fits without cropping learn@1280",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 815, \"regw\": 858, \"scale\": 1.4198606271777003, \"sw\": 858, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e03 readable size (>= staff spacing 7.7px) learn@1280",
+   "ok": true,
+   "detail": "scale 1.42"
+  },
+  {
+   "check": "e03 controls learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e04 engraved grand staff learn@1280",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 815, \"regw\": 858, \"scale\": 1.4198606271777003, \"sw\": 858, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e04 fits without cropping learn@1280",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 815, \"regw\": 858, \"scale\": 1.4198606271777003, \"sw\": 858, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e04 readable size (>= staff spacing 7.7px) learn@1280",
+   "ok": true,
+   "detail": "scale 1.42"
+  },
+  {
+   "check": "e04 controls learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e05 engraved grand staff learn@1280",
+   "ok": true,
+   "detail": "{\"staves\": 4, \"w\": 815, \"regw\": 858, \"scale\": 1.4198606271777003, \"sw\": 858, \"buttons\": 2, \"lines\": true}"
+  },
+  {
+   "check": "e05 fits without cropping learn@1280",
+   "ok": true,
+   "detail": "{\"staves\": 4, \"w\": 815, \"regw\": 858, \"scale\": 1.4198606271777003, \"sw\": 858, \"buttons\": 2, \"lines\": true}"
+  },
+  {
+   "check": "e05 readable size (>= staff spacing 7.7px) learn@1280",
+   "ok": true,
+   "detail": "scale 1.42"
+  },
+  {
+   "check": "e05 controls learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "ref01 engraved grand staff learn@1280",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 815, \"regw\": 858, \"scale\": 1.4198606271777003, \"sw\": 858, \"buttons\": 2, \"lines\": false}"
+  },
+  {
+   "check": "ref01 fits without cropping learn@1280",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 815, \"regw\": 858, \"scale\": 1.4198606271777003, \"sw\": 858, \"buttons\": 2, \"lines\": false}"
+  },
+  {
+   "check": "ref01 readable size (>= staff spacing 7.7px) learn@1280",
+   "ok": true,
+   "detail": "scale 1.42"
+  },
+  {
+   "check": "ref01 controls learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "section #invitation learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "section #reading-and-creating learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "section #pulse-and-ostinato learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "section #three-notes learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "section #independence learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "section #home-explore-return learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "section #bridge-to-beethoven learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "section #practice-1 learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "section #video learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "section #sources learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "exercise anchor #e01 learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "exercise anchor #e02 learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "exercise anchor #e03 learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "exercise anchor #e04 learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "exercise anchor #e05 learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "video no autoplay, preload none learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "video captions track learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "video paused learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "transcript items learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "private passage map not linked learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "source links learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "nothing playing on load learn@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "200 practice@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "one h1 practice@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no page overflow practice@1280",
+   "ok": true,
+   "detail": "0px"
+  },
+  {
+   "check": "no console/page errors practice@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no failed requests practice@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "images loaded practice@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "privacy practice@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e01 engraved grand staff practice@1280",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 815, \"regw\": 858, \"scale\": 1.4198606271777003, \"sw\": 858, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e01 fits without cropping practice@1280",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 815, \"regw\": 858, \"scale\": 1.4198606271777003, \"sw\": 858, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e01 readable size (>= staff spacing 7.7px) practice@1280",
+   "ok": true,
+   "detail": "scale 1.42"
+  },
+  {
+   "check": "e01 controls practice@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e02 engraved grand staff practice@1280",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 815, \"regw\": 858, \"scale\": 1.4198606271777003, \"sw\": 858, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e02 fits without cropping practice@1280",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 815, \"regw\": 858, \"scale\": 1.4198606271777003, \"sw\": 858, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e02 readable size (>= staff spacing 7.7px) practice@1280",
+   "ok": true,
+   "detail": "scale 1.42"
+  },
+  {
+   "check": "e02 controls practice@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e03 engraved grand staff practice@1280",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 815, \"regw\": 858, \"scale\": 1.4198606271777003, \"sw\": 858, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e03 fits without cropping practice@1280",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 815, \"regw\": 858, \"scale\": 1.4198606271777003, \"sw\": 858, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e03 readable size (>= staff spacing 7.7px) practice@1280",
+   "ok": true,
+   "detail": "scale 1.42"
+  },
+  {
+   "check": "e03 controls practice@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e04 engraved grand staff practice@1280",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 815, \"regw\": 858, \"scale\": 1.4198606271777003, \"sw\": 858, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e04 fits without cropping practice@1280",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 815, \"regw\": 858, \"scale\": 1.4198606271777003, \"sw\": 858, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e04 readable size (>= staff spacing 7.7px) practice@1280",
+   "ok": true,
+   "detail": "scale 1.42"
+  },
+  {
+   "check": "e04 controls practice@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e05 engraved grand staff practice@1280",
+   "ok": true,
+   "detail": "{\"staves\": 4, \"w\": 815, \"regw\": 858, \"scale\": 1.4198606271777003, \"sw\": 858, \"buttons\": 2, \"lines\": true}"
+  },
+  {
+   "check": "e05 fits without cropping practice@1280",
+   "ok": true,
+   "detail": "{\"staves\": 4, \"w\": 815, \"regw\": 858, \"scale\": 1.4198606271777003, \"sw\": 858, \"buttons\": 2, \"lines\": true}"
+  },
+  {
+   "check": "e05 readable size (>= staff spacing 7.7px) practice@1280",
+   "ok": true,
+   "detail": "scale 1.42"
+  },
+  {
+   "check": "e05 controls practice@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "practice sections practice@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "nothing playing on load practice@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "200 workbook@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "one h1 workbook@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no page overflow workbook@1280",
+   "ok": true,
+   "detail": "0px"
+  },
+  {
+   "check": "no console/page errors workbook@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no failed requests workbook@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "images loaded workbook@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "privacy workbook@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "workbook pages workbook@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "workbook scores workbook@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "workbook E05 Home/Explore/Return labels workbook@1280",
+   "ok": true,
+   "detail": "['Home A', 'Explore B1', 'Return A', 'Explore B2', 'Return A']"
+  },
+  {
+   "check": "workbook two choice invitations workbook@1280",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "200 hub@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "one h1 hub@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no page overflow hub@390",
+   "ok": true,
+   "detail": "0px"
+  },
+  {
+   "check": "no console/page errors hub@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no failed requests hub@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "images loaded hub@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "privacy hub@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "200 learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "one h1 learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no page overflow learn@390",
+   "ok": true,
+   "detail": "0px"
+  },
+  {
+   "check": "no console/page errors learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no failed requests learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "images loaded learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "privacy learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e01 engraved grand staff learn@390",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 317, \"regw\": 356, \"scale\": 1.1201413427561837, \"sw\": 356, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e01 fits without cropping learn@390",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 317, \"regw\": 356, \"scale\": 1.1201413427561837, \"sw\": 356, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e01 readable size (>= staff spacing 7.7px) learn@390",
+   "ok": true,
+   "detail": "scale 1.12"
+  },
+  {
+   "check": "e01 controls learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e02 engraved grand staff learn@390",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 317, \"regw\": 356, \"scale\": 1.1201413427561837, \"sw\": 356, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e02 fits without cropping learn@390",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 317, \"regw\": 356, \"scale\": 1.1201413427561837, \"sw\": 356, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e02 readable size (>= staff spacing 7.7px) learn@390",
+   "ok": true,
+   "detail": "scale 1.12"
+  },
+  {
+   "check": "e02 controls learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e03 engraved grand staff learn@390",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 317, \"regw\": 356, \"scale\": 1.1201413427561837, \"sw\": 356, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e03 fits without cropping learn@390",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 317, \"regw\": 356, \"scale\": 1.1201413427561837, \"sw\": 356, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e03 readable size (>= staff spacing 7.7px) learn@390",
+   "ok": true,
+   "detail": "scale 1.12"
+  },
+  {
+   "check": "e03 controls learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e04 engraved grand staff learn@390",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 317, \"regw\": 356, \"scale\": 1.1201413427561837, \"sw\": 356, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e04 fits without cropping learn@390",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 317, \"regw\": 356, \"scale\": 1.1201413427561837, \"sw\": 356, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e04 readable size (>= staff spacing 7.7px) learn@390",
+   "ok": true,
+   "detail": "scale 1.12"
+  },
+  {
+   "check": "e04 controls learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e05 engraved grand staff learn@390",
+   "ok": true,
+   "detail": "{\"staves\": 6, \"w\": 317, \"regw\": 356, \"scale\": 1.1201413427561837, \"sw\": 356, \"buttons\": 2, \"lines\": true}"
+  },
+  {
+   "check": "e05 fits without cropping learn@390",
+   "ok": true,
+   "detail": "{\"staves\": 6, \"w\": 317, \"regw\": 356, \"scale\": 1.1201413427561837, \"sw\": 356, \"buttons\": 2, \"lines\": true}"
+  },
+  {
+   "check": "e05 readable size (>= staff spacing 7.7px) learn@390",
+   "ok": true,
+   "detail": "scale 1.12"
+  },
+  {
+   "check": "e05 controls learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e05 wraps into systems on phones learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "ref01 engraved grand staff learn@390",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 317, \"regw\": 356, \"scale\": 1.1201413427561837, \"sw\": 356, \"buttons\": 2, \"lines\": false}"
+  },
+  {
+   "check": "ref01 fits without cropping learn@390",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 317, \"regw\": 356, \"scale\": 1.1201413427561837, \"sw\": 356, \"buttons\": 2, \"lines\": false}"
+  },
+  {
+   "check": "ref01 readable size (>= staff spacing 7.7px) learn@390",
+   "ok": true,
+   "detail": "scale 1.12"
+  },
+  {
+   "check": "ref01 controls learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "section #invitation learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "section #reading-and-creating learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "section #pulse-and-ostinato learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "section #three-notes learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "section #independence learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "section #home-explore-return learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "section #bridge-to-beethoven learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "section #practice-1 learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "section #video learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "section #sources learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "exercise anchor #e01 learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "exercise anchor #e02 learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "exercise anchor #e03 learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "exercise anchor #e04 learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "exercise anchor #e05 learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "video no autoplay, preload none learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "video captions track learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "video paused learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "transcript items learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "private passage map not linked learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "source links learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "nothing playing on load learn@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "200 practice@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "one h1 practice@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no page overflow practice@390",
+   "ok": true,
+   "detail": "0px"
+  },
+  {
+   "check": "no console/page errors practice@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no failed requests practice@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "images loaded practice@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "privacy practice@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e01 engraved grand staff practice@390",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 317, \"regw\": 356, \"scale\": 1.1201413427561837, \"sw\": 356, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e01 fits without cropping practice@390",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 317, \"regw\": 356, \"scale\": 1.1201413427561837, \"sw\": 356, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e01 readable size (>= staff spacing 7.7px) practice@390",
+   "ok": true,
+   "detail": "scale 1.12"
+  },
+  {
+   "check": "e01 controls practice@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e02 engraved grand staff practice@390",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 317, \"regw\": 356, \"scale\": 1.1201413427561837, \"sw\": 356, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e02 fits without cropping practice@390",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 317, \"regw\": 356, \"scale\": 1.1201413427561837, \"sw\": 356, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e02 readable size (>= staff spacing 7.7px) practice@390",
+   "ok": true,
+   "detail": "scale 1.12"
+  },
+  {
+   "check": "e02 controls practice@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e03 engraved grand staff practice@390",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 317, \"regw\": 356, \"scale\": 1.1201413427561837, \"sw\": 356, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e03 fits without cropping practice@390",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 317, \"regw\": 356, \"scale\": 1.1201413427561837, \"sw\": 356, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e03 readable size (>= staff spacing 7.7px) practice@390",
+   "ok": true,
+   "detail": "scale 1.12"
+  },
+  {
+   "check": "e03 controls practice@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e04 engraved grand staff practice@390",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 317, \"regw\": 356, \"scale\": 1.1201413427561837, \"sw\": 356, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e04 fits without cropping practice@390",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 317, \"regw\": 356, \"scale\": 1.1201413427561837, \"sw\": 356, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e04 readable size (>= staff spacing 7.7px) practice@390",
+   "ok": true,
+   "detail": "scale 1.12"
+  },
+  {
+   "check": "e04 controls practice@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e05 engraved grand staff practice@390",
+   "ok": true,
+   "detail": "{\"staves\": 6, \"w\": 317, \"regw\": 356, \"scale\": 1.1201413427561837, \"sw\": 356, \"buttons\": 2, \"lines\": true}"
+  },
+  {
+   "check": "e05 fits without cropping practice@390",
+   "ok": true,
+   "detail": "{\"staves\": 6, \"w\": 317, \"regw\": 356, \"scale\": 1.1201413427561837, \"sw\": 356, \"buttons\": 2, \"lines\": true}"
+  },
+  {
+   "check": "e05 readable size (>= staff spacing 7.7px) practice@390",
+   "ok": true,
+   "detail": "scale 1.12"
+  },
+  {
+   "check": "e05 controls practice@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e05 wraps into systems on phones practice@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "practice sections practice@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "nothing playing on load practice@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "200 workbook@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "one h1 workbook@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no page overflow workbook@390",
+   "ok": true,
+   "detail": "426px"
+  },
+  {
+   "check": "no console/page errors workbook@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no failed requests workbook@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "images loaded workbook@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "privacy workbook@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "workbook pages workbook@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "workbook scores workbook@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "workbook E05 Home/Explore/Return labels workbook@390",
+   "ok": true,
+   "detail": "['Home A', 'Explore B1', 'Return A', 'Explore B2', 'Return A']"
+  },
+  {
+   "check": "workbook two choice invitations workbook@390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "200 hub@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "one h1 hub@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no page overflow hub@320",
+   "ok": true,
+   "detail": "0px"
+  },
+  {
+   "check": "no console/page errors hub@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no failed requests hub@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "images loaded hub@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "privacy hub@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "200 learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "one h1 learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no page overflow learn@320",
+   "ok": true,
+   "detail": "0px"
+  },
+  {
+   "check": "no console/page errors learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no failed requests learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "images loaded learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "privacy learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e01 engraved grand staff learn@320",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 248, \"regw\": 286, \"scale\": 1.1221719457013575, \"sw\": 286, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e01 fits without cropping learn@320",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 248, \"regw\": 286, \"scale\": 1.1221719457013575, \"sw\": 286, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e01 readable size (>= staff spacing 7.7px) learn@320",
+   "ok": true,
+   "detail": "scale 1.12"
+  },
+  {
+   "check": "e01 controls learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e02 engraved grand staff learn@320",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 248, \"regw\": 286, \"scale\": 1.1221719457013575, \"sw\": 286, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e02 fits without cropping learn@320",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 248, \"regw\": 286, \"scale\": 1.1221719457013575, \"sw\": 286, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e02 readable size (>= staff spacing 7.7px) learn@320",
+   "ok": true,
+   "detail": "scale 1.12"
+  },
+  {
+   "check": "e02 controls learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e03 engraved grand staff learn@320",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 248, \"regw\": 286, \"scale\": 1.1221719457013575, \"sw\": 286, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e03 fits without cropping learn@320",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 248, \"regw\": 286, \"scale\": 1.1221719457013575, \"sw\": 286, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e03 readable size (>= staff spacing 7.7px) learn@320",
+   "ok": true,
+   "detail": "scale 1.12"
+  },
+  {
+   "check": "e03 controls learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e04 engraved grand staff learn@320",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 248, \"regw\": 286, \"scale\": 1.1221719457013575, \"sw\": 286, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e04 fits without cropping learn@320",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 248, \"regw\": 286, \"scale\": 1.1221719457013575, \"sw\": 286, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e04 readable size (>= staff spacing 7.7px) learn@320",
+   "ok": true,
+   "detail": "scale 1.12"
+  },
+  {
+   "check": "e04 controls learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e05 engraved grand staff learn@320",
+   "ok": true,
+   "detail": "{\"staves\": 6, \"w\": 248, \"regw\": 286, \"scale\": 1.1221719457013575, \"sw\": 286, \"buttons\": 2, \"lines\": true}"
+  },
+  {
+   "check": "e05 fits without cropping learn@320",
+   "ok": true,
+   "detail": "{\"staves\": 6, \"w\": 248, \"regw\": 286, \"scale\": 1.1221719457013575, \"sw\": 286, \"buttons\": 2, \"lines\": true}"
+  },
+  {
+   "check": "e05 readable size (>= staff spacing 7.7px) learn@320",
+   "ok": true,
+   "detail": "scale 1.12"
+  },
+  {
+   "check": "e05 controls learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e05 wraps into systems on phones learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "ref01 engraved grand staff learn@320",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 270, \"regw\": 286, \"scale\": 1.0561851647537643, \"sw\": 286, \"buttons\": 2, \"lines\": false}"
+  },
+  {
+   "check": "ref01 fits without cropping learn@320",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 270, \"regw\": 286, \"scale\": 1.0561851647537643, \"sw\": 286, \"buttons\": 2, \"lines\": false}"
+  },
+  {
+   "check": "ref01 readable size (>= staff spacing 7.7px) learn@320",
+   "ok": true,
+   "detail": "scale 1.06"
+  },
+  {
+   "check": "ref01 controls learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "section #invitation learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "section #reading-and-creating learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "section #pulse-and-ostinato learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "section #three-notes learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "section #independence learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "section #home-explore-return learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "section #bridge-to-beethoven learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "section #practice-1 learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "section #video learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "section #sources learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "exercise anchor #e01 learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "exercise anchor #e02 learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "exercise anchor #e03 learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "exercise anchor #e04 learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "exercise anchor #e05 learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "video no autoplay, preload none learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "video captions track learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "video paused learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "transcript items learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "private passage map not linked learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "source links learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "nothing playing on load learn@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "200 practice@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "one h1 practice@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no page overflow practice@320",
+   "ok": true,
+   "detail": "0px"
+  },
+  {
+   "check": "no console/page errors practice@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no failed requests practice@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "images loaded practice@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "privacy practice@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e01 engraved grand staff practice@320",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 248, \"regw\": 286, \"scale\": 1.1221719457013575, \"sw\": 286, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e01 fits without cropping practice@320",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 248, \"regw\": 286, \"scale\": 1.1221719457013575, \"sw\": 286, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e01 readable size (>= staff spacing 7.7px) practice@320",
+   "ok": true,
+   "detail": "scale 1.12"
+  },
+  {
+   "check": "e01 controls practice@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e02 engraved grand staff practice@320",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 248, \"regw\": 286, \"scale\": 1.1221719457013575, \"sw\": 286, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e02 fits without cropping practice@320",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 248, \"regw\": 286, \"scale\": 1.1221719457013575, \"sw\": 286, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e02 readable size (>= staff spacing 7.7px) practice@320",
+   "ok": true,
+   "detail": "scale 1.12"
+  },
+  {
+   "check": "e02 controls practice@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e03 engraved grand staff practice@320",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 248, \"regw\": 286, \"scale\": 1.1221719457013575, \"sw\": 286, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e03 fits without cropping practice@320",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 248, \"regw\": 286, \"scale\": 1.1221719457013575, \"sw\": 286, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e03 readable size (>= staff spacing 7.7px) practice@320",
+   "ok": true,
+   "detail": "scale 1.12"
+  },
+  {
+   "check": "e03 controls practice@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e04 engraved grand staff practice@320",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 248, \"regw\": 286, \"scale\": 1.1221719457013575, \"sw\": 286, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e04 fits without cropping practice@320",
+   "ok": true,
+   "detail": "{\"staves\": 2, \"w\": 248, \"regw\": 286, \"scale\": 1.1221719457013575, \"sw\": 286, \"buttons\": 4, \"lines\": false}"
+  },
+  {
+   "check": "e04 readable size (>= staff spacing 7.7px) practice@320",
+   "ok": true,
+   "detail": "scale 1.12"
+  },
+  {
+   "check": "e04 controls practice@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e05 engraved grand staff practice@320",
+   "ok": true,
+   "detail": "{\"staves\": 6, \"w\": 248, \"regw\": 286, \"scale\": 1.1221719457013575, \"sw\": 286, \"buttons\": 2, \"lines\": true}"
+  },
+  {
+   "check": "e05 fits without cropping practice@320",
+   "ok": true,
+   "detail": "{\"staves\": 6, \"w\": 248, \"regw\": 286, \"scale\": 1.1221719457013575, \"sw\": 286, \"buttons\": 2, \"lines\": true}"
+  },
+  {
+   "check": "e05 readable size (>= staff spacing 7.7px) practice@320",
+   "ok": true,
+   "detail": "scale 1.12"
+  },
+  {
+   "check": "e05 controls practice@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "e05 wraps into systems on phones practice@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "practice sections practice@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "nothing playing on load practice@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "200 workbook@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "one h1 workbook@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no page overflow workbook@320",
+   "ok": true,
+   "detail": "496px"
+  },
+  {
+   "check": "no console/page errors workbook@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no failed requests workbook@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "images loaded workbook@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "privacy workbook@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "workbook pages workbook@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "workbook scores workbook@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "workbook E05 Home/Explore/Return labels workbook@320",
+   "ok": true,
+   "detail": "['Home A', 'Explore B1', 'Return A', 'Explore B2', 'Return A']"
+  },
+  {
+   "check": "workbook two choice invitations workbook@320",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "half note stays lit on its second beat (E05 bar 1 beat 2)",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "check": "play pressed state",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "notes highlighted during playback (bar 2)",
+   "ok": true,
+   "detail": "2"
+  },
+  {
+   "check": "one example at a time",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "stop clears highlight",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "REF01 highlights during playback",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "REF01 finishes and clears",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "print hides controls and video",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "print shows scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no-JS section #invitation",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no-JS section #reading-and-creating",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no-JS section #pulse-and-ostinato",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no-JS section #three-notes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no-JS section #independence",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no-JS section #home-explore-return",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no-JS section #bridge-to-beethoven",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no-JS section #practice-1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no-JS section #video",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no-JS section #sources",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no-JS static engravings with text alternatives",
+   "ok": true,
+   "detail": "[[252, '/piano-rediscovery/pr-01-l01/scores/E01.svg'], [281, '/piano-rediscovery/pr-01-l01/scores/E02.svg'], [311, '/piano-rediscovery/pr-01-l01/scores/E03.svg'], [303, '/piano-rediscovery/pr-01-l01/s"
+  },
+  {
+   "check": "catalog tile links the track",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "link /",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "link /arranger",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "link /audio",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "link /curriculum",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "link /curriculum/piano-rediscovery",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "link /curriculum/piano-rediscovery/track-01/sprint-01/learn/lesson-01",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "link /curriculum/piano-rediscovery/track-01/sprint-01/practice/lesson-01",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "link /curriculum/piano-rediscovery/track-01/sprint-01/practice/lesson-01/workbook",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "link /curriculum/soundscape-path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "link /musical-universe",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "link /piano-rediscovery/pr-01-l01/PR-01-L01-practice-workbook.pdf",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "link /piano-rediscovery/pr-01-l01/PR-01-L01-video.en.vtt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "link /piano-rediscovery/pr-01-l01/PR-01-L01-video.mp4",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "link /piano-rediscovery/pr-01-l01/scores/E01.svg",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "link /piano-rediscovery/pr-01-l01/scores/E02.svg",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "link /piano-rediscovery/pr-01-l01/scores/E03.svg",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "link /piano-rediscovery/pr-01-l01/scores/E04.svg",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "link /piano-rediscovery/pr-01-l01/scores/E05.svg",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "link /piano-rediscovery/pr-01-l01/scores/REF01.svg",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "link /plogger",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}
