@@ -1,0 +1,129 @@
+{
+ "workshop": "AMF Thirds-Chain Workshop (supplementary harmonic navigation companion)",
+ "upstream_repo": "epaulson2/AMF (private)",
+ "upstream_branch": "research/shared-video-channel-research-pilot-2026-12-25",
+ "upstream_commit": "70f6b163087d94dc81f5968631318389a60bacfe",
+ "upstream_path": "04-curriculum/thirds-chain-workshop",
+ "status": "learner-facing teaching draft; supplementary reference, not a course or a change to AMF systems",
+ "not_vendored": [
+  "AMF_Thirds_Chain_Workshop.html (generated reading edition)",
+  "build_figures.py",
+  "build_reader.py",
+  "reader-template.html",
+  "verify_workshop.py"
+ ],
+ "files": [
+  {
+   "source": "04-curriculum/thirds-chain-workshop/README.md",
+   "app_path": "lib/thirds-chain/source/README.md",
+   "git_blob": "8b08148c6aaafb7502a6f52792730894b18fc041",
+   "sha256": "a02e28cc7a9579ece28b9db0eed88cc299acaeaa51631478c61a1621a06236d8",
+   "bytes": 35140
+  },
+  {
+   "source": "04-curriculum/thirds-chain-workshop/visual-manifest.json",
+   "app_path": "lib/thirds-chain/source/visual-manifest.json",
+   "git_blob": "c4f74513c02c7bf200f8803895c05de25564b332",
+   "sha256": "80593133fcd2dcc5c7a562eb7d87ad055ed1084ea0e7562cfd1957976a6085ae",
+   "bytes": 7046
+  },
+  {
+   "source": "04-curriculum/thirds-chain-workshop/VERIFICATION.md",
+   "app_path": "lib/thirds-chain/source/VERIFICATION.md",
+   "git_blob": "539f26f2c4947c946be0c3cd2199581a8c4cdb9e",
+   "sha256": "a69346bfc724b3062ef8db5fdb935610eeb6625a0a1e6fae5d96740b176c28d2",
+   "bytes": 1711
+  },
+  {
+   "source": "04-curriculum/thirds-chain-workshop/figures/01-two-operations.svg",
+   "app_path": "public/thirds-chain/figures/01-two-operations.svg",
+   "git_blob": "ad16d124a5526dba17e46a3fdd17a6c857a2faf8",
+   "sha256": "8268cf1405f4e5d514a645a349965826875ed593f490e4ab44ef0b4a978ad56a",
+   "bytes": 3798
+  },
+  {
+   "source": "04-curriculum/thirds-chain-workshop/figures/02-four-triads.svg",
+   "app_path": "public/thirds-chain/figures/02-four-triads.svg",
+   "git_blob": "38c993979d766ccec3febb2a4380f19516200a70",
+   "sha256": "358f30c57c1923d6d3378e6a362e437d9d72ee937cf8c866c2670e4884df1f37",
+   "bytes": 8234
+  },
+  {
+   "source": "04-curriculum/thirds-chain-workshop/figures/03-sevenths.svg",
+   "app_path": "public/thirds-chain/figures/03-sevenths.svg",
+   "git_blob": "b762d174633ed6fd71dd15b7ddc599dfadebb2fd",
+   "sha256": "6c706ec4ee60d62ad13bf491f1c3ca9c2747217196c9079fc6139e341a9ef0bf",
+   "bytes": 9887
+  },
+  {
+   "source": "04-curriculum/thirds-chain-workshop/figures/04-two-octave-closure.svg",
+   "app_path": "public/thirds-chain/figures/04-two-octave-closure.svg",
+   "git_blob": "67ebaa8e8ac58d6520e41cc1cd0588663ffba47a",
+   "sha256": "7e25dbe309aa93ba4ca4a63eb0914051fe668516e1cb3d997b698dddbc30bf36",
+   "bytes": 10654
+  },
+  {
+   "source": "04-curriculum/thirds-chain-workshop/figures/05-scale-families.svg",
+   "app_path": "public/thirds-chain/figures/05-scale-families.svg",
+   "git_blob": "529c975ce465747aa75107fb2bd4e2df884c1bdc",
+   "sha256": "3da9ba41504e59de63f1407afb4728e1cf542252de2214e88639a78a42c8ff72",
+   "bytes": 16421
+  },
+  {
+   "source": "04-curriculum/thirds-chain-workshop/figures/06-sliding-window.svg",
+   "app_path": "public/thirds-chain/figures/06-sliding-window.svg",
+   "git_blob": "95a3279ff600e9bc8a645b24281d3288a005bd9b",
+   "sha256": "97db508f2f5117630eb760abcfb5da31be302bcee5853b6c25d9fd720d01087b",
+   "bytes": 7758
+  },
+  {
+   "source": "04-curriculum/thirds-chain-workshop/figures/07-extension-palette.svg",
+   "app_path": "public/thirds-chain/figures/07-extension-palette.svg",
+   "git_blob": "a7424bd9ef0ae18e053f5ada47ffdaffc4b6196e",
+   "sha256": "57b30a1d9814a7e3c8227aed0fda89340ab97424016f959a5c921ce276861ad1",
+   "bytes": 10371
+  },
+  {
+   "source": "04-curriculum/thirds-chain-workshop/figures/08-tps-placement.svg",
+   "app_path": "public/thirds-chain/figures/08-tps-placement.svg",
+   "git_blob": "7d581379e07fdb9adff2266631d7382e8a645095",
+   "sha256": "9f5347957e1601b79aa480dc91a8893d7668440b941e6687023bb40e1569cde6",
+   "bytes": 6402
+  },
+  {
+   "source": "04-curriculum/thirds-chain-workshop/figures/09-pentatonic-completion.svg",
+   "app_path": "public/thirds-chain/figures/09-pentatonic-completion.svg",
+   "git_blob": "525bf6b500facd9914f6a98e555194ecdfb58f2e",
+   "sha256": "12dce43d057b4942a79642dec0ce0513546cca6a41881af9c697038ac1bb1560",
+   "bytes": 4593
+  },
+  {
+   "source": "04-curriculum/thirds-chain-workshop/figures/10-boundaries.svg",
+   "app_path": "public/thirds-chain/figures/10-boundaries.svg",
+   "git_blob": "9cd961048305e6470e1f2aee9a7011905058ef27",
+   "sha256": "20cf0fd2786bbffb4a25d58e56e1fc38025fef00eed1645ab87dc3c976af6473",
+   "bytes": 4347
+  },
+  {
+   "source": "04-curriculum/thirds-chain-workshop/figures/11-keyboard.svg",
+   "app_path": "public/thirds-chain/figures/11-keyboard.svg",
+   "git_blob": "660ae3eded9fe15bea5f8769cfa23a0c49d57925",
+   "sha256": "f939b1224db002b839eca86c30baf5def1dd2a719c482c14ec878e02c994635c",
+   "bytes": 6308
+  },
+  {
+   "source": "04-curriculum/thirds-chain-workshop/figures/12-guitar.svg",
+   "app_path": "public/thirds-chain/figures/12-guitar.svg",
+   "git_blob": "9c388637b3b677375a00d5900da204535b9f977f",
+   "sha256": "bb82e1298cee6e7c8bf17b8256b40556a29808a4fcc28158b50bcc97e58731f3",
+   "bytes": 5158
+  },
+  {
+   "source": "04-curriculum/thirds-chain-workshop/figures/13-musical-use.svg",
+   "app_path": "public/thirds-chain/figures/13-musical-use.svg",
+   "git_blob": "da4482bc28b6c840b48c87272895d031d7f3d5e6",
+   "sha256": "510e78983557bf5fe89b018938834881dfc237ae8a5361c9274903ccc10efdb3",
+   "bytes": 10573
+  }
+ ]
+}

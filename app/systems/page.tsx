@@ -50,6 +50,13 @@ export default async function SystemsPage() {
               </Link>
             ))}
           </div>
+          <div className="mt-8 rounded-lg border border-slate-200 bg-slate-50 p-5">
+            <p className="text-slate-500 text-xs mb-1 font-medium uppercase tracking-wide">Companion reference · supplementary</p>
+            <p className="text-slate-700 text-sm leading-relaxed">
+              <Link href="/curriculum/thirds-chain-workshop" className="font-semibold" style={{ color: '#b45309' }}>Thirds-Chain Workshop →</Link>{' '}
+              A harmonic navigation companion that explains tertian triads, sevenths, scales and upper-triad placements with two interval operations. It cross-references TPS, PCS and SHAPE; it is not a tenth system.
+            </p>
+          </div>
         </div>
       </div>
     </div>

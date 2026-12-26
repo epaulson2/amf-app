@@ -1,0 +1,20 @@
+/* Thirds-Chain Workshop additions to the CGTS teaching stylesheet (scoped under .tcw-root). */
+.tcw-root .tcw-mast .cg-mast__abbr { letter-spacing: .08em; }
+/* Workshop diagrams are 760 units wide with 13–15 unit labels: keep them at >= 700px on phones (labels >= 12px)
+   and let them scroll inside their own focusable region; desktop shows the whole figure. */
+@media (max-width: 760px) { .tcw-root .tcw-fig .cg-lfig__media img { min-width: 700px; } }
+.tcw-root .tcw-fig figcaption p { display: inline; margin: 0; }
+.tcw-root .tcw-fig .cg-lfig__full { display: inline-block; margin-left: .4em; }
+.tcw-root .tcw-try { border-top: 1px solid var(--cg-rule); padding-top: .9em; }
+.tcw-root .tcw-answer__dl { margin: 0 0 .6em; }
+.tcw-root .tcw-answer__dl dt { font-weight: 700; margin-top: .5em; }
+.tcw-root .tcw-answer__dl dd { margin: 0 0 0 1em; }
+.tcw-root .tcw-answer__dl dd p { margin: .2em 0; }
+.tcw-root .tcw-answer__more { font-size: 15px; margin: .4em 0 0; }
+.tcw-root .tcw-status { display: inline-block; font-size: 14px; font-weight: 700; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--cg-rule); background: var(--cg-card); margin: 0 0 14px; }
+.tcw-root .tcw-related { margin-top: 2em; }
+.tcw-root .tcw-key h2 { scroll-margin-top: 80px; }
+@media print {
+  .tcw-root .cg-frame__side, .tcw-root .cg-frame__mobile-toc, .tcw-root .tcw-mast nav, .tcw-root .cg-lfig__hint, .tcw-root .tcw-answer__more { display: none !important; }
+  .tcw-root .tcw-fig .cg-lfig__media img { min-width: 0; }
+}

@@ -11,6 +11,14 @@ import {
 } from '@/lib/content'
 import MarkdownContent from '@/components/MarkdownContent'
 
+// Supplementary companion reference for the systems it cross-references (not a system itself).
+const COMPANION: Record<string, string> = {
+  'tps-guitar': 'how triad codes and chain windows relate to TPS shapes and placements',
+  'tps-piano': 'how triad codes and chain windows relate to TPS shapes and placements',
+  'pcs': 'where tertian thirds-chain material ends and PCS pitch-class sets take over',
+  'shape': 'pentatonic completions as candidate SHAPE targets',
+}
+
 export function generateStaticParams() {
   return getAllSystems().map((slug) => ({ slug }))
 }
@@ -44,6 +52,14 @@ export default async function SystemPage({
             {SYSTEM_ROLES[slug]}
           </p>
           <p className="text-slate-300 mt-2">{SYSTEM_SUBTITLES[slug]}</p>
+
+          {COMPANION[slug] && (
+            <p className="text-slate-400 mt-3 text-sm">
+              Companion reference:{' '}
+              <Link href="/curriculum/thirds-chain-workshop" className="text-amber-400 hover:text-amber-300 underline">Thirds-Chain Workshop</Link>
+              {' '}— {COMPANION[slug]}.
+            </p>
+          )}
 
           {quickRefPath && (
             <Link

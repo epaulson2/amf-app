@@ -1,0 +1,128 @@
+{
+  "schema": "amf-third-chain-visuals/1",
+  "palette": {
+    "note": "neutral dark navy, with changed third highlighted only in instrument comparison",
+    "bit_0": "#275e89",
+    "bit_1": "#a53e38",
+    "color_policy": "Arrows and code cells encode adjacent third operations, not the established AMF root-relative interval palette. Text/digits always accompany color."
+  },
+  "figures": [
+    {
+      "file": "figures/01-two-operations.svg",
+      "title": "Two operations",
+      "alt": "A semitone rail from D to F-sharp; minor third reaches F after 3 gaps, major third reaches F-sharp after 4. Letter spelling must skip E.",
+      "width": 760,
+      "height": 310,
+      "sha256": "8268cf1405f4e5d514a645a349965826875ed593f490e4ab44ef0b4a978ad56a",
+      "provenance": "Original deterministic AMF workshop diagram; no source artwork."
+    },
+    {
+      "file": "figures/02-four-triads.svg",
+      "title": "Four triads",
+      "alt": "In D, the four chains are 10 major D F-sharp A, 01 minor D F A, 00 diminished D F A-flat, 11 augmented D F-sharp A-sharp. Root-relative intervals are shown independently.",
+      "width": 760,
+      "height": 467,
+      "sha256": "358f30c57c1923d6d3378e6a362e437d9d72ee937cf8c866c2670e4884df1f37",
+      "provenance": "Original deterministic AMF workshop diagram; no source artwork."
+    },
+    {
+      "file": "figures/03-sevenths.svg",
+      "title": "Seventh chord dictionary",
+      "alt": "Eight three-digit combinations starting on D with standard symbols, spellings, and root distances. 111 repeats D at the octave; D7 sharp 5 requires a two-semitone last step.",
+      "width": 760,
+      "height": 578,
+      "sha256": "6c706ec4ee60d62ad13bf491f1c3ca9c2747217196c9079fc6139e341a9ef0bf",
+      "provenance": "Original deterministic AMF workshop diagram; no source artwork."
+    },
+    {
+      "file": "figures/04-two-octave-closure.svg",
+      "title": "Two-octave closure",
+      "alt": "A metric 24-semitone rail: D4 F-sharp4 A4 C-sharp5 E5 G5 B5 D6. The bit sequence 1010010 contains three major and four minor thirds. Root repeats two octaves up.",
+      "width": 760,
+      "height": 344,
+      "sha256": "7e25dbe309aa93ba4ca4a63eb0914051fe668516e1cb3d997b698dddbc30bf36",
+      "provenance": "Original deterministic AMF workshop diagram; no source artwork."
+    },
+    {
+      "file": "figures/05-scale-families.svg",
+      "title": "Four scale families",
+      "alt": "Four D-rooted heptatonic collections show ordinary ascending notes and separate binary third-chain order. Major 1010010, ascending melodic minor 0110010, harmonic minor 0110001, harmonic major 1010001.",
+      "width": 760,
+      "height": 575,
+      "sha256": "3da9ba41504e59de63f1407afb4728e1cf542252de2214e88639a78a42c8ff72",
+      "provenance": "Original deterministic AMF workshop diagram; no source artwork."
+    },
+    {
+      "file": "figures/06-sliding-window.svg",
+      "title": "Sliding third-chain windows",
+      "alt": "Repeated start of D major chain displays wraparound. I window 101 Dmaj7, V window 100 A7, ii window 010 Em7. Chain position differs from rising scale-degree order.",
+      "width": 760,
+      "height": 448,
+      "sha256": "97db508f2f5117630eb760abcfb5da31be302bcee5853b6c25d9fd720d01087b",
+      "provenance": "Original deterministic AMF workshop diagram; no source artwork."
+    },
+    {
+      "file": "figures/07-extension-palette.svg",
+      "title": "Extensions as a palette",
+      "alt": "Four D-rooted scale-derived stacks demonstrate the Dorian B natural versus natural minor B-flat extension and the difference between C-sharp major seventh and C dominant or minor seventh. The 11 can clash with a major third.",
+      "width": 760,
+      "height": 508,
+      "sha256": "57b30a1d9814a7e3c8227aed0fda89340ab97424016f959a5c921ce276861ad1",
+      "provenance": "Original deterministic AMF workshop diagram; no source artwork."
+    },
+    {
+      "file": "figures/08-tps-placement.svg",
+      "title": "TPS placement and actual sound",
+      "alt": "Four upper triads over D bass, with colors and omitted notes identified. F-sharp minor gives full Dmaj7. A, A minor, and C upper triads omit the third or other chord tones.",
+      "width": 760,
+      "height": 457,
+      "sha256": "9f5347957e1601b79aa480dc91a8893d7668440b941e6687023bb40e1569cde6",
+      "provenance": "Original deterministic AMF workshop diagram; no source artwork."
+    },
+    {
+      "file": "figures/09-pentatonic-completion.svg",
+      "title": "Pentatonic parent choices",
+      "alt": "D minor pentatonic preserves D F A C G in the chain. The two fifths C-G and G-D are split into two thirds each, adding E or E-flat and B or B-flat to form four parent collections.",
+      "width": 760,
+      "height": 451,
+      "sha256": "12dce43d057b4942a79642dec0ce0513546cca6a41881af9c697038ac1bb1560",
+      "provenance": "Original deterministic AMF workshop diagram; no source artwork."
+    },
+    {
+      "file": "figures/10-boundaries.svg",
+      "title": "Spelling and limitations",
+      "alt": "D to F-sharp is a major third and D to G-flat is a diminished fourth despite the same sounding pitch in twelve-tone equal temperament. D F-sharp A-sharp C double sharp returns to the root pitch class. PCS 027 is outside the third-chain stack.",
+      "width": 760,
+      "height": 428,
+      "sha256": "20cf0fd2786bbffb4a25d58e56e1fc38025fef00eed1645ab87dc3c976af6473",
+      "provenance": "Original deterministic AMF workshop diagram; no source artwork."
+    },
+    {
+      "file": "figures/11-keyboard.svg",
+      "title": "Keyboard comparison",
+      "alt": "C4-B4 keyboard, D-major and D-minor triads. D and A remain fixed while F-sharp changes to F. Two physical keyboard maps show the selected notes.",
+      "width": 760,
+      "height": 435,
+      "sha256": "f939b1224db002b839eca86c30baf5def1dd2a719c482c14ec878e02c994635c",
+      "provenance": "Original deterministic AMF workshop diagram; no source artwork."
+    },
+    {
+      "file": "figures/12-guitar.svg",
+      "title": "Guitar comparison",
+      "alt": "Top-down 0-4 fret guitar map shows separate D3 on string 4 open, F3 fret 3, F-sharp3 fret 4, and A3 string 3 fret 2. Optional standard D major and minor grips compare the changed highest note. Labels are sounding pitches.",
+      "width": 760,
+      "height": 475,
+      "sha256": "bb82e1298cee6e7c8bf17b8256b40556a29808a4fcc28158b50bcc97e58731f3",
+      "provenance": "Original deterministic AMF workshop diagram; no source artwork."
+    },
+    {
+      "file": "figures/13-musical-use.svg",
+      "title": "Use the color in context",
+      "alt": "Four bars of equal beat cells; the ground pulses every beat. Alternative A uses a plain D triad on beat one in bars one and three; alternative B uses F-sharp minor over D at the same points. Compare them separately.",
+      "width": 760,
+      "height": 400,
+      "sha256": "510e78983557bf5fe89b018938834881dfc237ae8a5361c9274903ccc10efdb3",
+      "provenance": "Original deterministic AMF workshop diagram; no source artwork."
+    }
+  ]
+}

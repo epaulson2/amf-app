@@ -82,6 +82,23 @@ function CgtsTile() {
   )
 }
 
+function ThirdsChainTile() {
+  return (
+    <div className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 mb-12 shadow-sm">
+      <p className="text-xs font-semibold uppercase tracking-widest mb-2" style={{ color: '#b45309' }}>Companion reference · supplementary</p>
+      <h2 className="text-2xl font-bold mb-2" style={{ color: '#0f172a' }}>Thirds-Chain Workshop</h2>
+      <p className="text-slate-600 text-sm mb-5">Build, navigate and hear tertian harmony from two interval operations: illustrated sections, nine exercises with answers, and a practice lab. A harmonic navigation companion cross-linked to TPS, PCS and SHAPE — not a course or schedule.</p>
+      <Link
+        href="/curriculum/thirds-chain-workshop"
+        className="inline-flex items-center gap-2 px-5 py-3 rounded-lg font-semibold text-sm transition-all hover:opacity-90"
+        style={{ backgroundColor: '#0f172a', color: '#fff' }}
+      >
+        Open the workshop →
+      </Link>
+    </div>
+  )
+}
+
 const semester1Docs = [
   {
     slug: 'core-curriculum',
@@ -123,6 +140,7 @@ export default async function CurriculumPage() {
         <Semester1Hero />
         <AjourneTile />
         <CgtsTile />
+        <ThirdsChainTile />
 
         <div className="max-w-3xl">
           <MarkdownContent source={content} />

@@ -1,0 +1,13 @@
+{
+ "cgts_inventory_totals": {
+  "routes_200": 64,
+  "chapters": 8,
+  "deeper_readings_on_chapter_pages": 35,
+  "days": 14,
+  "deeper_readings_on_day_pages": 35
+ },
+ "cgts_inventory_failures": [],
+ "cgts_browser_page_runs": 256,
+ "cgts_browser_failures": [],
+ "cgts_print_open_readings": 246
+}
