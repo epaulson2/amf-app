@@ -1,0 +1,61 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>PR-P01 toolchain fixture</title>
+<style>
+  @page { size: Letter; margin: 0.6in 0.6in 0.6in 1in; }
+  body { margin: 0; background: #fbf8f2; color: #1f1b16; font: 18px/1.4 Georgia, serif; }
+  #frame { width: 1280px; height: 720px; box-sizing: border-box; padding: 48px 64px; }
+  h1 { font-size: 30px; margin: 0 0 8px; font-weight: normal; }
+  #cap { font-size: 26px; min-height: 40px; margin-top: 18px; }
+  .abcjs-note, .abcjs-rest { transition: none; }
+  .hl path, .hl { fill: #b5562b !important; }
+  @media print { #frame { width: auto; height: auto; padding: 0; } body { background: #fff; } }
+</style>
+<script src="abcjs-basic-min.js"></script><!-- copy node_modules/abcjs/dist/abcjs-basic-min.js (6.6.3, MIT) beside this file to run -->
+</head><body>
+<div id="frame">
+  <h1>Toolchain fixture — not lesson material</h1>
+  <div id="paper"></div>
+  <div id="cap"></div>
+</div>
+<script>
+// Neutral C-major test fixture (grand staff, 4/4, 2 bars): RH chord tones, LH quarter-note C pulse.
+const ABC = `X:1
+T:
+M:4/4
+L:1/4
+Q:1/4=72
+K:C
+%%staves {RH LH}
+V:RH clef=treble name="RH"
+V:LH clef=bass name="LH"
+[V:RH] c z e z | g2 z2 |]
+[V:LH] C, C, C, C, | C, C, C, C, |]
+`;
+const vo = ABCJS.renderAbc('paper', ABC, { staffwidth: 1000, scale: 1.6, add_classes: true })[0];
+const ev = vo.setTiming(72);           // single source: engraving elements + ms timings + MIDI pitches
+const events = ev.filter(e => e.type === 'event').map(e => ({
+  ms: e.milliseconds, end: e.endMs ?? (e.milliseconds + e.millisecondsPerMeasure / 4),
+  els: e.elements, pitches: (e.midiPitches || []).map(p => ({ pitch: p.pitch, start: p.start, dur: p.duration })),
+}));
+window.FIXTURE = {
+  staves: document.querySelectorAll('#paper .abcjs-staff').length,
+  notes: document.querySelectorAll('#paper .abcjs-note').length,
+  rests: document.querySelectorAll('#paper .abcjs-rest').length,
+  qpm: 72,
+  events: ev.filter(e => e.type === 'event').map(e => ({ ms: e.milliseconds, n: e.elements.flat().length, keys: Object.keys(e) })),
+  // Audio note list from the same parse (no soundfont is fetched): start/duration in whole notes.
+  notes_audio: vo.setUpAudio().tracks.flat().filter(c => c.cmd === 'note').map(c => ({ pitch: c.pitch, ms: Math.round(c.start * 4 * 60000 / 72), durMs: Math.round(c.duration * 4 * 60000 / 72) })),
+};
+// Deterministic frame rendering: highlight exactly the elements sounding at time t (ms).
+window.showAt = (t, caption) => {
+  document.querySelectorAll('.hl').forEach(n => n.classList.remove('hl'));
+  for (const e of events) {
+    const on = e.pitches.length ? e.pitches : [];
+    if (t >= e.ms && t < e.ms + 60000 / 72 * 0.98) e.els.flat().forEach(n => n.classList.add('hl'));
+  }
+  document.getElementById('cap').textContent = caption || '';
+  return document.querySelectorAll('.hl').length;
+};
+</script>
+</body></html>

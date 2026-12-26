@@ -1,0 +1,49 @@
+{
+ "fixture": {
+  "staves": 2,
+  "notes": 11,
+  "rests": 3,
+  "qpm": 72,
+  "page_errors": [],
+  "non_file_requests": []
+ },
+ "frames": 196,
+ "fps": 25,
+ "duration_s": 7.866,
+ "onsets_s": [
+  0.0,
+  0.833,
+  1.667,
+  2.5,
+  3.333,
+  4.167,
+  5.0,
+  5.833
+ ],
+ "max_visual_lag_s": 0.033,
+ "highlight_lit_at_every_onset": true,
+ "audio_onsets_detected": "8/8",
+ "streams": [
+  [
+   "video",
+   "h264",
+   1280,
+   720
+  ],
+  [
+   "audio",
+   "aac",
+   null,
+   null
+  ],
+  [
+   "subtitle",
+   "mov_text",
+   null,
+   null
+  ]
+ ],
+ "mp4_duration_s": 7.825011,
+ "pdf_mediabox": "0 0 612 792",
+ "pdf_pages": 1
+}
