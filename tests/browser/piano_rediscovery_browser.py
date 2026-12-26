@@ -150,14 +150,60 @@ with sync_playwright() as p:
     pg.pdf(path=str(out / 'learn-print.pdf'), format='Letter')
     ctx.close()
 
+
+    # Anchor navigation clears the sticky site header at phone widths (the score is fully readable after a jump)
+    for w in (390, 320):
+        ctx = b.new_context(viewport={'width': w, 'height': 844})
+        pg = ctx.new_page(); pg.goto(base + LEARN + '#score-e05', wait_until='networkidle'); pg.wait_for_timeout(600)
+        pg.evaluate("location.hash = ''; location.hash = '#score-e05'"); pg.wait_for_timeout(400)
+        r = pg.evaluate("""(() => { const nav = [...document.querySelectorAll('body > nav')].find(n => ['sticky', 'fixed'].includes(getComputedStyle(n).position));
+            const nb = nav ? nav.getBoundingClientRect().bottom : 0; const f = document.querySelector('#score-e05').getBoundingClientRect();
+            const svg = document.querySelector('#score-e05 .pr-live svg').getBoundingClientRect(); return { nb, fig: f.top, svg: svg.top } })()""")
+        check(f'anchor #score-e05 clears sticky header @{w}', r['fig'] >= r['nb'] and r['svg'] > r['nb'], json.dumps(r))
+        pg.screenshot(path=str(out / f'anchor-score-e05-{w}.png'))
+        ctx.close()
+
+    # Film: actual playback, seek, replay and captions in the browser (muted for automation; no autoplay on load)
+    ctx = b.new_context(viewport={'width': 1280, 'height': 900})
+    pg = ctx.new_page(); pg.goto(base + LEARN, wait_until='networkidle')
+    vtt = urllib.request.urlopen(base + '/piano-rediscovery/pr-01-l01/PR-01-L01-video.en.vtt').read().decode()
+    cues = [c for c in vtt.split('\n\n')[1:] if '-->' in c]
+    def secs(x):
+        h, m, s_ = x.split(':'); return int(h) * 3600 + int(m) * 60 + float(s_)
+    first = cues[0].split('\n'); t0, t1 = [secs(x.split(' ')[0]) for x in first[1].split(' --> ')]
+    film = pg.evaluate("""async ([probe]) => {
+        const v = document.querySelector('video.pr-video__player'); v.muted = true;
+        const tr = v.textTracks[0]; tr.mode = 'showing';
+        await v.play(); await new Promise(r => setTimeout(r, 1200));
+        const advanced = v.currentTime; v.pause();
+        const seekTo = async t => { v.currentTime = t; await new Promise(r => v.addEventListener('seeked', r, { once: true })) };
+        await seekTo(probe); await new Promise(r => setTimeout(r, 300));
+        const active = tr.activeCues ? [...tr.activeCues].map(c => c.text) : [];
+        await seekTo(v.duration / 2); const mid = v.currentTime;
+        await seekTo(Math.max(0, v.duration - 0.4)); await v.play();
+        await new Promise(r => { if (v.ended) r(); else v.addEventListener('ended', r, { once: true }) });
+        const ended = v.ended; await seekTo(0); await v.play(); await new Promise(r => setTimeout(r, 600)); const replay = v.currentTime; v.pause();
+        return { advanced, active, mid, duration: v.duration, ended, replay, cues: tr.cues ? tr.cues.length : -1, w: v.videoWidth, h: v.videoHeight, err: v.error && v.error.code } }""", [(t0 + t1) / 2])
+    check('film plays (currentTime advances)', film['advanced'] > 0.5, json.dumps(film)[:300])
+    check('film decodes at 1280x720 without media error', film['w'] == 1280 and film['h'] == 720 and film['err'] is None)
+    check('film seek mid-way', abs(film['mid'] - film['duration'] / 2) < 0.6)
+    check('film reaches end and replays', film['ended'] and film['replay'] > 0.2)
+    check('captions loaded (all VTT cues)', film['cues'] == len(cues), f"{film['cues']} vs {len(cues)}")
+    check('caption shown at its time matches the VTT dialogue', film['active'] and film['active'][0].replace('\n', ' ') == ' '.join(first[2:]).strip(), str(film['active'])[:200])
+    ctx.close()
+
     # Phone screenshots of the scores
     for w in (390, 320):
         ctx = b.new_context(viewport={'width': w, 'height': 900})
         pg = ctx.new_page(); pg.goto(base + LEARN, wait_until='networkidle')
         pg.wait_for_function("[...document.querySelectorAll('.pr-player')].every(p => p.dataset.live === 'true')")
+        # Element captures scroll the figure to the very top, under the sticky site header; un-stick the header for
+        # these evidence captures only (real anchor scrolling is checked above with anchor-score-e05-*.png).
+        pg.add_style_tag(content='body > nav { position: static !important; }')
         for s in ['e01', 'e05', 'ref01']:
             pg.locator(f'#score-{s}').scroll_into_view_if_needed(); pg.locator(f'#score-{s}').screenshot(path=str(out / f'learn-{s}-{w}.png'))
         pg.goto(base + PRACTICE, wait_until='networkidle'); pg.wait_for_timeout(500)
+        pg.add_style_tag(content='body > nav { position: static !important; }')
         pg.locator('#p-e05').screenshot(path=str(out / f'practice-e05-{w}.png'))
         ctx.close()
     ctx = b.new_context(viewport={'width': 1280, 'height': 900})

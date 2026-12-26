@@ -1,0 +1,56 @@
+{
+ "note": "AMF-only narration character map for the QCR Route A adapter (QCR_PROVIDER_VOICES format). Voice ids are configuration, not secrets. Candidates from AMF video-quality-upgrade.md @56edb81; not account-qualified until `narrate.py check` passes.",
+ "characters": {
+  "amf_eldrin": {
+   "label": "Eldrin \u2014 Crisp British Baritone (Infinity; George replacement)",
+   "audition": true,
+   "providers": {
+    "elevenlabs": {
+     "voice_id": "6WwXjDDEMyNmFG95zycZ",
+     "model": "eleven_v4",
+     "settings": {
+      "stability": 0.55,
+      "similarity_boost": 0.75,
+      "style": 0.1,
+      "use_speaker_boost": true,
+      "speed": 0.94
+     }
+    }
+   }
+  },
+  "amf_british_instructor": {
+   "label": "The Encouraging British Instructor (female, eLearning)",
+   "audition": true,
+   "providers": {
+    "elevenlabs": {
+     "voice_id": "y7jXK18JWYxOg3VGWWms",
+     "model": "eleven_v4",
+     "settings": {
+      "stability": 0.55,
+      "similarity_boost": 0.75,
+      "style": 0.1,
+      "use_speaker_boost": true,
+      "speed": 0.94
+     }
+    }
+   }
+  },
+  "amf_encouraging_professor": {
+   "label": "The Encouraging Professor (male, slight British)",
+   "audition": true,
+   "providers": {
+    "elevenlabs": {
+     "voice_id": "qoPBgWlgf9gsRT5IE7m7",
+     "model": "eleven_v4",
+     "settings": {
+      "stability": 0.55,
+      "similarity_boost": 0.75,
+      "style": 0.1,
+      "use_speaker_boost": true,
+      "speed": 0.94
+     }
+    }
+   }
+  }
+ }
+}
