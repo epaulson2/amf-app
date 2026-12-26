@@ -2,7 +2,7 @@
  "workshop": "AMF Thirds-Chain Workshop (supplementary harmonic navigation companion)",
  "upstream_repo": "epaulson2/AMF (private)",
  "upstream_branch": "research/shared-video-channel-research-pilot-2026-12-25",
- "upstream_commit": "70f6b163087d94dc81f5968631318389a60bacfe",
+ "upstream_commit": "534e49fb0bfaba9a043bcb85da21f41f5e80a340",
  "upstream_path": "04-curriculum/thirds-chain-workshop",
  "status": "learner-facing teaching draft; supplementary reference, not a course or a change to AMF systems",
  "not_vendored": [
@@ -16,23 +16,30 @@
   {
    "source": "04-curriculum/thirds-chain-workshop/README.md",
    "app_path": "lib/thirds-chain/source/README.md",
-   "git_blob": "8b08148c6aaafb7502a6f52792730894b18fc041",
-   "sha256": "a02e28cc7a9579ece28b9db0eed88cc299acaeaa51631478c61a1621a06236d8",
-   "bytes": 35140
+   "git_blob": "908df6e34450b816fb1a988da36519e524cb9b3c",
+   "sha256": "31759f0439d21f7cc4d53689ba01189ecfa93184a401468c54ea4cf5bb71b0bd",
+   "bytes": 52185
   },
   {
    "source": "04-curriculum/thirds-chain-workshop/visual-manifest.json",
    "app_path": "lib/thirds-chain/source/visual-manifest.json",
-   "git_blob": "c4f74513c02c7bf200f8803895c05de25564b332",
-   "sha256": "80593133fcd2dcc5c7a562eb7d87ad055ed1084ea0e7562cfd1957976a6085ae",
-   "bytes": 7046
+   "git_blob": "825ce8221b0777410e689406bdc068fd07c66aba",
+   "sha256": "b81ef1bf0c24c5d5a82a85b375d4de9417c9d24e8bcad2db784912b69ee60aae",
+   "bytes": 7630
   },
   {
    "source": "04-curriculum/thirds-chain-workshop/VERIFICATION.md",
    "app_path": "lib/thirds-chain/source/VERIFICATION.md",
-   "git_blob": "539f26f2c4947c946be0c3cd2199581a8c4cdb9e",
-   "sha256": "a69346bfc724b3062ef8db5fdb935610eeb6625a0a1e6fae5d96740b176c28d2",
-   "bytes": 1711
+   "git_blob": "9a523792755488e5c65d1cd815b8e7612dacf5d9",
+   "sha256": "47e860d494e2715e534e55ffe5fc2a9595cbc39c8d74a59eb134029deb4d1c0b",
+   "bytes": 2470
+  },
+  {
+   "source": "04-curriculum/thirds-chain-workshop/figures/00-one-chain-many-readings.svg",
+   "app_path": "public/thirds-chain/figures/00-one-chain-many-readings.svg",
+   "git_blob": "5c367201ec3b394e635fc72e59f1f476409235ab",
+   "sha256": "728fda5537da5f653837dfd8d315d8ac0fc544cec7a91e70ebb7d2982c306709",
+   "bytes": 7885
   },
   {
    "source": "04-curriculum/thirds-chain-workshop/figures/01-two-operations.svg",

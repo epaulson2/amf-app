@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
-import { Breadcrumbs, Content, Frame, Masthead, Md } from '@/components/thirds-chain/Workshop'
+import { Blocks, Breadcrumbs, Content, Frame, LocalContents, Masthead, Md } from '@/components/thirds-chain/Workshop'
 import { BASE, NAME, routes, workshop } from '@/lib/thirds-chain/workshop'
 
 export function generateMetadata(): Metadata {
@@ -8,12 +8,20 @@ export function generateMetadata(): Metadata {
   return { title: `${NAME} — AMF`, description: r.description }
 }
 
+/** Overview: the introductory mini-textbook chapter (what the model is, how and why it works, benefits, AMF fit,
+ * how to learn it), then the map of the ten detailed sections and the back matter. */
 export default function ThirdsChainOverview() {
   const w = workshop()
+  const ov = w.overview
+  const onPage = [
+    ...ov.subsections.map(x => ({ id: x.id, label: x.title })),
+    { id: 'sections', label: 'The ten sections' },
+    { id: 'answers-and-reference', label: 'Answers and reference' },
+  ]
   return (
     <>
       <Masthead current="overview" />
-      <Frame current="overview">
+      <Frame current="overview" onPage={onPage}>
         <Breadcrumbs />
         <Content>
           <p className="cg-kicker">{w.tagline}</p>
@@ -21,10 +29,22 @@ export default function ThirdsChainOverview() {
           <p className="tcw-status">Supplementary reference · not a course, schedule or new AMF system</p>
           <Md text={w.intro} />
           <div className="cg-actions">
-            <Link className="cg-btn cg-btn--primary" href={w.sections[0].href}>Start with section 1 →</Link>
-            <Link className="cg-btn" href={`${BASE}/answer-key`}>Answer and listening key</Link>
+            <a className="cg-btn cg-btn--primary" href={`#${ov.subsections[0].id}`}>Begin with the overview ↓</a>
+            <a className="cg-btn" href="#sections">Go to the ten sections</a>
             <Link className="cg-btn" href={`${BASE}/read-all`}>Whole workshop on one page</Link>
           </div>
+          <LocalContents label="In this overview" items={ov.subsections}
+            after={<>Then: <a href="#sections">the ten detailed sections</a> · <a href="#answers-and-reference">answers and reference</a></>} />
+
+          <section className="tcw-chapter" aria-labelledby="overview">
+            <h2 id="overview" className="cg-h cg-h2">{ov.title}</h2>
+            <Blocks blocks={ov.blocks} level={3} />
+          </section>
+
+          <nav className="cg-actions tcw-continue" aria-label="Continue">
+            <Link className="cg-btn cg-btn--primary" href={w.sections[0].href}>{`Continue to section 1 · ${w.sections[0].title} →`}</Link>
+          </nav>
+
           <h2 id="sections" className="cg-h cg-h2">The ten sections</h2>
           <p>Sections 1–9 each end with an exercise and a check; the expected answers sit in a closed panel after the check, so you can try first. Section 10 is the practice lab.</p>
           <ol className="cg-daylist">

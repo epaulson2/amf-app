@@ -10,6 +10,8 @@ OUT = Path(sys.argv[2]); OUT.mkdir(parents=True, exist_ok=True)
 B = '/curriculum/thirds-chain-workshop'
 SECTIONS = ['two-operations', 'four-triads', 'seventh-chords', 'closed-chain', 'sliding-windows', 'extensions',
             'tps-placement', 'pentatonic', 'spelling-and-limits', 'practice-lab']
+OV_IDS = ['the-idea', 'foundations', 'mechanism', 'one-chain-many-readings', 'why-it-works', 'benefits',
+          'musical-example', 'amf-framework', 'how-to-learn']
 ROUTES = [B] + [f'{B}/{s}' for s in SECTIONS] + [f'{B}/{p}' for p in ('answer-key', 'reference', 'provenance', 'read-all')]
 checks, fails = [], []
 
@@ -83,7 +85,7 @@ with sync_playwright() as pw:
                     check(f'{p}: answer panel follows the Check paragraph', prev == 'Check:', str(prev))
         pg.close()
 
-    check('13 distinct figures across the ten sections', len(fig_total) == 13, str(len(fig_total)))
+    check('14 distinct figures (overview Figure 0 + 13 in the ten sections)', len(fig_total) == 14, str(len(fig_total)))
     check('9 answer panels across sections 1-9', answers_total == 9, str(answers_total))
     # Internal links (including cross-links into /systems and /pedagogy) resolve; fragments exist on their pages.
     pg = br.new_page(viewport={'width': 1280, 'height': 900})
@@ -109,9 +111,51 @@ with sync_playwright() as pw:
     back = pg.locator('#answer-e5 ~ p a', has_text='Back to exercise E5').first.get_attribute('href')
     check('answer-key entry links back to its exercise', back.startswith(f'{B}/sliding-windows#'), back)
     pg.goto(BASE_URL + f'{B}/read-all', wait_until='networkidle')
-    check('read-all: all 9 answers open, 13 figures', pg.locator('details.tcw-answer[open]').count() == 9 and pg.locator('figure.tcw-fig').count() == 13)
+    check('read-all: all 9 answers open, 14 figures', pg.locator('details.tcw-answer[open]').count() == 9 and pg.locator('figure.tcw-fig').count() == 14)
+    h2s = pg.locator('#cg-content h2').evaluate_all('es => es.map(e => e.id)')
+    check('read-all: overview chapter is the first chapter, before section 1', h2s[:2] == ['overview', 's1'], str(h2s[:3]))
+    check('read-all: overview has its nine subsections and Figure 0', all(pg.locator(f'#ov-{i}').count() == 1 for i in OV_IDS) and pg.locator('#ov-figure-0').count() == 1)
     ids = pg.evaluate("(() => { const a=[...document.querySelectorAll('[id]')].map(e=>e.id); return a.length - new Set(a).size })()")
     check('read-all: no duplicate ids', ids == 0, str(ids))
+    # Overview chapter: structure, early local contents, deep links, readable measure, figure, benefits, tables.
+    for w in (1280, 390, 320):
+        pg2 = br.new_page(viewport={'width': w, 'height': 900})
+        pg2.goto(BASE_URL + B, wait_until='networkidle')
+        h3 = pg2.locator('section.tcw-chapter h3').evaluate_all('es => es.map(e => e.id)')
+        check(f'@{w} overview: nine h3 subsections in order under the chapter h2', h3 == OV_IDS, str(h3))
+        check(f'@{w} overview: chapter h2 present', pg2.locator('section.tcw-chapter > h2#overview').count() == 1)
+        loc = pg2.locator('nav.tcw-local')
+        links = loc.locator('ol a').evaluate_all('es => es.map(e => e.getAttribute("href"))')
+        check(f'@{w} overview: local contents lists all nine subsections', links == [f'#{i}' for i in OV_IDS], str(links))
+        top = loc.evaluate('e => e.getBoundingClientRect().top + window.scrollY')
+        chap = pg2.locator('#overview').evaluate('e => e.getBoundingClientRect().top + window.scrollY')
+        check(f'@{w} overview: local contents comes before the chapter text', top < chap, f'{top}/{chap}')
+        check(f'@{w} overview: section navigation reachable early (local contents within 2.5 screens)', top < 900 * 2.5, str(top))
+        check(f'@{w} overview: "Go to the ten sections" link precedes the chapter', pg2.locator('.cg-actions a[href="#sections"]').count() == 1)
+        figs = pg2.locator('section.tcw-chapter figure.tcw-fig')
+        check(f'@{w} overview: Figure 0 is in "one chain, many readings"', figs.count() == 1 and figs.first.get_attribute('id') == 'figure-0'
+              and pg2.evaluate("document.querySelector('#figure-0').compareDocumentPosition(document.querySelector('#one-chain-many-readings')) & Node.DOCUMENT_POSITION_PRECEDING") != 0
+              and pg2.evaluate("document.querySelector('#figure-0').compareDocumentPosition(document.querySelector('#why-it-works')) & Node.DOCUMENT_POSITION_FOLLOWING") != 0)
+        cards = pg2.locator('ul.tcw-cards > li')
+        check(f'@{w} overview: seven benefit cards under "What the system makes easier"', cards.count() == 7 and cards.first.inner_text().startswith('1. Reconstruct'))
+        tbl = pg2.locator('section.tcw-chapter .cg-table')
+        check(f'@{w} overview: three tables, each in a focusable scroll region', tbl.count() == 3 and all(t.get_attribute('tabindex') == '0' for t in tbl.all()))
+        if w < 560:
+            tov = [t.evaluate('e => e.scrollWidth - e.clientWidth') for t in tbl.all()]
+            lab = pg2.locator('section.tcw-chapter table.tcw-stack td').evaluate_all('es => es.length > 0 && es.every(e => e.dataset.label)')
+            nst = pg2.locator('section.tcw-chapter table.tcw-stack').count()
+            check(f'@{w} overview: no table cut off; the two text-heavy tables stack as labelled rows', max(tov) <= 1 and lab and nst == 2, f'{tov} stacked={nst}')
+        fs = pg2.locator('section.tcw-chapter p').first.evaluate('e => parseFloat(getComputedStyle(e).fontSize)')
+        mw = max(pg2.locator('section.tcw-chapter > p').evaluate_all('es => es.map(e => e.getBoundingClientRect().width)') or [0])
+        check(f'@{w} overview: readable body text (>=16px, measure <= 760px)', fs >= 16 and mw <= 760, f'{fs}px/{mw}px')
+        dets = pg2.locator('section.tcw-chapter details').count()
+        check(f'@{w} overview: no conceptual text hidden in collapsed panels', dets == 0, str(dets))
+        pg2.close()
+    pg.goto(BASE_URL + f'{B}#benefits', wait_until='networkidle'); pg.wait_for_timeout(300)
+    t = pg.locator('#benefits').evaluate('e => e.getBoundingClientRect().top')
+    check('overview deep link #benefits lands on the subsection', 0 <= t < 200, str(t))
+    side = pg.locator('.cg-frame__side .cg-toc__sections a').evaluate_all('es => es.map(e => e.getAttribute("href"))')
+    check('overview sidebar "On this page" lists the nine subsections', side[:9] == [f'#{i}' for i in OV_IDS], str(side[:3]))
     # Skip link and focus.
     pg.goto(BASE_URL + B, wait_until='networkidle')
     tabs = 0
@@ -125,6 +169,11 @@ with sync_playwright() as pw:
     pg.emulate_media(media='print'); pg.goto(BASE_URL + f'{B}/read-all', wait_until='networkidle')
     check('print: sidebar and masthead navigation hidden', pg.locator('.cg-frame__side').evaluate('e => getComputedStyle(e).display') == 'none')
     pg.pdf(path=str(OUT / 'read-all-print.pdf'))
+    check('print: read-all includes the overview chapter', pg.locator('#overview').count() == 1)
+    pg.goto(BASE_URL + B, wait_until='networkidle')
+    check('print: overview prints its chapter with screen-only contents hidden',
+          pg.locator('nav.tcw-local').evaluate('e => getComputedStyle(e).display') == 'none' and pg.locator('#figure-0').is_visible())
+    pg.pdf(path=str(OUT / 'overview-print.pdf'))
     pg.close()
 
     # JS off: every route still renders its content and figures.
@@ -137,6 +186,9 @@ with sync_playwright() as pw:
     pg.goto(BASE_URL + f'{B}/seventh-chords', wait_until='domcontentloaded')
     pg.locator('details.tcw-answer summary').click()
     check('JS off: native answer disclosure still opens', pg.locator('details.tcw-answer').evaluate('d => d.open'))
+    pg.goto(BASE_URL + B, wait_until='domcontentloaded')
+    n = len(pg.locator('section.tcw-chapter').inner_text())
+    check('JS off: whole overview chapter rendered', n > 15000 and pg.locator('#figure-0 img').count() == 1, str(n))
     ctx.close()
 
     # Zoom 200%: no page overflow at a 640 CSS-px layout (1280 at 2x).
@@ -168,6 +220,16 @@ with sync_playwright() as pw:
             d = pg2.locator('details.tcw-answer')
             if d.count():
                 d.locator('summary').click(); d.scroll_into_view_if_needed(); d.screenshot(path=str(OUT / f'{name}-answer-open-{w}.png'))
+        pg2.close()
+    # Overview chapter evidence: top, middle of the chapter, Figure 0, benefits and the AMF table at each width.
+    for w in (1280, 390, 320):
+        pg2 = br.new_page(viewport={'width': w, 'height': 900}, device_scale_factor=1 if w > 400 else 2)
+        pg2.goto(BASE_URL + B, wait_until='networkidle')
+        for anchor, name in (('the-idea', 'chapter-start'), ('why-it-works', 'chapter-middle'), ('benefits', 'benefits'), ('amf-framework', 'amf-framework')):
+            pg2.evaluate(f"document.getElementById('{anchor}').scrollIntoView()"); pg2.wait_for_timeout(150)
+            pg2.screenshot(path=str(OUT / f'overview-{name}-{w}.png'))
+        f = pg2.locator('#figure-0'); f.scroll_into_view_if_needed(); pg2.wait_for_timeout(150)
+        f.screenshot(path=str(OUT / f'overview-figure-0-{w}.png'))
         pg2.close()
     pg.goto(BASE_URL + '/curriculum', wait_until='networkidle')
     t = pg.locator('a[href="/curriculum/thirds-chain-workshop"]').first; t.scroll_into_view_if_needed()

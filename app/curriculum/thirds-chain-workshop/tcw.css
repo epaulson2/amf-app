@@ -14,7 +14,29 @@
 .tcw-root .tcw-status { display: inline-block; font-size: 14px; font-weight: 700; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--cg-rule); background: var(--cg-card); margin: 0 0 14px; }
 .tcw-root .tcw-related { margin-top: 2em; }
 .tcw-root .tcw-key h2 { scroll-margin-top: 80px; }
+.tcw-root .tcw-local { border: 1px solid var(--cg-rule); background: var(--cg-card); border-radius: 10px; padding: 14px 18px 12px; margin: 1.4em 0 1.8em; }
+.tcw-root .tcw-local__title { font-weight: 700; margin: 0 0 .4em; }
+.tcw-root .tcw-local ol { margin: 0; padding-left: 1.4em; }
+.tcw-root .tcw-local li { margin: .25em 0; }
+.tcw-root .tcw-local__after { margin: .7em 0 0; font-size: 15px; }
+@media (min-width: 900px) { .tcw-root .tcw-local ol { columns: 2; column-gap: 2.2em; } .tcw-root .tcw-local li { break-inside: avoid; } }
+.tcw-root .tcw-chapter > h2:first-child { margin-top: 1.2em; }
+.tcw-root .tcw-cards { list-style: none; padding: 0; margin: 1em 0 1.4em; display: grid; gap: 12px; }
+.tcw-root .tcw-cards > li { border: 1px solid var(--cg-rule); border-left: 4px solid var(--cg-copper); background: var(--cg-card); border-radius: 8px; padding: 12px 16px; margin: 0; }
+.tcw-root .tcw-cards { max-width: calc(63ch + 36px); }
+.tcw-root .tcw-cards > li p { margin: 0; max-width: none; }
+.tcw-root .tcw-continue { margin: 2em 0; }
+/* Narrow screens: stack each row of a text-heavy table (.tcw-stack) as a labelled card (labels come from the column headers) so no column is cut off. */
+@media (max-width: 560px) {
+  .tcw-root .tcw-content table.tcw-stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .tcw-root .tcw-content table.tcw-stack, .tcw-root .tcw-content table.tcw-stack tbody, .tcw-root .tcw-content table.tcw-stack tr, .tcw-root .tcw-content table.tcw-stack td { display: block; width: auto; }
+  .tcw-root .tcw-content table.tcw-stack tr { border-bottom: 1px solid var(--cg-rule); padding: 4px 0; }
+  .tcw-root .tcw-content table.tcw-stack tr:last-child { border-bottom: 0; }
+  .tcw-root .tcw-content table.tcw-stack td { border: 0 !important; padding: 4px 12px; }
+  .tcw-root .tcw-content table.tcw-stack td[data-label]::before { content: attr(data-label); display: block; font-size: 13px; font-weight: 700; letter-spacing: .02em; color: var(--cg-ink-2); }
+}
 @media print {
-  .tcw-root .cg-frame__side, .tcw-root .cg-frame__mobile-toc, .tcw-root .tcw-mast nav, .tcw-root .cg-lfig__hint, .tcw-root .tcw-answer__more { display: none !important; }
+  .tcw-root .cg-frame__side, .tcw-root .cg-frame__mobile-toc, .tcw-root .tcw-mast nav, .tcw-root .cg-lfig__hint, .tcw-root .tcw-answer__more, .tcw-root .tcw-local { display: none !important; }
+  .tcw-root .tcw-cards > li { break-inside: avoid; }
   .tcw-root .tcw-fig .cg-lfig__media img { min-width: 0; }
 }

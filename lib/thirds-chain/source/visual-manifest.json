@@ -8,6 +8,15 @@
   },
   "figures": [
     {
+      "file": "figures/00-one-chain-many-readings.svg",
+      "title": "One chain, many readings",
+      "alt": "D major tertian chain D F-sharp A C-sharp E G B D with operations 1010010. D triad is prefix 10, Dmaj9 prefix 1010, A7 window 100. The full cycle has seven distinct pitch classes and a root return, rearranged below as D E F-sharp G A B C-sharp.",
+      "width": 760,
+      "height": 475,
+      "sha256": "728fda5537da5f653837dfd8d315d8ac0fc544cec7a91e70ebb7d2982c306709",
+      "provenance": "Original deterministic AMF workshop diagram; no source artwork."
+    },
+    {
       "file": "figures/01-two-operations.svg",
       "title": "Two operations",
       "alt": "A semitone rail from D to F-sharp; minor third reaches F after 3 gaps, major third reaches F-sharp after 4. Letter spelling must skip E.",

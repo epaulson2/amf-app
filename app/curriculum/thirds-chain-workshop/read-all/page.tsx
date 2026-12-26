@@ -7,10 +7,10 @@ export function generateMetadata(): Metadata {
   return { title: `${r.title} · ${NAME} — AMF`, description: r.description }
 }
 
-/** All ten sections on one page with every answer panel open (reading straight through, printing). */
+/** The overview chapter and all ten sections on one page with every answer panel open (reading straight through, printing). */
 export default function ThirdsChainReadAll() {
   const w = workshop()
-  const onPage = w.sections.map(s => ({ id: `s${s.n}`, label: `${s.n} · ${s.title}` }))
+  const onPage = [{ id: 'overview', label: 'Overview' }, ...w.sections.map(s => ({ id: `s${s.n}`, label: `${s.n} · ${s.title}` }))]
   return (
     <>
       <Masthead />
@@ -20,6 +20,10 @@ export default function ThirdsChainReadAll() {
           <p className="cg-kicker">{w.tagline}</p>
           <h1>{`${NAME} — complete`}</h1>
           <Md text={w.intro} />
+          <section className="tcw-chapter" aria-labelledby="overview">
+            <h2 id="overview" className="cg-h cg-h2">{w.overview.title}</h2>
+            <Blocks blocks={w.overview.blocks} prefix="ov-" level={3} />
+          </section>
           {w.sections.map(s => (
             <section key={s.slug} aria-labelledby={`s${s.n}`}>
               <h2 id={`s${s.n}`} className="cg-h cg-h2">{`${s.n} · ${s.title}`}</h2>

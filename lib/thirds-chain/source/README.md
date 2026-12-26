@@ -2,13 +2,160 @@
 
 **AMF · Harmonic navigation companion · Illustrated learning reference and practice lab**
 
-A way to build, navigate and hear tertian harmony using just two interval operations. Learn the idea, look at the diagrams, try it on your instrument, and use it when it helps the music. No calendar, prerequisite course, memorization deadline or new mandatory AMF subsystem.
+A way to understand the hidden relationships among chords, scales, modes and harmonic colors using two kinds of thirds. This mini textbook explains what the thirds-chain model is, why it works, what it makes easier, and how to turn that understanding into musical choices. The ten illustrated sections and exercises develop the ideas at your own pace.
 
-> **The payoff:** Instead of memorizing a separate formula for every triad, seventh chord, scale and extension, learn how related objects can be generated from the same interval chain. Then return to your ear: choose only the part the music needs.
-
-**How to use it.** Start wherever your musical question begins. Sections 1–3 explain the basic language, 4–6 connect chords and scales, 7–9 turn it into a practical AMF tool, and 10 shows how to practice and evaluate it. The worked examples use D (parallel keys) so you can compare changes without also transposing. Transpose whenever you can retrieve the relationships without hesitation.
+> **The payoff:** Learn how related harmonic objects are generated from one interval chain, rather than memorizing a separate formula for every chord and scale. Then return to your ear: choose only the part the music needs.
 
 This is an original AMF teaching adaptation of ideas researched in the Matheson Music Method instructional captions, not an official reproduction of its course, illustrations, musical performances or lesson sequence. It teaches generally applicable harmony with independently verified mathematical controls. See [provenance and boundaries](#provenance-and-boundaries).
+
+## Overview — Understanding the Thirds-Chain Model
+
+### The idea: a common language for harmony
+
+Imagine you already know how to play a major chord, a minor chord and a minor pentatonic scale. You want to understand the connections between them, find a richer chord, borrow a color from another scale, or move what you know to a new key. Traditional music theory provides all the answers, but the answers are often encountered as separate lists: chord formulas, scale patterns, modes, extensions and keys. You may remember each one without seeing why they belong together.
+
+The **thirds-chain model** gives those relationships a shared representation. It is a way of constructing and analyzing **tertian harmony** (harmony built by stacking thirds), using two fundamental interval operations. You learn to see an extended chord, a scale and the chords within that scale as different readings of the same ordered chain of notes.
+
+This is not a new law of music, nor a replacement for familiar theory. It is a particularly economical mental model for a large, useful part of tonal and modal harmony. The mathematics is established; the teaching advantage is making several usually separate ideas accessible through the same logic. When we call it a "system" here, we mean its coherent representation and set of operations, not an additional compulsory AMF subsystem.
+
+**What you should gain:** the ability to predict, construct, recognize, compare and transfer relationships rather than only recall named objects. Ultimately, the aim is to hear a useful possibility and find it on your instrument with less mental friction.
+
+### The foundations: notes, distances and roles
+
+Before looking at a chain, distinguish three things that musicians sometimes accidentally combine:
+
+- **Pitch:** a particular sounding note in a register. A higher D and a lower D are different pitches but share the D pitch class (all octave-equivalent D pitches).
+- **Interval:** the distance between two pitches. In twelve-tone equal temperament, a semitone is the smallest adjacent keyboard-key or standard guitar-fret step. An octave is 12 semitones.
+- **Harmonic role:** what a note means relative to a reference. F♯ is the major third of D when D is the root, but it has a different role when another pitch is the root.
+
+A third is first a *letter relationship*. D to F is a third because the intervening letter is E. D to F♯ is also a third: its distance changes, but its letter relationship does not. F and F♯ are one semitone apart. In the familiar tertian vocabulary, the two basic sizes are:
+
+| Operation | Distance from the current note | Example from D |
+|---|---|---|
+| Minor third (m3), written **0** | 3 semitones | D → F |
+| Major third (M3), written **1** | 4 semitones | D → F♯ |
+
+These digits are a shorthand for operations, **not** root-relative scale degrees, fret numbers, rhythmic instructions or major/minor labels for an entire chord. A red 1 and a blue 0 in the workshop diagrams describe steps. They do not replace AMF's interval-color conventions for root-relative roles.
+
+Most importantly, each step starts from the note you have just reached. The chain is an ordered path, not a bag of pitches, although the pitches it visits can also be considered as a collection.
+
+### How the mechanism generates a chord
+
+Start on D. Choose a major third (1): land on F♯. Choose a minor third (0) **from F♯**, not from D: land on A.
+
+D — 1 → F♯ — 0 → A
+
+You have constructed D major. The code is `10`. The cumulative distances from D are 0, 4 and 7 semitones. In conventional chord language the roles are root, major third and perfect fifth (1, 3, 5). These are three complementary descriptions of the same chord, not three different theories.
+
+Now reverse the two operations: `01` starts D → F → A. You have D minor. Both chains total seven semitones, so the same perfect fifth remains stable, while the middle note changes. That is a concrete example of why the model is useful: **it shows what stays the same and what actually changes.**
+
+With two choices and two steps, there are four possible strings. `00` gives D diminished (D F A♭); `11` gives D augmented (D F♯ A♯). This explains the four familiar TPS triad shapes without a separate construction procedure for each. The digits are optional as permanent mental vocabulary; knowing the underlying relationship is the important part.
+
+The same rule continues. Starting with D major, add a minor third above A and obtain C (D7). Add a major third above A instead and obtain C♯ (Dmaj7). The difference between the two seventh chords is one note; the triad remains intact. Standard chord names and notation continue to matter, because not all strings yield a new distinct chord and not all valid chords fit these two operations.
+
+One important distinction: changing an early step while keeping all later steps unchanged generally shifts downstream pitches. To preserve a particular outside note, another step may have to compensate. The major/minor comparison above changes both operations from 10 to 01; it does not merely flip the first digit and assume the fifth remains A.
+
+### The conceptual breakthrough: chords and scales are different readings of one chain
+
+A scale is normally learned in adjacent steps, from the tonic up to the octave. Take D major:
+
+D – E – F♯ – G – A – B – C♯ – D.
+
+A tertian chord selects alternating scale degrees from a reference root. Instead of going through the collection one scale step at a time, walk through it two scale degrees at a time:
+
+D – F♯ – A – C♯ – E – G – B – D.
+
+These are the **same seven pitch classes**, but ordered as a stack of thirds. In actual ascending register, the final D is two octaves above the starting D. The code for this particular route is `1010010`.
+
+![One D-major thirds chain with labeled operations, a triad prefix, an extended prefix, a shifted dominant seventh window, and the same seven pitches rearranged in ordinary scale order.](figures/00-one-chain-many-readings.svg)
+
+*Figure 0. One ordered chain supports several readings. The triad and major ninth are prefixes starting at D; A7 is a window starting at A. The full cycle contains the parent pitch collection, which can be re-sorted into scale order. Columns in this diagram are chain positions, not metrically spaced semitones.*
+
+Consider what becomes available:
+
+| If the musical question is… | Read the chain this way | D-major example |
+|---|---|---|
+| What is the triad? | Start at the root; use the first two links. | D F♯ A |
+| What is the seventh or extension? | Continue the prefix by another link for each new third. | D F♯ A C♯ E = Dmaj9 |
+| What chord lives on a different degree? | Locate that pitch and take a short window, wrapping if necessary. | A C♯ E G = A7 |
+| What is the parent scale? | Take the full cycle's seven distinct pitch classes, then put them back in scale order. | D E F♯ G A B C♯ |
+
+This is the important unification. Chords are not separate objects pasted onto scales; tertian chords are subsets in the same parent collection, and the chain explicitly organizes those subsets. The ordered chain can be used like an index: a prefix grows a harmony, a shifted window discovers a different degree's chord, and the whole cycle identifies one candidate parent collection.
+
+A parent collection does **not** dictate the order in which you must play a melody, how to voice a chord, or which extension is appropriate. Dmaj9 names a harmonic vocabulary, not an instruction to fit five notes into your hands; you can use a comfortable subset, a broken voicing or one expressive target tone.
+
+### Why it works mathematically — and why the scale families are related
+
+There is a structural reason the model is compact. In a seven-letter scale, skipping one letter at a time makes you visit every letter before returning to the start. Seven such moves span 14 scale-degree steps: twice around a seven-degree octave. For a closed chain in ascending register, that distance must total 24 semitones.
+
+If all seven links were minor thirds, the distance would be 21 semitones. Each time we replace a minor third with a major third, we add exactly one semitone. To reach 24, we need three major thirds and four minor thirds. Their **arrangement**, not just their count, determines the collection.
+
+There is a second requirement: seven different pitch classes. Three consecutive major thirds can already reach an octave, so the chain would repeat a pitch class prematurely. A closed string alone is not proof of a distinct seven-note scale. When we remove that degenerate pattern and group cyclic rotations, the restricted model produces four genuine families: major (diatonic), ascending melodic minor, harmonic minor and harmonic major. Section 4 develops and verifies this result.
+
+This gives a useful alternative to memorizing disconnected scale recipes. A scale family supplies a complete chain; moving the point of departure yields its modal readings and the corresponding local chords. Changing the pattern can supply a different but related family, often while retaining several common notes.
+
+For a musician, the payoff is not the number of possible strings. It is the capacity to ask which note or interval must change to get the musical color you want, and what can stay stable. We will keep that question central.
+
+### What the system makes easier
+
+**1. Reconstruct rather than memorize.** One repeatable operation produces supported triads, sevenths and extensions; the same reasoning works in another key. For example, G with `10` is G–B–D, and G with `101` is G–B–D–F♯. The root changes; the relationship survives. You still need to spell the notes correctly and locate them on the instrument.
+
+**2. See the relationships among names.** D major, D7 and Dmaj7 share D–F♯–A. D minor and Dm7 share D–F–A. An extended harmony is often an enrichment of familiar material rather than a new grip to memorize. The chain makes both common tones and changed tones explicit.
+
+**3. Connect harmony and melody.** A scale can now be understood as a pool of possible chord tones and further colors. Instead of using an entire scale indiscriminately, locate which tones the current chord already contains, then explore one additional tone. This makes scale practice more purposeful.
+
+**4. Navigate modal color.** D Dorian and D Aeolian both support Dm7 (D–F–A–C). They differ at the sixth degree, B versus B♭. A single listening comparison over the same D reference can reveal the difference. The chord alone doesn't identify a unique mode, but the parent collection supplies a palette of possible distinctions.
+
+**5. Choose useful upper structures.** If you play F♯ minor above a D bass, the sounded collection is D–F♯–A–C♯. It gives a Dmaj7 sound from an existing triad shape. Choosing A major above D instead gives D–A–C♯–E: a major-seventh/ninth color without the third being stated. Knowing the chain helps locate these options; TPS determines how to deploy the shape.
+
+**6. Expand something you already know.** A minor pentatonic can be retained as a five-note seed while particular missing notes are added. Within this closed-thirds model there are four valid parent completions, not an unlimited prescription to add notes. Comparing one extra note at a time supports a controlled move from a familiar melodic vocabulary to a broader one.
+
+**7. Make your own theory checks.** The representation is reversible where its premises hold: if you can spell a chain, you can check its intervals; if you have a compatible collection, you can trace its ordered thirds. When a familiar sound falls outside the model, recognize the boundary instead of inventing a misleading code. This helps you use the correct conceptual tool.
+
+These are instructional benefits and plausible musical advantages, not claims that every player will immediately learn faster. The practical evaluation section proposes ways to compare your previous approach with this one by timing retrieval, checking accuracy, and recording a genuine musical pass.
+
+### A musician's example: from an idea to a musical decision
+
+Suppose a simple D major chord already works, but a particular moment might benefit from more color. Do not begin by calculating all possible chords.
+
+- **Identify:** D is the reference; D–F♯–A is home material. The triad's root-order code is 10.
+- **Explore:** extending to 101 gives C♯ and Dmaj7. Continuing one step further supplies E, the ninth of D. Alternatively, choose F♯ minor over D as a compact TPS placement for the same four-note Dmaj7 collection.
+- **Hear:** play the plain triad, then one richer alternative, in the same approximate register and pulse. Notice whether the extra note enhances or obscures the idea.
+- **Choose:** keep only the color that serves the phrase; retain the plain triad when it is stronger. Try E as a single melodic event, as part of a sparse harmony, or leave it out altogether.
+
+The note relationship is theoretical knowledge; selecting it for a musical purpose is a different competency. A beautifully derived chord does not automatically sound better in an arrangement. That separation is fundamental to AMF.
+
+Here is another situation. You have a D minor pentatonic vocabulary and want a new color without abandoning familiar material. Keep the five pitches, try B as a candidate, then compare B♭ over an unchanged D reference. Later explore whether E or E♭ is appropriate. Section 8 explains why the two choices form a small coherent family of parent collections. This is a practical exploration of options, not a requirement to use all seven notes.
+
+### How this fits into the broader AMF framework
+
+The thirds chain answers a particular question: **what related harmonic material can I construct or discover from these intervals?** Other AMF systems answer different questions. The objective is to connect them, not collapse them into one.
+
+| AMF system | Contribution of the thirds-chain model | What remains the system's job |
+|---|---|---|
+| TPS (Triad Placement System) | Derive the four triad types, locate compatible upper triads and understand the source of extension colors. | Shape, placement over a bass, register, voicing and harmonic purpose. |
+| PCS (Pitch-Class Sets) | Clarify tonal spelling and identify the boundary of tertian constructions. | Work with general pitch-class structures, including sounds that are not stacks of these thirds. |
+| SHAPE | Reveal optional chord-tone and extension targets from a parent collection. | Melodic intention, contour, development, phrasing and how the target actually sounds in context. |
+| PDC | Present a small number of reasoned musical alternatives. | Decide what the music needs and whether an action—or silence—is worthwhile. |
+
+For instance, an equivalent-sounding F♯ and G♭ on a standard equal-tempered keyboard can have distinct spelled tonal roles. PCS can reason about their shared pitch class; the chain helps reason about the spelled letter and the distance from the previous note. Both are useful depending on your question. Neither replaces the ability to hear what is happening.
+
+There are intentional boundaries. Suspended chords and many non-tertian sounds do not follow the two-operation stack. Certain altered seventh chords contain a step outside the alphabet. Modes are not merely names for seventh chords; a felt tonic and surrounding music matter. Rhythm, groove, voice leading, physical fingering, dynamics and expressive intent are not encoded in the digits. If the music calls for a sound outside the model, use the other appropriate AMF tools rather than forcing a fit.
+
+### How to learn this without turning it into a memorization course
+
+Begin with understanding, then gradually turn it into availability. You do not need to learn the whole codebook to benefit from the model.
+
+1. **Understand:** describe the difference between the minor and major third and explain why the next operation starts on the previous destination.
+2. **Construct:** derive a familiar triad or seventh, compare with standard spelling and find the individual notes on guitar or keyboard.
+3. **Connect:** trace a parent scale as a closed chain. See a chord, an extension and a shifted window within it.
+4. **Hear and transfer:** compare one changed pitch over a stable reference. Rebuild a familiar relationship in another key. Avoid treating written accuracy as proof that you hear it.
+5. **Use selectively:** in a real musical pass, choose one useful color or target. Record the comparison and ask whether the music improved.
+
+The ten detailed sections develop these ideas in order, but they are also usable as a reference. Sections 1–3 establish the language; 4–6 explain scale closure, modal chords and extensions; 7–9 put those discoveries in dialogue with TPS, pentatonic material, spelling and PCS; 10 is an instrument and musical practice lab. Nine exercises include expected theory answers and separate listening checks. Try first, then reveal the answer.
+
+A simple readiness question is: can you explain a relationship, find it without forcing a grip, hear the difference and choose whether to use it? If so, it is becoming part of your musical vocabulary. The digits are a bridge to understanding, not the destination.
+
 
 ## 1 · Meet the two operations
 

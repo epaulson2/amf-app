@@ -2,7 +2,7 @@
 
     python3 -I docs/thirds-chain/tools/vendor_workshop.py <AMF git dir> <commit>
 
-Copies README.md, visual-manifest.json and the 13 figures/*.svg byte-for-byte (git blobs), and writes
+Copies README.md, visual-manifest.json, VERIFICATION.md and every figures/*.svg listed in the manifest byte-for-byte (git blobs), and writes
 lib/thirds-chain/PROVENANCE.json with git blob ids and SHA-256 for every file. Nothing else is copied:
 the generated HTML edition, builders and verifier stay canonical in AMF.
 """
@@ -22,7 +22,8 @@ plan = {f'{SRC}/README.md': APP / 'lib/thirds-chain/source/README.md',
 for p in sorted(blobs):
     if p.startswith(f'{SRC}/figures/') and p.endswith('.svg'):
         plan[p] = APP / 'public/thirds-chain/figures' / Path(p).name
-assert sum(1 for p in plan if p.endswith('.svg')) == 13, 'expected 13 figures'
+listed = sorted(f'{SRC}/' + f['file'] for f in json.loads(git('cat-file', 'blob', blobs[f'{SRC}/visual-manifest.json']))['figures'])
+assert sorted(p for p in plan if p.endswith('.svg')) == listed, 'figures on disk must match the manifest exactly'
 files = []
 for src, dst in plan.items():
     data = git('cat-file', 'blob', blobs[src])

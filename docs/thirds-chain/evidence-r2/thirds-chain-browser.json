@@ -1,0 +1,3130 @@
+{
+ "checks": [
+  {
+   "check": "route 200 /curriculum/thirds-chain-workshop",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "route 200 /curriculum/thirds-chain-workshop/two-operations",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "route 200 /curriculum/thirds-chain-workshop/four-triads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "route 200 /curriculum/thirds-chain-workshop/seventh-chords",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "route 200 /curriculum/thirds-chain-workshop/closed-chain",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "route 200 /curriculum/thirds-chain-workshop/sliding-windows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "route 200 /curriculum/thirds-chain-workshop/extensions",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "route 200 /curriculum/thirds-chain-workshop/tps-placement",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "route 200 /curriculum/thirds-chain-workshop/pentatonic",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "route 200 /curriculum/thirds-chain-workshop/spelling-and-limits",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "route 200 /curriculum/thirds-chain-workshop/practice-lab",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "route 200 /curriculum/thirds-chain-workshop/answer-key",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "route 200 /curriculum/thirds-chain-workshop/reference",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "route 200 /curriculum/thirds-chain-workshop/provenance",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "route 200 /curriculum/thirds-chain-workshop/read-all",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "unknown route 404 /curriculum/thirds-chain-workshop/section-11",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "unknown route 404 /curriculum/thirds-chain-workshop/lesson-01",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "unknown route 404 /curriculum/thirds-chain-workshop/two-operation",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop figure-0: alt text and caption",
+   "ok": true,
+   "detail": "Figure 0. One ordered chain supports sev"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop figure-0: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop figure-0: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/two-operations: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/two-operations: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/two-operations: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/two-operations figure-1: alt text and caption",
+   "ok": true,
+   "detail": "Figure 1. The code describes operations."
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/two-operations figure-1: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/two-operations figure-1: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "/curriculum/thirds-chain-workshop/two-operations: exactly one answer panel, closed by default",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "/curriculum/thirds-chain-workshop/two-operations: answer panel follows the Check paragraph",
+   "ok": true,
+   "detail": "Check:"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/four-triads: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/four-triads: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/four-triads: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/four-triads figure-2: alt text and caption",
+   "ok": true,
+   "detail": "Figure 2. Adjacent thirds are encoded on"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/four-triads figure-2: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/four-triads figure-2: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "/curriculum/thirds-chain-workshop/four-triads: exactly one answer panel, closed by default",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "/curriculum/thirds-chain-workshop/four-triads: answer panel follows the Check paragraph",
+   "ok": true,
+   "detail": "Check:"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/seventh-chords: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/seventh-chords: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/seventh-chords: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/seventh-chords figure-3: alt text and caption",
+   "ok": true,
+   "detail": "Figure 3. Seven strings give distinct fo"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/seventh-chords figure-3: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/seventh-chords figure-3: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "/curriculum/thirds-chain-workshop/seventh-chords: exactly one answer panel, closed by default",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "/curriculum/thirds-chain-workshop/seventh-chords: answer panel follows the Check paragraph",
+   "ok": true,
+   "detail": "Check:"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/closed-chain: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/closed-chain: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/closed-chain: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/closed-chain figure-4: alt text and caption",
+   "ok": true,
+   "detail": "Figure 4. The positions are spaced by ac"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/closed-chain figure-4: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/closed-chain figure-4: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/closed-chain figure-5: alt text and caption",
+   "ok": true,
+   "detail": "Figure 5. Within the restricted model th"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/closed-chain figure-5: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/closed-chain figure-5: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "/curriculum/thirds-chain-workshop/closed-chain: exactly one answer panel, closed by default",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "/curriculum/thirds-chain-workshop/closed-chain: answer panel follows the Check paragraph",
+   "ok": true,
+   "detail": "Check:"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/sliding-windows: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/sliding-windows: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/sliding-windows: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/sliding-windows figure-6: alt text and caption",
+   "ok": true,
+   "detail": "Figure 6. Start at D, A or E. The code s"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/sliding-windows figure-6: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/sliding-windows figure-6: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "/curriculum/thirds-chain-workshop/sliding-windows: exactly one answer panel, closed by default",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "/curriculum/thirds-chain-workshop/sliding-windows: answer panel follows the Check paragraph",
+   "ok": true,
+   "detail": "Check:"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/extensions: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/extensions: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/extensions: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/extensions figure-7: alt text and caption",
+   "ok": true,
+   "detail": "Figure 7. A parent collection gives you "
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/extensions figure-7: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/extensions figure-7: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "/curriculum/thirds-chain-workshop/extensions: exactly one answer panel, closed by default",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "/curriculum/thirds-chain-workshop/extensions: answer panel follows the Check paragraph",
+   "ok": true,
+   "detail": "Check:"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/tps-placement: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/tps-placement: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/tps-placement: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/tps-placement figure-8: alt text and caption",
+   "ok": true,
+   "detail": "Figure 8. F\u266fm/D contains all of Dmaj7. A"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/tps-placement figure-8: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/tps-placement figure-8: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "/curriculum/thirds-chain-workshop/tps-placement: exactly one answer panel, closed by default",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "/curriculum/thirds-chain-workshop/tps-placement: answer panel follows the Check paragraph",
+   "ok": true,
+   "detail": "Check:"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/pentatonic: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/pentatonic: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/pentatonic: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/pentatonic figure-9: alt text and caption",
+   "ok": true,
+   "detail": "Figure 9. C\u2192G split gives E or E\u266d; G\u2192D g"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/pentatonic figure-9: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/pentatonic figure-9: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "/curriculum/thirds-chain-workshop/pentatonic: exactly one answer panel, closed by default",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "/curriculum/thirds-chain-workshop/pentatonic: answer panel follows the Check paragraph",
+   "ok": true,
+   "detail": "Check:"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/spelling-and-limits: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/spelling-and-limits: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/spelling-and-limits: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/spelling-and-limits figure-10: alt text and caption",
+   "ok": true,
+   "detail": "Figure 10. One pitch can have more than "
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/spelling-and-limits figure-10: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/spelling-and-limits figure-10: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "/curriculum/thirds-chain-workshop/spelling-and-limits: exactly one answer panel, closed by default",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "/curriculum/thirds-chain-workshop/spelling-and-limits: answer panel follows the Check paragraph",
+   "ok": true,
+   "detail": "Check:"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/practice-lab: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/practice-lab: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/practice-lab: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/practice-lab figure-11: alt text and caption",
+   "ok": true,
+   "detail": "Figure 11. Start with the single-registe"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/practice-lab figure-11: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/practice-lab figure-11: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/practice-lab figure-12: alt text and caption",
+   "ok": true,
+   "detail": "Figure 12. The notes in the location map"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/practice-lab figure-12: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/practice-lab figure-12: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/practice-lab figure-13: alt text and caption",
+   "ok": true,
+   "detail": "Figure 13. A/B listening drill: the same"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/practice-lab figure-13: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/practice-lab figure-13: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/answer-key: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/answer-key: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/answer-key: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/reference: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/reference: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/reference: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/provenance: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/provenance: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/provenance: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all ov-figure-0: alt text and caption",
+   "ok": true,
+   "detail": "Figure 0. One ordered chain supports sev"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all ov-figure-0: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all ov-figure-0: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s1-figure-1: alt text and caption",
+   "ok": true,
+   "detail": "Figure 1. The code describes operations."
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s1-figure-1: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s1-figure-1: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s2-figure-2: alt text and caption",
+   "ok": true,
+   "detail": "Figure 2. Adjacent thirds are encoded on"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s2-figure-2: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s2-figure-2: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s3-figure-3: alt text and caption",
+   "ok": true,
+   "detail": "Figure 3. Seven strings give distinct fo"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s3-figure-3: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s3-figure-3: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s4-figure-4: alt text and caption",
+   "ok": true,
+   "detail": "Figure 4. The positions are spaced by ac"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s4-figure-4: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s4-figure-4: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s4-figure-5: alt text and caption",
+   "ok": true,
+   "detail": "Figure 5. Within the restricted model th"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s4-figure-5: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s4-figure-5: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s5-figure-6: alt text and caption",
+   "ok": true,
+   "detail": "Figure 6. Start at D, A or E. The code s"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s5-figure-6: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s5-figure-6: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s6-figure-7: alt text and caption",
+   "ok": true,
+   "detail": "Figure 7. A parent collection gives you "
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s6-figure-7: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s6-figure-7: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s7-figure-8: alt text and caption",
+   "ok": true,
+   "detail": "Figure 8. F\u266fm/D contains all of Dmaj7. A"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s7-figure-8: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s7-figure-8: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s8-figure-9: alt text and caption",
+   "ok": true,
+   "detail": "Figure 9. C\u2192G split gives E or E\u266d; G\u2192D g"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s8-figure-9: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s8-figure-9: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s9-figure-10: alt text and caption",
+   "ok": true,
+   "detail": "Figure 10. One pitch can have more than "
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s9-figure-10: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s9-figure-10: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s10-figure-11: alt text and caption",
+   "ok": true,
+   "detail": "Figure 11. Start with the single-registe"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s10-figure-11: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s10-figure-11: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s10-figure-12: alt text and caption",
+   "ok": true,
+   "detail": "Figure 12. The notes in the location map"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s10-figure-12: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s10-figure-12: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s10-figure-13: alt text and caption",
+   "ok": true,
+   "detail": "Figure 13. A/B listening drill: the same"
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s10-figure-13: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 /curriculum/thirds-chain-workshop/read-all s10-figure-13: whole figure visible without scrolling",
+   "ok": true,
+   "detail": "778/778"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop figure-0: alt text and caption",
+   "ok": true,
+   "detail": "Figure 0. One ordered chain supports sev"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop figure-0: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop figure-0: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop figure-0: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/two-operations: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/two-operations: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/two-operations: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/two-operations figure-1: alt text and caption",
+   "ok": true,
+   "detail": "Figure 1. The code describes operations."
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/two-operations figure-1: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/two-operations figure-1: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/two-operations figure-1: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/four-triads: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/four-triads: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/four-triads: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/four-triads figure-2: alt text and caption",
+   "ok": true,
+   "detail": "Figure 2. Adjacent thirds are encoded on"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/four-triads figure-2: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/four-triads figure-2: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/four-triads figure-2: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/seventh-chords: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/seventh-chords: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/seventh-chords: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/seventh-chords figure-3: alt text and caption",
+   "ok": true,
+   "detail": "Figure 3. Seven strings give distinct fo"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/seventh-chords figure-3: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/seventh-chords figure-3: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/seventh-chords figure-3: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/closed-chain: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/closed-chain: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/closed-chain: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/closed-chain figure-4: alt text and caption",
+   "ok": true,
+   "detail": "Figure 4. The positions are spaced by ac"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/closed-chain figure-4: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/closed-chain figure-4: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/closed-chain figure-4: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/closed-chain figure-5: alt text and caption",
+   "ok": true,
+   "detail": "Figure 5. Within the restricted model th"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/closed-chain figure-5: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/closed-chain figure-5: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/closed-chain figure-5: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/sliding-windows: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/sliding-windows: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/sliding-windows: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/sliding-windows figure-6: alt text and caption",
+   "ok": true,
+   "detail": "Figure 6. Start at D, A or E. The code s"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/sliding-windows figure-6: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/sliding-windows figure-6: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/sliding-windows figure-6: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/extensions: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/extensions: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/extensions: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/extensions figure-7: alt text and caption",
+   "ok": true,
+   "detail": "Figure 7. A parent collection gives you "
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/extensions figure-7: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/extensions figure-7: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/extensions figure-7: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/tps-placement: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/tps-placement: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/tps-placement: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/tps-placement figure-8: alt text and caption",
+   "ok": true,
+   "detail": "Figure 8. F\u266fm/D contains all of Dmaj7. A"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/tps-placement figure-8: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/tps-placement figure-8: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/tps-placement figure-8: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/pentatonic: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/pentatonic: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/pentatonic: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/pentatonic figure-9: alt text and caption",
+   "ok": true,
+   "detail": "Figure 9. C\u2192G split gives E or E\u266d; G\u2192D g"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/pentatonic figure-9: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/pentatonic figure-9: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/pentatonic figure-9: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/spelling-and-limits: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/spelling-and-limits: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/spelling-and-limits: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/spelling-and-limits figure-10: alt text and caption",
+   "ok": true,
+   "detail": "Figure 10. One pitch can have more than "
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/spelling-and-limits figure-10: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/spelling-and-limits figure-10: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/spelling-and-limits figure-10: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/practice-lab: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/practice-lab: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/practice-lab: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/practice-lab figure-11: alt text and caption",
+   "ok": true,
+   "detail": "Figure 11. Start with the single-registe"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/practice-lab figure-11: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/practice-lab figure-11: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/practice-lab figure-11: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/practice-lab figure-12: alt text and caption",
+   "ok": true,
+   "detail": "Figure 12. The notes in the location map"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/practice-lab figure-12: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/practice-lab figure-12: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/practice-lab figure-12: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/practice-lab figure-13: alt text and caption",
+   "ok": true,
+   "detail": "Figure 13. A/B listening drill: the same"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/practice-lab figure-13: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/practice-lab figure-13: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/practice-lab figure-13: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/answer-key: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/answer-key: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/answer-key: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/reference: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/reference: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/reference: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/provenance: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/provenance: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/provenance: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all ov-figure-0: alt text and caption",
+   "ok": true,
+   "detail": "Figure 0. One ordered chain supports sev"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all ov-figure-0: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all ov-figure-0: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all ov-figure-0: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s1-figure-1: alt text and caption",
+   "ok": true,
+   "detail": "Figure 1. The code describes operations."
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s1-figure-1: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s1-figure-1: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s1-figure-1: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s2-figure-2: alt text and caption",
+   "ok": true,
+   "detail": "Figure 2. Adjacent thirds are encoded on"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s2-figure-2: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s2-figure-2: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s2-figure-2: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s3-figure-3: alt text and caption",
+   "ok": true,
+   "detail": "Figure 3. Seven strings give distinct fo"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s3-figure-3: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s3-figure-3: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s3-figure-3: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s4-figure-4: alt text and caption",
+   "ok": true,
+   "detail": "Figure 4. The positions are spaced by ac"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s4-figure-4: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s4-figure-4: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s4-figure-4: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s4-figure-5: alt text and caption",
+   "ok": true,
+   "detail": "Figure 5. Within the restricted model th"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s4-figure-5: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s4-figure-5: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s4-figure-5: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s5-figure-6: alt text and caption",
+   "ok": true,
+   "detail": "Figure 6. Start at D, A or E. The code s"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s5-figure-6: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s5-figure-6: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s5-figure-6: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s6-figure-7: alt text and caption",
+   "ok": true,
+   "detail": "Figure 7. A parent collection gives you "
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s6-figure-7: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s6-figure-7: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s6-figure-7: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s7-figure-8: alt text and caption",
+   "ok": true,
+   "detail": "Figure 8. F\u266fm/D contains all of Dmaj7. A"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s7-figure-8: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s7-figure-8: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s7-figure-8: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s8-figure-9: alt text and caption",
+   "ok": true,
+   "detail": "Figure 9. C\u2192G split gives E or E\u266d; G\u2192D g"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s8-figure-9: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s8-figure-9: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s8-figure-9: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s9-figure-10: alt text and caption",
+   "ok": true,
+   "detail": "Figure 10. One pitch can have more than "
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s9-figure-10: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s9-figure-10: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s9-figure-10: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s10-figure-11: alt text and caption",
+   "ok": true,
+   "detail": "Figure 11. Start with the single-registe"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s10-figure-11: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s10-figure-11: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s10-figure-11: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s10-figure-12: alt text and caption",
+   "ok": true,
+   "detail": "Figure 12. The notes in the location map"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s10-figure-12: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s10-figure-12: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s10-figure-12: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s10-figure-13: alt text and caption",
+   "ok": true,
+   "detail": "Figure 13. A/B listening drill: the same"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s10-figure-13: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s10-figure-13: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@390 /curriculum/thirds-chain-workshop/read-all s10-figure-13: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop figure-0: alt text and caption",
+   "ok": true,
+   "detail": "Figure 0. One ordered chain supports sev"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop figure-0: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop figure-0: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop figure-0: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/two-operations: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/two-operations: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/two-operations: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/two-operations figure-1: alt text and caption",
+   "ok": true,
+   "detail": "Figure 1. The code describes operations."
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/two-operations figure-1: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/two-operations figure-1: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/two-operations figure-1: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/four-triads: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/four-triads: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/four-triads: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/four-triads figure-2: alt text and caption",
+   "ok": true,
+   "detail": "Figure 2. Adjacent thirds are encoded on"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/four-triads figure-2: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/four-triads figure-2: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/four-triads figure-2: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/seventh-chords: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/seventh-chords: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/seventh-chords: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/seventh-chords figure-3: alt text and caption",
+   "ok": true,
+   "detail": "Figure 3. Seven strings give distinct fo"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/seventh-chords figure-3: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/seventh-chords figure-3: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/seventh-chords figure-3: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/closed-chain: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/closed-chain: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/closed-chain: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/closed-chain figure-4: alt text and caption",
+   "ok": true,
+   "detail": "Figure 4. The positions are spaced by ac"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/closed-chain figure-4: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/closed-chain figure-4: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/closed-chain figure-4: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/closed-chain figure-5: alt text and caption",
+   "ok": true,
+   "detail": "Figure 5. Within the restricted model th"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/closed-chain figure-5: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/closed-chain figure-5: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/closed-chain figure-5: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/sliding-windows: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/sliding-windows: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/sliding-windows: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/sliding-windows figure-6: alt text and caption",
+   "ok": true,
+   "detail": "Figure 6. Start at D, A or E. The code s"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/sliding-windows figure-6: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/sliding-windows figure-6: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/sliding-windows figure-6: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/extensions: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/extensions: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/extensions: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/extensions figure-7: alt text and caption",
+   "ok": true,
+   "detail": "Figure 7. A parent collection gives you "
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/extensions figure-7: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/extensions figure-7: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/extensions figure-7: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/tps-placement: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/tps-placement: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/tps-placement: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/tps-placement figure-8: alt text and caption",
+   "ok": true,
+   "detail": "Figure 8. F\u266fm/D contains all of Dmaj7. A"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/tps-placement figure-8: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/tps-placement figure-8: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/tps-placement figure-8: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/pentatonic: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/pentatonic: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/pentatonic: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/pentatonic figure-9: alt text and caption",
+   "ok": true,
+   "detail": "Figure 9. C\u2192G split gives E or E\u266d; G\u2192D g"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/pentatonic figure-9: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/pentatonic figure-9: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/pentatonic figure-9: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/spelling-and-limits: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/spelling-and-limits: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/spelling-and-limits: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/spelling-and-limits figure-10: alt text and caption",
+   "ok": true,
+   "detail": "Figure 10. One pitch can have more than "
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/spelling-and-limits figure-10: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/spelling-and-limits figure-10: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/spelling-and-limits figure-10: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/practice-lab: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/practice-lab: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/practice-lab: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/practice-lab figure-11: alt text and caption",
+   "ok": true,
+   "detail": "Figure 11. Start with the single-registe"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/practice-lab figure-11: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/practice-lab figure-11: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/practice-lab figure-11: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/practice-lab figure-12: alt text and caption",
+   "ok": true,
+   "detail": "Figure 12. The notes in the location map"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/practice-lab figure-12: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/practice-lab figure-12: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/practice-lab figure-12: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/practice-lab figure-13: alt text and caption",
+   "ok": true,
+   "detail": "Figure 13. A/B listening drill: the same"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/practice-lab figure-13: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/practice-lab figure-13: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/practice-lab figure-13: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/answer-key: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/answer-key: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/answer-key: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/reference: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/reference: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/reference: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/provenance: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/provenance: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/provenance: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all: one h1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all: no page-level horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all: all images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all ov-figure-0: alt text and caption",
+   "ok": true,
+   "detail": "Figure 0. One ordered chain supports sev"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all ov-figure-0: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all ov-figure-0: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all ov-figure-0: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s1-figure-1: alt text and caption",
+   "ok": true,
+   "detail": "Figure 1. The code describes operations."
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s1-figure-1: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s1-figure-1: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s1-figure-1: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s2-figure-2: alt text and caption",
+   "ok": true,
+   "detail": "Figure 2. Adjacent thirds are encoded on"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s2-figure-2: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s2-figure-2: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s2-figure-2: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s3-figure-3: alt text and caption",
+   "ok": true,
+   "detail": "Figure 3. Seven strings give distinct fo"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s3-figure-3: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s3-figure-3: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s3-figure-3: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s4-figure-4: alt text and caption",
+   "ok": true,
+   "detail": "Figure 4. The positions are spaced by ac"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s4-figure-4: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s4-figure-4: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s4-figure-4: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s4-figure-5: alt text and caption",
+   "ok": true,
+   "detail": "Figure 5. Within the restricted model th"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s4-figure-5: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s4-figure-5: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s4-figure-5: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s5-figure-6: alt text and caption",
+   "ok": true,
+   "detail": "Figure 6. Start at D, A or E. The code s"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s5-figure-6: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s5-figure-6: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s5-figure-6: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s6-figure-7: alt text and caption",
+   "ok": true,
+   "detail": "Figure 7. A parent collection gives you "
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s6-figure-7: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s6-figure-7: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s6-figure-7: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s7-figure-8: alt text and caption",
+   "ok": true,
+   "detail": "Figure 8. F\u266fm/D contains all of Dmaj7. A"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s7-figure-8: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s7-figure-8: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s7-figure-8: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s8-figure-9: alt text and caption",
+   "ok": true,
+   "detail": "Figure 9. C\u2192G split gives E or E\u266d; G\u2192D g"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s8-figure-9: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s8-figure-9: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s8-figure-9: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s9-figure-10: alt text and caption",
+   "ok": true,
+   "detail": "Figure 10. One pitch can have more than "
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s9-figure-10: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s9-figure-10: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s9-figure-10: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s10-figure-11: alt text and caption",
+   "ok": true,
+   "detail": "Figure 11. Start with the single-registe"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s10-figure-11: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s10-figure-11: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s10-figure-11: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s10-figure-12: alt text and caption",
+   "ok": true,
+   "detail": "Figure 12. The notes in the location map"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s10-figure-12: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s10-figure-12: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s10-figure-12: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s10-figure-13: alt text and caption",
+   "ok": true,
+   "detail": "Figure 13. A/B listening drill: the same"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s10-figure-13: keyboard-focusable media region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s10-figure-13: legible width >= 700px (labels >= 12px)",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "check": "@320 /curriculum/thirds-chain-workshop/read-all s10-figure-13: swipe cue shown when it overflows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "14 distinct figures (overview Figure 0 + 13 in the ten sections)",
+   "ok": true,
+   "detail": "14"
+  },
+  {
+   "check": "9 answer panels across sections 1-9",
+   "ok": true,
+   "detail": "9"
+  },
+  {
+   "check": "internal link / -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /arranger -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /audio -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/soundscape-path -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/answer-key -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/answer-key#answer-e1 -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/answer-key#answer-e2 -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/answer-key#answer-e3 -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/answer-key#answer-e4 -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/answer-key#answer-e5 -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/answer-key#answer-e6 -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/answer-key#answer-e7 -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/answer-key#answer-e8 -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/answer-key#answer-e9 -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/closed-chain -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/closed-chain#try-it-e4-build-two-views -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/extensions -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/extensions#try-it-e6-one-note-color-laboratory -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/four-triads -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/four-triads#try-it-e2-build-contrast-transfer -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/pentatonic -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/pentatonic#try-it-e8-shape-target-lab -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/practice-lab -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/provenance -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/read-all -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/reference -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/seventh-chords -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/seventh-chords#try-it-e3-third-vs-seventh -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/sliding-windows -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/sliding-windows#try-it-e5-window-detective -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/spelling-and-limits -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/spelling-and-limits#try-it-e9-spelling-and-choosing-the-right-model -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/tps-placement -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/tps-placement#try-it-e7-same-shape-different-bass -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/two-operations -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /curriculum/thirds-chain-workshop/two-operations#try-it-e1-hear-locate-spell -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /musical-universe -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /pedagogy/mastery-levels -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /plogger -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /systems/pcs -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /systems/pdc -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /systems/shape -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /systems/tps-guitar -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /systems/tps-guitar/quick-reference -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /systems/tps-piano -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /systems/tps-piano/quick-reference -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /thirds-chain/figures/00-one-chain-many-readings.svg -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /thirds-chain/figures/01-two-operations.svg -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /thirds-chain/figures/02-four-triads.svg -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /thirds-chain/figures/03-sevenths.svg -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /thirds-chain/figures/04-two-octave-closure.svg -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /thirds-chain/figures/05-scale-families.svg -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /thirds-chain/figures/06-sliding-window.svg -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /thirds-chain/figures/07-extension-palette.svg -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /thirds-chain/figures/08-tps-placement.svg -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /thirds-chain/figures/09-pentatonic-completion.svg -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /thirds-chain/figures/10-boundaries.svg -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /thirds-chain/figures/11-keyboard.svg -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /thirds-chain/figures/12-guitar.svg -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "internal link /thirds-chain/figures/13-musical-use.svg -> 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "all in-workshop fragment targets exist",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "internal link set covers TPS/PCS/SHAPE cross-references",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "answer opens with the keyboard (Enter on summary)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "opened answer shows theory and musical checks",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "answer-key deep link lands on E5",
+   "ok": true,
+   "detail": "80.375"
+  },
+  {
+   "check": "answer-key entry links back to its exercise",
+   "ok": true,
+   "detail": "/curriculum/thirds-chain-workshop/sliding-windows#try-it-e5-window-detective"
+  },
+  {
+   "check": "read-all: all 9 answers open, 14 figures",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "read-all: overview chapter is the first chapter, before section 1",
+   "ok": true,
+   "detail": "['overview', 's1', 's2']"
+  },
+  {
+   "check": "read-all: overview has its nine subsections and Figure 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "read-all: no duplicate ids",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@1280 overview: nine h3 subsections in order under the chapter h2",
+   "ok": true,
+   "detail": "['the-idea', 'foundations', 'mechanism', 'one-chain-many-readings', 'why-it-works', 'benefits', 'musical-example', 'amf-framework', 'how-to-learn']"
+  },
+  {
+   "check": "@1280 overview: chapter h2 present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 overview: local contents lists all nine subsections",
+   "ok": true,
+   "detail": "['#the-idea', '#foundations', '#mechanism', '#one-chain-many-readings', '#why-it-works', '#benefits', '#musical-example', '#amf-framework', '#how-to-learn']"
+  },
+  {
+   "check": "@1280 overview: local contents comes before the chapter text",
+   "ok": true,
+   "detail": "911.0625/1277.5"
+  },
+  {
+   "check": "@1280 overview: section navigation reachable early (local contents within 2.5 screens)",
+   "ok": true,
+   "detail": "911.0625"
+  },
+  {
+   "check": "@1280 overview: \"Go to the ten sections\" link precedes the chapter",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 overview: Figure 0 is in \"one chain, many readings\"",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 overview: seven benefit cards under \"What the system makes easier\"",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 overview: three tables, each in a focusable scroll region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@1280 overview: readable body text (>=16px, measure <= 760px)",
+   "ok": true,
+   "detail": "18px/721.484375px"
+  },
+  {
+   "check": "@1280 overview: no conceptual text hidden in collapsed panels",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@390 overview: nine h3 subsections in order under the chapter h2",
+   "ok": true,
+   "detail": "['the-idea', 'foundations', 'mechanism', 'one-chain-many-readings', 'why-it-works', 'benefits', 'musical-example', 'amf-framework', 'how-to-learn']"
+  },
+  {
+   "check": "@390 overview: chapter h2 present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 overview: local contents lists all nine subsections",
+   "ok": true,
+   "detail": "['#the-idea', '#foundations', '#mechanism', '#one-chain-many-readings', '#why-it-works', '#benefits', '#musical-example', '#amf-framework', '#how-to-learn']"
+  },
+  {
+   "check": "@390 overview: local contents comes before the chapter text",
+   "ok": true,
+   "detail": "1632.234375/2419.25"
+  },
+  {
+   "check": "@390 overview: section navigation reachable early (local contents within 2.5 screens)",
+   "ok": true,
+   "detail": "1632.234375"
+  },
+  {
+   "check": "@390 overview: \"Go to the ten sections\" link precedes the chapter",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 overview: Figure 0 is in \"one chain, many readings\"",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 overview: seven benefit cards under \"What the system makes easier\"",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 overview: three tables, each in a focusable scroll region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@390 overview: no table cut off; the two text-heavy tables stack as labelled rows",
+   "ok": true,
+   "detail": "[0, 0, 0] stacked=2"
+  },
+  {
+   "check": "@390 overview: readable body text (>=16px, measure <= 760px)",
+   "ok": true,
+   "detail": "18px/358px"
+  },
+  {
+   "check": "@390 overview: no conceptual text hidden in collapsed panels",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "@320 overview: nine h3 subsections in order under the chapter h2",
+   "ok": true,
+   "detail": "['the-idea', 'foundations', 'mechanism', 'one-chain-many-readings', 'why-it-works', 'benefits', 'musical-example', 'amf-framework', 'how-to-learn']"
+  },
+  {
+   "check": "@320 overview: chapter h2 present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 overview: local contents lists all nine subsections",
+   "ok": true,
+   "detail": "['#the-idea', '#foundations', '#mechanism', '#one-chain-many-readings', '#why-it-works', '#benefits', '#musical-example', '#amf-framework', '#how-to-learn']"
+  },
+  {
+   "check": "@320 overview: local contents comes before the chapter text",
+   "ok": true,
+   "detail": "1946.21875/2851.984375"
+  },
+  {
+   "check": "@320 overview: section navigation reachable early (local contents within 2.5 screens)",
+   "ok": true,
+   "detail": "1946.21875"
+  },
+  {
+   "check": "@320 overview: \"Go to the ten sections\" link precedes the chapter",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 overview: Figure 0 is in \"one chain, many readings\"",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 overview: seven benefit cards under \"What the system makes easier\"",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 overview: three tables, each in a focusable scroll region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "@320 overview: no table cut off; the two text-heavy tables stack as labelled rows",
+   "ok": true,
+   "detail": "[0, 0, 0] stacked=2"
+  },
+  {
+   "check": "@320 overview: readable body text (>=16px, measure <= 760px)",
+   "ok": true,
+   "detail": "18px/288px"
+  },
+  {
+   "check": "@320 overview: no conceptual text hidden in collapsed panels",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "overview deep link #benefits lands on the subsection",
+   "ok": true,
+   "detail": "71.609375"
+  },
+  {
+   "check": "overview sidebar \"On this page\" lists the nine subsections",
+   "ok": true,
+   "detail": "['#the-idea', '#foundations', '#mechanism']"
+  },
+  {
+   "check": "skip link reachable by Tab after the site header (as in CGTS)",
+   "ok": true,
+   "detail": "10 tabs"
+  },
+  {
+   "check": "skip link moves focus to content",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "print: sidebar and masthead navigation hidden",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "print: read-all includes the overview chapter",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "print: overview prints its chapter with screen-only contents hidden",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "JS off /curriculum/thirds-chain-workshop: content rendered",
+   "ok": true,
+   "detail": "20623"
+  },
+  {
+   "check": "JS off /curriculum/thirds-chain-workshop/two-operations: content rendered",
+   "ok": true,
+   "detail": "2386"
+  },
+  {
+   "check": "JS off /curriculum/thirds-chain-workshop/four-triads: content rendered",
+   "ok": true,
+   "detail": "2241"
+  },
+  {
+   "check": "JS off /curriculum/thirds-chain-workshop/seventh-chords: content rendered",
+   "ok": true,
+   "detail": "2217"
+  },
+  {
+   "check": "JS off /curriculum/thirds-chain-workshop/closed-chain: content rendered",
+   "ok": true,
+   "detail": "3459"
+  },
+  {
+   "check": "JS off /curriculum/thirds-chain-workshop/sliding-windows: content rendered",
+   "ok": true,
+   "detail": "2361"
+  },
+  {
+   "check": "JS off /curriculum/thirds-chain-workshop/extensions: content rendered",
+   "ok": true,
+   "detail": "2176"
+  },
+  {
+   "check": "JS off /curriculum/thirds-chain-workshop/tps-placement: content rendered",
+   "ok": true,
+   "detail": "2527"
+  },
+  {
+   "check": "JS off /curriculum/thirds-chain-workshop/pentatonic: content rendered",
+   "ok": true,
+   "detail": "2176"
+  },
+  {
+   "check": "JS off /curriculum/thirds-chain-workshop/spelling-and-limits: content rendered",
+   "ok": true,
+   "detail": "3308"
+  },
+  {
+   "check": "JS off /curriculum/thirds-chain-workshop/practice-lab: content rendered",
+   "ok": true,
+   "detail": "4659"
+  },
+  {
+   "check": "JS off /curriculum/thirds-chain-workshop/answer-key: content rendered",
+   "ok": true,
+   "detail": "3083"
+  },
+  {
+   "check": "JS off /curriculum/thirds-chain-workshop/reference: content rendered",
+   "ok": true,
+   "detail": "2174"
+  },
+  {
+   "check": "JS off /curriculum/thirds-chain-workshop/provenance: content rendered",
+   "ok": true,
+   "detail": "4456"
+  },
+  {
+   "check": "JS off /curriculum/thirds-chain-workshop/read-all: content rendered",
+   "ok": true,
+   "detail": "51549"
+  },
+  {
+   "check": "JS off: native answer disclosure still opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "JS off: whole overview chapter rendered",
+   "ok": true,
+   "detail": "16725"
+  },
+  {
+   "check": "200% zoom /curriculum/thirds-chain-workshop: no page overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "200% zoom /curriculum/thirds-chain-workshop/closed-chain: no page overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "200% zoom /curriculum/thirds-chain-workshop/answer-key: no page overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "/curriculum links to the workshop",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "/systems links to the workshop",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "/systems/tps-guitar links to the workshop",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "/systems/tps-piano links to the workshop",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "/systems/pcs links to the workshop",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "/systems/shape links to the workshop",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "/systems/pdc unchanged (no companion link)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "/systems/rxp unchanged (no companion link)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no page or console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no failed or 4xx/5xx subresource requests",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "failures": []
+}

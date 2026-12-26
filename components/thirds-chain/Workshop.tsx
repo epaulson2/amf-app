@@ -64,7 +64,7 @@ function Toc({ current, onPage, idSuffix }: { current: string; onPage: OnPage[];
   }
   return (
     <div className="cg-toc" id={`tcw-toc${idSuffix}`}>
-      <ul>{item('overview', 'Overview and how to use it', BASE)}</ul>
+      <ul>{item('overview', 'Overview: understanding the model', BASE)}</ul>
       <p className="cg-toc__group">Sections</p>
       <ol className="cg-toc__days">{sections().map(s => item(s.slug, `${s.n} · ${s.title}`, s.href))}</ol>
       <p className="cg-toc__group">Answers and reference</p>
@@ -110,8 +110,31 @@ function Table(props: ComponentProps<'table'>) {
   return <div className="cg-table" role="region" aria-label="Table" tabIndex={0}><table {...props} /></div>
 }
 
+/** Text-heavy tables (mean body-cell length > 30 characters) are marked to stack on narrow screens as labelled
+ * rows: each column header is copied onto its body cells (data-label). Compact reference grids stay tables.
+ * Text-only; no change to the table's content. */
+type HNode = { type: string; tagName?: string; value?: string; properties?: Record<string, unknown>; children?: HNode[] }
+const textOf = (n: HNode): string => (n.type === 'text' ? n.value ?? '' : (n.children ?? []).map(textOf).join(''))
+const els = (n: HNode, tag: string): HNode[] => (n.children ?? []).flatMap(c => (c.type === 'element' && c.tagName === tag ? [c] : []))
+function rehypeCellLabels() {
+  const walk = (n: HNode) => {
+    if (n.type === 'element' && n.tagName === 'table') {
+      const head = els(n, 'thead')[0], body = els(n, 'tbody')[0]
+      const labels = head ? els(els(head, 'tr')[0] ?? { type: 'x' }, 'th').map(th => textOf(th).trim()) : []
+      const cells = body ? els(body, 'tr').flatMap(tr => els(tr, 'td')) : []
+      const mean = cells.reduce((t, c) => t + textOf(c).trim().length, 0) / (cells.length || 1)
+      if (body && labels.length && mean > 30) {
+        n.properties = { ...n.properties, className: ['tcw-stack'] }
+        for (const tr of els(body, 'tr')) els(tr, 'td').forEach((td, i) => { if (labels[i]) td.properties = { ...td.properties, dataLabel: labels[i] } })
+      }
+    }
+    n.children?.forEach(walk)
+  }
+  return (tree: HNode) => walk(tree)
+}
+
 export function Md({ text }: { text: string }) {
-  return <MDXRemote source={text} components={{ a: A, table: Table }} options={{ mdxOptions: { format: 'md', remarkPlugins: [remarkGfm] } }} />
+  return <MDXRemote source={text} components={{ a: A, table: Table }} options={{ mdxOptions: { format: 'md', remarkPlugins: [remarkGfm], rehypePlugins: [rehypeCellLabels] } }} />
 }
 
 /** A workshop diagram: legible minimum width on phones (scrolls inside its own keyboard-focusable region),
@@ -157,6 +180,7 @@ export function Blocks({ blocks, prefix = '', openAnswers = false, level = 2 }: 
         switch (b.kind) {
           case 'heading': return <Tag key={i} id={prefix + b.id} className={`cg-h cg-h${level}${b.exercise ? ' tcw-try' : ''}`}>{b.text}</Tag>
           case 'md': return <Md key={i} text={b.text} />
+          case 'cards': return <ul key={i} className="tcw-cards">{b.items.map((t, j) => <li key={j}><Md text={t} /></li>)}</ul>
           case 'figure': return <FigureView key={i} f={b.figure} id={`${prefix}figure-${b.figure.n}`} />
           case 'answer': return <AnswerPanel key={i} a={b.answer} id={`${prefix}answer-${b.answer.exercise.toLowerCase()}`} open={openAnswers} />
         }
@@ -164,6 +188,19 @@ export function Blocks({ blocks, prefix = '', openAnswers = false, level = 2 }: 
     </>
   )
 }
+
+/** Deep-linkable local contents for a chapter, placed near the top of the page (also visible without the sidebar). */
+export function LocalContents({ label, items, after }: { label: string; items: { id: string; title: string }[]; after?: React.ReactNode }) {
+  const hid = `${slugifyLabel(label)}-h`
+  return (
+    <nav className="tcw-local" aria-labelledby={hid}>
+      <p id={hid} className="tcw-local__title">{label}</p>
+      <ol>{items.map(x => <li key={x.id}><a href={`#${x.id}`}>{x.title}</a></li>)}</ol>
+      {after && <p className="tcw-local__after">{after}</p>}
+    </nav>
+  )
+}
+const slugifyLabel = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 
 export const onPageOf = (blocks: Block[], prefix = ''): OnPage[] =>
   blocks.flatMap(b => (b.kind === 'heading' ? [{ id: prefix + b.id, label: b.text }] : []))

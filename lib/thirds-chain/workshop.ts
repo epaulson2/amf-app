@@ -1,6 +1,7 @@
 // AMF Thirds-Chain Workshop — a supplementary harmonic navigation companion (not a course or AMF subsystem).
 // The canonical text is the vendored README.md (AMF 04-curriculum/thirds-chain-workshop, exact commit in
-// PROVENANCE.json). It is parsed at build time into an overview, ten teaching sections and three reference pages;
+// PROVENANCE.json). It is parsed at build time into an introductory overview chapter, ten teaching sections and
+// three reference pages;
 // nothing is rewritten except link targets (mapped to site routes, or marked as unpublished private records) and
 // the per-exercise answer panels, which repeat the matching row of the source's own answer key.
 import fs from 'fs'
@@ -20,11 +21,28 @@ export type Figure = { n: number; file: string; src: string; alt: string; title:
 export type Answer = { exercise: string; theory: string; musical: string; note?: string }
 export type Block =
   | { kind: 'md'; text: string }
+  | { kind: 'cards'; items: string[] }
   | { kind: 'heading'; id: string; text: string; exercise?: string }
   | { kind: 'figure'; figure: Figure }
   | { kind: 'answer'; answer: Answer }
 export type Section = { n: number; slug: string; href: string; title: string; question: string; blocks: Block[]; exercise?: string }
 export type Page = { slug: string; href: string; title: string; blocks: Block[] }
+/** The unnumbered introductory chapter: what the model is, how it works, why it works, benefits, AMF fit, learning. */
+export type Chapter = { title: string; blocks: Block[]; subsections: { id: string; title: string }[] }
+
+const OVERVIEW_TITLE = 'Overview — Understanding the Thirds-Chain Model'
+/** Short, stable anchors for the overview's nine subsections (deep links); the build fails if the source changes. */
+const OVERVIEW_IDS: Record<string, string> = {
+  'The idea: a common language for harmony': 'the-idea',
+  'The foundations: notes, distances and roles': 'foundations',
+  'How the mechanism generates a chord': 'mechanism',
+  'The conceptual breakthrough: chords and scales are different readings of one chain': 'one-chain-many-readings',
+  'Why it works mathematically — and why the scale families are related': 'why-it-works',
+  'What the system makes easier': 'benefits',
+  "A musician's example: from an idea to a musical decision": 'musical-example',
+  'How this fits into the broader AMF framework': 'amf-framework',
+  'How to learn this without turning it into a memorization course': 'how-to-learn',
+}
 
 type Manifest = { figures: { file: string; title: string; alt: string; width: number; height: number; sha256: string }[] }
 
@@ -52,7 +70,7 @@ export function mapLink(href: string): LinkTarget {
   return t
 }
 
-let cache: { intro: string; tagline: string; sections: Section[]; pages: Page[]; figures: Figure[]; answers: Answer[]; verification: string } | null = null
+let cache: { intro: string; tagline: string; overview: Chapter; sections: Section[]; pages: Page[]; figures: Figure[]; answers: Answer[]; verification: string } | null = null
 
 function load() {
   if (cache) return cache
@@ -87,7 +105,7 @@ function load() {
   answers[8].note = e9note[0]
 
   const figures: Figure[] = []
-  const toBlocks = (body: string, idPrefix: string, withAnswers: boolean): { blocks: Block[]; exercise?: string } => {
+  const toBlocks = (body: string, idPrefix: string, withAnswers: boolean, ids: Record<string, string> = {}): { blocks: Block[]; exercise?: string } => {
     const blocks: Block[] = []
     const used = new Set<string>()
     let exercise: string | undefined
@@ -101,7 +119,7 @@ function load() {
       const h = /^### (.+)$/.exec(p)
       if (h) {
         flush()
-        let id = idPrefix + slugify(h[1]); while (used.has(id)) id += '-x'; used.add(id)
+        let id = idPrefix + (ids[h[1]] ?? slugify(h[1])); while (used.has(id)) id += '-x'; used.add(id)
         const ex = /Try it — (E\d)/.exec(h[1])?.[1]
         if (ex) { exercise = ex; pendingAnswer = withAnswers ? answers.find(a => a.exercise === ex) : undefined }
         blocks.push({ kind: 'heading', id, text: h[1], exercise: ex })
@@ -120,6 +138,13 @@ function load() {
         i++
         continue
       }
+      // A run of numbered bold-lead paragraphs ("**1. Title.** text") is a list of distinct points: render as cards.
+      if (/^\*\*\d+\. /.test(p)) {
+        flush()
+        const last = blocks[blocks.length - 1]
+        if (last?.kind === 'cards') last.items.push(p); else blocks.push({ kind: 'cards', items: [p] })
+        continue
+      }
       run.push(p)
       // The exercise's own "Check" paragraph closes its prerequisites; the answer panel follows it, never before.
       if (pendingAnswer && /^\*\*Check:\*\*/.test(p)) { flush(); blocks.push({ kind: 'answer', answer: pendingAnswer }); pendingAnswer = undefined }
@@ -128,6 +153,15 @@ function load() {
     if (pendingAnswer) throw new Error(`Thirds-Chain Workshop: ${pendingAnswer.exercise} has no Check paragraph`)
     return { blocks, exercise }
   }
+
+  // The introductory chapter comes first in reading order, so Figure 0 is parsed before the numbered sections.
+  const ovChunk = chunks.find(c => c.title === OVERVIEW_TITLE)
+  if (!ovChunk) throw new Error('Thirds-Chain Workshop: missing overview chapter')
+  const ovBlocks = toBlocks(ovChunk.body, '', false, OVERVIEW_IDS).blocks
+  const subsections = ovBlocks.flatMap(b => (b.kind === 'heading' ? [{ id: b.id, title: b.text }] : []))
+  if (subsections.length !== 9 || subsections.some(x => !Object.values(OVERVIEW_IDS).includes(x.id))) throw new Error('Thirds-Chain Workshop: overview must have its nine known subsections')
+  if (ovBlocks[0]?.kind !== 'heading') throw new Error('Thirds-Chain Workshop: overview text before its first subsection')
+  const overview: Chapter = { title: OVERVIEW_TITLE, blocks: ovBlocks, subsections }
 
   const sections: Section[] = []
   for (const c of chunks) {
@@ -157,14 +191,15 @@ function load() {
     backPage('reference', 'Compact reference and practical evaluation', ['Compact reference', 'Practical evaluation']),
     backPage('provenance', 'Provenance and boundaries', ['Provenance and boundaries']),
   ]
-  const known = new Set(['Exercise answer and listening key', 'Compact reference', 'Practical evaluation', 'Provenance and boundaries'])
+  const known = new Set([OVERVIEW_TITLE, 'Exercise answer and listening key', 'Compact reference', 'Practical evaluation', 'Provenance and boundaries'])
   const stray = chunks.filter(c => !/^\d+ · /.test(c.title) && !known.has(c.title))
   if (stray.length) throw new Error(`Thirds-Chain Workshop: unplaced source sections ${stray.map(s => s.title).join(', ')}`)
-  if (figures.length !== 13 || new Set(figures.map(f => f.file)).size !== 13) throw new Error(`Thirds-Chain Workshop: expected 13 distinct figures, got ${figures.length}`)
+  if (figures.length !== manifest.figures.length || new Set(figures.map(f => f.file)).size !== figures.length || figures.some((f, i) => f.n !== i))
+    throw new Error(`Thirds-Chain Workshop: expected figures 0–${manifest.figures.length - 1} in order, each once, got ${figures.map(f => f.n)}`)
 
   // Verification record: render its body (the H1 is replaced by the page heading).
   const verification = read('VERIFICATION.md').replace(/^# .+\n+/, '').trim()
-  cache = { intro, tagline, sections, pages, figures, answers, verification }
+  cache = { intro, tagline, overview, sections, pages, figures, answers, verification }
   return cache
 }
 
@@ -177,9 +212,9 @@ export const pageBySlug = (slug: string) => load().pages.find(p => p.slug === sl
 export function routes(): { path: string; title: string; description: string }[] {
   const w = load()
   return [
-    { path: BASE, title: NAME, description: 'A supplementary AMF harmonic navigation companion: build and hear tertian harmony from two interval operations, with diagrams, exercises and a practice lab.' },
+    { path: BASE, title: NAME, description: 'A supplementary AMF harmonic navigation companion and mini textbook: what the thirds-chain model is, how and why it works, what it makes easier, and ten illustrated sections with exercises and a practice lab.' },
     ...w.sections.map(s => ({ path: s.href, title: `${s.n} · ${s.title}`, description: s.question || 'Locate, play and integrate the model: keyboard and guitar laboratories and a flexible practice loop.' })),
     ...w.pages.map(p => ({ path: p.href, title: p.title, description: `${p.title} for the AMF Thirds-Chain Workshop.` })),
-    { path: `${BASE}/read-all`, title: 'Complete workshop on one page', description: 'All ten sections of the AMF Thirds-Chain Workshop with every answer panel open, for reading straight through or printing.' },
+    { path: `${BASE}/read-all`, title: 'Complete workshop on one page', description: 'The overview chapter and all ten sections of the AMF Thirds-Chain Workshop with every answer panel open, for reading straight through or printing.' },
   ]
 }
