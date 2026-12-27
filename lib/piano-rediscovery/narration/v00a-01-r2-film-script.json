@@ -1,0 +1,71 @@
+{
+ "film": "PR-01-V00A-01 revision 02 full review film",
+ "source": "AMF cc06cbb596c66b95021bb9ae223f06c599f2cf0c PR-01-V00A-01-REVISION-02-SCRIPT-AND-VISUAL-LOCK.md, verbatim",
+ "approved_reference": "app 117dfabbbc5a287472198245ea3e57e09d24cec6 (R2 pacing proof, owner approved)",
+ "lines": [
+  {
+   "id": "r2-s1",
+   "scene": 1,
+   "text": "Welcome to Piano Rediscovery. If you've spent years learning to play music as it is written, you already have a wonderful foundation. Over the next three months, we'll build on that experience and discover how to make music a little more your own.",
+   "status": "reuse: approved proof clip",
+   "chars": 247,
+   "est_credits": 0
+  },
+  {
+   "id": "r2-s2a",
+   "scene": 2,
+   "text": "Our musical companion will be the first movement of Beethoven's Moonlight Sonata. We'll learn to create atmosphere, develop more independence between our hands, and explore how changing the harmony can give a familiar melody a different colour.",
+   "status": "new",
+   "chars": 244,
+   "est_credits": 107
+  },
+  {
+   "id": "r2-s2b",
+   "scene": 2,
+   "text": "Most excitingly, we'll learn how to leave a written passage, explore a new idea, and find our way back. Let me show you what that means.",
+   "status": "reuse: approved proof clip",
+   "chars": 136,
+   "est_credits": 0
+  },
+  {
+   "id": "r2-s4",
+   "scene": 4,
+   "text": "The first and last measures you heard are Beethoven's. The small idea between them is our own. You don't need to invent an entire composition. We'll begin with something much simpler: one low note, played steadily. Listen for the sense that another note is about to arrive.",
+   "status": "new",
+   "chars": 273,
+   "est_credits": 120
+  },
+  {
+   "id": "r2-s6",
+   "scene": 6,
+   "text": "That steady beat is our reference. Now we'll let the left hand travel a little. The notes change, but the underlying beat stays the same. See whether you can sense that same dependable motion.",
+   "status": "new",
+   "chars": 192,
+   "est_credits": 85
+  },
+  {
+   "id": "r2-s8",
+   "scene": 8,
+   "text": "This is a musical anchor: something familiar that helps us recognize where we are. When the left hand has a dependable job, the right hand is free to make just one small choice. Let's hear how much difference one upper note can make.",
+   "status": "new",
+   "chars": 233,
+   "est_credits": 103
+  },
+  {
+   "id": "r2-s10",
+   "scene": 10,
+   "text": "Perhaps one note sounded more settled to you, and the other seemed to add a little colour. There's no particular feeling you were supposed to hear. The important thing is that you can choose and listen. One hand keeps a simple activity while another voice has freedom of its own. If that pattern distracts you, use the repeated low note instead.",
+   "status": "new",
+   "chars": 345,
+   "est_credits": 152
+  },
+  {
+   "id": "r2-s11",
+   "scene": 11,
+   "text": "Reading music and creating music are not rivals. The music you already know can become your starting point. In our next film, we'll build a little musical sentence, explore beyond it, and practise finding our way home. This is how we'll grow, one choice at a time.",
+   "status": "new",
+   "chars": 264,
+   "est_credits": 116
+  }
+ ]
+}
