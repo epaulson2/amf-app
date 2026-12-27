@@ -18,12 +18,14 @@ export type TimedNote = { pitch: number; t: number; dur: number; hand: 'rh' | 'l
 type AudioCmd = { cmd: string; pitch?: number; start?: number; duration?: number }
 type Tune = { setUpAudio: (o?: object) => { tracks: AudioCmd[][] }; warnings?: string[]; getBarLength?: () => number }
 
-/** Sounding notes of a parsed abcjs tune (voice 1 = right hand, voice 2 = left hand, as in every manifest score). */
-export function notesOf(tune: Tune): WholeNote[] {
+/** Sounding notes of a parsed abcjs tune. Voices are assigned to hands in declaration order: by default voice 1 =
+ * right hand and voice 2 = left hand (Lesson 1); three-voice scores pass e.g. ['rh', 'rh', 'lh'] (upper voice and
+ * triplet figure in the right hand). */
+export function notesOf(tune: Tune, hands: ('rh' | 'lh')[] = ['rh', 'lh']): WholeNote[] {
   const tracks = tune.setUpAudio().tracks
-  if (tracks.length !== 2) throw new Error(`Piano Rediscovery: expected 2 voices, got ${tracks.length}`)
+  if (tracks.length !== hands.length) throw new Error(`Piano Rediscovery: expected ${hands.length} voices, got ${tracks.length}`)
   return tracks.flatMap((tr, i) => tr.filter(c => c.cmd === 'note').map(c => ({
-    pitch: c.pitch!, start: c.start!, duration: c.duration!, hand: (i === 0 ? 'rh' : 'lh') as 'rh' | 'lh',
+    pitch: c.pitch!, start: c.start!, duration: c.duration!, hand: hands[i],
   }))).sort((a, b) => a.start - b.start || a.pitch - b.pitch)
 }
 
@@ -115,13 +117,14 @@ export function timedItems(v: Visual, meter: string, bars: number): TimedItem[] 
     const start = (e.milliseconds / e.millisecondsPerMeasure) * L
     e.startCharArray.forEach((sc, i) => at.set(sc, { start, els: (e.elements[i] ?? []) as Element[] }))
   }
-  const voices: { startChar: number; rest: boolean }[][] = []
+  // One sequence per (staff, voice) pair: two voices may share a staff (upper voice + triplet figure).
+  const voices = new Map<string, { startChar: number; rest: boolean }[]>()
   for (const line of v.lines) (line.staff ?? []).forEach((st, si) => st.voices.forEach((vv, vi) => {
-    const k = si + vi
-    voices[k] = (voices[k] ?? []).concat(vv.filter(x => x.el_type === 'note').map(x => ({ startChar: x.startChar, rest: !!x.rest })))
+    const k = `${si}:${vi}`
+    voices.set(k, (voices.get(k) ?? []).concat(vv.filter(x => x.el_type === 'note').map(x => ({ startChar: x.startChar, rest: !!x.rest }))))
   }))
   const out: TimedItem[] = []
-  for (const voice of voices) {
+  for (const voice of voices.values()) {
     const seq = (voice ?? []).filter(x => at.has(x.startChar)).map(x => ({ ...at.get(x.startChar)!, rest: x.rest }))
     seq.sort((a, b) => a.start - b.start)
     seq.forEach((x, i) => out.push({ start: x.start, end: i + 1 < seq.length ? seq[i + 1].start : bars * L, els: x.els, rest: x.rest }))

@@ -1,0 +1,149 @@
+{
+ "scope": "Piano Rediscovery Track 01, Month 1: Program Introduction, Program Overview, Chapters 1-2 (Sprints 01-02, Weeks 1-4), Lessons 1-4",
+ "upstream_repo": "epaulson2/AMF (private)",
+ "upstream_branch": "docs/piano-rediscovery-master-plan-2026-12-26",
+ "upstream_commit": "dd5e236e57358faf01b8e1a382e5e255d2542d7f",
+ "approved_manuscripts_commit": "a99c558433eea7a24a3a4a35abd607c5657a90e6",
+ "corrected_curriculum_commit": "ec30a9aed1d7bbfa1e021e7c666c9dfb36a08f28",
+ "not_vendored": [
+  "master-learning-track-plan.md (private planning record)",
+  "moonlight-sonata-passage-map.md (private analysis record)",
+  "track-01/audit/* (internal audit records)",
+  "sprints 03-06 (forthcoming; not published)"
+ ],
+ "files": [
+  {
+   "source": "04-curriculum/piano-rediscovery/track-01/PROGRAM-INTRODUCTION.md",
+   "app_path": "lib/piano-rediscovery/source/track-01/PROGRAM-INTRODUCTION.md",
+   "git_blob": "05b5dbce716a6117302e2e546d99068aeaeb1fb9",
+   "sha256": "d58f9d531c1c2f6ddfb31b8dd3c894ad3d8173d8ed0d69b5c2be9bfdcd87d337",
+   "bytes": 20291
+  },
+  {
+   "source": "04-curriculum/piano-rediscovery/track-01/PROGRAM-OVERVIEW.md",
+   "app_path": "lib/piano-rediscovery/source/track-01/PROGRAM-OVERVIEW.md",
+   "git_blob": "d977d937448fa5c4d856a3c2a2dbd8eb14a87490",
+   "sha256": "d90e614b95895444acca019ae19bfde10bc215a2e04cd3d3f37276f131179f18",
+   "bytes": 29524
+  },
+  {
+   "source": "04-curriculum/piano-rediscovery/track-01/sprint-01/CHAPTER.md",
+   "app_path": "lib/piano-rediscovery/source/track-01/sprint-01/CHAPTER.md",
+   "git_blob": "a8f9915055b91179d1aa2a5a1cc0620844f8fd67",
+   "sha256": "a2fc8e4f5a0eea8ca65d3ff0f523f7b4fc5d04b2ec778db5bb0f3fd1935d40a7",
+   "bytes": 25323
+  },
+  {
+   "source": "04-curriculum/piano-rediscovery/track-01/sprint-01/overview.md",
+   "app_path": "lib/piano-rediscovery/source/track-01/sprint-01/overview.md",
+   "git_blob": "911cbe66555fbdd5f0d349092393d5235fba541b",
+   "sha256": "4255c53ba69ab84ace50dc29c03b01742fb54cd44f8e889455642fc10c8bb546",
+   "bytes": 3132
+  },
+  {
+   "source": "04-curriculum/piano-rediscovery/track-01/sprint-02/CHAPTER.md",
+   "app_path": "lib/piano-rediscovery/source/track-01/sprint-02/CHAPTER.md",
+   "git_blob": "744f131fcf48ff1bb29e5d74b121cb41c6275edc",
+   "sha256": "994df5aa5fa04637dcfe24eaae3d28c7770db59221ce33b5e0b6eaecfba1d113",
+   "bytes": 28954
+  },
+  {
+   "source": "04-curriculum/piano-rediscovery/track-01/sprint-02/overview.md",
+   "app_path": "lib/piano-rediscovery/source/track-01/sprint-02/overview.md",
+   "git_blob": "18a325e08959149995739206bb705a1e320d4c58",
+   "sha256": "a36aeed837a5f75e297fef2e0e3847f10d922d62188c62bb6aee8db2875b9ea1",
+   "bytes": 3222
+  },
+  {
+   "source": "04-curriculum/piano-rediscovery/track-01/sprint-01/lesson-01/lesson.md",
+   "app_path": "lib/piano-rediscovery/source/track-01/sprint-01/lesson-01/lesson.md",
+   "git_blob": "2b987048910fa4c12566fac54b4053f7fc049d17",
+   "sha256": "af9ddc5dfd2d31b6a85a4065000aae124d4a1aa28b8024527de47439d6796e38",
+   "bytes": 14613
+  },
+  {
+   "source": "04-curriculum/piano-rediscovery/track-01/sprint-01/lesson-01/practice.md",
+   "app_path": "lib/piano-rediscovery/source/track-01/sprint-01/lesson-01/practice.md",
+   "git_blob": "2030fbd3009b5085d3cf5620a0958673f70d678a",
+   "sha256": "16f55dd1c7bda78b3a721a87f5d20a4fe55f9bbd3eba98c0753cc0c7c7a78d04",
+   "bytes": 3575
+  },
+  {
+   "source": "04-curriculum/piano-rediscovery/track-01/sprint-01/lesson-01/score-manifest.json",
+   "app_path": "lib/piano-rediscovery/source/track-01/sprint-01/lesson-01/score-manifest.json",
+   "git_blob": "76f00eac971e963e9e6f9347eefb01d9145cdf9c",
+   "sha256": "7c3a55216b7c62f9f74e84f236d863c4469cb6e401a2db58847ceac3f80bf8a3",
+   "bytes": 15509
+  },
+  {
+   "source": "04-curriculum/piano-rediscovery/track-01/sprint-01/lesson-02/lesson.md",
+   "app_path": "lib/piano-rediscovery/source/track-01/sprint-01/lesson-02/lesson.md",
+   "git_blob": "374c8bfe1f72f72125b605477b30a503f58531f7",
+   "sha256": "b7010c73835b44f7bbda54ccf62b8dc816d15e035b8202448925b2b852bab4dc",
+   "bytes": 13856
+  },
+  {
+   "source": "04-curriculum/piano-rediscovery/track-01/sprint-01/lesson-02/practice.md",
+   "app_path": "lib/piano-rediscovery/source/track-01/sprint-01/lesson-02/practice.md",
+   "git_blob": "149b0eda4de69261b1c957bda34dde93b87e0aaf",
+   "sha256": "b0ee1631c26ecbf4d4057df9225bf5d111d3856bb52eee22dd47ba3d5ef61c5e",
+   "bytes": 3640
+  },
+  {
+   "source": "04-curriculum/piano-rediscovery/track-01/sprint-01/lesson-02/score-manifest.json",
+   "app_path": "lib/piano-rediscovery/source/track-01/sprint-01/lesson-02/score-manifest.json",
+   "git_blob": "02d8c3790b9d6f1c3a525b1f820e98585742faf1",
+   "sha256": "a24e242950118662e7798dda62ca64cf8ab6e91dd0bc86269140ae6011bb50f4",
+   "bytes": 9599
+  },
+  {
+   "source": "04-curriculum/piano-rediscovery/track-01/sprint-02/lesson-03/lesson.md",
+   "app_path": "lib/piano-rediscovery/source/track-01/sprint-02/lesson-03/lesson.md",
+   "git_blob": "8628be5b9373083a6ab14bc930f6c938b514b878",
+   "sha256": "467bc52700d333f7c9ced48aeabd661e866b66f4cd3ef7a63f9605a5931f224d",
+   "bytes": 10837
+  },
+  {
+   "source": "04-curriculum/piano-rediscovery/track-01/sprint-02/lesson-03/practice.md",
+   "app_path": "lib/piano-rediscovery/source/track-01/sprint-02/lesson-03/practice.md",
+   "git_blob": "65fe3adaca3ddaaa96d8a7afaad440078c319e8d",
+   "sha256": "175e103242f31435ff8ba0e386ce888b37c4f508ba3b639fe1dd9eebf7954b41",
+   "bytes": 2324
+  },
+  {
+   "source": "04-curriculum/piano-rediscovery/track-01/sprint-02/lesson-03/score-manifest.json",
+   "app_path": "lib/piano-rediscovery/source/track-01/sprint-02/lesson-03/score-manifest.json",
+   "git_blob": "d17a9189f8386f62ef388d133ed34345f80f07f9",
+   "sha256": "7e2e0d2e2889c7861068f53fda8c9dc7f53a2d2155ef9dd6a6e93ba992ff8d24",
+   "bytes": 7638
+  },
+  {
+   "source": "04-curriculum/piano-rediscovery/track-01/sprint-02/lesson-04/lesson.md",
+   "app_path": "lib/piano-rediscovery/source/track-01/sprint-02/lesson-04/lesson.md",
+   "git_blob": "342b1878de2cccc9136b51044cbf87a36ae5baa1",
+   "sha256": "ab7e447e6563eb46ede679f992aba4693f7bd64182c6f7e7f327218db475fca7",
+   "bytes": 12126
+  },
+  {
+   "source": "04-curriculum/piano-rediscovery/track-01/sprint-02/lesson-04/practice.md",
+   "app_path": "lib/piano-rediscovery/source/track-01/sprint-02/lesson-04/practice.md",
+   "git_blob": "1aaafab8667dc398d2be182d05d1e92b383703fb",
+   "sha256": "6571c6acf2952d61a4a1de74aca528634994a037ea3f53b239b7e4d682c5b64c",
+   "bytes": 3189
+  },
+  {
+   "source": "04-curriculum/piano-rediscovery/track-01/sprint-02/lesson-04/score-manifest.json",
+   "app_path": "lib/piano-rediscovery/source/track-01/sprint-02/lesson-04/score-manifest.json",
+   "git_blob": "8436524c7d3df52b285f21cbfb9a9725cfa98864",
+   "sha256": "04723cb7bcc9c5fbcb236d322a04af04ab5e8a9177495b87f7af40f863b1ab4a",
+   "bytes": 12910
+  },
+  {
+   "source": "04-curriculum/piano-rediscovery/track-01/sources/cappi-1802-transcription.json",
+   "app_path": "lib/piano-rediscovery/source/track-01/sources/cappi-1802-transcription.json",
+   "git_blob": "879a6cd3a152e952d8a208ebdded3f92b90bba87",
+   "sha256": "dc2daae4031595a69ff49b8f9e8590f17e116c980a2915ce467aaa8adcf140fc",
+   "bytes": 4683
+  }
+ ]
+}

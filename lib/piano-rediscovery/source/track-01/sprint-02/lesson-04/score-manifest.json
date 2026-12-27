@@ -1,0 +1,380 @@
+{
+  "version": "1.0",
+  "lesson_id": "PR-01-L04",
+  "track": "piano-rediscovery",
+  "sprint": "S02",
+  "week": "W04",
+  "format": "compact-expected-v1",
+  "units": "see PR-01-L02 score-manifest.json (compact-expected-v1)",
+  "scores": [
+    {
+      "id": "E01",
+      "title": "The arrival palette: E, G-sharp, B",
+      "role": "original-study",
+      "source": "original",
+      "meter": "4/4",
+      "key": "E major",
+      "tempo_quarter_bpm": 60,
+      "labels": [
+        "Up through the chord",
+        "Down again"
+      ],
+      "description": "Over a held E3, the right hand climbs E4-G#4-B4 and comes back down: the three chord tones of E major, the palette for this week's answers.",
+      "abc": "X:1\nT:The arrival palette\nM:4/4\nL:1/4\nQ:1/4=60\n%%score { RH LH }\nV:RH clef=treble\nV:LH clef=bass\nK:E\n[V:RH] E G B2 | B2 G E |]\n[V:LH] E,4 | E,4 |]\n",
+      "expected": {
+        "rh": [
+          "E4/q G#4/q B4/h",
+          "B4/h G#4/q E4/q"
+        ],
+        "lh": [
+          "E3/w",
+          "E3/w"
+        ]
+      },
+      "harmony": [
+        "E",
+        "E"
+      ],
+      "bass_check": true
+    },
+    {
+      "id": "E02",
+      "title": "Major to minor: one note changes",
+      "role": "original-study",
+      "source": "original",
+      "meter": "4/4",
+      "key": "E major",
+      "tempo_quarter_bpm": 60,
+      "labels": [
+        "E major (G-sharp)",
+        "E minor (G natural)"
+      ],
+      "description": "The same two notes over the same bass, except that G-sharp becomes G natural: E major becomes E minor.",
+      "abc": "X:2\nT:Major to minor\nM:4/4\nL:1/4\nQ:1/4=60\n%%score { RH LH }\nV:RH clef=treble\nV:LH clef=bass\nK:E\n[V:RH] E2 G2 | E2 =G2 |]\n[V:LH] E,4 | E,4 |]\n",
+      "expected": {
+        "rh": [
+          "E4/h G#4/h",
+          "E4/h G4/h"
+        ],
+        "lh": [
+          "E3/w",
+          "E3/w"
+        ]
+      },
+      "harmony": [
+        "E",
+        "Em"
+      ],
+      "bass_check": true
+    },
+    {
+      "id": "E03",
+      "title": "Arrival, answers, and the new colour",
+      "role": "model",
+      "source": "original",
+      "meter": "4/4",
+      "key": "E major",
+      "tempo_quarter_bpm": 60,
+      "labels": [
+        "Home: arrival (written)",
+        "Explore: answer 1 (example)",
+        "Return: arrival",
+        "Explore: answer 2, with silence (example)",
+        "Onward: the new colour (written)"
+      ],
+      "description": "An original model of this week's route: an E-major arrival (G#4 held), an answer (B4-G#4-E4), the arrival again, a second answer that is one note and silence (E5, then rests), and the onward move to E minor (G natural). The bass holds E3 throughout.",
+      "abc": "X:3\nT:Arrival, answers, and the new colour\nM:4/4\nL:1/4\nQ:1/4=60\n%%score { RH LH }\nV:RH clef=treble\nV:LH clef=bass\nK:E\n[V:RH] G4 | B G E2 | G4 | e z z2 | =G4 |]\n[V:LH] E,4 | E,4 | E,4 | E,4 | E,4 |]\n",
+      "expected": {
+        "rh": [
+          "G#4/w",
+          "B4/q G#4/q E4/h",
+          "G#4/w",
+          "E5/q z/q z/h",
+          "G4/w"
+        ],
+        "lh": [
+          "E3/w",
+          "E3/w",
+          "E3/w",
+          "E3/w",
+          "E3/w"
+        ]
+      },
+      "harmony": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "Em"
+      ],
+      "bass_check": true,
+      "return_cue": "Local: the arrival bar (G-sharp over E). Onward: the bar where G-sharp becomes G natural (in the sonata, m. 10 downbeat)."
+    },
+    {
+      "id": "E04",
+      "title": "Your answers after the arrival (write-in)",
+      "role": "choice-template",
+      "source": "original",
+      "meter": "4/4",
+      "key": "E major",
+      "tempo_quarter_bpm": 60,
+      "labels": [
+        "Home: arrival",
+        "Your answer 1",
+        "Return: arrival",
+        "Your answer 2",
+        "Onward: the new colour"
+      ],
+      "description": "E03 with both answers left empty: choose from E, G-sharp and B (any register that is comfortable), a repeated note, or a rest.",
+      "abc": "X:4\nT:Your answers after the arrival\nM:4/4\nL:1/4\nQ:1/4=60\n%%score { RH LH }\nV:RH clef=treble\nV:LH clef=bass\nK:E\n[V:RH] G4 | x4 | G4 | x4 | =G4 |]\n[V:LH] E,4 | E,4 | E,4 | E,4 | E,4 |]\n",
+      "expected": {
+        "rh": [
+          "G#4/w",
+          "z/w",
+          "G#4/w",
+          "z/w",
+          "G4/w"
+        ],
+        "lh": [
+          "E3/w",
+          "E3/w",
+          "E3/w",
+          "E3/w",
+          "E3/w"
+        ]
+      },
+      "harmony": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "Em"
+      ],
+      "bass_check": true
+    },
+    {
+      "id": "E05",
+      "title": "Common tones: E major and C-sharp minor",
+      "role": "original-study",
+      "source": "original",
+      "meter": "4/4",
+      "key": "E major",
+      "tempo_quarter_bpm": 60,
+      "labels": [
+        "E major (the arrival key)",
+        "C-sharp minor (the home key)",
+        "E major again"
+      ],
+      "description": "The right hand holds E4 and G#4 throughout; only the bass moves (E3, C#3, E3). The shared notes make the change of key smooth: the route back from the arrival to the start of the melody.",
+      "abc": "X:5\nT:Common tones\nM:4/4\nL:1/4\nQ:1/4=60\n%%score { RH LH }\nV:RH clef=treble\nV:LH clef=bass\nK:E\n[V:RH] [EG]4 | [EG]4 | [EG]4 |]\n[V:LH] E,4 | C,4 | E,4 |]\n",
+      "expected": {
+        "rh": [
+          "E4+G#4/w",
+          "E4+G#4/w",
+          "E4+G#4/w"
+        ],
+        "lh": [
+          "E3/w",
+          "C#3/w",
+          "E3/w"
+        ]
+      },
+      "harmony": [
+        "E",
+        "C#m",
+        "E"
+      ],
+      "bass_check": true
+    },
+    {
+      "id": "E06",
+      "title": "Measure 9, your answer, measure 10 (worked Home -> Explore -> Return)",
+      "role": "insert",
+      "source": "PD first edition Gio. Cappi 1802 plate 879 (Vienna), facsimile Wikimedia Commons (public domain), mm. 9-10 as printed, with an original inserted answer between them",
+      "pd_measures": [
+        "m9",
+        "m10"
+      ],
+      "pd_bars": {
+        "1": "m9",
+        "3": "m10"
+      },
+      "stretch": true,
+      "meter": "2/2",
+      "key": "C-sharp minor signature (E major / E minor)",
+      "tempo_quarter_bpm": 60,
+      "labels": [
+        "Home: m. 9 as printed (E-major arrival)",
+        "Explore: an inserted answer (example: G#, then E, then a rest)",
+        "Return onward: m. 10 as printed (G natural)"
+      ],
+      "description": "Beethoven's m. 9 and m. 10 transcribed from the 1802 first edition (upper voice, triplet figure, bass octave; layout modernised), with one original inserted answer bar over the same E octave. The answer ends with a one-pulse rest so both hands can prepare m. 10.",
+      "abc": "X:6\nT:Measure 9, an answer, measure 10\nM:2/2\nL:1/8\nQ:1/4=60\n%%score { (RH RH2) LH }\nV:RH clef=treble\nV:RH2 clef=treble\nV:LH clef=bass\nK:C#m\n[V:RH] E2 z2 x4 | G4 E2 z2 | z4 z2 =G3/2G/2 |]\n[V:RH2] (3G,B,E (3G,B,E (3G,B,E (3G,B,E | x8 | (3=G,B,E (3G,B,E (3G,B,E (3G,B,E |]\n[V:LH] [E,,E,]8 | [E,,E,]8 | [E,,E,]8 |]\n",
+      "expected": {
+        "rh": [
+          "E4/q z/q z/h",
+          "G#4/h E4/q z/q",
+          "z/h z/q G4/e. G4/s"
+        ],
+        "rh2": [
+          "G#3/t B3/t E4/t G#3/t B3/t E4/t G#3/t B3/t E4/t G#3/t B3/t E4/t",
+          "z/w",
+          "G3/t B3/t E4/t G3/t B3/t E4/t G3/t B3/t E4/t G3/t B3/t E4/t"
+        ],
+        "lh": [
+          "E2+E3/w",
+          "E2+E3/w",
+          "E2+E3/w"
+        ]
+      },
+      "harmony": [
+        "E",
+        "E",
+        "Em"
+      ],
+      "bass_check": true,
+      "return_cue": "After your answer, m. 10 beat 1: G natural in the triplets, bass E octave unchanged."
+    },
+    {
+      "id": "E07",
+      "title": "Measure 9, YOUR answer, measure 10 (write-in)",
+      "role": "choice-template",
+      "source": "PD first edition Gio. Cappi 1802 plate 879 (Vienna), facsimile Wikimedia Commons (public domain), mm. 9-10 as printed, with an empty inserted bar",
+      "pd_measures": [
+        "m9",
+        "m10"
+      ],
+      "pd_bars": {
+        "1": "m9",
+        "3": "m10"
+      },
+      "stretch": true,
+      "meter": "2/2",
+      "key": "C-sharp minor signature (E major / E minor)",
+      "tempo_quarter_bpm": 60,
+      "labels": [
+        "Home: m. 9 as printed",
+        "Explore: write your answer on pulses 1-3 (E, G#, B or rest); pulse 4 rest (prepare m. 10)",
+        "Return onward: m. 10 as printed"
+      ],
+      "description": "E06 with pulses 1-3 of the inserted right-hand bar left empty; pulse 4 is a printed quarter rest that prepares m. 10 (bass E octave printed).",
+      "abc": "X:7\nT:Measure 9, your answer, measure 10\nM:2/2\nL:1/8\nQ:1/4=60\n%%score { (RH RH2) LH }\nV:RH clef=treble\nV:RH2 clef=treble\nV:LH clef=bass\nK:C#m\n[V:RH] E2 z2 x4 | x6 z2 | z4 z2 =G3/2G/2 |]\n[V:RH2] (3G,B,E (3G,B,E (3G,B,E (3G,B,E | x8 | (3=G,B,E (3G,B,E (3G,B,E (3G,B,E |]\n[V:LH] [E,,E,]8 | [E,,E,]8 | [E,,E,]8 |]\n",
+      "expected": {
+        "rh": [
+          "E4/q z/q z/h",
+          "z/w",
+          "z/h z/q G4/e. G4/s"
+        ],
+        "rh2": [
+          "G#3/t B3/t E4/t G#3/t B3/t E4/t G#3/t B3/t E4/t G#3/t B3/t E4/t",
+          "z/w",
+          "G3/t B3/t E4/t G3/t B3/t E4/t G3/t B3/t E4/t G3/t B3/t E4/t"
+        ],
+        "lh": [
+          "E2+E3/w",
+          "E2+E3/w",
+          "E2+E3/w"
+        ]
+      },
+      "harmony": [
+        "E",
+        "E",
+        "Em"
+      ],
+      "bass_check": true
+    },
+    {
+      "id": "E08",
+      "title": "Optional two-bar answer (write-in)",
+      "role": "choice-template",
+      "source": "PD first edition Gio. Cappi 1802 plate 879 (Vienna), facsimile Wikimedia Commons (public domain), mm. 9-10 as printed, with two empty inserted bars",
+      "pd_measures": [
+        "m9",
+        "m10"
+      ],
+      "pd_bars": {
+        "1": "m9",
+        "4": "m10"
+      },
+      "stretch": true,
+      "meter": "2/2",
+      "key": "C-sharp minor signature (E major / E minor)",
+      "tempo_quarter_bpm": 60,
+      "labels": [
+        "Home: m. 9 as printed",
+        "Explore, bar A: your answer (decision cue on pulse 4: one more bar, or go on)",
+        "Explore, final bar: pulses 1-3 yours, pulse 4 rest (prepare m. 10)",
+        "Return onward: m. 10 as printed"
+      ],
+      "description": "Duration choice: a second inserted bar may follow the first. The final inserted bar always ends with a pulse of rest so m. 10 arrives on time.",
+      "abc": "X:8\nT:Optional two-bar answer\nM:2/2\nL:1/8\nQ:1/4=60\n%%score { (RH RH2) LH }\nV:RH clef=treble\nV:RH2 clef=treble\nV:LH clef=bass\nK:C#m\n[V:RH] E2 z2 x4 | x8 | x6 z2 | z4 z2 =G3/2G/2 |]\n[V:RH2] (3G,B,E (3G,B,E (3G,B,E (3G,B,E | x8 | x8 | (3=G,B,E (3G,B,E (3G,B,E (3G,B,E |]\n[V:LH] [E,,E,]8 | [E,,E,]8 | [E,,E,]8 | [E,,E,]8 |]\n",
+      "expected": {
+        "rh": [
+          "E4/q z/q z/h",
+          "z/w",
+          "z/w",
+          "z/h z/q G4/e. G4/s"
+        ],
+        "rh2": [
+          "G#3/t B3/t E4/t G#3/t B3/t E4/t G#3/t B3/t E4/t G#3/t B3/t E4/t",
+          "z/w",
+          "z/w",
+          "G3/t B3/t E4/t G3/t B3/t E4/t G3/t B3/t E4/t G3/t B3/t E4/t"
+        ],
+        "lh": [
+          "E2+E3/w",
+          "E2+E3/w",
+          "E2+E3/w",
+          "E2+E3/w"
+        ]
+      },
+      "harmony": [
+        "E",
+        "E",
+        "E",
+        "Em"
+      ],
+      "bass_check": true
+    },
+    {
+      "id": "E09",
+      "title": "Reduction: single bass note instead of the octave",
+      "role": "reduction",
+      "source": "original (AMF reduction of mm. 9-10: bass octave E2/E3 reduced to E3; everything else as printed)",
+      "meter": "2/2",
+      "key": "C-sharp minor signature (E major / E minor)",
+      "tempo_quarter_bpm": 60,
+      "labels": [
+        "Home: m. 9, REDUCED (bass E3 only)",
+        "Explore: the example answer",
+        "Return onward: m. 10, REDUCED (bass E3 only)"
+      ],
+      "description": "A comfortable reduction of E06: the left hand plays only E3 (no octave stretch). Labelled as a reduction; Beethoven's bass is the E octave.",
+      "abc": "X:9\nT:Reduction: mm. 9-10 with a single bass note\nM:2/2\nL:1/8\nQ:1/4=60\n%%score { (RH RH2) LH }\nV:RH clef=treble\nV:RH2 clef=treble\nV:LH clef=bass\nK:C#m\n[V:RH] E2 z2 x4 | G4 E2 z2 | z4 z2 =G3/2G/2 |]\n[V:RH2] (3G,B,E (3G,B,E (3G,B,E (3G,B,E | x8 | (3=G,B,E (3G,B,E (3G,B,E (3G,B,E |]\n[V:LH] E,8 | E,8 | E,8 |]\n",
+      "expected": {
+        "rh": [
+          "E4/q z/q z/h",
+          "G#4/h E4/q z/q",
+          "z/h z/q G4/e. G4/s"
+        ],
+        "rh2": [
+          "G#3/t B3/t E4/t G#3/t B3/t E4/t G#3/t B3/t E4/t G#3/t B3/t E4/t",
+          "z/w",
+          "G3/t B3/t E4/t G3/t B3/t E4/t G3/t B3/t E4/t G3/t B3/t E4/t"
+        ],
+        "lh": [
+          "E3/w",
+          "E3/w",
+          "E3/w"
+        ]
+      },
+      "harmony": [
+        "E",
+        "E",
+        "Em"
+      ],
+      "bass_check": true,
+      "stretch": true
+    }
+  ]
+}

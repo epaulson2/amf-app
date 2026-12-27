@@ -1,0 +1,194 @@
+{
+ "generator": "docs/piano-rediscovery/tools/build_month1_scores.mjs (abcjs 6.6.3)",
+ "scores": {
+  "PR-01-L01-E01": {
+   "file": "/piano-rediscovery/track-01/scores/PR-01-L01-E01.svg",
+   "width": 628,
+   "height": 175,
+   "sha256": "2966a1e4080c40dbe33c3bbb812f2a226e535c8728097be56234c909c94c4f1b",
+   "abc_sha256": "3b41e615c8e206b965979e65377c31ea04756b19fc2a16ba067f55f7d9650724"
+  },
+  "PR-01-L01-E02": {
+   "file": "/piano-rediscovery/track-01/scores/PR-01-L01-E02.svg",
+   "width": 628,
+   "height": 175,
+   "sha256": "4a57554c798e5fb9ce3e6afd8c04e04cb04014ba2dc21dbb9890fb6a165ec6d0",
+   "abc_sha256": "250742b3e3e1302b28b558a9ca929678c3fff40dc4b252e4dc25a6c369b0cff5"
+  },
+  "PR-01-L01-E03": {
+   "file": "/piano-rediscovery/track-01/scores/PR-01-L01-E03.svg",
+   "width": 628,
+   "height": 175,
+   "sha256": "b68b8c36c313a77a34052b2ba2eb2832fd985290c84f9e99df4a6c257e95e4bb",
+   "abc_sha256": "e1491620331c42ea8aed54802c89e783899714231ddbadce97ca2fd2707975f6"
+  },
+  "PR-01-L01-E04": {
+   "file": "/piano-rediscovery/track-01/scores/PR-01-L01-E04.svg",
+   "width": 628,
+   "height": 175,
+   "sha256": "299e093b7fd1578718f8d0652350e1e241ed79df8b1dc44dfa8659a3d1aec000",
+   "abc_sha256": "f0d1c2ff65ccba5207cdc630ed44fc48995edb0d3e38da8582f1b67451aee4df"
+  },
+  "PR-01-L01-E05": {
+   "file": "/piano-rediscovery/track-01/scores/PR-01-L01-E05.svg",
+   "width": 748,
+   "height": 368,
+   "sha256": "77553a716984775e7b29e7802b2cf1863ce3212bbcf6210ff80d7c8eac4ccf26",
+   "abc_sha256": "832fdd09fa8d07b2c5a2beaf99f38282bcf8998c17bfa6b0f43c3bedb896a04c"
+  },
+  "PR-01-L01-REF01": {
+   "file": "/piano-rediscovery/track-01/scores/PR-01-L01-REF01.svg",
+   "width": 628,
+   "height": 220,
+   "sha256": "af1b1f88a052f04ce6cf6e13822f969bcf9ec03a9c00e4b47d05ef78c6241276",
+   "abc_sha256": "9847e254f4d1661d94cebbf5de9c738da50fabdcf28255d0523a2c1666ab1c47"
+  },
+  "PR-01-L02-E01": {
+   "file": "/piano-rediscovery/track-01/scores/PR-01-L02-E01.svg",
+   "width": 628,
+   "height": 191,
+   "sha256": "68da13ac124d320ae52ee86983bb76bd81053265e51cd9efdb5f93b8e8be9b43",
+   "abc_sha256": "399c4a989a1e8083080a0c325ac7479935221eaaf1c0eb575bb178786f4712f9"
+  },
+  "PR-01-L02-E02": {
+   "file": "/piano-rediscovery/track-01/scores/PR-01-L02-E02.svg",
+   "width": 628,
+   "height": 191,
+   "sha256": "843e7fa34fb2eac4833dec9089b3f6a6a4b0a960aa32153df931c3851b3b3f3e",
+   "abc_sha256": "2b4be82c559c17add14800f013488f490d3ff2c7ba571b6ef8361f1406da66eb"
+  },
+  "PR-01-L02-E03": {
+   "file": "/piano-rediscovery/track-01/scores/PR-01-L02-E03.svg",
+   "width": 748,
+   "height": 224,
+   "sha256": "e05165bf7aeacb2ae64887c6a8c40125037611a20bfce4322cd3837723450f9d",
+   "abc_sha256": "6afe58a6bef1b2704502a396ca835f79053aefbbe283e7d2524d9ad8fc565015"
+  },
+  "PR-01-L02-E04": {
+   "file": "/piano-rediscovery/track-01/scores/PR-01-L02-E04.svg",
+   "width": 748,
+   "height": 215,
+   "sha256": "0a49c69905220d9f4e2962dbb79ea662e7dce85cb9cd0a2ddc96ea266118ed18",
+   "abc_sha256": "49dcbf30f35c8878c99eef5737645129c0b594244794fb99f858c4282550ab84"
+  },
+  "PR-01-L02-E05": {
+   "file": "/piano-rediscovery/track-01/scores/PR-01-L02-E05.svg",
+   "width": 748,
+   "height": 215,
+   "sha256": "f8c17c11ddc2d01f0752842c3d5871652ced8767f9fbd096864b55c5a628b8c9",
+   "abc_sha256": "4ee9aa6ad5f90f64c9ea6da6e19371bcedb7b4f660b4c741016d29753adfa6b1"
+  },
+  "PR-01-L02-E06": {
+   "file": "/piano-rediscovery/track-01/scores/PR-01-L02-E06.svg",
+   "width": 748,
+   "height": 386,
+   "sha256": "39fde85d4e8e6e9946a4a84f4b522cf7234caeb4929bf75eb0017495a3cd5e7e",
+   "abc_sha256": "deac6782cca2287bc3bd12eb5553479467a38067a3c95c3e8da463340cf5c11d"
+  },
+  "PR-01-L03-E01": {
+   "file": "/piano-rediscovery/track-01/scores/PR-01-L03-E01.svg",
+   "width": 748,
+   "height": 343,
+   "sha256": "f1981249471fab6a0cb311a0f7e014c6fd1803a5b3ae2950529b96e3b5bf1b59",
+   "abc_sha256": "aa132fe1ef5f7ed23a68a588bd50169bc2236c677ab88aab389edfd49405d0a4"
+  },
+  "PR-01-L03-E02": {
+   "file": "/piano-rediscovery/track-01/scores/PR-01-L03-E02.svg",
+   "width": 748,
+   "height": 347,
+   "sha256": "03c851f91c46af780d0b9ded75b6d2bf0f75ebaf34703c5a67e912011d581670",
+   "abc_sha256": "5c63361c4a10c838828580c1b40fc152c71c35ca77178f8d427bca1910384a66"
+  },
+  "PR-01-L03-E03": {
+   "file": "/piano-rediscovery/track-01/scores/PR-01-L03-E03.svg",
+   "width": 748,
+   "height": 396,
+   "sha256": "70e6f50007fc3ec36cc99f441f6c80802f1afef9f888b2c2e8a33fa451e6fdeb",
+   "abc_sha256": "1f6a4067861eaf3fbdd18bea19da6e5ac3a91ae8ef32d004f14c13b9386a944c"
+  },
+  "PR-01-L03-E04": {
+   "file": "/piano-rediscovery/track-01/scores/PR-01-L03-E04.svg",
+   "width": 628,
+   "height": 182,
+   "sha256": "5bfd2c2d1cad140e1b9ac60333aecba442b6b54afd0ec7966a63356110c34793",
+   "abc_sha256": "1817ccc4271830c84c5c7d316de0ae676131ca6198b00bd3fea0de7b5725fb87"
+  },
+  "PR-01-L03-E05": {
+   "file": "/piano-rediscovery/track-01/scores/PR-01-L03-E05.svg",
+   "width": 748,
+   "height": 351,
+   "sha256": "2ec83452bc4155982621e9a245a6837eb49d4979fd14f0e2ce9d015e0365cc39",
+   "abc_sha256": "dde59d1598ab6f52bc2b6dbed1a43fc0ec2d4f72f83512179987c8b20bbe46c9"
+  },
+  "PR-01-L03-E06": {
+   "file": "/piano-rediscovery/track-01/scores/PR-01-L03-E06.svg",
+   "width": 748,
+   "height": 351,
+   "sha256": "a112c168366994bac08d188f6de2861e35230a6b3de1b3afca99c3d2e7064418",
+   "abc_sha256": "eee1350acce64a8cacdfad29946ebb01aeeda4332abfd03cd427c1e3765a7498"
+  },
+  "PR-01-L04-E01": {
+   "file": "/piano-rediscovery/track-01/scores/PR-01-L04-E01.svg",
+   "width": 628,
+   "height": 172,
+   "sha256": "2a04d5a99e1ada67f59bee343d670d8d974b0b693eb8f68eda305da9c2b00547",
+   "abc_sha256": "0f9451cd921a6c210659bbc7fecdbf7d125a6d7d9c4aee3eaec42fb6fb879ce8"
+  },
+  "PR-01-L04-E02": {
+   "file": "/piano-rediscovery/track-01/scores/PR-01-L04-E02.svg",
+   "width": 628,
+   "height": 172,
+   "sha256": "50bac56397d9b85337bff3b7253137d0467a3bf543da3ce37a42b3953cba2d44",
+   "abc_sha256": "005e33d5bd03d602d5901e83bace7a1f2aaa6a384cc8086acf887eef9ba490ba"
+  },
+  "PR-01-L04-E03": {
+   "file": "/piano-rediscovery/track-01/scores/PR-01-L04-E03.svg",
+   "width": 748,
+   "height": 343,
+   "sha256": "67608719feb1c25a6ee1eebd6cd4e785c42ece6e6689a5074d870cba827d62f5",
+   "abc_sha256": "bc7312446b300dce3909b1e3844d5ffcf519296c0bbccfefd13d1b3cbee871fe"
+  },
+  "PR-01-L04-E04": {
+   "file": "/piano-rediscovery/track-01/scores/PR-01-L04-E04.svg",
+   "width": 748,
+   "height": 343,
+   "sha256": "47dfc35aca13fadf7471ee7487e6003f42c6a7659f84ad40a24baae8e3489db9",
+   "abc_sha256": "0ab83941dde90165af33357b3839ab79a7c8fab9171d4ab04a04bdf4a71a18a9"
+  },
+  "PR-01-L04-E05": {
+   "file": "/piano-rediscovery/track-01/scores/PR-01-L04-E05.svg",
+   "width": 748,
+   "height": 172,
+   "sha256": "1ed5c5b0df9df220b78218cbfdad860053c37161c0088aefa10e4900e0031097",
+   "abc_sha256": "eb9ca9788d5d3d93be572d480626cdec13e61be23c85f630c1bac46663f9d62c"
+  },
+  "PR-01-L04-E06": {
+   "file": "/piano-rediscovery/track-01/scores/PR-01-L04-E06.svg",
+   "width": 748,
+   "height": 207,
+   "sha256": "a3773cd8737a5f21332138367f69307a9fb517f94bd3f2363ed96cbb9531a3a7",
+   "abc_sha256": "23de02f7f0cd2a28ff8ee1069e3a4f314b30d3232160bef87f5ae5c33d92a846"
+  },
+  "PR-01-L04-E07": {
+   "file": "/piano-rediscovery/track-01/scores/PR-01-L04-E07.svg",
+   "width": 748,
+   "height": 207,
+   "sha256": "591acb51bb7ae4c894621f079f2d5b8675198864803ba0e814263b0576f29610",
+   "abc_sha256": "ee8b7ca4237a997bd51f4c26888145874a8512511d27742aba19c412db106a65"
+  },
+  "PR-01-L04-E08": {
+   "file": "/piano-rediscovery/track-01/scores/PR-01-L04-E08.svg",
+   "width": 748,
+   "height": 401,
+   "sha256": "69eda4d7746655adf45d3af6ad96268fc8dbe7c8dc3e1b804c12cfd172e6737a",
+   "abc_sha256": "144de4df8ceee2150e4ba32dd5495a8eaf87595a28a47f4499368e79eaf0fc2e"
+  },
+  "PR-01-L04-E09": {
+   "file": "/piano-rediscovery/track-01/scores/PR-01-L04-E09.svg",
+   "width": 748,
+   "height": 195,
+   "sha256": "aa046d24ca8e0485033746de0622c15c1e5eb6a4a4c962974567243948d35160",
+   "abc_sha256": "cf06ec7b4b08dc1f548ad18eeb667557ca9d459018d3c1b8ff1627bbd978269d"
+  }
+ }
+}

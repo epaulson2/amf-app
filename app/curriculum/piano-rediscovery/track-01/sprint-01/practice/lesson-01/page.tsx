@@ -1,7 +1,9 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
-import { Blocks, Breadcrumbs, Content, Downloads, Frame, Masthead, ScoreFigure, StreamSwitch } from '@/components/piano-rediscovery/Lesson'
-import { BASE, LEARN, PROGRAM, routes, sectionBlocks } from '@/lib/piano-rediscovery/lesson'
+import { Blocks, Downloads, ScoreFigure } from '@/components/piano-rediscovery/Lesson'
+import { Content, Crumbs, Frame, Masthead, Pager, Stream } from '@/components/piano-rediscovery/Month1'
+import { LEARN, PROGRAM, routes, sectionBlocks } from '@/lib/piano-rediscovery/lesson'
+import { R } from '@/lib/piano-rediscovery/month1'
 import { CHOICES, PRACTICE_TITLE, REFLECT, STEPS } from '@/lib/piano-rediscovery/practice'
 
 export function generateMetadata(): Metadata {
@@ -31,12 +33,12 @@ export default function Practice01() {
   )
   return (
     <>
-      <Masthead current="practice" />
-      <Frame current="practice" onPage={ON_PAGE}>
-        <Breadcrumbs trail={[{ label: PROGRAM, href: BASE }, { label: 'Lesson 1 · Practice' }]} />
+      <Masthead current={R.practice(1)} />
+      <Frame current={R.practice(1)} onPage={ON_PAGE}>
+        <Crumbs trail={[{ label: PROGRAM, href: R.hub }, { label: 'Chapter 1', href: R.chapter(1) }, { label: 'Practice 1' }]} />
         <Content>
-          <StreamSwitch stream="practice" />
-          <p className="cg-kicker">{`${PROGRAM} · Track 01 · Lesson 1 · Practice`}</p>
+          <Stream n={1} on="practice" />
+          <p className="cg-kicker">{`${PROGRAM} · Track 01 · Chapter 1 · Practice 1`}</p>
           <h1>{PRACTICE_TITLE}</h1>
           <div className="pr-print-first">
             <p>Prefer paper? The two workbook pages hold everything you need at the piano.</p>
@@ -72,6 +74,7 @@ export default function Practice01() {
             <p>Two US Letter pages — Discover (left) and Explore (right) — with a wider binding margin for spiral binding. The pages work on their own, without a computer.</p>
             <Downloads />
           </section>
+          <Pager current={R.practice(1)} />
         </Content>
       </Frame>
     </>

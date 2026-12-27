@@ -115,3 +115,82 @@
 /* Numbered steps and bulleted lists in the lesson text keep their markers (the site's base styles remove them). */
 .pr-root .pr-content ol:not([class]) { list-style: decimal; }
 .pr-root .pr-content ul:not([class]) { list-style: disc; }
+
+/* ---- Month 1 (Introduction, Overview, Chapters 1–2, Learning/Practice 1–4) ------------------------------------ */
+.pr-root .pr-subtitle { margin: -8px 0 18px; font-family: Georgia, serif; font-size: 21px; color: var(--cg-ink-2); }
+.pr-root .pr-part { margin-top: 2.2em; }
+.pr-root .pr-part > .cg-h2:first-of-type { margin-top: 12px; }
+.pr-root .pr-part__k { margin: 0; font: 700 12.5px system-ui, sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--cg-copper); }
+.pr-root .pr-weeks { display: grid; gap: 14px; margin: 1em 0 1.6em; }
+@media (min-width: 900px) { .pr-root .pr-weeks { grid-template-columns: 1fr 1fr; } }
+.pr-root .pr-chapter-row { margin: .4em 0 1em; }
+.pr-root .pr-weeksk { font: 600 14px system-ui, sans-serif; color: var(--cg-ink-2); margin-left: 6px; }
+.pr-root .pr-lessonlist { margin: .2em 0 0; }
+.pr-root .pr-lessonlist li { margin: .25em 0; }
+.pr-root .pr-toc__practice a { font-size: 14.5px; }
+.pr-root .pr-toc__forthcoming { list-style: none; padding-left: 0; margin: 0; }
+/* Score figure: what each bar is (Beethoven 1802 vs AMF) — words first, shading second. */
+.pr-root .pr-score__role { margin-left: 8px; font: 600 12.5px system-ui, sans-serif; color: var(--cg-ink-2); border: 1px dashed var(--cg-rule); border-radius: 999px; padding: 1px 8px; vertical-align: 3px; white-space: nowrap; }
+.pr-root .pr-bars { list-style: none; padding: 0 !important; margin: 6px 0 8px; display: grid; gap: 6px; max-width: 860px; }
+.pr-root .pr-bars li { margin: 0; border: 1px solid var(--cg-rule); border-radius: 8px; padding: 5px 8px; font-size: 13.5px; line-height: 1.35; background: var(--cg-card); }
+.pr-root .pr-bars li span { display: block; }
+.pr-root .pr-bars__n { font-weight: 700; color: var(--cg-ink-2); font-size: 12.5px; letter-spacing: .04em; text-transform: uppercase; }
+.pr-root .pr-bars__l { font-weight: 600; color: var(--cg-ink); }
+.pr-root .pr-bars__s { color: var(--cg-ink-2); font-size: 12.5px; }
+.pr-root .pr-bars li.is-beethoven { background: var(--pr-home); border: 1.5px solid var(--cg-ink); }
+.pr-root .pr-bars li.is-amf { background: var(--pr-explore); border: 1.5px dashed var(--cg-copper); }
+.pr-root .pr-bars li.is-reduced { background: #fff; border: 1.5px dotted var(--cg-copper); }
+@media (max-width: 640px) { .pr-root .pr-bars { grid-template-columns: 1fr 1fr !important; } }
+.pr-root .pr-score__read { margin: .3em 0; font-size: 15px; }
+.pr-root .pr-score__read summary { cursor: pointer; min-height: 32px; font-weight: 600; }
+.pr-root .pr-pagefoot { margin: .6em 0 1.6em; padding-top: 4px; border-top: 1px solid var(--cg-rule); font-size: 13px; color: var(--cg-ink-2); }
+/* Teaching figures */
+.pr-root .pr-fig { max-width: 880px; }
+.pr-root .pr-fig__media { background: #fffdf8; border: 1px solid var(--cg-rule); border-radius: 10px; padding: 10px; overflow-x: auto; }
+.pr-root .pr-fig__svg { display: block; width: 100%; height: auto; min-width: 520px; }
+@media print {
+  .pr-root .pr-practice h2[id^='p-spread'] ~ h2[id^='p-spread'] { break-before: page; }
+  .pr-root .pr-practice h2[id^='p-short'] { break-before: page; }
+  .pr-root .pr-score__read, .pr-root .cg-stream, .pr-root .pr-part__k { display: none !important; }
+  .pr-root .pr-fig { break-inside: avoid; }
+  .pr-root .pr-fig__media { border: 0; overflow: visible; }
+  .pr-root .pr-fig__svg { min-width: 0; }
+  .pr-root .pr-bars { break-inside: avoid; }
+  .pr-root .pr-score__media .pr-static { width: 100% !important; }
+}
+
+/* Static engraving: shown until the live engraving is ready, and always in print. */
+.pr-root .pr-player[data-live='true'] .pr-static-wrap { display: none; }
+.pr-root .pr-score__media .pr-static { max-width: 760px; margin: 0 auto; }
+@media print {
+  .pr-root .pr-player .pr-live { display: none !important; }
+  .pr-root .pr-player .pr-static-wrap { display: block !important; }
+  /* Intrinsic size: abcjs staff = 31 px at scale 1, so the printed staff is >= 7 mm on any text block >= 6.7 in. */
+  .pr-root .pr-player .pr-static { min-width: 0 !important; width: auto !important; max-width: 100% !important; height: auto !important; }
+  .pr-root .pr-score figcaption, .pr-root .pr-score__role { display: none !important; }
+  .pr-root .pr-score { margin: .5em 0 .9em; }
+  .pr-root .pr-bars { margin: 2px 0 4px; gap: 4px; }
+  .pr-root .pr-bars li { padding: 2px 6px; font-size: 11px; }
+  .pr-root .pr-bars__s { font-size: 10.5px; }
+  .pr-root .pr-practice .pr-byline, .pr-root .pr-practice > p:first-of-type { font-size: 12px; }
+  .pr-root .pr-practice p, .pr-root .pr-practice li { font-size: 13px; line-height: 1.4; }
+  .pr-root .pr-practice .cg-h2 { margin-top: 0; font-size: 20px; }
+}
+/* Practice pages in print: the sheet carries the exercise, not the site chrome. */
+@media print {
+  .pr-root .pr-mast, .pr-root .pr-practice .cg-kicker, .pr-root .pr-practice > .pr-byline, .pr-root .pr-practice > .pr-byline + p { display: none !important; }
+  .pr-root .pr-practice h1 { font-size: 22px; margin: 0 0 6px; }
+  .pr-root .pr-practice .pr-ex { margin: .5em 0 .3em; }
+  .pr-root .pr-practice ol, .pr-root .pr-practice ul { margin: .2em 0 .4em; }
+  .pr-root .pr-practice .pr-score__title { font-size: 13px; margin: 0 0 2px; }
+  .pr-root .pr-practice .pr-score__id { font-size: 10px; padding: 0 6px; }
+  .pr-root .pr-practice .pr-pagefoot { margin: .3em 0 0; font-size: 11px; }
+  .pr-root .pr-practice .cg-table { margin: .3em 0 .5em; }
+  .pr-root .pr-practice .cg-table th, .pr-root .pr-practice .cg-table td { padding: 3px 6px; font-size: 12px; }
+}
+@media print {
+  .pr-root .pr-exgroup { break-inside: avoid; }
+  .pr-root .pr-practice .pr-score__media { padding: 0; }
+}
+/* The Practice 1 workbook print view is a fixed US Letter page: on narrow screens it scrolls inside itself. */
+@media screen and (max-width: 860px) { .pr-root .wb { max-width: 100vw; overflow-x: auto; } }

@@ -23,8 +23,8 @@ const audioSupport = () => (window.AudioContext || (window as unknown as { webki
 /** The ABC with its title line removed: the title is shown in the figure caption instead (notes unchanged). */
 export const untitled = (abc: string) => abc.replace(/^T:.*\n/m, '')
 
-export function ScorePlayer({ id, abc, meter, bars, qpm, parts, label, children }: {
-  id: string; abc: string; meter: string; bars: number; qpm: number; parts: Part[]; label: string; children: React.ReactNode
+export function ScorePlayer({ id, abc, meter, bars, qpm, parts, label, hands, children }: {
+  id: string; abc: string; meter: string; bars: number; qpm: number; parts: Part[]; label: string; hands?: ('rh' | 'lh')[]; children: React.ReactNode
 }) {
   const host = useRef<HTMLDivElement>(null)
   const vis = useRef<{ visual: Visual; items: TimedItem[] } | null>(null)
@@ -54,7 +54,8 @@ export function ScorePlayer({ id, abc, meter, bars, qpm, parts, label, children 
       const narrow = W < 560
       const scale = narrow ? 1.12 : 1.42
       const staffwidth = Math.floor(W / scale) - 24
-      const perLine = bars > 3 ? (W < 560 ? 2 : W < 860 ? 3 : 5) : bars
+      // Narrow screens: at most two bars per line so the staff stays legible (three-voice seams especially).
+      const perLine = W < 560 ? Math.min(bars, 2) : bars > 3 ? (W < 860 ? 3 : 5) : bars
       const opts: Record<string, unknown> = { staffwidth, add_classes: true, paddingleft: 4, paddingright: 4, paddingtop: 4, paddingbottom: 4 }
       if (perLine < bars) opts.wrap = { minSpacing: 1.6, maxSpacing: 2.8, preferredMeasuresPerLine: perLine }
       const visual = abcjs.renderAbc(el, untitled(abc), opts)[0] as unknown as Visual
@@ -93,7 +94,7 @@ export function ScorePlayer({ id, abc, meter, bars, qpm, parts, label, children 
     claimAudio(id, () => { if (run.current) stop(`Stopped because another example started. ${NOTE}`) })
     const [name, from, to] = p
     const L = barWholes(meter)
-    const notes = timed(barRange(notesOf(vis.current.visual), meter, from, to), tempo)
+    const notes = timed(barRange(notesOf(vis.current.visual, hands), meter, from, to), tempo)
     const AC = window.AudioContext || (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext
     const ctx = new AC(), out = ctx.createGain()
     out.gain.value = 0.9; out.connect(ctx.destination)
@@ -129,7 +130,8 @@ export function ScorePlayer({ id, abc, meter, bars, qpm, parts, label, children 
   return (
     <div className="pr-player" data-live={live ? 'true' : 'false'}>
       <div className="pr-score__media" tabIndex={0} role="region" aria-label={`${label} — engraved score`}>
-        {!live && children}
+        {/* The static engraving stays in the page: it is the no-JavaScript view and the printed score. */}
+        <div className="pr-static-wrap">{children}</div>
         <div ref={host} className="pr-live" role={live ? 'img' : undefined} aria-label={live ? `${label}: engraved score` : undefined} aria-describedby={live ? `${id}-desc` : undefined} hidden={!live} id={`${id}-live`} />
       </div>
       <div className="pr-controls" role="group" aria-label={`Listen to ${label}`}>

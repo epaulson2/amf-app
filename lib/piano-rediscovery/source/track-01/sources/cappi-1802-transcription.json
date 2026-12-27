@@ -1,0 +1,79 @@
+{
+ "title": "Independent transcription of the measures AMF prints from Beethoven, Sonata quasi una fantasia Op. 27 No. 2, first movement",
+ "edition": "Vienna: Gio. Cappi e Comp., 1802, plate 879 (first edition; public domain)",
+ "facsimile": "https://commons.wikimedia.org/wiki/File:Sonata_quasi_una_fantasia.pdf (public domain); SHA-1 cea78ebb215e85a21d3c44ef6bce8010ad3d24d7",
+ "method": "Read directly from the facsimile rendered at 400-800% (tools/render_facsimile_crop.py; crop parameters per measure). Written here as compact-expected-v1 voices BEFORE and independently of the ABC; verify_track.py E9 requires every printed Beethoven bar to equal this file. Voices: rh = upper (melody/stemmed-up) voice, rh2 = triplet figure (played by the right hand), lh = left hand. Pitches use the key signature (four sharps) plus printed accidentals. Layout (staff placement of the cross-staff triplets, stem directions) is modernised; pitches, octaves, rhythms, ties and voices are as printed.",
+ "status": "AMF transcription from the facsimile, confirmed by a blind second reading of the same crops (2026-12-27): full agreement on every pitch, octave, rhythm, rest, voice and tie in mm. 9, 10, 15, 16 (pulse 1), 31 and 32 (pulse 1). A human editor's reading (H2) is still recommended before publication.",
+ "measures": {
+  "m1": {
+   "location": "p. 2 system 1 bar 1 (crop: page 2 zoom 300 x60 y20)",
+   "voices": {
+    "rh": "G#3/t C#4/t E4/t G#3/t C#4/t E4/t G#3/t C#4/t E4/t G#3/t C#4/t E4/t",
+    "lh": "C#2+C#3/w"
+   },
+   "printed": "pp (Sempre pianissimo e senza sordino); no tie out"
+  },
+  "m2": {
+   "location": "p. 2 system 1 bar 2 (crop: page 2 zoom 300 x60 y20)",
+   "voices": {
+    "rh": "G#3/t C#4/t E4/t G#3/t C#4/t E4/t G#3/t C#4/t E4/t G#3/t C#4/t E4/t",
+    "lh": "B1+B2/w"
+   }
+  },
+  "m9": {
+   "location": "p. 2 system 2 bar 5 (crop: page 2 zoom 600 x800 y222)",
+   "voices": {
+    "rh": "E4/q z/q z/h",
+    "rh2": "G#3/t B3/t E4/t G#3/t B3/t E4/t G#3/t B3/t E4/t G#3/t B3/t E4/t",
+    "lh": "E2+E3/w"
+   },
+   "printed": "upper voice: E4 quarter on beat 1 then a quarter rest; no further rest printed (the rest of the bar is written here as rests that the score leaves invisible). E-major arrival."
+  },
+  "m10": {
+   "location": "p. 2 system 2 bar 6 (crop: page 2 zoom 600 x870 y222)",
+   "voices": {
+    "rh": "z/h z/q G4/e. G4/s",
+    "rh2": "G3/t B3/t E4/t G3/t B3/t E4/t G3/t B3/t E4/t G3/t B3/t E4/t",
+    "lh": "E2+E3/w"
+   },
+   "printed": "natural sign on the first triplet G (G3 natural for the bar) and on the melody G4 (dotted eighth + sixteenth pickup on beat 4); half rest + quarter rest before it. E-minor colour."
+  },
+  "m15": {
+   "location": "p. 2 system 3 last bar (crops: page 2 zoom 500 x840 y368; zoom 800 x975 y372)",
+   "voices": {
+    "rh": "B3/q z/q z/q B4/q",
+    "rh2": "B3/t D#4/t F#4/t B3/t D#4/t F#4/t B3/t D#4/t F#4/t B3/t D#4/t F#4/t",
+    "lh": "B1+B2/w-"
+   },
+   "printed": "upper voice: B3 (shared notehead, stem up) on beat 1, quarter rests on beats 2 and 3, melody B4 quarter on beat 4 with a slur onward; cautionary sharp on the third group's D#4; bass B1/B2 whole notes tied across the system break into m. 16."
+  },
+  "m16p1": {
+   "location": "p. 2 system 4 bar 1, FIRST PULSE ONLY (crop: page 2 zoom 400 x40 y500)",
+   "excerpt": "first pulse; held notes are clipped at the end of the pulse",
+   "voices": {
+    "rh": "C5/q",
+    "rh2": "B3/t E4/t G4/t",
+    "lh": "B1+B2/q"
+   },
+   "printed": "melody C5 (natural; half note, clipped here), triplet B3-E4-G4 (G natural), bass B1/B2 quarter notes completing the tie from m. 15. The rest of m. 16 is NOT transcribed (left-hand detail not verified)."
+  },
+  "m31": {
+   "location": "p. 3 system 2 bar 1 (crops: page 3 zoom 450 x95 y215; zoom 800 x172 y266)",
+   "voices": {
+    "rh": "z/q C#4/q E4/q C#4/q",
+    "rh2": "z/t E3/t G#3/t C#4/t E3/t G#3/t E4/t E3/t G#3/t C#4/t E3/t G#3/t",
+    "lh": "G#1+G#2/w"
+   },
+   "printed": "treble staff empty; the figure is in the bass staff: an eighth rest then E3-G#3, then three groups whose first note (C#4, E4, C#4, stemmed both ways) is also an upper-voice quarter. Exit cell = last group C#4-E3-G#3. G#1/G#2 whole notes; no tie into m. 32. Hairpin < > under the bar."
+  },
+  "m32p1": {
+   "location": "p. 3 system 2 bar 2, FIRST PULSE ONLY (crop: page 3 zoom 800 x290 y245)",
+   "excerpt": "first pulse; held notes are clipped at the end of the pulse",
+   "voices": {
+    "rh2": "D#3/t A3/t F#3/t",
+    "lh": "G#1+G#2/q"
+   },
+   "printed": "figure D#3-A3-F#3 (A natural by key) in the bass staff; bass G#1/G#2 half notes (tied to a second pair of half notes), clipped here. The rest of m. 32 is NOT transcribed."
+  }
+ }
+}
