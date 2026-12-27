@@ -51,6 +51,19 @@ def find_clip(voice: str, text: str) -> dict:
     return N.validate(hits[-1], text=text, voice_id=el['voice_id'], model=el['model'])
 
 
+DRY_CPS = 14.2   # Eldrin's measured rate on the approved R2 proof lines (13.3-14.7 characters/s)
+
+
+def dry_words(text: str, offset: float):
+    """PREFLIGHT ONLY (plan "dry": true): word timings for narration that is not synthesized yet, spread at Eldrin's
+    measured rate with short pauses after punctuation. The audio is silence; nothing made this way is a review film."""
+    out, t = [], offset
+    for w in text.split():
+        d = len(w) / DRY_CPS + 1 / DRY_CPS
+        out.append([w, round(t, 3), round(t + d * 0.9, 3)]); t += d + (0.35 if w[-1] in '.!?' else 0.15 if w[-1] in ',;:' else 0)
+    return out, t - offset
+
+
 def words_of(al: dict, offset: float):
     out, cur = [], None
     for c, s, e in zip(al['characters'], al['start_ms'], al['end_ms']):
@@ -143,8 +156,19 @@ def main(plan_path: str, out_dir: str):
         b, pg, errors, remote = BM.open_stage(p, Path(work))
         for cue in plan['cues']:
             if 'say' in cue:
-                rec = find_clip(cue['say']['voice'], cue['say']['text'])
                 t += cue['say'].get('pause_before', 0)
+                try:
+                    rec = find_clip(cue['say']['voice'], cue['say']['text'])
+                except SystemExit:
+                    if not plan.get('dry'):
+                        raise
+                    rec = None
+                if rec is None:   # PREFLIGHT ONLY: silent placeholder timed at the measured rate (see dry_words)
+                    ws, d = dry_words(cue['say']['text'], t); KW += ws
+                    parts.append((t, np.zeros(int(d * SR)), 'speech'))
+                    tl.append({'kind': 'speech', 'dry': True, 'voice': cue['say']['voice'], 'start': round(t, 3), 'end': round(t + d, 3), 'text': cue['say']['text']})
+                    t += d + GAP_AFTER_SPEECH
+                    continue
                 x = decode(Path(rec['path'])) * SPEECH_GAIN
                 parts.append((t, x, 'speech'))
                 KW += words_of(rec['alignment'], t)
@@ -190,7 +214,7 @@ def main(plan_path: str, out_dir: str):
     # level the piano to sit about 3 dB under the voice (RMS of active samples), then mix
     sp = np.concatenate([x for _, x, k in parts if k == 'speech']) if any(k == 'speech' for *_, k in parts) else np.zeros(1)
     mu = np.concatenate([x for _, x, k in parts if k == 'music']) if any(k == 'music' for *_, k in parts) else np.zeros(1)
-    music_gain = (rms(sp) * 10 ** (-3 / 20) / rms(mu)) if rms(mu) and rms(sp) else 1.0
+    music_gain = (rms(sp) * 10 ** (-3 / 20) / rms(mu)) if rms(mu) and rms(sp) else (0.92 if plan.get('dry') else 1.0)
     n = int((t + 0.5) * SR)
     mix = np.zeros(n)
     for st, x, k in parts:
@@ -202,7 +226,7 @@ def main(plan_path: str, out_dir: str):
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(mix, -1, 1) * 32767).astype('<i2').tobytes())
     (out / 'words.js').write_text('window.KW = ' + json.dumps(KW, ensure_ascii=False) + ';\n')
     (out / 'music.js').write_text('window.MUSIC = ' + json.dumps(MUSIC, ensure_ascii=False) + ';\n')
-    rep = {'plan': plan, 'timeline': tl, 'duration_s': round(n / SR, 3), 'music_gain': round(music_gain, 3), 'peak_before_limit': round(peak, 3),
+    rep = {'dry': bool(plan.get('dry')), 'plan': plan, 'timeline': tl, 'duration_s': round(n / SR, 3), 'music_gain': round(music_gain, 3), 'peak_before_limit': round(peak, 3),
            'vo_wav_sha256': hashlib.sha256((out / 'vo.wav').read_bytes()).hexdigest(), 'words': len(KW),
            'tagged_notes': {m['score']: m['tagged'] for m in MUSIC}, 'notes': {m['score']: len(m['notes']) for m in MUSIC}}
     (out / 'timeline.json').write_text(json.dumps(rep, indent=1, ensure_ascii=False) + '\n')

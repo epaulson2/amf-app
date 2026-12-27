@@ -1,0 +1,56 @@
+{
+ "purpose": "V00W-01 display-only engravings (audio unused)",
+ "spacing": {
+  "gap_after_speech": 0.6,
+  "pre_music": 0.5,
+  "post_music": 0.5
+ },
+ "staffwidth": {
+  "1": 640,
+  "2": 900
+ },
+ "cues": [
+  {
+   "play": {
+    "score": "E03",
+    "manifest": "lib/piano-rediscovery/source/track-01/sprint-01/lesson-02/score-manifest.json",
+    "bars": [
+     0,
+     1
+    ],
+    "slice": true
+   }
+  },
+  {
+   "play": {
+    "score": "E03",
+    "manifest": "lib/piano-rediscovery/source/track-01/sprint-01/lesson-02/score-manifest.json",
+    "bars": [
+     1,
+     2
+    ],
+    "slice": true
+   }
+  },
+  {
+   "play": {
+    "score": "E05",
+    "bars": [
+     0,
+     2
+    ],
+    "slice": true
+   }
+  },
+  {
+   "play": {
+    "score": "E04",
+    "bars": [
+     0,
+     1
+    ],
+    "slice": true
+   }
+  }
+ ]
+}

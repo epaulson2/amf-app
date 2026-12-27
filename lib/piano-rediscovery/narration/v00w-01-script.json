@@ -1,0 +1,68 @@
+{
+ "film": "PR-01-V00W-01 Welcome to Piano Rediscovery",
+ "source": "AMF 68147827ff2aa394eed12db43a2364fe1e39d377 PR-01-V00W-01-WELCOME-SCRIPT-AND-ART-DIRECTION.md, verbatim",
+ "lines": [
+  {
+   "id": "w-s01",
+   "scene": "S01",
+   "text": "Welcome to Piano Rediscovery. Imagine sitting down at the piano with music you've loved for years, and discovering there is still something new inside it. Not just something the composer wrote, but something you can create yourself. We'll begin with Beethoven's Moonlight Sonata, first movement.",
+   "chars": 295,
+   "est_credits": 130
+  },
+  {
+   "id": "w-s03",
+   "scene": "S03",
+   "text": "Now hear that familiar opening with one small musical thought of our own between its first two measures. Listen for the moment Beethoven's music comes back.",
+   "chars": 156,
+   "est_credits": 69
+  },
+  {
+   "id": "w-s05",
+   "scene": "S05",
+   "text": "That little departure shows the kind of freedom we'll grow through improvisation over the next three months. Your years of reading and playing music are a wonderful foundation. We won't ask you to abandon it. We'll learn to move between what is written and what you imagine. And the first steps are smaller than you might think.",
+   "chars": 328,
+   "est_credits": 144
+  },
+  {
+   "id": "w-s06",
+   "scene": "S06",
+   "text": "Imagine your left hand creating a gentle atmosphere while your right hand sings a melody or tries a new idea. This is hand independence, not just a finger exercise, but two musical voices working together. Listen to this little study of our own.",
+   "chars": 245,
+   "est_credits": 108
+  },
+  {
+   "id": "w-s08",
+   "scene": "S08",
+   "text": "We'll learn to make a phrase answer itself, to change a rhythm or leave a little silence. You'll also discover the art of reharmonizing a melody: the very same tune can take on another character when we change the harmony underneath it. Listen to how the upper notes stay familiar while the chords change.",
+   "chars": 305,
+   "est_credits": 134
+  },
+  {
+   "id": "w-s10",
+   "scene": "S10",
+   "text": "In our first month, you'll build the foundations for creative playing. In the second, you'll explore new harmonic colours and different ways to shape a phrase. Each step begins with small examples and then brings them into Beethoven. In our third month, we'll practise joining those creative moments into a musical journey: leave, explore, and come back whenever you choose. And these skills can travel with you into other pieces you love.",
+   "chars": 439,
+   "est_credits": 193
+  },
+  {
+   "id": "w-s11",
+   "scene": "S11",
+   "text": "This is not another performance exam. A small choice is enough. You can read an example, hear it, play it, and then try a version of your own. Some discoveries you'll love; some you won't want to keep. Both help you become a musician who listens and chooses. Take the twelve learning weeks at your own pace.",
+   "chars": 307,
+   "est_credits": 135
+  },
+  {
+   "id": "w-s12",
+   "scene": "S12",
+   "text": "Our hope is that, one day, you'll sit down at the piano not because you have a piece to practise, but because you're curious about what music you might make today. And wherever that curiosity takes you, the music you love will still be there. Let's begin.",
+   "chars": 255,
+   "est_credits": 112
+  }
+ ],
+ "totals": {
+  "passages": 8,
+  "words": 401,
+  "chars": 2330,
+  "est_credits": 1026
+ }
+}

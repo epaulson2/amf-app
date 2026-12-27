@@ -1,0 +1,269 @@
+{
+  "version": "1.0",
+  "lesson_id": "PR-01-L05",
+  "track": "piano-rediscovery",
+  "sprint": "S03",
+  "week": "W05",
+  "format": "compact-expected-v1",
+  "units": "see PR-01-L02 score-manifest.json (compact-expected-v1)",
+  "scores": [
+    {
+      "id": "E01",
+      "title": "The melody we will harmonise",
+      "role": "original-study",
+      "source": "original",
+      "meter": "4/4",
+      "key": "C major",
+      "tempo_quarter_bpm": 60,
+      "labels": [
+        "E – G",
+        "F – A",
+        "G – F",
+        "E"
+      ],
+      "description": "A four-bar original melody in half notes (E G | F A | G F | E), right hand only. It is kept identical in every harmonisation this week and next.",
+      "abc": "X:1\nT:The melody we will harmonise\nM:4/4\nL:1/4\nQ:1/4=60\n%%score { RH LH }\nV:RH clef=treble\nV:LH clef=bass\nK:C\n[V:RH] E2 G2 | F2 A2 | G2 F2 | E4 |]\n[V:LH] z4 | z4 | z4 | z4 |]\n",
+      "expected": {
+        "rh": [
+          "E4/h G4/h",
+          "F4/h A4/h",
+          "G4/h F4/h",
+          "E4/w"
+        ],
+        "lh": [
+          "z/w",
+          "z/w",
+          "z/w",
+          "z/w"
+        ]
+      },
+      "harmony": [
+        "C",
+        "F",
+        "G|G7",
+        "C"
+      ]
+    },
+    {
+      "id": "E02",
+      "title": "Baseline: I – IV – V – I in root position",
+      "role": "model",
+      "source": "original",
+      "meter": "4/4",
+      "key": "C major",
+      "tempo_quarter_bpm": 60,
+      "labels": [
+        "I (C)",
+        "IV (F)",
+        "V (G, then G7 with the melody's F)",
+        "I (C)"
+      ],
+      "description": "The melody over close-position root triads in the left hand: C3-E3-G3, F2-A2-C3, G2-B2-D3, C3-E3-G3. In bar 3 the melody's F turns G into G7.",
+      "abc": "X:2\nT:Baseline I-IV-V-I\nM:4/4\nL:1/4\nQ:1/4=60\n%%score { RH LH }\nV:RH clef=treble\nV:LH clef=bass\nK:C\n[V:RH] E2 G2 | F2 A2 | G2 F2 | E4 |]\n[V:LH] [C,E,G,]4 | [F,,A,,C,]4 | [G,,B,,D,]4 | [C,E,G,]4 |]\n",
+      "expected": {
+        "rh": [
+          "E4/h G4/h",
+          "F4/h A4/h",
+          "G4/h F4/h",
+          "E4/w"
+        ],
+        "lh": [
+          "C3+E3+G3/w",
+          "F2+A2+C3/w",
+          "G2+B2+D3/w",
+          "C3+E3+G3/w"
+        ]
+      },
+      "harmony": [
+        "C",
+        "F",
+        "G|G7",
+        "C"
+      ],
+      "bass_check": true,
+      "voice_leading": true
+    },
+    {
+      "id": "E03",
+      "title": "Inversions and common tones: a smoother bass",
+      "role": "model",
+      "source": "original",
+      "meter": "4/4",
+      "key": "C major",
+      "tempo_quarter_bpm": 60,
+      "labels": [
+        "C",
+        "F with C in the bass (F/C)",
+        "G with B in the bass (G/B, then G7/B)",
+        "C"
+      ],
+      "description": "The same chords, re-voiced so the left hand barely moves: C3-E3-G3, C3-F3-A3, B2-D3-G3, C3-E3-G3. The bass walks C-C-B-C and the common tones are held.",
+      "abc": "X:3\nT:Inversions and common tones\nM:4/4\nL:1/4\nQ:1/4=60\n%%score { RH LH }\nV:RH clef=treble\nV:LH clef=bass\nK:C\n[V:RH] E2 G2 | F2 A2 | G2 F2 | E4 |]\n[V:LH] [C,E,G,]4 | [C,F,A,]4 | [B,,D,G,]4 | [C,E,G,]4 |]\n",
+      "expected": {
+        "rh": [
+          "E4/h G4/h",
+          "F4/h A4/h",
+          "G4/h F4/h",
+          "E4/w"
+        ],
+        "lh": [
+          "C3+E3+G3/w",
+          "C3+F3+A3/w",
+          "B2+D3+G3/w",
+          "C3+E3+G3/w"
+        ]
+      },
+      "harmony": [
+        "C",
+        "F/C",
+        "G/B|G7/B",
+        "C"
+      ],
+      "bass_check": true,
+      "voice_leading": true
+    },
+    {
+      "id": "E04",
+      "title": "Your chord for bar 3 (write-in)",
+      "role": "choice-template",
+      "source": "original",
+      "meter": "4/4",
+      "key": "C major",
+      "tempo_quarter_bpm": 60,
+      "labels": [
+        "C",
+        "F/C",
+        "your choice",
+        "C"
+      ],
+      "description": "E03 with bar 3 left for the learner's chord under the melody G-F: G/B, G in root position, or G7/B (any keeps the melody intact).",
+      "abc": "X:4\nT:Your chord for bar 3\nM:4/4\nL:1/4\nQ:1/4=60\n%%score { RH LH }\nV:RH clef=treble\nV:LH clef=bass\nK:C\n[V:RH] E2 G2 | F2 A2 | G2 F2 | E4 |]\n[V:LH] [C,E,G,]4 | [C,F,A,]4 | x4 | [C,E,G,]4 |]\n",
+      "expected": {
+        "rh": [
+          "E4/h G4/h",
+          "F4/h A4/h",
+          "G4/h F4/h",
+          "E4/w"
+        ],
+        "lh": [
+          "C3+E3+G3/w",
+          "C3+F3+A3/w",
+          "z/w",
+          "C3+E3+G3/w"
+        ]
+      },
+      "harmony": [
+        "C",
+        "F/C",
+        "G|G7",
+        "C"
+      ],
+      "bass_check": true
+    },
+    {
+      "id": "E05",
+      "title": "Same melody, new harmony: Home, Explore, Return",
+      "role": "model",
+      "source": "original",
+      "meter": "4/4",
+      "key": "C major",
+      "tempo_quarter_bpm": 60,
+      "labels": [
+        "Home: F/C",
+        "Explore: D minor (same melody)",
+        "Return: F/C"
+      ],
+      "description": "The melody F-A three times. Home is F major with C in the bass; the explored bar puts D minor (D3-F3-A3) under the same two melody notes; Return is F/C again.",
+      "abc": "X:5\nT:Same melody, new harmony\nM:4/4\nL:1/4\nQ:1/4=60\n%%score { RH LH }\nV:RH clef=treble\nV:LH clef=bass\nK:C\n[V:RH] F2 A2 | F2 A2 | F2 A2 |]\n[V:LH] [C,F,A,]4 | [D,F,A,]4 | [C,F,A,]4 |]\n",
+      "expected": {
+        "rh": [
+          "F4/h A4/h",
+          "F4/h A4/h",
+          "F4/h A4/h"
+        ],
+        "lh": [
+          "C3+F3+A3/w",
+          "D3+F3+A3/w",
+          "C3+F3+A3/w"
+        ]
+      },
+      "harmony": [
+        "F/C",
+        "Dm",
+        "F/C"
+      ],
+      "bass_check": true,
+      "voice_leading": true,
+      "return_cue": "Return: the bass goes back to C under the unchanged F-A."
+    },
+    {
+      "id": "E06",
+      "title": "Harmonise the whole melody yourself (blank left hand)",
+      "role": "choice-template",
+      "source": "original",
+      "meter": "4/4",
+      "key": "C major",
+      "tempo_quarter_bpm": 60,
+      "labels": [
+        "Bar 1: E, G — your chord(s)",
+        "Bar 2: F, A — your chord(s)",
+        "Bar 3: G, F — your chord(s) (leaning home)",
+        "Bar 4: E — your chord (home)"
+      ],
+      "description": "The same four-bar melody (E01) with an empty left-hand staff for all four bars. The learner chooses one chord per bar (or one per half bar), writes the bass and chord, and plays it; then makes a second, different harmonisation and compares.",
+      "abc": "X:6\nT:Harmonise the whole melody\nM:4/4\nL:1/4\nQ:1/4=60\n%%score { RH LH }\nV:RH clef=treble\nV:LH clef=bass\nK:C\n[V:RH] E2 G2 | F2 A2 | G2 F2 | E4 |]\n[V:LH] x4 | x4 | x4 | x4 |]\n",
+      "expected": {
+        "rh": [
+          "E4/h G4/h",
+          "F4/h A4/h",
+          "G4/h F4/h",
+          "E4/w"
+        ],
+        "lh": [
+          "z/w",
+          "z/w",
+          "z/w",
+          "z/w"
+        ]
+      }
+    },
+    {
+      "id": "E07",
+      "title": "Partly guided: first and last chords given",
+      "role": "choice-template",
+      "source": "original",
+      "meter": "4/4",
+      "key": "C major",
+      "tempo_quarter_bpm": 60,
+      "labels": [
+        "Home: C (given)",
+        "Your chord for F, A",
+        "Your chord for G, F",
+        "Home: C (given)"
+      ],
+      "description": "E06 with the home chord printed in bars 1 and 4 (C3-E3-G3); bars 2 and 3 are left for the learner. A first step before the fully blank E06.",
+      "abc": "X:7\nT:Partly guided harmonisation\nM:4/4\nL:1/4\nQ:1/4=60\n%%score { RH LH }\nV:RH clef=treble\nV:LH clef=bass\nK:C\n[V:RH] E2 G2 | F2 A2 | G2 F2 | E4 |]\n[V:LH] [C,E,G,]4 | x4 | x4 | [C,E,G,]4 |]\n",
+      "expected": {
+        "rh": [
+          "E4/h G4/h",
+          "F4/h A4/h",
+          "G4/h F4/h",
+          "E4/w"
+        ],
+        "lh": [
+          "C3+E3+G3/w",
+          "z/w",
+          "z/w",
+          "C3+E3+G3/w"
+        ]
+      },
+      "harmony": [
+        "C",
+        "-",
+        "-",
+        "C"
+      ],
+      "bass_check": true
+    }
+  ]
+}
