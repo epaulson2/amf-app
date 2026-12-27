@@ -1,0 +1,119 @@
+{
+ "voice": "amf_eldrin_mv2",
+ "lines": [
+  {
+   "id": "r2-s1",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 16.849,
+   "credits_charged": 109,
+   "request_id": "vkLFWpvnV5bjLjJRpn1n",
+   "sha256": "0e049182e99d1bd36621e06cd55a1c83413c64c28888297b68f4cf0d163a739d",
+   "reused_from_approved_proof": true
+  },
+  {
+   "id": "r2-s2a",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 16.797,
+   "credits_charged": 107,
+   "request_id": "Lrq0OTRy5qu0dXBhyADu",
+   "sha256": "5f75ede4a04b232e7b86995b4047d18342af4338031c4e7f31efd47c8f507990",
+   "reused_from_approved_proof": false
+  },
+  {
+   "id": "r2-s2b",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 9.561,
+   "credits_charged": 60,
+   "request_id": "xgPZGXOdddCzZJ8G6V0i",
+   "sha256": "e8590742f8baf37ba6170e6d9fbfb8d716da2caaf89f008558b31a929d809509",
+   "reused_from_approved_proof": true
+  },
+  {
+   "id": "r2-s4",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 18.939,
+   "credits_charged": 120,
+   "request_id": "nZEw0P1Xlu0jr4lPdWUr",
+   "sha256": "ec47de970e6c7aed81a23c75fd72d6c4b83eaba4faf677cfe70553665fc11632",
+   "reused_from_approved_proof": false
+  },
+  {
+   "id": "r2-s6",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 14.576,
+   "credits_charged": 84,
+   "request_id": "XsX2huBz0Qj8xTg7HeOz",
+   "sha256": "e6365bda99c72a4871a401f9b47cc86818760960185030898273cc8c69c152ef",
+   "reused_from_approved_proof": false
+  },
+  {
+   "id": "r2-s8",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 16.849,
+   "credits_charged": 103,
+   "request_id": "4ICXDGEn9p7QSS4tRKmL",
+   "sha256": "42d12c4c2575d2b2d6ca02dad8cb470d5d4024e81d24259f3b555f5e7c6af045",
+   "reused_from_approved_proof": false
+  },
+  {
+   "id": "r2-s10",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 23.353,
+   "credits_charged": 152,
+   "request_id": "GZ5qSocHu3RvsoZaKNZh",
+   "sha256": "c26015dbbbe69867311a4dcc16b4dff62ed0c9270522621a5e7ad457603e46d5",
+   "reused_from_approved_proof": false
+  },
+  {
+   "id": "r2-s11",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 20.506,
+   "credits_charged": 116,
+   "request_id": "MaSjE7Zduf66NIjzRR8E",
+   "sha256": "a2b191ae62b0879e5fbfd9200f759e18ed102857199a7af8d11205d8de299b5c",
+   "reused_from_approved_proof": false
+  }
+ ],
+ "credits_new": 682,
+ "note": "r2-s1 and r2-s2b are the exact approved proof clips (same SHA-256 as app 117dfab), reused from the cache with no new charge"
+}

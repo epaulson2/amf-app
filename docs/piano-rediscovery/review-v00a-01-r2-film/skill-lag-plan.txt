@@ -1,0 +1,93 @@
+25 Cream Steps: landing plan (late = landed - word start; judged landings must be within +/-0.12 s)
+
+time    late    word                 what
+  1.85  -0.05  #0 Welcome           CC cue
+  1.90  +0.00  #0 Welcome           programme kicker
+  2.76  +0.00  #2 Piano             title: Piano Rediscovery
+  4.80  -0.05  #4 If                CC cue
+  7.75  +0.00  #15 written,         the score as written (1802)
+  8.50  -0.05  #16 you              CC cue
+ 10.17  +0.00  #21 foundation.      rule under the title (foundation)
+ 11.22  -0.05  #22 Over             CC cue
+ 15.03  -0.05  #32 and              CC cue
+ 16.13  +0.00  #36 make             promise: from reading music to making music
+ 19.56  -0.05  #43 Our              CC cue
+ 23.32  +0.00  #53 Moonlight        the work and its first two bars
+ 24.94  -0.05  #55 We'll            CC cue
+ 26.24  +0.00  #59 atmosphere,      score relationship: atmosphere
+ 28.02  +0.00  #62 independence     score relationship: independence
+ 30.03  -0.05  #66 and              CC cue
+ 32.00  +0.00  #71 harmony          score relationship: harmony
+ 37.33  -0.05  #80 Most             CC cue
+ 39.64  +0.00  #86 leave            Home: m. 1 written in
+ 41.08  +0.00  #90 explore          Explore: the new bar written in
+ 42.66  -0.05  #94 and              CC cue
+ 43.96  +0.00  #98 back.            Return: m. 2, moved on
+ 45.19  +0.00  #101 show            as-written row steps back
+ 62.25  -0.05  #106 The             CC cue
+ 64.22  +0.00  #114 Beethoven's.    the first and last bars: Beethoven's
+ 65.30  -0.05  #115 The             CC cue
+ 67.72  +0.00  #122 own.            the middle bar: our own
+ 68.50  -0.05  #123 You             CC cue
+ 71.31  -0.05  #131 We'll           CC cue
+ 73.16  +0.00  #136 simpler:        our own C-major study
+ 74.09  -0.05  #137 one             CC cue
+ 75.09  +0.00  #139 note,           keyboard: the low note's home
+ 76.46  +0.00  #141 steadily.       pulse rail: four equal slots
+ 77.53  -0.05  #142 Listen          CC cue
+ 80.27  +0.00  #152 arrive.         the four pulses, once, before any sound
+100.55  -0.05  #153 That            CC cue
+102.33  +0.00  #158 reference.      Model A: the reference
+103.29  -0.05  #159 Now             CC cue
+105.01  +0.00  #165 travel          Model B: the left hand travels
+106.34  -0.05  #168 The             CC cue
+106.59  +0.00  #169 notes           the notes change: Model B's path on the keys
+108.86  +0.00  #174 beat            the beat stays the same: one clock in both
+111.16  -0.05  #178 See             CC cue
+134.48  -0.05  #187 This            CC cue
+136.24  +0.00  #191 anchor:         the anchor: the lower voice
+136.98  -0.05  #192 something       CC cue
+140.63  -0.05  #201 When            CC cue
+143.22  -0.05  #209 the             CC cue
+146.40  +0.00  #219 choice.         one small choice: the upper voice
+147.60  -0.05  #220 Let's           CC cue
+147.94  +0.00  #221 hear            keyboard
+149.80  +0.00  #226 upper           two voices on one clock
+170.69  -0.05  #230 Perhaps         CC cue
+172.37  +0.00  #235 settled         one note sounded settled: C5
+173.42  -0.05  #238 and             CC cue
+175.43  +0.00  #246 colour.         the other added colour: E5
+176.29  -0.05  #247 There's         CC cue
+179.23  -0.05  #256 The             CC cue
+183.37  -0.05  #266 One             CC cue
+187.33  +0.00  #276 freedom         a voice with freedom of its own
+189.03  -0.05  #280 If              CC cue
+193.06  +0.00  #290 instead.        the repeated low note instead
+195.81  -0.05  #291 Reading         CC cue
+195.86  +0.00  #291 Reading         reading music: Beethoven's bars
+197.06  +0.00  #294 creating        creating music: one idea
+199.39  -0.05  #299 The             CC cue
+202.04  +0.00  #307 starting        headline: your starting point
+203.60  -0.05  #309 In              CC cue
+204.03  +0.00  #311 next            next film (title only)
+207.31  -0.05  #319 explore         CC cue
+211.76  -0.05  #328 This            CC cue
+
+scenes [type, first word, in]: [["S1",0,19.36],["S2a",19.31,37.13],["S2b-S4",37.08,73.06],["S4b-S5",72.86,99.8],["S6",100.2,115.93],["S7",115.33,133.73],["S8-S9",134.13,169.94],["S10a",170.34,189.75],["S10b",189.15,194.86],["S11",195.46,null]]
+caption blocks [first word, last word, lines]: [[0,3,1],[4,15,2],[16,21,1],[22,31,2],[32,42,2],[43,54,2],[55,65,2],[66,79,2],[80,93,2],[94,105,2],[106,114,2],[115,122,1],[123,130,2],[131,136,1],[137,141,1],[142,152,2],[153,158,1],[159,167,2],[168,177,2],[178,186,2],[187,191,1],[192,200,2],[201,208,1],[209,219,2],[220,229,2],[230,237,2],[238,246,2],[247,255,2],[256,265,2],[266,279,2],[280,290,2],[291,298,2],[299,308,2],[309,318,2],[319,327,2],[328,337,2]]
+
+holds (last word on screen before its line leaves, min 0.5 s): shortest 0.48 s
+  CC cue #15 "written," 0.78 s
+  CC cue #31 "experience" 0.73 s
+  CC cue #65 "hands," 0.69 s
+  CC cue #93 "idea," 0.65 s
+  CC cue #191 "anchor:" 0.77 s
+  CC cue #208 "job," 0.62 s
+  CC cue #237 "you," 0.48 s  short (voice runs on; floor 0.4 s)
+  CC cue #255 "hear." 0.66 s
+  CC cue #318 "sentence," 0.71 s
+
+landings judged: 71  max |late|: 0.050 s  (limit 0.12)  PASS
+caption words that wait for a hold: 0 (none)
+TRUE max late, every caption word and landing included: 0.050 s (limit 0.3 for waiting fillers, 0.12 for everything else)
+sound cues: 0 in 219.6 s (one per Infinity s), closest pair Infinity s

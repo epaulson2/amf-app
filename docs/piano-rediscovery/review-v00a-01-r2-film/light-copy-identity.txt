@@ -1,0 +1,4 @@
+pr-01-v00a-01-r2-film-review.mp4 16980590 audio=8c64ece976f8 cc=7d9d8fe689ed pts=f72ab6cdbdee dur=219.600000
+pr-01-v00a-01-r2-film-light-drive.mp4 7029818 audio=8c64ece976f8 cc=7d9d8fe689ed pts=f72ab6cdbdee dur=219.600000
+light SSIM mean 0.9946 min 0.9791
+light picture QA pass True

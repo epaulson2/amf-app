@@ -1,0 +1,360 @@
+{
+ "dry": false,
+ "plan": {
+  "film": "PR-01-V00A-01 revision 02 full review film",
+  "commission": "AMF cc06cbb596c66b95021bb9ae223f06c599f2cf0c",
+  "approved_reference": "app 117dfab",
+  "music_source": "AMF dd5e236 = app a6876893 manifests (E03 from PR-01-L02; E01/E02 from PR-01-L01)",
+  "spacing": {
+   "gap_after_speech": 0.6,
+   "pre_music": 1.0,
+   "post_music": 1.6
+  },
+  "staffwidth": {
+   "1": 640,
+   "2": 900,
+   "3": 1100
+  },
+  "cues": [
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "Welcome to Piano Rediscovery. If you've spent years learning to play music as it is written, you already have a wonderful foundation. Over the next three months, we'll build on that experience and discover how to make music a little more your own.",
+     "pause_before": 1.6
+    }
+   },
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "Our musical companion will be the first movement of Beethoven's Moonlight Sonata. We'll learn to create atmosphere, develop more independence between our hands, and explore how changing the harmony can give a familiar melody a different colour.",
+     "pause_before": 0.3
+    }
+   },
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "Most excitingly, we'll learn how to leave a written passage, explore a new idea, and find our way back. Let me show you what that means.",
+     "pause_before": 0.4
+    }
+   },
+   {
+    "play": {
+     "score": "E03",
+     "manifest": "lib/piano-rediscovery/source/track-01/sprint-01/lesson-02/score-manifest.json",
+     "bars": [
+      0,
+      3
+     ],
+     "rounds": 1
+    }
+   },
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "The first and last measures you heard are Beethoven's. The small idea between them is our own. You don't need to invent an entire composition. We'll begin with something much simpler: one low note, played steadily. Listen for the sense that another note is about to arrive.",
+     "pause_before": 0.8
+    }
+   },
+   {
+    "play": {
+     "score": "E01",
+     "bars": [
+      0,
+      1
+     ],
+     "slice": true,
+     "rounds": 4
+    }
+   },
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "That steady beat is our reference. Now we'll let the left hand travel a little. The notes change, but the underlying beat stays the same. See whether you can sense that same dependable motion.",
+     "pause_before": 0.8
+    }
+   },
+   {
+    "play": {
+     "score": "E01",
+     "bars": [
+      1,
+      2
+     ],
+     "slice": true,
+     "rounds": 4
+    }
+   },
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "This is a musical anchor: something familiar that helps us recognize where we are. When the left hand has a dependable job, the right hand is free to make just one small choice. Let's hear how much difference one upper note can make.",
+     "pause_before": 0.8
+    }
+   },
+   {
+    "play": {
+     "score": "E02",
+     "bars": [
+      0,
+      2
+     ],
+     "rounds": 2
+    }
+   },
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "Perhaps one note sounded more settled to you, and the other seemed to add a little colour. There's no particular feeling you were supposed to hear. The important thing is that you can choose and listen. One hand keeps a simple activity while another voice has freedom of its own. If that pattern distracts you, use the repeated low note instead.",
+     "pause_before": 0.8
+    }
+   },
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "Reading music and creating music are not rivals. The music you already know can become your starting point. In our next film, we'll build a little musical sentence, explore beyond it, and practise finding our way home. This is how we'll grow, one choice at a time.",
+     "pause_before": 1.2
+    }
+   }
+  ]
+ },
+ "timeline": [
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 1.9,
+   "end": 18.711,
+   "sha256": "0e049182e99d1bd36621e06cd55a1c83413c64c28888297b68f4cf0d163a739d",
+   "request_id": "vkLFWpvnV5bjLjJRpn1n",
+   "text": "Welcome to Piano Rediscovery. If you've spent years learning to play music as it is written, you already have a wonderful foundation. Over the next three months, we'll build on that experience and discover how to make music a little more your own."
+  },
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 19.611,
+   "end": 36.376,
+   "sha256": "5f75ede4a04b232e7b86995b4047d18342af4338031c4e7f31efd47c8f507990",
+   "request_id": "Lrq0OTRy5qu0dXBhyADu",
+   "text": "Our musical companion will be the first movement of Beethoven's Moonlight Sonata. We'll learn to create atmosphere, develop more independence between our hands, and explore how changing the harmony can give a familiar melody a different colour."
+  },
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 37.376,
+   "end": 46.896,
+   "sha256": "e8590742f8baf37ba6170e6d9fbfb8d716da2caaf89f008558b31a929d809509",
+   "request_id": "xgPZGXOdddCzZJ8G6V0i",
+   "text": "Most excitingly, we'll learn how to leave a written passage, explore a new idea, and find our way back. Let me show you what that means."
+  },
+  {
+   "kind": "music",
+   "score": "E03",
+   "bars": [
+    0,
+    3
+   ],
+   "rounds": 1,
+   "start": 47.896,
+   "end": 59.896,
+   "onsets": [
+    47.8963,
+    47.8963,
+    47.8963,
+    48.2296,
+    48.5629,
+    48.8963,
+    49.2296,
+    49.5629,
+    49.8963,
+    50.2296,
+    50.5629,
+    50.8963,
+    51.2296,
+    51.5629,
+    51.8963,
+    51.8963,
+    53.8963,
+    55.8963,
+    55.8963,
+    55.8963,
+    56.2296,
+    56.5629,
+    56.8963,
+    57.2296,
+    57.5629,
+    57.8963,
+    58.2296,
+    58.5629,
+    58.8963,
+    59.2296,
+    59.5629
+   ]
+  },
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 62.296,
+   "end": 81.197,
+   "sha256": "ec47de970e6c7aed81a23c75fd72d6c4b83eaba4faf677cfe70553665fc11632",
+   "request_id": "nZEw0P1Xlu0jr4lPdWUr",
+   "text": "The first and last measures you heard are Beethoven's. The small idea between them is our own. You don't need to invent an entire composition. We'll begin with something much simpler: one low note, played steadily. Listen for the sense that another note is about to arrive."
+  },
+  {
+   "kind": "music",
+   "score": "E01",
+   "bars": [
+    0,
+    1
+   ],
+   "rounds": 4,
+   "start": 82.197,
+   "end": 98.197,
+   "onsets": [
+    82.1973,
+    83.1973,
+    84.1973,
+    85.1973,
+    86.1973,
+    87.1973,
+    88.1973,
+    89.1973,
+    90.1973,
+    91.1973,
+    92.1973,
+    93.1973,
+    94.1973,
+    95.1973,
+    96.1973,
+    97.1973
+   ]
+  },
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 100.597,
+   "end": 115.133,
+   "sha256": "e6365bda99c72a4871a401f9b47cc86818760960185030898273cc8c69c152ef",
+   "request_id": "XsX2huBz0Qj8xTg7HeOz",
+   "text": "That steady beat is our reference. Now we'll let the left hand travel a little. The notes change, but the underlying beat stays the same. See whether you can sense that same dependable motion."
+  },
+  {
+   "kind": "music",
+   "score": "E01",
+   "bars": [
+    1,
+    2
+   ],
+   "rounds": 4,
+   "start": 116.133,
+   "end": 132.133,
+   "onsets": [
+    116.133,
+    117.133,
+    118.133,
+    119.133,
+    120.133,
+    121.133,
+    122.133,
+    123.133,
+    124.133,
+    125.133,
+    126.133,
+    127.133,
+    128.133,
+    129.133,
+    130.133,
+    131.133
+   ]
+  },
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 134.533,
+   "end": 151.344,
+   "sha256": "42d12c4c2575d2b2d6ca02dad8cb470d5d4024e81d24259f3b555f5e7c6af045",
+   "request_id": "4ICXDGEn9p7QSS4tRKmL",
+   "text": "This is a musical anchor: something familiar that helps us recognize where we are. When the left hand has a dependable job, the right hand is free to make just one small choice. Let's hear how much difference one upper note can make."
+  },
+  {
+   "kind": "music",
+   "score": "E02",
+   "bars": [
+    0,
+    2
+   ],
+   "rounds": 2,
+   "start": 152.344,
+   "end": 168.344,
+   "onsets": [
+    152.3443,
+    152.3443,
+    153.3443,
+    154.3443,
+    155.3443,
+    156.3443,
+    156.3443,
+    157.3443,
+    158.3443,
+    159.3443,
+    160.3443,
+    160.3443,
+    161.3443,
+    162.3443,
+    163.3443,
+    164.3443,
+    164.3443,
+    165.3443,
+    166.3443,
+    167.3443
+   ]
+  },
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 170.744,
+   "end": 194.057,
+   "sha256": "c26015dbbbe69867311a4dcc16b4dff62ed0c9270522621a5e7ad457603e46d5",
+   "request_id": "GZ5qSocHu3RvsoZaKNZh",
+   "text": "Perhaps one note sounded more settled to you, and the other seemed to add a little colour. There's no particular feeling you were supposed to hear. The important thing is that you can choose and listen. One hand keeps a simple activity while another voice has freedom of its own. If that pattern distracts you, use the repeated low note instead."
+  },
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 195.857,
+   "end": 216.337,
+   "sha256": "a2b191ae62b0879e5fbfd9200f759e18ed102857199a7af8d11205d8de299b5c",
+   "request_id": "MaSjE7Zduf66NIjzRR8E",
+   "text": "Reading music and creating music are not rivals. The music you already know can become your starting point. In our next film, we'll build a little musical sentence, explore beyond it, and practise finding our way home. This is how we'll grow, one choice at a time."
+  }
+ ],
+ "duration_s": 217.437,
+ "music_gain": 1.069,
+ "peak_before_limit": 0.738,
+ "vo_wav_sha256": "e726a9de6cf6e9e1cba2eb2a0e1837bc86d9ba7c05e953bc61c17af26a96791a",
+ "words": 338,
+ "tagged_notes": {
+  "E03": 29,
+  "E01": 4,
+  "E02": 10
+ },
+ "notes": {
+  "E03": 31,
+  "E01": 4,
+  "E02": 10
+ }
+}
