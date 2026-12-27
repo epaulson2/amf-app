@@ -223,17 +223,17 @@ def audition(mod=None) -> int:
     return 0 if any(r.get('synthesis') == 'ok' for r in results) else 4
 
 
-def lesson(voice: str, mod=None) -> int:
+def lesson(voice: str, mod=None, script_path: Path = SCRIPT, record: str = 'pr-01-l01-lesson.json') -> int:
     if voice not in eligible_characters():
         raise GateError(f'{voice} is not eligible in voice-eligibility.json')
     mod = mod or adapter()
     el = voices()[voice]['providers']['elevenlabs']
-    script = json.loads(SCRIPT.read_text())
+    script = json.loads(Path(script_path).read_text())
     recs = []
     for line in script['lines']:
         rec = asyncio.run(_say(mod, line['text'], voice, el))
         recs.append({'id': line['id'], **{k: rec.get(k) for k in KEEP + ('path', 'alignment')}})
-    (CACHE / 'pr-01-l01-lesson.json').write_text(json.dumps({'voice': voice, 'lines': recs}, indent=1) + '\n')
+    (CACHE / record).write_text(json.dumps({'voice': voice, 'lines': recs}, indent=1) + '\n')
     print(sum(r['duration_s'] or 0 for r in recs), 's narration;', sum(r['credits_charged'] or 0 for r in recs), 'credits')
     return 0
 
@@ -242,12 +242,14 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument('cmd', choices=['check', 'audition', 'lesson'])
     ap.add_argument('--voice', choices=sorted(voices()))
+    ap.add_argument('--script', default=str(SCRIPT), help='narration script JSON (default: the Lesson 1 film)')
+    ap.add_argument('--record', default='pr-01-l01-lesson.json', help='record file name in the AMF narration cache')
     a = ap.parse_args(argv)
     load_amf_key()
     if a.cmd == 'lesson' and not a.voice:
         ap.error('lesson needs --voice')
     try:
-        return {'check': check, 'audition': audition, 'lesson': lambda: lesson(a.voice)}[a.cmd]()
+        return {'check': check, 'audition': audition, 'lesson': lambda: lesson(a.voice, script_path=Path(a.script), record=a.record)}[a.cmd]()
     except GateError as e:
         print('STOP:', e); return 5
 

@@ -1,0 +1,61 @@
+{
+ "voice": "amf_eldrin_mv2",
+ "lines": [
+  {
+   "id": "s1-n1",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "duration_s": 25.496,
+   "credits_charged": 154,
+   "request_id": "ua624w6BAuCTjTqCfAkI",
+   "sha256": "ee24daa139d037ba7bad6e05f2b8f1600aa1b27427e2c90da7e31c03b4373490"
+  },
+  {
+   "id": "s2-n1",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "duration_s": 14.446,
+   "credits_charged": 84,
+   "request_id": "1Z67unMcpGA9EaTlnIQf",
+   "sha256": "53a3dbc06db271eaf2f6fb218387d8f4d16c176fa3512cb0bf2a3b0b8d03d0ee"
+  },
+  {
+   "id": "s4-n1",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "duration_s": 12.434,
+   "credits_charged": 85,
+   "request_id": "WaCG6igordhULkHiNXff",
+   "sha256": "d658df001356816a5843f43d3836c32b1683e577ff4536c43d945e6407a336b3"
+  },
+  {
+   "id": "s6-n1",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "duration_s": 19.644,
+   "credits_charged": 117,
+   "request_id": "alp2lKxpmaDdZ0ePYcFQ",
+   "sha256": "669e7d711eb5b5ad03b30fcdc32013a2c0b906e28c69064f114038914b563c25"
+  },
+  {
+   "id": "s8-n1",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "duration_s": 27.664,
+   "credits_charged": 181,
+   "request_id": "6diVyUjeVmUl6QMXdo2R",
+   "sha256": "40b176b4bebc3bb85d4ccc8ecbf5e6622f08db9a977bd952d73f7db6cc3bd351"
+  },
+  {
+   "id": "s9-n1",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "duration_s": 21.76,
+   "credits_charged": 138,
+   "request_id": "YXeV28qY0vSnrAUmVvSa",
+   "sha256": "547e26158281ff7ed410ec2f72beb78e10494faffafa73a70cb00dc40ba36561"
+  }
+ ],
+ "total_s": 121.444,
+ "credits": 759
+}

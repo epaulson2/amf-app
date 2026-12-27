@@ -1,0 +1,11 @@
+# PR-01-V00A-01 — The music you know, the music you can make: transcript
+
+- **0:01** Think of a piece you have loved playing for years. You know its opening. You know where it is going. Now imagine that, just for a moment, you could stay inside that musical world and add an idea of your own. Not a whole new composition. Just one little musical thought. Your years of learning to read and play music are exactly what we can build on.
+- **0:28** We'll start with something surprisingly simple. Listen to this one low note, repeated quietly. Don't worry about playing yet. Notice how, after a few sounds, you begin to expect the next one.
+- **0:45** [Piano only: Lesson 1, E01 Model A. A low C3 on every quarter pulse, one bar played four times. No narration.]
+- **1:02** That steady beat is our reference. Now let the left hand travel a little. The pitch pattern will change, but the underlying beat will not. See whether you can sense that same dependable motion.
+- **1:17** [Piano only: Lesson 1, E01 Model B. C3, C4, G3, C4 on the four pulses, one bar played four times. No narration.]
+- **1:34** This is a musical anchor: something familiar that helps us recognize where we are. When the left hand has a dependable job, the right hand doesn't have to invent the entire piece. It can make just one choice. Let's hear how much difference a single upper note makes.
+- **1:56** [Piano only: Lesson 1, E02. The same left-hand pattern; the right hand holds C5 for a bar, then E5. Both bars, played twice. No narration.]
+- **2:13** Perhaps one note sounded more settled to you, and the other seemed to add a little color. There isn't a particular emotion you were supposed to hear. The interesting thing is that you can choose and listen. One hand keeps a simple activity while another voice has a freedom of its own. That's hand independence beginning at a scale you can enjoy. If the pattern distracts you, use the repeated low note instead.
+- **2:43** Reading music and creating music are not rivals. You can continue to enjoy playing a piece as it was written, while developing the ability to make a musical decision of your own. In our next little film we'll turn this simple foundation into an actual musical sentence, with somewhere to go and a way to come home.

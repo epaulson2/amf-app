@@ -1,0 +1,52 @@
+{
+ "lint": {
+  "ok": true,
+  "errorCount": 0,
+  "findings": [
+   "This HTML composition file has 332 lines. Smaller sub-compositions are easier to read, iterate on, and diff."
+  ]
+ },
+ "runtime": {
+  "ok": true,
+  "errorCount": 0,
+  "findings": [
+   "GSAP target  not found. https://gsap.com",
+   "GSAP target  not found. https://gsap.com",
+   "GSAP target  not found. https://gsap.com",
+   "GSAP target  not found. https://gsap.com",
+   "GSAP target  not found. https://gsap.com",
+   "GSAP target  not found. https://gsap.com",
+   "GSAP target  not found. https://gsap.com",
+   "GSAP target  not found. https://gsap.com",
+   "GSAP target  not found. https://gsap.com"
+  ]
+ },
+ "layout": {
+  "ok": true,
+  "errorCount": 0,
+  "findings": []
+ },
+ "motion": {
+  "ok": true,
+  "errorCount": 0,
+  "findings": []
+ },
+ "contrast": {
+  "ok": true,
+  "errorCount": 0,
+  "findings": []
+ },
+ "craft": {
+  "ok": true,
+  "errorCount": 0,
+  "findings": [
+   "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 20 text elements stay under it for 0.5 s or more, the smallest \"= 60\" at 23 px: set reading text to at least 28 px, or p"
+  ]
+ },
+ "audio": {
+  "ok": true,
+  "errorCount": 0,
+  "findings": []
+ },
+ "ok": true
+}

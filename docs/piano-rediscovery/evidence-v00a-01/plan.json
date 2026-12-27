@@ -1,0 +1,88 @@
+{
+ "film": "PR-01-V00A-01",
+ "title": "The music you know, the music you can make",
+ "commission": "AMF 4f7eef60665f470fa6bc1ad9f22d8cc22bf18508",
+ "music_source": "AMF dd5e236e57358faf01b8e1a382e5e255d2542d7f = app a6876893 lib/piano-rediscovery/source/score-manifest.json (PR-01-L01)",
+ "spacing": {
+  "gap_after_speech": 0.6,
+  "pre_music": 2.0,
+  "post_music": 1.5
+ },
+ "staffwidth": {
+  "1": 640,
+  "2": 900
+ },
+ "cues": [
+  {
+   "say": {
+    "voice": "amf_eldrin_mv2",
+    "text": "Think of a piece you have loved playing for years. You know its opening. You know where it is going. Now imagine that, just for a moment, you could stay inside that musical world and add an idea of your own. Not a whole new composition. Just one little musical thought. Your years of learning to read and play music are exactly what we can build on.",
+    "pause_before": 1.2
+   }
+  },
+  {
+   "say": {
+    "voice": "amf_eldrin_mv2",
+    "text": "We'll start with something surprisingly simple. Listen to this one low note, repeated quietly. Don't worry about playing yet. Notice how, after a few sounds, you begin to expect the next one.",
+    "pause_before": 1.2
+   }
+  },
+  {
+   "play": {
+    "score": "E01",
+    "bars": [
+     0,
+     1
+    ],
+    "slice": true,
+    "rounds": 4
+   }
+  },
+  {
+   "say": {
+    "voice": "amf_eldrin_mv2",
+    "text": "That steady beat is our reference. Now let the left hand travel a little. The pitch pattern will change, but the underlying beat will not. See whether you can sense that same dependable motion."
+   }
+  },
+  {
+   "play": {
+    "score": "E01",
+    "bars": [
+     1,
+     2
+    ],
+    "slice": true,
+    "rounds": 4
+   }
+  },
+  {
+   "say": {
+    "voice": "amf_eldrin_mv2",
+    "text": "This is a musical anchor: something familiar that helps us recognize where we are. When the left hand has a dependable job, the right hand doesn't have to invent the entire piece. It can make just one choice. Let's hear how much difference a single upper note makes."
+   }
+  },
+  {
+   "play": {
+    "score": "E02",
+    "bars": [
+     0,
+     2
+    ],
+    "rounds": 2
+   }
+  },
+  {
+   "say": {
+    "voice": "amf_eldrin_mv2",
+    "text": "Perhaps one note sounded more settled to you, and the other seemed to add a little color. There isn't a particular emotion you were supposed to hear. The interesting thing is that you can choose and listen. One hand keeps a simple activity while another voice has a freedom of its own. That's hand independence beginning at a scale you can enjoy. If the pattern distracts you, use the repeated low note instead."
+   }
+  },
+  {
+   "say": {
+    "voice": "amf_eldrin_mv2",
+    "text": "Reading music and creating music are not rivals. You can continue to enjoy playing a piece as it was written, while developing the ability to make a musical decision of your own. In our next little film we'll turn this simple foundation into an actual musical sentence, with somewhere to go and a way to come home.",
+    "pause_before": 1.2
+   }
+  }
+ ]
+}

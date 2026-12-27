@@ -1,0 +1,45 @@
+{
+ "film": "build/out/pr-01-v00a-01-169.mp4",
+ "windows": [
+  {
+   "score": "E01",
+   "bars": [
+    0,
+    1
+   ],
+   "rounds": 4,
+   "onsets": 16,
+   "all_attacks_visible": true,
+   "still_mid_note": true,
+   "min_change_at_attack_px": 4691,
+   "max_change_mid_note_px": 0
+  },
+  {
+   "score": "E01",
+   "bars": [
+    1,
+    2
+   ],
+   "rounds": 4,
+   "onsets": 16,
+   "all_attacks_visible": true,
+   "still_mid_note": true,
+   "min_change_at_attack_px": 4550,
+   "max_change_mid_note_px": 0
+  },
+  {
+   "score": "E02",
+   "bars": [
+    0,
+    2
+   ],
+   "rounds": 2,
+   "onsets": 16,
+   "all_attacks_visible": true,
+   "still_mid_note": true,
+   "min_change_at_attack_px": 6236,
+   "max_change_mid_note_px": 3
+  }
+ ],
+ "pass": true
+}

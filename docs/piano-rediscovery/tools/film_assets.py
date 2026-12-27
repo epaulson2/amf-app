@@ -67,8 +67,26 @@ def rms(x):
     return float(np.sqrt(np.mean(x ** 2))) if len(x) else 0.0
 
 
+def bar_slice(abc: str, a: int, z: int) -> str:
+    """The canonical ABC cut to bars [a, z): header unchanged, each voice line keeps exactly those bars (PR-01-V00A-01:
+    a single model bar is shown and played on its own). Nothing is re-typed: the bar text is the manifest's own."""
+    out = []
+    for line in abc.split('\n'):
+        if line.startswith('[V:'):
+            head, body = line.split('] ', 1)
+            bars = [b.strip() for b in body.replace('|]', '').split('|') if b.strip()]
+            out.append(f"{head}] {' | '.join(bars[a:z])} |]")
+        else:
+            out.append(line)
+    return '\n'.join(out)
+
+
 def main(plan_path: str, out_dir: str):
     plan = json.loads(Path(plan_path).read_text())
+    # per-plan spacing (PR-01-V00A-01 asks for room to breathe between scenes); defaults are the P02V values
+    global GAP_AFTER_SPEECH, PRE_MUSIC, POST_MUSIC
+    sp = plan.get('spacing', {})
+    GAP_AFTER_SPEECH, PRE_MUSIC, POST_MUSIC = sp.get('gap_after_speech', GAP_AFTER_SPEECH), sp.get('pre_music', PRE_MUSIC), sp.get('post_music', POST_MUSIC)
     out = Path(out_dir); out.mkdir(parents=True, exist_ok=True)
     parts, KW, MUSIC, tl = [], [], [], []
     t = LEAD
@@ -77,6 +95,7 @@ def main(plan_path: str, out_dir: str):
         for cue in plan['cues']:
             if 'say' in cue:
                 rec = find_clip(cue['say']['voice'], cue['say']['text'])
+                t += cue['say'].get('pause_before', 0)
                 x = decode(Path(rec['path'])) * SPEECH_GAIN
                 parts.append((t, x, 'speech'))
                 KW += words_of(rec['alignment'], t)
@@ -86,21 +105,25 @@ def main(plan_path: str, out_dir: str):
                 t += d + GAP_AFTER_SPEECH
             else:
                 sid, (a, z) = cue['play']['score'], cue['play']['bars']
-                s = BM.SCORES[sid]
-                bars = len(s['events_per_bar']['rh'])
+                s = dict(BM.SCORES[sid])
+                rounds = cue['play'].get('rounds', 1)
+                if cue['play'].get('slice'):   # show and play exactly these bars, as their own engraving
+                    s['abc'] = bar_slice(s['abc'], a, z); a, z = 0, z - a
+                bars = z if cue['play'].get('slice') else len(s['events_per_bar']['rh'])
                 t += PRE_MUSIC - GAP_AFTER_SPEECH
                 res = pg.evaluate('([abc, meter, a, z, qpm]) => STAGE.music(abc, meter, a, z, qpm)', [s['abc'], s['meter'], a, z, s['tempo_quarter_bpm']])
                 x = resample(np.frombuffer(base64.b64decode(res['pcm']), dtype='<f4').astype(np.float64), 44100)
                 dur = (z - a) * res['barWholes'] * res['secondsPerWhole']
                 ex = pg.evaluate('([abc, meter, a, z, qpm, w, bars]) => STAGE.exportScore(abc, meter, a, z, qpm, w, bars)',
-                                 [BM.untitled(s['abc']), s['meter'], a, z, s['tempo_quarter_bpm'], 1100 if bars > 2 else 760, bars])
-                parts.append((t, x, 'music'))
-                MUSIC.append({'score': sid, 'bars': [a, z], 't0': round(t, 4), 'dur': round(dur, 4), 'meter': s['meter'], 'key': s['key'],
+                                 [BM.untitled(s['abc']), s['meter'], a, z, s['tempo_quarter_bpm'], plan.get('staffwidth', {}).get(str(bars), 1100 if bars > 2 else 760), bars])
+                for r in range(rounds):   # consecutive rounds, no gap: each bar starts exactly on the previous bar's end
+                    parts.append((t + r * dur, x, 'music'))
+                MUSIC.append({'score': sid, 'bars': [a, z], 't0': round(t, 4), 'dur': round(dur, 4), 'rounds': rounds, 'abc': s['abc'], 'meter': s['meter'], 'key': s['key'],
                               'svg': ex['svg'], 'width': ex['width'], 'height': ex['height'], 'barEdges': ex['barEdges'], 'start0': ex['start0'], 'tagged': ex['tagged'],
                               'notes': [{'t': round(n['t'], 4), 'dur': round(n['dur'], 4), 'pitch': n['pitch'], 'hand': n['hand']} for n in ex['notes']]})
-                tl.append({'kind': 'music', 'score': sid, 'bars': [a + 1, z], 'start': round(t, 3), 'end': round(t + dur, 3),
-                           'onsets': [round(t + n['t'], 4) for n in ex['notes']]})
-                t += dur + POST_MUSIC
+                tl.append({'kind': 'music', 'score': sid, 'bars': cue['play']['bars'], 'rounds': rounds, 'start': round(t, 3), 'end': round(t + rounds * dur, 3),
+                           'onsets': [round(t + r * dur + n['t'], 4) for r in range(rounds) for n in ex['notes']]})
+                t += rounds * dur + POST_MUSIC
         b.close()
     if errors or remote:
         raise SystemExit(f'stage errors {errors} remote {remote}')

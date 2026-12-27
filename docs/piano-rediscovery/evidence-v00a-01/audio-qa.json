@@ -1,0 +1,66 @@
+{
+ "film": "build/out/pr-01-v00a-01-169.mp4",
+ "duration_s": 187.115,
+ "corr_with_assembled_mix": 0.9999,
+ "best_lag_samples": 0,
+ "windows": [
+  {
+   "score": "E01",
+   "bars": [
+    0,
+    1
+   ],
+   "rounds": 4,
+   "start": 45.145,
+   "end": 61.145,
+   "music_s": 16.0,
+   "tail_to_next_speech_s": 1.5,
+   "expected_onsets": 16,
+   "detected_onsets": 16,
+   "max_onset_error_ms": 5.0,
+   "extra_onsets": [],
+   "tail_db_drop": -114.2,
+   "pass": true
+  },
+  {
+   "score": "E01",
+   "bars": [
+    1,
+    2
+   ],
+   "rounds": 4,
+   "start": 77.045,
+   "end": 93.045,
+   "music_s": 16.0,
+   "tail_to_next_speech_s": 1.5,
+   "expected_onsets": 16,
+   "detected_onsets": 16,
+   "max_onset_error_ms": 5.0,
+   "extra_onsets": [],
+   "tail_db_drop": -98.1,
+   "pass": true
+  },
+  {
+   "score": "E02",
+   "bars": [
+    0,
+    2
+   ],
+   "rounds": 2,
+   "start": 116.143,
+   "end": 132.143,
+   "music_s": 16.0,
+   "tail_to_next_speech_s": 1.5,
+   "expected_onsets": 16,
+   "detected_onsets": 16,
+   "max_onset_error_ms": 10.0,
+   "extra_onsets": [],
+   "tail_db_drop": -94.0,
+   "pass": true
+  }
+ ],
+ "speech_music_overlap": false,
+ "integrated_lufs": "-21.5",
+ "true_peak_dbfs": "-2.8",
+ "pass": true
+}

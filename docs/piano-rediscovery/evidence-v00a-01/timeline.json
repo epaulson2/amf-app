@@ -1,0 +1,262 @@
+{
+ "plan": {
+  "film": "PR-01-V00A-01",
+  "title": "The music you know, the music you can make",
+  "commission": "AMF 4f7eef60665f470fa6bc1ad9f22d8cc22bf18508",
+  "music_source": "AMF dd5e236e57358faf01b8e1a382e5e255d2542d7f = app a6876893 lib/piano-rediscovery/source/score-manifest.json (PR-01-L01)",
+  "spacing": {
+   "gap_after_speech": 0.6,
+   "pre_music": 2.0,
+   "post_music": 1.5
+  },
+  "staffwidth": {
+   "1": 640,
+   "2": 900
+  },
+  "cues": [
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "Think of a piece you have loved playing for years. You know its opening. You know where it is going. Now imagine that, just for a moment, you could stay inside that musical world and add an idea of your own. Not a whole new composition. Just one little musical thought. Your years of learning to read and play music are exactly what we can build on.",
+     "pause_before": 1.2
+    }
+   },
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "We'll start with something surprisingly simple. Listen to this one low note, repeated quietly. Don't worry about playing yet. Notice how, after a few sounds, you begin to expect the next one.",
+     "pause_before": 1.2
+    }
+   },
+   {
+    "play": {
+     "score": "E01",
+     "bars": [
+      0,
+      1
+     ],
+     "slice": true,
+     "rounds": 4
+    }
+   },
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "That steady beat is our reference. Now let the left hand travel a little. The pitch pattern will change, but the underlying beat will not. See whether you can sense that same dependable motion."
+    }
+   },
+   {
+    "play": {
+     "score": "E01",
+     "bars": [
+      1,
+      2
+     ],
+     "slice": true,
+     "rounds": 4
+    }
+   },
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "This is a musical anchor: something familiar that helps us recognize where we are. When the left hand has a dependable job, the right hand doesn't have to invent the entire piece. It can make just one choice. Let's hear how much difference a single upper note makes."
+    }
+   },
+   {
+    "play": {
+     "score": "E02",
+     "bars": [
+      0,
+      2
+     ],
+     "rounds": 2
+    }
+   },
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "Perhaps one note sounded more settled to you, and the other seemed to add a little color. There isn't a particular emotion you were supposed to hear. The interesting thing is that you can choose and listen. One hand keeps a simple activity while another voice has a freedom of its own. That's hand independence beginning at a scale you can enjoy. If the pattern distracts you, use the repeated low note instead."
+    }
+   },
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "Reading music and creating music are not rivals. You can continue to enjoy playing a piece as it was written, while developing the ability to make a musical decision of your own. In our next little film we'll turn this simple foundation into an actual musical sentence, with somewhere to go and a way to come home.",
+     "pause_before": 1.2
+    }
+   }
+  ]
+ },
+ "timeline": [
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 1.5,
+   "end": 26.949,
+   "sha256": "ee24daa139d037ba7bad6e05f2b8f1600aa1b27427e2c90da7e31c03b4373490",
+   "request_id": "ua624w6BAuCTjTqCfAkI",
+   "text": "Think of a piece you have loved playing for years. You know its opening. You know where it is going. Now imagine that, just for a moment, you could stay inside that musical world and add an idea of your own. Not a whole new composition. Just one little musical thought. Your years of learning to read and play music are exactly what we can build on."
+  },
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 28.749,
+   "end": 43.145,
+   "sha256": "53a3dbc06db271eaf2f6fb218387d8f4d16c176fa3512cb0bf2a3b0b8d03d0ee",
+   "request_id": "1Z67unMcpGA9EaTlnIQf",
+   "text": "We'll start with something surprisingly simple. Listen to this one low note, repeated quietly. Don't worry about playing yet. Notice how, after a few sounds, you begin to expect the next one."
+  },
+  {
+   "kind": "music",
+   "score": "E01",
+   "bars": [
+    0,
+    1
+   ],
+   "rounds": 4,
+   "start": 45.145,
+   "end": 61.145,
+   "onsets": [
+    45.1455,
+    46.1455,
+    47.1455,
+    48.1455,
+    49.1455,
+    50.1455,
+    51.1455,
+    52.1455,
+    53.1455,
+    54.1455,
+    55.1455,
+    56.1455,
+    57.1455,
+    58.1455,
+    59.1455,
+    60.1455
+   ]
+  },
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 62.645,
+   "end": 75.045,
+   "sha256": "d658df001356816a5843f43d3836c32b1683e577ff4536c43d945e6407a336b3",
+   "request_id": "WaCG6igordhULkHiNXff",
+   "text": "That steady beat is our reference. Now let the left hand travel a little. The pitch pattern will change, but the underlying beat will not. See whether you can sense that same dependable motion."
+  },
+  {
+   "kind": "music",
+   "score": "E01",
+   "bars": [
+    1,
+    2
+   ],
+   "rounds": 4,
+   "start": 77.045,
+   "end": 93.045,
+   "onsets": [
+    77.0449,
+    78.0449,
+    79.0449,
+    80.0449,
+    81.0449,
+    82.0449,
+    83.0449,
+    84.0449,
+    85.0449,
+    86.0449,
+    87.0449,
+    88.0449,
+    89.0449,
+    90.0449,
+    91.0449,
+    92.0449
+   ]
+  },
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 94.545,
+   "end": 114.143,
+   "sha256": "669e7d711eb5b5ad03b30fcdc32013a2c0b906e28c69064f114038914b563c25",
+   "request_id": "alp2lKxpmaDdZ0ePYcFQ",
+   "text": "This is a musical anchor: something familiar that helps us recognize where we are. When the left hand has a dependable job, the right hand doesn't have to invent the entire piece. It can make just one choice. Let's hear how much difference a single upper note makes."
+  },
+  {
+   "kind": "music",
+   "score": "E02",
+   "bars": [
+    0,
+    2
+   ],
+   "rounds": 2,
+   "start": 116.143,
+   "end": 132.143,
+   "onsets": [
+    116.1426,
+    116.1426,
+    117.1426,
+    118.1426,
+    119.1426,
+    120.1426,
+    120.1426,
+    121.1426,
+    122.1426,
+    123.1426,
+    124.1426,
+    124.1426,
+    125.1426,
+    126.1426,
+    127.1426,
+    128.1426,
+    128.1426,
+    129.1426,
+    130.1426,
+    131.1426
+   ]
+  },
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 133.643,
+   "end": 161.274,
+   "sha256": "40b176b4bebc3bb85d4ccc8ecbf5e6622f08db9a977bd952d73f7db6cc3bd351",
+   "request_id": "6diVyUjeVmUl6QMXdo2R",
+   "text": "Perhaps one note sounded more settled to you, and the other seemed to add a little color. There isn't a particular emotion you were supposed to hear. The interesting thing is that you can choose and listen. One hand keeps a simple activity while another voice has a freedom of its own. That's hand independence beginning at a scale you can enjoy. If the pattern distracts you, use the repeated low note instead."
+  },
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 163.074,
+   "end": 184.808,
+   "sha256": "547e26158281ff7ed410ec2f72beb78e10494faffafa73a70cb00dc40ba36561",
+   "request_id": "YXeV28qY0vSnrAUmVvSa",
+   "text": "Reading music and creating music are not rivals. You can continue to enjoy playing a piece as it was written, while developing the ability to make a musical decision of your own. In our next little film we'll turn this simple foundation into an actual musical sentence, with somewhere to go and a way to come home."
+  }
+ ],
+ "duration_s": 185.908,
+ "music_gain": 1.25,
+ "peak_before_limit": 0.72,
+ "vo_wav_sha256": "bb67b7ecc7a6e984d65433e23f60f83f6feb873893628376760419e55f314c39",
+ "words": 311,
+ "tagged_notes": {
+  "E01": 4,
+  "E02": 10
+ },
+ "notes": {
+  "E01": 4,
+  "E02": 10
+ }
+}

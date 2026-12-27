@@ -1,0 +1,29 @@
+{
+ "film": "PR-01-V00A-01",
+ "skill": "Viral Explainer Pack 0.4 (purchased, Ryan Collins) \u2014 method, engine gates; look 25 Cream Steps (private AMF 16:9 adaptation)",
+ "renderer": "HyperFrames 0.9.104 (isolated install)",
+ "purchased_files_used_sha256": {
+  "Viral-Explainer-Pack/engine/motion.py": "c2ea85298d5b4453ddecfd98832de21511a44fdc964ddd9b5564f56565603586",
+  "Viral-Explainer-Pack/engine/BUILD.md": "2ecb1f5805f8e0d6873629c4b66d9fe491a708174b1a6c40ea8068e5d2e5cd8a"
+ },
+ "private_amf_adaptation_sha256": {
+  "amf-cream/cues.js (gate, AMF HF_PUPPETEER/HF_NO_SANDBOX adaptation)": "0c0df623512cd62d681a1915945d6e5e5df7ffc22adbe6856c6b068ecade7b92",
+  "amf-cream/gsap.min.js (pack-vendored GSAP)": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+  "amf-v00a01/living-score.tpl (AMF Living Score composition; caption planner and gate report adapted from the look)": "dd9a0d7f64a9169123b4ee13b8ee3c5796d0f14a5910f295e12419159f559b7c",
+  "amf-v00a01/build.js": "924400b6e2d7b07b9950c7612f4d10a0d1e7029dc344ef3d41ae909d93626108"
+ },
+ "adaptations": [
+  "AMF/CGTS type and colour tokens instead of the look fonts/palette",
+  "captions in a reserved bottom band, one phrase block shown whole (no per-word karaoke)",
+  "no blobs, idle drift, camera motion or sound effects",
+  "score, pulse rail and keyboard driven only by window.MUSIC (canonical ABC, written note times); repeat rounds",
+  "scenes anchored to the narration timeline"
+ ],
+ "outputs_sha256": {
+  "render (HyperFrames master)": "a3062285799197fdfe4d9f857ccfb3115772a03a9364cdb33800e79bdd5467ad",
+  "review MP4 (+ mov_text CC, faststart; streams copied, no re-encode)": "c48c370f5ba0fe672c2fbc4ab4e63d48a2d949b444133ec828e93a5103384584",
+  "captions VTT": "98d1c1cc93f204f2b9c3502ca888c67f0f8dd211ede73822302d8c9aa2016d34",
+  "vo.wav (assembled mix)": "bb67b7ecc7a6e984d65433e23f60f83f6feb873893628376760419e55f314c39"
+ },
+ "not_committed": "purchased pack files, private template and engine copies stay in ~/amf-work/vendor-inbox (700, untracked)"
+}
