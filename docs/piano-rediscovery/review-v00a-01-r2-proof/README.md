@@ -29,7 +29,7 @@ The corrected storyboard has 19 states; the dense labels are now larger.
    - In the proof, the welcome narration and the programme's promise come before the invitation to explore.
 2. **Progressive reveals:** bars are written in as they are named, the reference row steps back, and there is one slow push between ideas, never during music. See the [moments sheet](proof/moments-sheet.png).
 3. **Fallback fully engraved with both hands:** E02's upper voice (C5, then E5, held) over E01 Model A's repeated low C3, bar for bar from the source manifests (`film_assets.py` `combine`). It is labelled "AMF simplified study · not Beethoven". The rails, keys and score show attack and hold:
-   - [C5 + C3 attack](stills/frames/14-s10-fallback-written-out-held-c5-over-the-repeated-low-c-bar-1-pulse-1-a.png);
+   - [C5 + C3 attack](stills/frames/14-s10-fallback-written-out-held-c5-over-the-repeated-low-c-bar-1-pulse-1.png);
    - [C5 held, C3 repeats](stills/frames/15-s10-fallback-c5-held-c3-repeats-bar-1-pulse-3.png);
    - [E5 over C3](stills/frames/16-s10-fallback-e5-attack-over-c3-bar-2-pulse-1.png).
 
