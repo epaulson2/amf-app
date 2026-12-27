@@ -1,0 +1,387 @@
+{
+ "dry": false,
+ "plan": {
+  "film": "PR-01-V00W-01 Welcome to Piano Rediscovery",
+  "commission": "AMF 68147827ff2aa394eed12db43a2364fe1e39d377",
+  "standard": "AMF a753f6a PRODUCTION-STANDARD.md v1.0; reference app 117dfab",
+  "music_source": "AMF dd5e236 = app a6876893 manifests: E03 (PR-01-L02), E02 (PR-01-L01), E05 (PR-01-L05, vendored verbatim from dd5e236)",
+  "dry": false,
+  "spacing": {
+   "gap_after_speech": 0.6,
+   "pre_music": 1.0,
+   "post_music": 1.7
+  },
+  "staffwidth": {
+   "2": 900,
+   "3": 1100
+  },
+  "cues": [
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "Welcome to Piano Rediscovery. Imagine sitting down at the piano with music you've loved for years, and discovering there is still something new inside it. Not just something the composer wrote, but something you can create yourself. We'll begin with Beethoven's Moonlight Sonata, first movement.",
+     "pause_before": 1.6
+    },
+    "scene": "S01"
+   },
+   {
+    "play": {
+     "score": "E03",
+     "manifest": "lib/piano-rediscovery/source/track-01/sprint-01/lesson-02/score-manifest.json",
+     "pick": [
+      0,
+      2
+     ],
+     "bars": [
+      0,
+      2
+     ],
+     "rounds": 1
+    },
+    "scene": "S02"
+   },
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "Now hear that familiar opening with one small musical thought of our own between its first two measures. Listen for the moment Beethoven's music comes back.",
+     "pause_before": 0.8
+    },
+    "scene": "S03"
+   },
+   {
+    "play": {
+     "score": "E03",
+     "manifest": "lib/piano-rediscovery/source/track-01/sprint-01/lesson-02/score-manifest.json",
+     "bars": [
+      0,
+      3
+     ],
+     "rounds": 1
+    },
+    "scene": "S04"
+   },
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "That little departure shows the kind of freedom we'll grow through improvisation over the next three months. Your years of reading and playing music are a wonderful foundation. We won't ask you to abandon it. We'll learn to move between what is written and what you imagine. And the first steps are smaller than you might think.",
+     "pause_before": 0.8
+    },
+    "scene": "S05"
+   },
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "Imagine your left hand creating a gentle atmosphere while your right hand sings a melody or tries a new idea. This is hand independence, not just a finger exercise, but two musical voices working together. Listen to this little study of our own.",
+     "pause_before": 0.8
+    },
+    "scene": "S06"
+   },
+   {
+    "play": {
+     "score": "E02",
+     "bars": [
+      0,
+      2
+     ],
+     "rounds": 2
+    },
+    "scene": "S07"
+   },
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "We'll learn to make a phrase answer itself, to change a rhythm or leave a little silence. You'll also discover the art of reharmonizing a melody: the very same tune can take on another character when we change the harmony underneath it. Listen to how the upper notes stay familiar while the chords change.",
+     "pause_before": 0.8
+    },
+    "scene": "S08"
+   },
+   {
+    "play": {
+     "score": "E05",
+     "manifest": "lib/piano-rediscovery/source/track-01/sprint-03/lesson-05/score-manifest.json",
+     "bars": [
+      0,
+      3
+     ],
+     "rounds": 1
+    },
+    "scene": "S09"
+   },
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "In our first month, you'll build the foundations for creative playing. In the second, you'll explore new harmonic colours and different ways to shape a phrase. Each step begins with small examples and then brings them into Beethoven. In our third month, we'll practise joining those creative moments into a musical journey: leave, explore, and come back whenever you choose. And these skills can travel with you into other pieces you love.",
+     "pause_before": 0.8
+    },
+    "scene": "S10"
+   },
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "This is not another performance exam. A small choice is enough. You can read an example, hear it, play it, and then try a version of your own. Some discoveries you'll love; some you won't want to keep. Both help you become a musician who listens and chooses. Take the twelve learning weeks at your own pace.",
+     "pause_before": 1.0
+    },
+    "scene": "S11"
+   },
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "Our hope is that, one day, you'll sit down at the piano not because you have a piece to practise, but because you're curious about what music you might make today. And wherever that curiosity takes you, the music you love will still be there. Let's begin.",
+     "pause_before": 1.0
+    },
+    "scene": "S12"
+   }
+  ]
+ },
+ "timeline": [
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 1.9,
+   "end": 24.563,
+   "sha256": "09f0d1c28ef57e1fef10c1aad8eabad417c7a778c794e6c92859f1d270d5bec0",
+   "request_id": "GKgtwGDlcLSBgIlwfHpC",
+   "text": "Welcome to Piano Rediscovery. Imagine sitting down at the piano with music you've loved for years, and discovering there is still something new inside it. Not just something the composer wrote, but something you can create yourself. We'll begin with Beethoven's Moonlight Sonata, first movement."
+  },
+  {
+   "kind": "music",
+   "score": "E03",
+   "bars": [
+    0,
+    2
+   ],
+   "rounds": 1,
+   "start": 25.563,
+   "end": 33.563,
+   "onsets": [
+    25.5627,
+    25.5627,
+    25.5627,
+    25.896,
+    26.2294,
+    26.5627,
+    26.896,
+    27.2294,
+    27.5627,
+    27.896,
+    28.2294,
+    28.5627,
+    28.896,
+    29.2294,
+    29.5627,
+    29.5627,
+    29.5627,
+    29.896,
+    30.2294,
+    30.5627,
+    30.896,
+    31.2294,
+    31.5627,
+    31.896,
+    32.2294,
+    32.5627,
+    32.896,
+    33.2294
+   ]
+  },
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 36.063,
+   "end": 46.744,
+   "sha256": "70ade4fbb587b6323c4f2a88b927d2b7298d22d63abe8aa2c7dafe005f5f94a5",
+   "request_id": "21jQ01C2IjSsl9C7ndxr",
+   "text": "Now hear that familiar opening with one small musical thought of our own between its first two measures. Listen for the moment Beethoven's music comes back."
+  },
+  {
+   "kind": "music",
+   "score": "E03",
+   "bars": [
+    0,
+    3
+   ],
+   "rounds": 1,
+   "start": 47.744,
+   "end": 59.744,
+   "onsets": [
+    47.7439,
+    47.7439,
+    47.7439,
+    48.0772,
+    48.4105,
+    48.7439,
+    49.0772,
+    49.4105,
+    49.7439,
+    50.0772,
+    50.4105,
+    50.7439,
+    51.0772,
+    51.4105,
+    51.7439,
+    51.7439,
+    53.7439,
+    55.7439,
+    55.7439,
+    55.7439,
+    56.0772,
+    56.4105,
+    56.7439,
+    57.0772,
+    57.4105,
+    57.7439,
+    58.0772,
+    58.4105,
+    58.7439,
+    59.0772,
+    59.4105
+   ]
+  },
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 62.244,
+   "end": 82.724,
+   "sha256": "68befc6a3f9c1df04a82fbc8cf4a44ff856d330992c7246bc915fd17fd327d9f",
+   "request_id": "YmFfEfVwBW0hArh0DkDi",
+   "text": "That little departure shows the kind of freedom we'll grow through improvisation over the next three months. Your years of reading and playing music are a wonderful foundation. We won't ask you to abandon it. We'll learn to move between what is written and what you imagine. And the first steps are smaller than you might think."
+  },
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 84.124,
+   "end": 103.907,
+   "sha256": "e4239caecc4b5819f736cdba667ad4777c8c045746854bb2e90185d81153ca76",
+   "request_id": "ZtbjPXtOUcLPHlyVAbIS",
+   "text": "Imagine your left hand creating a gentle atmosphere while your right hand sings a melody or tries a new idea. This is hand independence, not just a finger exercise, but two musical voices working together. Listen to this little study of our own."
+  },
+  {
+   "kind": "music",
+   "score": "E02",
+   "bars": [
+    0,
+    2
+   ],
+   "rounds": 2,
+   "start": 104.907,
+   "end": 120.907,
+   "onsets": [
+    104.9073,
+    104.9073,
+    105.9073,
+    106.9073,
+    107.9073,
+    108.9073,
+    108.9073,
+    109.9073,
+    110.9073,
+    111.9073,
+    112.9073,
+    112.9073,
+    113.9073,
+    114.9073,
+    115.9073,
+    116.9073,
+    116.9073,
+    117.9073,
+    118.9073,
+    119.9073
+   ]
+  },
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 123.407,
+   "end": 143.98,
+   "sha256": "e5cbe05c4cce0814a83726b799cda19552ad7ac2d4277b3af9c89058b41228fc",
+   "request_id": "Xa6t8pVaojTGoZUOa9eg",
+   "text": "We'll learn to make a phrase answer itself, to change a rhythm or leave a little silence. You'll also discover the art of reharmonizing a melody: the very same tune can take on another character when we change the harmony underneath it. Listen to how the upper notes stay familiar while the chords change."
+  },
+  {
+   "kind": "music",
+   "score": "E05",
+   "bars": [
+    0,
+    3
+   ],
+   "rounds": 1,
+   "start": 144.98,
+   "end": 156.98,
+   "onsets": [
+    144.9802,
+    144.9802,
+    144.9802,
+    144.9802,
+    146.9802,
+    148.9802,
+    148.9802,
+    148.9802,
+    148.9802,
+    150.9802,
+    152.9802,
+    152.9802,
+    152.9802,
+    152.9802,
+    154.9802
+   ]
+  },
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 159.48,
+   "end": 190.734,
+   "sha256": "1ae7e59c577ef803103411761e28cb28d11bfaf9321fb1a319e6c60ae771e014",
+   "request_id": "h5aQg4AYbthG6TvyQ7MC",
+   "text": "In our first month, you'll build the foundations for creative playing. In the second, you'll explore new harmonic colours and different ways to shape a phrase. Each step begins with small examples and then brings them into Beethoven. In our third month, we'll practise joining those creative moments into a musical journey: leave, explore, and come back whenever you choose. And these skills can travel with you into other pieces you love."
+  },
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 192.334,
+   "end": 215.09,
+   "sha256": "a845359ffcd585c2d25c61ae013a1e25ad61adb134d3c5ecbe2470f93f74531c",
+   "request_id": "PtrjVyHs4xSj8MkEXWyo",
+   "text": "This is not another performance exam. A small choice is enough. You can read an example, hear it, play it, and then try a version of your own. Some discoveries you'll love; some you won't want to keep. Both help you become a musician who listens and chooses. Take the twelve learning weeks at your own pace."
+  },
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 216.69,
+   "end": 234.105,
+   "sha256": "9373aec6777f03c4780c7a76a7b777fc284f16c76d27e713d1d9bb5f5ef41182",
+   "request_id": "6vdTzvPZNfAD7YZaXzpu",
+   "text": "Our hope is that, one day, you'll sit down at the piano not because you have a piece to practise, but because you're curious about what music you might make today. And wherever that curiosity takes you, the music you love will still be there. Let's begin."
+  }
+ ],
+ "duration_s": 235.205,
+ "music_gain": 0.829,
+ "peak_before_limit": 0.758,
+ "vo_wav_sha256": "036358aab30e048605a55a3aa9568390ea160cceff7af0ad97a2138fb435fa79",
+ "words": 401,
+ "tagged_notes": {
+  "E03": 29,
+  "E02": 10,
+  "E05": 9
+ },
+ "notes": {
+  "E03": 31,
+  "E02": 10,
+  "E05": 15
+ }
+}

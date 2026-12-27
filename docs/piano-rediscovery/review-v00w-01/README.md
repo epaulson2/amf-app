@@ -1,81 +1,66 @@
-# PR-01-V00W-01 "Welcome to Piano Rediscovery": production prep (waiting for narration budget)
+# PR-01-V00W-01 "Welcome to Piano Rediscovery": review film
 
-**Request:** slk-C0CEW04C30V-1798397394.563939.
-**Commission:** AMF `68147827ff2aa394eed12db43a2364fe1e39d377`, `PR-01-V00W-01-WELCOME-SCRIPT-AND-ART-DIRECTION.md`.
-**Standard:** v1.0 (AMF `a753f6a`), with the approved reference proof at app `117dfab`.
+**Requests:**
+- slk-C0CEW04C30V-1798397394.563939 (commission and prep);
+- slk-C0CEW04C30V-1798398229.262549 (no project credit cap; produce the film).
 
-**Status:** everything that needs no new spend is prepared and preflighted. **No narration has been synthesized:** the authorized cap is 2,000 credits, 1,925 are used, and a raised cap is not yet recorded.
+**Commission:** AMF `68147827ff2aa394eed12db43a2364fe1e39d377`. **Standard:** v1.1 (AMF `8f4fe42`), with the approved reference at app `117dfab`.
 
-**Unchanged:**
-- the V00A-01 film prep (`a87d90e`);
-- the approved proof (`117dfab`);
-- all earlier files.
+**Status:** review film complete, **for owner review**. **Not done:** no deployment and no site change. **Unchanged:** the V00A-01 proof (`117dfab`).
 
-**Not done:** no site change and no deployment.
+**Watch (owner-private Drive):** https://drive.google.com/file/d/1O_ghg_LpE4KzicYF43kSEm_18sXgqf2V/view
+- File ID: `1O_ghg_LpE4KzicYF43kSEm_18sXgqf2V`
+- Size: 7,105,762 bytes
+- MD5: `649e0d46bc4d9d4030eb47440ac46047`
+- SHA-256: `d7ae42b0…f229f0b`... see [light-copy-identity.txt](film/light-copy-identity.txt)
 
-## Budget (checked with `narrate.py quota`, no synthesis)
+The copy downloaded back from Drive is identical, decodes the full 237.4 s, and only the owner has access.
 
-| | Credits |
+**Review master with CC:** [pr-01-v00w-01-review.mp4](film/pr-01-v00w-01-review.mp4) (SHA-256 `21ab04cd7878b5e1339ddad5b1b5447c955c2bc214593c5f09189b8e7f02d9f9`). It is 1920×1080 at 30 fps, **3:57**, with a selectable English CC track (off by default).
+
+**Transcript and cue table:** [transcript-and-cues.md](film/transcript-and-cues.md); captions: [VTT](film/pr-01-v00w-01.en.vtt); moments sheet: [moments-sheet.png](film/moments-sheet.png).
+
+## Production
+
+- **Narration:** Eldrin (`eleven_multilingual_v2`) through the existing integration.
+  - 8 passages, verbatim, 165.9 s, **1,025 credits** ([narration-record.json](film/narration-record.json)).
+  - The quota was checked before synthesis against the account's actual allowance. There is no project cap (standard v1.1).
+- **Music (piano only, score-driven):**
+  - S02: E03 bars 1 and 3 (Beethoven mm. 1–2 as written, Cappi 1802), 8 s.
+  - S04: E03 m. 1 → AMF bar → m. 2, 12 s.
+  - S07: E02 ×2, 16 s.
+  - S09: L05-E05 (F/C → D minor → F/C), 12 s.
+  - Each is followed by a 1.7 s decay, with no speech, bed or sound effects.
+  - L05-E05 is vendored verbatim from AMF `dd5e236`.
+- **Picture:** approved v1.0 grammar on the purchased pack engine and HyperFrames 0.9.104.
+  - 82 word-anchored reveals, one per cue in the commission's register.
+  - Restrained pushes (≤ 3 %), only during narration.
+  - Engraving-led edition: H01–H03 imagery has no authorized source (see "Prep" below). No photographs.
+
+## Technical checks on the actual file (automated)
+
+| Check | Result |
 |---|---|
-| Provider counter, used | 1,925 |
-| Owner project cap | 2,000 |
-| **Remaining under the cap** | **75** |
-| Welcome narration: 8 passages, 401 words, **2,330 characters** (verbatim) at the measured 0.44025/char | **≈ 1,026** |
-| Exact cached clips that match | none (0 reused) |
-| V00A-01 full film (prepared at `a87d90e`) | ≈ 683 |
-| **Cap needed:** welcome only / welcome + V00A-01 | **≈ 2,951 / ≈ 3,634** (plus about 5 % retake margin: 3,100 / 3,800) |
+| `cues.js` gate ([skill-lag-plan.txt](film/skill-lag-plan.txt)) | PASS. 82 landings, max lateness 0.05 s. One CC cue ("…at the piano") holds 0.44 s under the pack's voice-runs-on floor: Eldrin says 99 characters with no pause over 0.46 s. |
+| **No motion during music** (new build guard) | PASS. The first render failed `film_picture_qa` because S02's labels finished fading in as the first notes sounded. That was fixed, the guard was added, and the film was re-rendered. |
+| Picture QA ([picture-qa.json](film/picture-qa.json)) | PASS. Every attack changes the picture on time (E03 24 and 26, E02 16, E05 6), with 0 px change between attacks. Round frames are in [rounds/](film/rounds/). |
+| Geometry sweep ([geometry-sweep.json](film/geometry-sweep.json)) | 0 problems in 474 samples: no text collisions, the safe perimeter is held (with a 48 px edge margin during pushes), and nothing is in the CC band. |
+| Audio ([audio-qa.json](film/audio-qa.json)) | The mix is the assembly (correlation 0.9999, lag 0). No speech or music overlap. −21.2 LUFS, −2.4 dBTP. E02 16/16 attacks within 5 ms. |
+| **Stem identity** ([stem-identity.json](film/stem-identity.json)) | Each listening window equals an isolated render of its source score: correlation 0.99998–0.99999, offset ≤ 0.31 ms. So every window holds exactly the written notes and nothing else. |
+| Onset-detector exceptions (reported, explained) | The generic level-jump detector "fails" E03 (beating in Beethoven's sustained C♯ octave) and E05 (sustained triads). The treble-band check ([audio-qa-treble.json](film/audio-qa-treble.json)) finds **every written attack within 14 ms** in all 4 windows. Its extra detections fall during held notes and chords, and the stem identity above shows no extra notes exist. |
+| Real-player CC ([player/](film/player/)) | Chromium's native `<video>` with the VTT track, CC on and off, at 390 px inline and 844 px landscape. Cues sit in the bottom band below the content, 2 lines of 42 characters or fewer. Piano descriptions appear only during listening. |
+| Drive copy | Video-only re-encode. The audio and CC packets have identical MD5s, and all frame timestamps and the duration are identical. SSIM 0.993 mean (0.974 at worst), picture QA PASS on the copy. It is 7.1 MB (above the ~6 MB guide, because the bit-exact audio alone is about 5.1 MB over 3:57); the connector accepted it. |
+| Private learner data | None: no names, no images of people, no learner details. |
 
-**Minimal owner action:** record a raised cap of at least **3,100 credits** for the welcome film alone, or **3,800** for both films. The account plan itself has room (361,075 characters remaining), so nothing needs buying, upgrading or changing voice. No partial narration was generated.
+## Human checks (not performed by the production tooling; left for the owner)
 
-## Sources (verified)
+- **Listening:** Eldrin's warmth and pace, the piano sound, and the overall flow.
+- **Viewing on a physical phone.** At 390 px inline the rail and key labels are small; full screen is comfortable.
+- **Drive's own player captions** (the connector cannot attach a Drive caption track; CC is embedded in the MP4).
 
-| Scene | Source | Verified |
-|---|---|---|
-| S02 | PR-01-L02-E03, bars 1 and 3 (Beethoven mm. 1–2 as written; `pick`) | App vendored = AMF `dd5e236`; Cappi 1802 transcription |
-| S04 | PR-01-L02-E03, all 3 bars (m. 1 → AMF bar → m. 2) | Same |
-| S07 | PR-01-L01-E02, 2 bars ×2 | L01 manifest (byte-identical to the live app) |
-| S09 | **PR-01-L05-E05**, 3 bars | Manifest present at AMF `dd5e236` and **byte-identical** at `68147827`. Vendored verbatim to `lib/piano-rediscovery/source/track-01/sprint-03/lesson-05/score-manifest.json` (SHA-256 `546d61ed…a408a274`). Source "original" (AMF). Engraved notes match `expected` exactly: RH F4–A4 halves ×3; LH C3-F3-A3 / D3-F3-A3 / C3-F3-A3 (harmony F/C, Dm, F/C); ♩=60, 12 s. |
-| S08 (display only) | PR-01-L01-E05 bars 1–2 (phrase A / answer B1); PR-01-L01-E04 bar 1 (rests: "a little silence") | L01 manifest |
-| S01, S05, S12 (display only) | E03 m. 1 (Beethoven) and E03 bar 2 (the AMF bar) | Same as S02 |
+## Prep (unchanged from `990adae`)
 
-No protected edition or recording is used, and no notes are invented or re-typed.
-
-## Imagery (H01–H03): not available under an authorized workflow
-
-- No rights-cleared piano, room or person photograph exists in the AMF repositories. One unrelated test image of unknown provenance (`public/nano_banana_test.png`) was **not** used.
-- No image-generation route is authorized, and no purchase was made.
-
-As the brief directs, this review edition is **engraving-led**: the same scenes, with the score, keyboard and typography carrying S01, S05, S10 and S12.
-
-**Owner action if imagery is wanted:**
-- provide rights-cleared images (for example your own photographs, with no identifiable learner); or
-- authorize a specific image-generation route and budget.
-
-Image slots can then be added to S01, S05 and S12 without changing the score scenes.
-
-## Preflight (dry run: silent narration timed at Eldrin's measured 14.2 characters/s; never a deliverable)
-
-- **Assembly:** [welcome-plan.json](welcome-plan.json), following the commission's 12 scenes.
-  - Four piano-only windows: S02 8 s, S04 12 s, S07 16 s (E02 ×2), S09 12 s, each with a 1.7 s decay. Total music 48 s, as briefed.
-  - Speech and music never overlap.
-  - **Projected runtime 4:08** (the brief's target is 3:40–4:15). Real audio will govern.
-- **Composition:** the private `welcome.tpl` uses the approved v1.0 grammar and the pack engine. It has 80 word-anchored reveals, one per cue in the commission's register: title on "Welcome", subtitle on "create", work on "Beethoven's", and so on. Camera pushes are ≤ 2–3 % and only during narration; the build fails if one overlaps music.
-- **`cues.js` gate on the dry timeline:** PASS. Max lateness 0.05 s; shortest CC hold 0.54 s ([dry-gate-plan.txt](preflight/dry-gate-plan.txt)).
-- **Geometry sweep** (new [film_geometry_sweep.py](../tools/film_geometry_sweep.py), every 0.5 s across the film), **0 problem samples of 500** ([dry-geometry-sweep.json](preflight/dry-geometry-sweep.json)):
-  - no visible-text collisions;
-  - text inside the safe perimeter at rest, and at least 48 px from the frame edge during a push;
-  - nothing in the CC band.
-  - The sweep found and drove fixes for: the "as written" label colliding with the kicker; rail labels past the left margin; two top-row labels 6–10 px above the perimeter; E05 bands hidden under the score card; and four CC-band intrusions (S08a card, S08b keyboard rise, S10 page caption, S12 next-film pill).
-- **Frames:** [contact-sheet-1](preflight/contact-sheet-1.jpg), [contact-sheet-2](preflight/contact-sheet-2.jpg). These are a layout check only; final timing comes from the real narration.
-
-## When the cap is raised: the remaining steps (one run)
-
-1. Synthesize the 8 passages with Eldrin (`narrate.py lesson --script lib/piano-rediscovery/narration/v00w-01-script.json`), then confirm the charge with `narrate.py quota`.
-2. Rebuild with `"dry": false`: the `cues.js` gate, then the HyperFrames render, then CC mux.
-3. Run v1.0 POST:
-   - audio QA (plus the treble-band check for E03);
-   - picture QA;
-   - geometry sweep;
-   - real-player CC at 390 px and 844 px;
-   - moments sheet.
-4. Make the Drive copy (≤ 6 MB or intelligible), read it back, and stop for owner review.
+- **Sources:** L05-E05 was verified and vendored.
+- **Imagery:** H01–H03 have no rights-cleared or authorized source, so none was used.
+- **Dry-run preflight:** see [preflight/](preflight/).
+- The earlier budget section is **superseded**: there is no project credit cap (owner directive; standard v1.1).

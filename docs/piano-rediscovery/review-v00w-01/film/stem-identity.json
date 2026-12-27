@@ -1,0 +1,45 @@
+{
+ "method": "normalised correlation of the film audio (window + 1.5 s tail) with an isolated film_assets render of the same play cue",
+ "windows": [
+  {
+   "score": "E03",
+   "rounds": 1,
+   "start": 25.563,
+   "end": 33.563,
+   "corr_with_isolated_score_render": 0.99998,
+   "lag_samples": -15,
+   "lag_ms": -0.31,
+   "onsets_in_isolated_render": 28
+  },
+  {
+   "score": "E03",
+   "rounds": 1,
+   "start": 47.744,
+   "end": 59.744,
+   "corr_with_isolated_score_render": 0.99999,
+   "lag_samples": -6,
+   "lag_ms": -0.12,
+   "onsets_in_isolated_render": 31
+  },
+  {
+   "score": "E02",
+   "rounds": 2,
+   "start": 104.907,
+   "end": 120.907,
+   "corr_with_isolated_score_render": 0.99999,
+   "lag_samples": 14,
+   "lag_ms": 0.29,
+   "onsets_in_isolated_render": 20
+  },
+  {
+   "score": "E05",
+   "rounds": 1,
+   "start": 144.98,
+   "end": 156.98,
+   "corr_with_isolated_score_render": 0.99999,
+   "lag_samples": 10,
+   "lag_ms": 0.21,
+   "onsets_in_isolated_render": 15
+  }
+ ]
+}

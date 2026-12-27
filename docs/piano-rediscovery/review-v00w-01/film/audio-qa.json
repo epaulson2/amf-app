@@ -1,0 +1,112 @@
+{
+ "film": "/home/elderle/amf-work/vendor-inbox/ryan-collins/work/amf-v00w01/evidence/pr-01-v00w-01-review.mp4",
+ "duration_s": 237.419,
+ "corr_with_assembled_mix": 0.9999,
+ "best_lag_samples": 0,
+ "windows": [
+  {
+   "score": "E03",
+   "bars": [
+    0,
+    2
+   ],
+   "rounds": 1,
+   "start": 25.563,
+   "end": 33.563,
+   "music_s": 8.0,
+   "tail_to_next_speech_s": 2.5,
+   "expected_onsets": 24,
+   "detected_onsets": 24,
+   "max_onset_error_ms": 126.0,
+   "extra_onsets": [
+    25.813,
+    29.828,
+    30.103
+   ],
+   "tail_db_drop": -100.8,
+   "pass": false
+  },
+  {
+   "score": "E03",
+   "bars": [
+    0,
+    3
+   ],
+   "rounds": 1,
+   "start": 47.744,
+   "end": 59.744,
+   "music_s": 12.0,
+   "tail_to_next_speech_s": 2.5,
+   "expected_onsets": 26,
+   "detected_onsets": 26,
+   "max_onset_error_ms": 126.0,
+   "extra_onsets": [
+    47.994,
+    48.324,
+    56.009,
+    56.284
+   ],
+   "tail_db_drop": -99.8,
+   "pass": false
+  },
+  {
+   "score": "E02",
+   "bars": [
+    0,
+    2
+   ],
+   "rounds": 2,
+   "start": 104.907,
+   "end": 120.907,
+   "music_s": 16.0,
+   "tail_to_next_speech_s": 2.5,
+   "expected_onsets": 16,
+   "detected_onsets": 16,
+   "max_onset_error_ms": 5.0,
+   "extra_onsets": [],
+   "tail_db_drop": -76.0,
+   "pass": true
+  },
+  {
+   "score": "E05",
+   "bars": [
+    0,
+    3
+   ],
+   "rounds": 1,
+   "start": 144.98,
+   "end": 156.98,
+   "music_s": 12.0,
+   "tail_to_next_speech_s": 2.5,
+   "expected_onsets": 6,
+   "detected_onsets": 24,
+   "max_onset_error_ms": 25.0,
+   "extra_onsets": [
+    145.385,
+    145.655,
+    145.925,
+    146.18,
+    146.435,
+    146.69,
+    149.26,
+    149.545,
+    149.915,
+    150.205,
+    150.475,
+    150.73,
+    153.385,
+    153.655,
+    153.925,
+    154.18,
+    154.435,
+    154.69
+   ],
+   "tail_db_drop": -95.4,
+   "pass": false
+  }
+ ],
+ "speech_music_overlap": false,
+ "integrated_lufs": "-21.2",
+ "true_peak_dbfs": "-2.4",
+ "pass": false
+}

@@ -1,0 +1,58 @@
+{
+ "film": "/home/elderle/amf-work/vendor-inbox/ryan-collins/work/amf-v00w01/evidence/pr-01-v00w-01-review.mp4",
+ "windows": [
+  {
+   "score": "E03",
+   "bars": [
+    0,
+    2
+   ],
+   "rounds": 1,
+   "onsets": 24,
+   "all_attacks_visible": true,
+   "still_mid_note": true,
+   "min_change_at_attack_px": 86,
+   "max_change_mid_note_px": 0
+  },
+  {
+   "score": "E03",
+   "bars": [
+    0,
+    3
+   ],
+   "rounds": 1,
+   "onsets": 26,
+   "all_attacks_visible": true,
+   "still_mid_note": true,
+   "min_change_at_attack_px": 82,
+   "max_change_mid_note_px": 0
+  },
+  {
+   "score": "E02",
+   "bars": [
+    0,
+    2
+   ],
+   "rounds": 2,
+   "onsets": 16,
+   "all_attacks_visible": true,
+   "still_mid_note": true,
+   "min_change_at_attack_px": 7389,
+   "max_change_mid_note_px": 0
+  },
+  {
+   "score": "E05",
+   "bars": [
+    0,
+    3
+   ],
+   "rounds": 1,
+   "onsets": 6,
+   "all_attacks_visible": true,
+   "still_mid_note": true,
+   "min_change_at_attack_px": 7100,
+   "max_change_mid_note_px": 0
+  }
+ ],
+ "pass": true
+}

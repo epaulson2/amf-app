@@ -1,0 +1,111 @@
+{
+ "voice": "amf_eldrin_mv2",
+ "lines": [
+  {
+   "id": "w-s01",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 22.7,
+   "credits_charged": 130,
+   "request_id": "GKgtwGDlcLSBgIlwfHpC",
+   "sha256": "09f0d1c28ef57e1fef10c1aad8eabad417c7a778c794e6c92859f1d270d5bec0"
+  },
+  {
+   "id": "w-s03",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 10.71,
+   "credits_charged": 69,
+   "request_id": "21jQ01C2IjSsl9C7ndxr",
+   "sha256": "70ade4fbb587b6323c4f2a88b927d2b7298d22d63abe8aa2c7dafe005f5f94a5"
+  },
+  {
+   "id": "w-s05",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 20.506,
+   "credits_charged": 144,
+   "request_id": "YmFfEfVwBW0hArh0DkDi",
+   "sha256": "68befc6a3f9c1df04a82fbc8cf4a44ff856d330992c7246bc915fd17fd327d9f"
+  },
+  {
+   "id": "w-s06",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 19.827,
+   "credits_charged": 108,
+   "request_id": "ZtbjPXtOUcLPHlyVAbIS",
+   "sha256": "e4239caecc4b5819f736cdba667ad4777c8c045746854bb2e90185d81153ca76"
+  },
+  {
+   "id": "w-s08",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 20.611,
+   "credits_charged": 134,
+   "request_id": "Xa6t8pVaojTGoZUOa9eg",
+   "sha256": "e5cbe05c4cce0814a83726b799cda19552ad7ac2d4277b3af9c89058b41228fc"
+  },
+  {
+   "id": "w-s10",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 31.295,
+   "credits_charged": 193,
+   "request_id": "h5aQg4AYbthG6TvyQ7MC",
+   "sha256": "1ae7e59c577ef803103411761e28cb28d11bfaf9321fb1a319e6c60ae771e014"
+  },
+  {
+   "id": "w-s11",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 22.805,
+   "credits_charged": 135,
+   "request_id": "PtrjVyHs4xSj8MkEXWyo",
+   "sha256": "a845359ffcd585c2d25c61ae013a1e25ad61adb134d3c5ecbe2470f93f74531c"
+  },
+  {
+   "id": "w-s12",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 17.45,
+   "credits_charged": 112,
+   "request_id": "6vdTzvPZNfAD7YZaXzpu",
+   "sha256": "9373aec6777f03c4780c7a76a7b777fc284f16c76d27e713d1d9bb5f5ef41182"
+  }
+ ],
+ "credits": 1025,
+ "quota_before": "used 1,925 of the account allowance 363,000"
+}

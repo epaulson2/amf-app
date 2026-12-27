@@ -1,0 +1,1646 @@
+{
+ "DUR": 237.4,
+ "sfxDropped": [],
+ "scenes": [
+  [
+   "S01",
+   0,
+   25.26
+  ],
+  [
+   "S02-S04",
+   24.66,
+   61.44
+  ],
+  [
+   "S05",
+   61.84,
+   83.52
+  ],
+  [
+   "S06-S07",
+   83.72,
+   122.61
+  ],
+  [
+   "S08a",
+   123.01,
+   131.34
+  ],
+  [
+   "S08b-S09",
+   130.74,
+   158.68
+  ],
+  [
+   "S10",
+   159.08,
+   191.53
+  ],
+  [
+   "S11",
+   191.93,
+   215.99
+  ],
+  [
+   "S12",
+   216.29,
+   null
+  ]
+ ],
+ "holds": [
+  {
+   "what": "CC cue",
+   "w": 3,
+   "word": "Rediscovery.",
+   "h": 1.66
+  },
+  {
+   "what": "CC cue",
+   "w": 15,
+   "word": "years,",
+   "h": 0.78
+  },
+  {
+   "what": "CC cue",
+   "w": 17,
+   "word": "discovering",
+   "h": 0.63
+  },
+  {
+   "what": "CC cue",
+   "w": 30,
+   "word": "wrote,",
+   "h": 0.59
+  },
+  {
+   "what": "CC cue",
+   "w": 36,
+   "word": "yourself.",
+   "h": 2.17
+  },
+  {
+   "what": "CC cue",
+   "w": 44,
+   "word": "movement.",
+   "h": 1.75
+  },
+  {
+   "what": "CC cue",
+   "w": 48,
+   "word": "familiar",
+   "h": 0.56
+  },
+  {
+   "what": "CC cue",
+   "w": 62,
+   "word": "measures.",
+   "h": 0.94
+  },
+  {
+   "what": "CC cue",
+   "w": 70,
+   "word": "back.",
+   "h": 1.6
+  },
+  {
+   "what": "CC cue",
+   "w": 82,
+   "word": "improvisation",
+   "h": 0.91
+  },
+  {
+   "what": "CC cue",
+   "w": 87,
+   "word": "months.",
+   "h": 0.83
+  },
+  {
+   "what": "CC cue",
+   "w": 98,
+   "word": "foundation.",
+   "h": 0.98
+  },
+  {
+   "what": "CC cue",
+   "w": 104,
+   "word": "abandon",
+   "h": 0.56
+  },
+  {
+   "what": "CC cue",
+   "w": 117,
+   "word": "imagine.",
+   "h": 0.89
+  },
+  {
+   "what": "CC cue",
+   "w": 127,
+   "word": "think.",
+   "h": 1.65
+  },
+  {
+   "what": "CC cue",
+   "w": 135,
+   "word": "atmosphere",
+   "h": 0.89
+  },
+  {
+   "what": "CC cue",
+   "w": 147,
+   "word": "idea.",
+   "h": 1.06
+  },
+  {
+   "what": "CC cue",
+   "w": 156,
+   "word": "exercise,",
+   "h": 0.92
+  },
+  {
+   "what": "CC cue",
+   "w": 162,
+   "word": "together.",
+   "h": 1.48
+  },
+  {
+   "what": "CC cue",
+   "w": 170,
+   "word": "own.",
+   "h": 1.6
+  },
+  {
+   "what": "CC cue",
+   "w": 178,
+   "word": "itself,",
+   "h": 0.82
+  },
+  {
+   "what": "CC cue",
+   "w": 187,
+   "word": "silence.",
+   "h": 1.13
+  },
+  {
+   "what": "CC cue",
+   "w": 196,
+   "word": "melody:",
+   "h": 0.97
+  },
+  {
+   "what": "CC cue",
+   "w": 210,
+   "word": "harmony",
+   "h": 0.64
+  },
+  {
+   "what": "CC cue",
+   "w": 212,
+   "word": "it.",
+   "h": 0.73
+  },
+  {
+   "what": "CC cue",
+   "w": 224,
+   "word": "change.",
+   "h": 1.81
+  },
+  {
+   "what": "CC cue",
+   "w": 235,
+   "word": "playing.",
+   "h": 0.71
+  },
+  {
+   "what": "CC cue",
+   "w": 238,
+   "word": "second,",
+   "h": 0.71
+  },
+  {
+   "what": "CC cue",
+   "w": 250,
+   "word": "phrase.",
+   "h": 0.98
+  },
+  {
+   "what": "CC cue",
+   "w": 262,
+   "word": "Beethoven.",
+   "h": 1.03
+  },
+  {
+   "what": "CC cue",
+   "w": 266,
+   "word": "month,",
+   "h": 0.63
+  },
+  {
+   "what": "CC cue",
+   "w": 276,
+   "word": "journey:",
+   "h": 0.79
+  },
+  {
+   "what": "CC cue",
+   "w": 284,
+   "word": "choose.",
+   "h": 0.85
+  },
+  {
+   "what": "CC cue",
+   "w": 296,
+   "word": "love.",
+   "h": 1.69
+  },
+  {
+   "what": "CC cue",
+   "w": 302,
+   "word": "exam.",
+   "h": 0.72
+  },
+  {
+   "what": "CC cue",
+   "w": 312,
+   "word": "example,",
+   "h": 0.77
+  },
+  {
+   "what": "CC cue",
+   "w": 324,
+   "word": "own.",
+   "h": 0.62
+  },
+  {
+   "what": "CC cue",
+   "w": 334,
+   "word": "keep.",
+   "h": 0.73
+  },
+  {
+   "what": "CC cue",
+   "w": 344,
+   "word": "chooses.",
+   "h": 1.15
+  },
+  {
+   "what": "CC cue",
+   "w": 353,
+   "word": "pace.",
+   "h": 1.74
+  },
+  {
+   "what": "CC cue",
+   "w": 365,
+   "word": "piano",
+   "h": 0.44,
+   "floor": 0.4
+  },
+  {
+   "what": "CC cue",
+   "w": 373,
+   "word": "practise,",
+   "h": 0.73
+  },
+  {
+   "what": "CC cue",
+   "w": 384,
+   "word": "today.",
+   "h": 0.82
+  },
+  {
+   "what": "CC cue",
+   "w": 398,
+   "word": "there.",
+   "h": 1.42
+  },
+  {
+   "what": "CC cue",
+   "w": 400,
+   "word": "begin.",
+   "h": 1.75
+  }
+ ],
+ "holdFail": [],
+ "holdMin": 0.5,
+ "tokens": {
+  "ink": "#192333",
+  "copper": "#B47752",
+  "paper": "#F9F5ED"
+ },
+ "warn": [],
+ "lands": [
+  {
+   "what": "CC cue",
+   "w": 0,
+   "word": "Welcome",
+   "t": 1.85,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "title: Piano Rediscovery",
+   "w": 0,
+   "word": "Welcome",
+   "t": 1.9,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 4,
+   "word": "Imagine",
+   "t": 5.136,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 16,
+   "word": "and",
+   "t": 9.396,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 18,
+   "word": "there",
+   "t": 10.267,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 31,
+   "word": "but",
+   "t": 15.155,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "subtitle: a new relationship with the piano",
+   "w": 35,
+   "word": "create",
+   "t": 16.378,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 37,
+   "word": "We'll",
+   "t": 19.114,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "the work named: Moonlight Sonata, first movement",
+   "w": 40,
+   "word": "Beethoven's",
+   "t": 20.546,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 45,
+   "word": "Now",
+   "t": 36.013,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "the written phrase makes room",
+   "w": 45,
+   "word": "Now",
+   "t": 36.063,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 49,
+   "word": "opening",
+   "t": 37.383,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "Home: m. 1",
+   "w": 49,
+   "word": "opening",
+   "t": 37.433,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "Explore: the warm AMF panel",
+   "w": 54,
+   "word": "thought",
+   "t": 39.511,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 63,
+   "word": "Listen",
+   "t": 42.851,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "the written row steps back",
+   "w": 63,
+   "word": "Listen",
+   "t": 42.901,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "Return: Beethoven comes back",
+   "w": 70,
+   "word": "back.",
+   "t": 46.071,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 71,
+   "word": "That",
+   "t": 62.194,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "the idea: freedom through improvisation",
+   "w": 78,
+   "word": "freedom",
+   "t": 64.543,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 83,
+   "word": "over",
+   "t": 66.768,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 88,
+   "word": "Your",
+   "t": 68.696,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "your foundation: the written score",
+   "w": 91,
+   "word": "reading",
+   "t": 69.698,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 99,
+   "word": "We",
+   "t": 73.502,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 105,
+   "word": "it.",
+   "t": 75.116,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "move between them",
+   "w": 109,
+   "word": "move",
+   "t": 76.408,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "what is written",
+   "w": 113,
+   "word": "written",
+   "t": 77.65,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "what you imagine: one idea of your own",
+   "w": 117,
+   "word": "imagine.",
+   "t": 78.823,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 118,
+   "word": "And",
+   "t": 79.678,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 128,
+   "word": "Imagine",
+   "t": 84.074,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "lower voice: the accompaniment first",
+   "w": 130,
+   "word": "left",
+   "t": 84.867,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 136,
+   "word": "while",
+   "t": 87.661,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "upper voice: it sings",
+   "w": 138,
+   "word": "right",
+   "t": 88.257,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 148,
+   "word": "This",
+   "t": 92.178,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "keyboard: two hands, verified geometry",
+   "w": 151,
+   "word": "independence,",
+   "t": 93.586,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 157,
+   "word": "but",
+   "t": 96.799,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "two voices, one clock (rail)",
+   "w": 160,
+   "word": "voices",
+   "t": 98.358,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 163,
+   "word": "Listen",
+   "t": 101.013,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 171,
+   "word": "We'll",
+   "t": 123.357,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "a phrase (two real bars)",
+   "w": 176,
+   "word": "phrase",
+   "t": 124.405,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "its answer",
+   "w": 177,
+   "word": "answer",
+   "t": 125.032,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 179,
+   "word": "to",
+   "t": 126.294,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "a little silence (E04's rests)",
+   "w": 187,
+   "word": "silence.",
+   "t": 128.388,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 188,
+   "word": "You'll",
+   "t": 129.487,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 197,
+   "word": "the",
+   "t": 133.342,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "the same tune: F\u2013A, three times",
+   "w": 200,
+   "word": "tune",
+   "t": 134.181,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 211,
+   "word": "underneath",
+   "t": 137.927,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "the harmony underneath: F/C, D minor, F/C",
+   "w": 211,
+   "word": "underneath",
+   "t": 137.977,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 213,
+   "word": "Listen",
+   "t": 139.262,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "keyboard: the chords change",
+   "w": 223,
+   "word": "chords",
+   "t": 142.528,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 225,
+   "word": "In",
+   "t": 159.43,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "month 1 revealed",
+   "w": 227,
+   "word": "first",
+   "t": 159.852,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 236,
+   "word": "In",
+   "t": 163.9,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "month 2 revealed",
+   "w": 238,
+   "word": "second,",
+   "t": 164.275,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 239,
+   "word": "you'll",
+   "t": 164.956,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 251,
+   "word": "Each",
+   "t": 170.134,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "each step: examples, then Beethoven",
+   "w": 262,
+   "word": "Beethoven.",
+   "t": 174.701,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 263,
+   "word": "In",
+   "t": 175.696,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "month 3 revealed",
+   "w": 265,
+   "word": "third",
+   "t": 176.164,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 267,
+   "word": "we'll",
+   "t": 177.217,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 277,
+   "word": "leave,",
+   "t": 182.174,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 285,
+   "word": "And",
+   "t": 186.319,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "other pieces: a blank page",
+   "w": 294,
+   "word": "pieces",
+   "t": 189.155,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 297,
+   "word": "This",
+   "t": 192.284,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 303,
+   "word": "A",
+   "t": 195.697,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "a small choice is enough",
+   "w": 305,
+   "word": "choice",
+   "t": 196.386,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "Read step",
+   "w": 310,
+   "word": "read",
+   "t": 198.127,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 313,
+   "word": "hear",
+   "t": 199.343,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "Hear step",
+   "w": 313,
+   "word": "hear",
+   "t": 199.393,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "Play step",
+   "w": 315,
+   "word": "play",
+   "t": 200.101,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "Choose step",
+   "w": 319,
+   "word": "try",
+   "t": 201.285,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 325,
+   "word": "Some",
+   "t": 203.186,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 335,
+   "word": "Both",
+   "t": 207.11,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "the loop: a musician who listens and chooses",
+   "w": 344,
+   "word": "chooses.",
+   "t": 210.341,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 345,
+   "word": "Take",
+   "t": 211.463,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "at your own pace",
+   "w": 353,
+   "word": "pace.",
+   "t": 214.276,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 354,
+   "word": "Our",
+   "t": 216.64,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 366,
+   "word": "not",
+   "t": 219.775,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 374,
+   "word": "but",
+   "t": 221.899,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 385,
+   "word": "And",
+   "t": 226.114,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "end title",
+   "w": 396,
+   "word": "still",
+   "t": 230.483,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 399,
+   "word": "Let's",
+   "t": 232.848,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "next film title",
+   "w": 400,
+   "word": "begin.",
+   "t": 233.281,
+   "late": 0,
+   "follow": false
+  }
+ ],
+ "maxLate": 0.05,
+ "lateMax": 0.12,
+ "lines": [
+  [
+   0,
+   3,
+   1
+  ],
+  [
+   4,
+   15,
+   2
+  ],
+  [
+   16,
+   17,
+   1
+  ],
+  [
+   18,
+   30,
+   2
+  ],
+  [
+   31,
+   36,
+   1
+  ],
+  [
+   37,
+   44,
+   2
+  ],
+  [
+   45,
+   48,
+   1
+  ],
+  [
+   49,
+   62,
+   2
+  ],
+  [
+   63,
+   70,
+   2
+  ],
+  [
+   71,
+   82,
+   2
+  ],
+  [
+   83,
+   87,
+   1
+  ],
+  [
+   88,
+   98,
+   2
+  ],
+  [
+   99,
+   104,
+   1
+  ],
+  [
+   105,
+   117,
+   2
+  ],
+  [
+   118,
+   127,
+   2
+  ],
+  [
+   128,
+   135,
+   2
+  ],
+  [
+   136,
+   147,
+   2
+  ],
+  [
+   148,
+   156,
+   2
+  ],
+  [
+   157,
+   162,
+   1
+  ],
+  [
+   163,
+   170,
+   1
+  ],
+  [
+   171,
+   178,
+   2
+  ],
+  [
+   179,
+   187,
+   2
+  ],
+  [
+   188,
+   196,
+   2
+  ],
+  [
+   197,
+   210,
+   2
+  ],
+  [
+   211,
+   212,
+   1
+  ],
+  [
+   213,
+   224,
+   2
+  ],
+  [
+   225,
+   235,
+   2
+  ],
+  [
+   236,
+   238,
+   1
+  ],
+  [
+   239,
+   250,
+   2
+  ],
+  [
+   251,
+   262,
+   2
+  ],
+  [
+   263,
+   266,
+   1
+  ],
+  [
+   267,
+   276,
+   2
+  ],
+  [
+   277,
+   284,
+   2
+  ],
+  [
+   285,
+   296,
+   2
+  ],
+  [
+   297,
+   302,
+   1
+  ],
+  [
+   303,
+   312,
+   2
+  ],
+  [
+   313,
+   324,
+   2
+  ],
+  [
+   325,
+   334,
+   2
+  ],
+  [
+   335,
+   344,
+   2
+  ],
+  [
+   345,
+   353,
+   2
+  ],
+  [
+   354,
+   365,
+   2
+  ],
+  [
+   366,
+   373,
+   1
+  ],
+  [
+   374,
+   384,
+   2
+  ],
+  [
+   385,
+   398,
+   2
+  ],
+  [
+   399,
+   400,
+   1
+  ]
+ ],
+ "waits": [],
+ "waitMax": 0.3,
+ "trueMaxLate": 0.05,
+ "cc": [
+  {
+   "start": 1.85,
+   "end": 5.136,
+   "lines": [
+    "Welcome to Piano Rediscovery."
+   ]
+  },
+  {
+   "start": 5.136,
+   "end": 9.396,
+   "lines": [
+    "Imagine sitting down at the piano",
+    "with music you've loved for years,"
+   ]
+  },
+  {
+   "start": 9.396,
+   "end": 10.267,
+   "lines": [
+    "and discovering"
+   ]
+  },
+  {
+   "start": 10.267,
+   "end": 15.155,
+   "lines": [
+    "there is still something new inside it.",
+    "Not just something the composer wrote,"
+   ]
+  },
+  {
+   "start": 15.155,
+   "end": 19.114,
+   "lines": [
+    "but something you can create yourself."
+   ]
+  },
+  {
+   "start": 19.114,
+   "end": 25.463,
+   "lines": [
+    "We'll begin with Beethoven's",
+    "Moonlight Sonata, first movement."
+   ]
+  },
+  {
+   "start": 36.013,
+   "end": 37.383,
+   "lines": [
+    "Now hear that familiar"
+   ]
+  },
+  {
+   "start": 37.383,
+   "end": 42.851,
+   "lines": [
+    "opening with one small musical thought",
+    "of our own between its first two measures."
+   ]
+  },
+  {
+   "start": 42.851,
+   "end": 47.644,
+   "lines": [
+    "Listen for the moment",
+    "Beethoven's music comes back."
+   ]
+  },
+  {
+   "start": 62.194,
+   "end": 66.768,
+   "lines": [
+    "That little departure shows the kind of",
+    "freedom we'll grow through improvisation"
+   ]
+  },
+  {
+   "start": 66.768,
+   "end": 68.696,
+   "lines": [
+    "over the next three months."
+   ]
+  },
+  {
+   "start": 68.696,
+   "end": 73.502,
+   "lines": [
+    "Your years of reading and playing",
+    "music are a wonderful foundation."
+   ]
+  },
+  {
+   "start": 73.502,
+   "end": 75.116,
+   "lines": [
+    "We won't ask you to abandon"
+   ]
+  },
+  {
+   "start": 75.116,
+   "end": 79.678,
+   "lines": [
+    "it. We'll learn to move between what",
+    "is written and what you imagine."
+   ]
+  },
+  {
+   "start": 79.678,
+   "end": 83.624,
+   "lines": [
+    "And the first steps are",
+    "smaller than you might think."
+   ]
+  },
+  {
+   "start": 84.074,
+   "end": 87.661,
+   "lines": [
+    "Imagine your left hand",
+    "creating a gentle atmosphere"
+   ]
+  },
+  {
+   "start": 87.661,
+   "end": 92.178,
+   "lines": [
+    "while your right hand sings",
+    "a melody or tries a new idea."
+   ]
+  },
+  {
+   "start": 92.178,
+   "end": 96.799,
+   "lines": [
+    "This is hand independence,",
+    "not just a finger exercise,"
+   ]
+  },
+  {
+   "start": 96.799,
+   "end": 101.013,
+   "lines": [
+    "but two musical voices working together."
+   ]
+  },
+  {
+   "start": 101.013,
+   "end": 104.807,
+   "lines": [
+    "Listen to this little study of our own."
+   ]
+  },
+  {
+   "start": 123.357,
+   "end": 126.294,
+   "lines": [
+    "We'll learn to make",
+    "a phrase answer itself,"
+   ]
+  },
+  {
+   "start": 126.294,
+   "end": 129.487,
+   "lines": [
+    "to change a rhythm",
+    "or leave a little silence."
+   ]
+  },
+  {
+   "start": 129.487,
+   "end": 133.342,
+   "lines": [
+    "You'll also discover the art",
+    "of reharmonizing a melody:"
+   ]
+  },
+  {
+   "start": 133.342,
+   "end": 137.927,
+   "lines": [
+    "the very same tune can take on another",
+    "character when we change the harmony"
+   ]
+  },
+  {
+   "start": 137.927,
+   "end": 139.262,
+   "lines": [
+    "underneath it."
+   ]
+  },
+  {
+   "start": 139.262,
+   "end": 144.88,
+   "lines": [
+    "Listen to how the upper notes stay",
+    "familiar while the chords change."
+   ]
+  },
+  {
+   "start": 159.43,
+   "end": 163.9,
+   "lines": [
+    "In our first month, you'll build",
+    "the foundations for creative playing."
+   ]
+  },
+  {
+   "start": 163.9,
+   "end": 164.956,
+   "lines": [
+    "In the second,"
+   ]
+  },
+  {
+   "start": 164.956,
+   "end": 170.134,
+   "lines": [
+    "you'll explore new harmonic colours",
+    "and different ways to shape a phrase."
+   ]
+  },
+  {
+   "start": 170.134,
+   "end": 175.696,
+   "lines": [
+    "Each step begins with small examples",
+    "and then brings them into Beethoven."
+   ]
+  },
+  {
+   "start": 175.696,
+   "end": 177.217,
+   "lines": [
+    "In our third month,"
+   ]
+  },
+  {
+   "start": 177.217,
+   "end": 182.174,
+   "lines": [
+    "we'll practise joining those creative",
+    "moments into a musical journey:"
+   ]
+  },
+  {
+   "start": 182.174,
+   "end": 186.319,
+   "lines": [
+    "leave, explore,",
+    "and come back whenever you choose."
+   ]
+  },
+  {
+   "start": 186.319,
+   "end": 191.634,
+   "lines": [
+    "And these skills can travel",
+    "with you into other pieces you love."
+   ]
+  },
+  {
+   "start": 192.284,
+   "end": 195.697,
+   "lines": [
+    "This is not another performance exam."
+   ]
+  },
+  {
+   "start": 195.697,
+   "end": 199.343,
+   "lines": [
+    "A small choice is enough.",
+    "You can read an example,"
+   ]
+  },
+  {
+   "start": 199.343,
+   "end": 203.186,
+   "lines": [
+    "hear it, play it,",
+    "and then try a version of your own."
+   ]
+  },
+  {
+   "start": 203.186,
+   "end": 207.11,
+   "lines": [
+    "Some discoveries you'll love;",
+    "some you won't want to keep."
+   ]
+  },
+  {
+   "start": 207.11,
+   "end": 211.463,
+   "lines": [
+    "Both help you become a musician",
+    "who listens and chooses."
+   ]
+  },
+  {
+   "start": 211.463,
+   "end": 215.989,
+   "lines": [
+    "Take the twelve learning",
+    "weeks at your own pace."
+   ]
+  },
+  {
+   "start": 216.64,
+   "end": 219.775,
+   "lines": [
+    "Our hope is that, one day,",
+    "you'll sit down at the piano"
+   ]
+  },
+  {
+   "start": 219.775,
+   "end": 221.899,
+   "lines": [
+    "not because you have a piece to practise,"
+   ]
+  },
+  {
+   "start": 221.899,
+   "end": 226.114,
+   "lines": [
+    "but because you're curious about",
+    "what music you might make today."
+   ]
+  },
+  {
+   "start": 226.114,
+   "end": 232.848,
+   "lines": [
+    "And wherever that curiosity takes you,",
+    "the music you love will still be there."
+   ]
+  },
+  {
+   "start": 232.848,
+   "end": 235.005,
+   "lines": [
+    "Let's begin."
+   ]
+  }
+ ],
+ "camera": [
+  [
+   "S01",
+   0.3,
+   24.36,
+   1,
+   1.02
+  ],
+  [
+   "S02-S04",
+   42.9,
+   47.34,
+   1,
+   1.03
+  ],
+  [
+   "S05",
+   80.52,
+   83.12,
+   1,
+   1.015
+  ],
+  [
+   "S12",
+   216.29,
+   234.1,
+   1.03,
+   1
+  ]
+ ],
+ "music": [
+  {
+   "score": "E03",
+   "bars": [
+    0,
+    2
+   ],
+   "t0": 25.5627,
+   "dur": 8,
+   "rounds": 1,
+   "notes": 28
+  },
+  {
+   "score": "E03",
+   "bars": [
+    0,
+    3
+   ],
+   "t0": 47.7439,
+   "dur": 12,
+   "rounds": 1,
+   "notes": 31
+  },
+  {
+   "score": "E02",
+   "bars": [
+    0,
+    2
+   ],
+   "t0": 104.9073,
+   "dur": 8,
+   "rounds": 2,
+   "notes": 10
+  },
+  {
+   "score": "E05",
+   "bars": [
+    0,
+    3
+   ],
+   "t0": 144.9802,
+   "dur": 12,
+   "rounds": 1,
+   "notes": 15
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+pr-01-v00w-01-review.mp4 19843173 audio=732223068a8b cc=d0dc2092b3a4 pts=30e082341a75 dur=237.400000
+pr-01-v00w-01-light-drive.mp4 7105762 audio=732223068a8b cc=d0dc2092b3a4 pts=30e082341a75 dur=237.400000
+light SSIM mean 0.9929 min 0.9735
+light picture QA pass True
