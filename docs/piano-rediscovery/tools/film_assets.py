@@ -81,6 +81,29 @@ def bar_slice(abc: str, a: int, z: int) -> str:
     return '\n'.join(out)
 
 
+def bar_pick(abc: str, idxs: list) -> str:
+    """The canonical ABC with only the listed bars, in order (e.g. E03 bars 1 and 3 = Beethoven mm. 1-2 as written,
+    without the AMF inserted bar). Bar text is the manifest's own; nothing is re-typed."""
+    out = []
+    for line in abc.split('\n'):
+        if line.startswith('[V:'):
+            head, body = line.split('] ', 1)
+            bars = [b.strip() for b in body.replace('|]', '').split('|') if b.strip()]
+            out.append(f"{head}] {' | '.join(bars[i] for i in idxs)} |]")
+        else:
+            out.append(line)
+    return '\n'.join(out)
+
+
+def manifest_score(path: str, sid: str) -> dict:
+    """A score from any vendored lesson manifest (compact-expected-v1 or events_per_bar)."""
+    m = json.loads((APP / path).read_text())
+    s = next(x for x in m['scores'] if x['id'] == sid)
+    if 'events_per_bar' not in s:
+        s = dict(s, events_per_bar={'rh': [[]] * len(s['expected']['rh'])})   # bar count only
+    return s
+
+
 def main(plan_path: str, out_dir: str):
     plan = json.loads(Path(plan_path).read_text())
     # per-plan spacing (PR-01-V00A-01 asks for room to breathe between scenes); defaults are the P02V values
@@ -105,7 +128,9 @@ def main(plan_path: str, out_dir: str):
                 t += d + GAP_AFTER_SPEECH
             else:
                 sid, (a, z) = cue['play']['score'], cue['play']['bars']
-                s = dict(BM.SCORES[sid])
+                s = dict(manifest_score(cue['play']['manifest'], sid) if cue['play'].get('manifest') else BM.SCORES[sid])
+                if cue['play'].get('pick'):   # only these bars, in order (e.g. the original bars around an insert)
+                    s['abc'] = bar_pick(s['abc'], cue['play']['pick']); s['events_per_bar'] = {'rh': [[]] * len(cue['play']['pick'])}
                 rounds = cue['play'].get('rounds', 1)
                 if cue['play'].get('slice'):   # show and play exactly these bars, as their own engraving
                     s['abc'] = bar_slice(s['abc'], a, z); a, z = 0, z - a

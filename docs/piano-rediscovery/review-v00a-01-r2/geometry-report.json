@@ -1,0 +1,233 @@
+{
+ "states": [
+  "S01 \u00b7 PROOF 1 \u00b7 welcome",
+  "S02 \u00b7 destination: mm. 1\u20132 as written",
+  "S02 \u00b7 PROOF 2a \u00b7 before and after the insert",
+  "S03 \u00b7 PROOF 2b \u00b7 listening, inserted bar beat 1 (C\u266f5 + C\u266f3)",
+  "S04 \u00b7 the insert annotated (transition first frame)",
+  "S04 \u00b7 our C-major study (transition last frame)",
+  "S05 \u00b7 PROOF 3a \u00b7 foundation, before listening",
+  "S05 \u00b7 PROOF 3b \u00b7 foundation, listening at pulse 2",
+  "S06 \u00b7 PROOF 4 \u00b7 A/B at one scale, shared clock",
+  "S07 \u00b7 Model B, listening at pulse 4",
+  "S08 \u00b7 E02: the upper voice joins the foundation",
+  "S09 \u00b7 PROOF 5a \u00b7 E02 bar 1 pulse 1: C5 + C3 attack",
+  "S09 \u00b7 PROOF 5b \u00b7 E02 bar 1 pulse 3: C5 held, G3 attack",
+  "S09 \u00b7 E02 bar 2 pulse 1: E5 + C3 attack",
+  "S10 \u00b7 the simpler foundation on the actual score",
+  "S11 \u00b7 PROOF 6 \u00b7 conclusion",
+  "CC ON \u00b7 longest planned cue (83 characters, 2 lines) over S08"
+ ],
+ "checks": [
+  {
+   "state": "S01 \u00b7 PROOF 1 \u00b7 welcome",
+   "hits": [],
+   "overCard": [],
+   "outsideSafe": [],
+   "inCCband": [],
+   "clipped": [],
+   "textSizesPx": [
+    30,
+    34,
+    40,
+    56,
+    128
+   ]
+  },
+  {
+   "state": "S02 \u00b7 destination: mm. 1\u20132 as written",
+   "hits": [],
+   "overCard": [],
+   "outsideSafe": [],
+   "inCCband": [],
+   "clipped": [],
+   "textSizesPx": [
+    28,
+    30,
+    34
+   ]
+  },
+  {
+   "state": "S02 \u00b7 PROOF 2a \u00b7 before and after the insert",
+   "hits": [],
+   "overCard": [],
+   "outsideSafe": [],
+   "inCCband": [],
+   "clipped": [],
+   "textSizesPx": [
+    30,
+    34,
+    40
+   ]
+  },
+  {
+   "state": "S03 \u00b7 PROOF 2b \u00b7 listening, inserted bar beat 1 (C\u266f5 + C\u266f3)",
+   "hits": [],
+   "overCard": [],
+   "outsideSafe": [],
+   "inCCband": [],
+   "clipped": [],
+   "textSizesPx": [
+    30,
+    34
+   ]
+  },
+  {
+   "state": "S04 \u00b7 the insert annotated (transition first frame)",
+   "hits": [],
+   "overCard": [],
+   "outsideSafe": [],
+   "inCCband": [],
+   "clipped": [],
+   "textSizesPx": [
+    30,
+    34,
+    40
+   ]
+  },
+  {
+   "state": "S04 \u00b7 our C-major study (transition last frame)",
+   "hits": [],
+   "overCard": [],
+   "outsideSafe": [],
+   "inCCband": [],
+   "clipped": [],
+   "textSizesPx": [
+    30
+   ]
+  },
+  {
+   "state": "S05 \u00b7 PROOF 3a \u00b7 foundation, before listening",
+   "hits": [],
+   "overCard": [],
+   "outsideSafe": [],
+   "inCCband": [],
+   "clipped": [],
+   "textSizesPx": [
+    30
+   ]
+  },
+  {
+   "state": "S05 \u00b7 PROOF 3b \u00b7 foundation, listening at pulse 2",
+   "hits": [],
+   "overCard": [],
+   "outsideSafe": [],
+   "inCCband": [],
+   "clipped": [],
+   "textSizesPx": [
+    30
+   ]
+  },
+  {
+   "state": "S06 \u00b7 PROOF 4 \u00b7 A/B at one scale, shared clock",
+   "hits": [],
+   "overCard": [],
+   "outsideSafe": [],
+   "inCCband": [],
+   "clipped": [],
+   "textSizesPx": [
+    28,
+    30,
+    42
+   ]
+  },
+  {
+   "state": "S07 \u00b7 Model B, listening at pulse 4",
+   "hits": [],
+   "overCard": [],
+   "outsideSafe": [],
+   "inCCband": [],
+   "clipped": [],
+   "textSizesPx": [
+    30
+   ]
+  },
+  {
+   "state": "S08 \u00b7 E02: the upper voice joins the foundation",
+   "hits": [],
+   "overCard": [],
+   "outsideSafe": [],
+   "inCCband": [],
+   "clipped": [],
+   "textSizesPx": [
+    30
+   ]
+  },
+  {
+   "state": "S09 \u00b7 PROOF 5a \u00b7 E02 bar 1 pulse 1: C5 + C3 attack",
+   "hits": [],
+   "overCard": [],
+   "outsideSafe": [],
+   "inCCband": [],
+   "clipped": [],
+   "textSizesPx": [
+    30
+   ]
+  },
+  {
+   "state": "S09 \u00b7 PROOF 5b \u00b7 E02 bar 1 pulse 3: C5 held, G3 attack",
+   "hits": [],
+   "overCard": [],
+   "outsideSafe": [],
+   "inCCband": [],
+   "clipped": [],
+   "textSizesPx": [
+    30
+   ]
+  },
+  {
+   "state": "S09 \u00b7 E02 bar 2 pulse 1: E5 + C3 attack",
+   "hits": [],
+   "overCard": [],
+   "outsideSafe": [],
+   "inCCband": [],
+   "clipped": [],
+   "textSizesPx": [
+    30
+   ]
+  },
+  {
+   "state": "S10 \u00b7 the simpler foundation on the actual score",
+   "hits": [],
+   "overCard": [],
+   "outsideSafe": [],
+   "inCCband": [],
+   "clipped": [],
+   "textSizesPx": [
+    30,
+    40
+   ]
+  },
+  {
+   "state": "S11 \u00b7 PROOF 6 \u00b7 conclusion",
+   "hits": [],
+   "overCard": [],
+   "outsideSafe": [],
+   "inCCband": [],
+   "clipped": [],
+   "textSizesPx": [
+    28,
+    30,
+    34,
+    44,
+    76
+   ]
+  },
+  {
+   "state": "CC ON \u00b7 longest planned cue (83 characters, 2 lines) over S08",
+   "hits": [],
+   "overCard": [],
+   "outsideSafe": [],
+   "inCCband": [],
+   "clipped": [],
+   "textSizesPx": [
+    30,
+    44
+   ]
+  }
+ ],
+ "fonts": [
+  "AMF Display 400 loaded",
+  "AMF Display 700 loaded"
+ ]
+}
