@@ -10,10 +10,7 @@
      "model": "eleven_v4",
      "settings": {
       "stability": 0.55,
-      "similarity_boost": 0.75,
-      "style": 0.1,
-      "use_speaker_boost": true,
-      "speed": 0.94
+      "similarity_boost": 0.75
      }
     }
    }
@@ -27,10 +24,7 @@
      "model": "eleven_v4",
      "settings": {
       "stability": 0.55,
-      "similarity_boost": 0.75,
-      "style": 0.1,
-      "use_speaker_boost": true,
-      "speed": 0.94
+      "similarity_boost": 0.75
      }
     }
    }
@@ -44,13 +38,11 @@
      "model": "eleven_v4",
      "settings": {
       "stability": 0.55,
-      "similarity_boost": 0.75,
-      "style": 0.1,
-      "use_speaker_boost": true,
-      "speed": 0.94
+      "similarity_boost": 0.75
      }
     }
    }
   }
- }
+ },
+ "settings_note": "eleven_v4: style and use_speaker_boost are not supported (provider flags can_use_style/can_use_speaker_boost false; QCR CP3-EL1 2026-10-18 and CP-LAB-01 L7), so they are omitted. speed is unverified on v4 and omitted (provider default). narrate.py check re-reads /v1/models and refuses settings the model does not support."
 }

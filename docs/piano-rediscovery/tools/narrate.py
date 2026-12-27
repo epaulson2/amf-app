@@ -1,7 +1,8 @@
 """AMF Piano Rediscovery narration through the existing QCR ElevenLabs Route A integration — isolated for AMF.
 
-Run in the AMF host's own trusted shell (not inside Claude), with ELEVENLABS_API_KEY already provisioned by your
-normal secure method, using a Python that has httpx (the QCR api venv):
+The key comes from the environment, or else ONLY the ELEVENLABS_API_KEY line of the AMF-dedicated env file made by the
+official `elevenlabs onboard init` (~/amf-work/vendor-inbox/elevenlabs-amf/.env, mode 600, outside every repo; override
+with AMF_ELEVENLABS_ENV). Use a Python that has httpx (the QCR api venv):
 
     PY=~/queen-city-redline/apps/api/.venv/bin/python
     $PY -I docs/piano-rediscovery/tools/narrate.py check                        # account eligibility only, no synthesis
@@ -45,8 +46,23 @@ AUDITION_TEXT = ("Keep your left hand steady. Now choose C, E, or G with your ri
 LABEL_KEYS = ('accent', 'gender', 'age', 'language', 'use_case', 'descriptive')
 
 
+AMF_ENV = Path(os.environ.get('AMF_ELEVENLABS_ENV', Path.home() / 'amf-work/vendor-inbox/elevenlabs-amf/.env'))
+
+
 class GateError(RuntimeError):
     pass
+
+
+def load_amf_key() -> None:
+    """Read ONLY ELEVENLABS_API_KEY from the AMF-dedicated env file made by `elevenlabs onboard init` (mode 600,
+    outside every repo), unless the environment already has it. The value is never printed, logged or written."""
+    if os.environ.get('ELEVENLABS_API_KEY') or not AMF_ENV.is_file():
+        return
+    for line in AMF_ENV.read_text().splitlines():
+        k, sep, v = line.strip().partition('=')
+        if sep and k.strip() == 'ELEVENLABS_API_KEY' and v.strip().strip('"').strip("'"):
+            os.environ['ELEVENLABS_API_KEY'] = v.strip().strip('"').strip("'")
+            return
 
 
 def sha256_file(p: Path) -> str:
@@ -86,8 +102,14 @@ def check(client=None) -> int:
     if client is None:
         import httpx
         client = httpx.Client(timeout=30)
-    rows = []
+    rows, models = [], {}
     with client as c:
+        try:
+            r = c.get('https://api.elevenlabs.io/v1/models', headers={'xi-api-key': key})
+            if r.status_code == 200:
+                models = {m.get('model_id'): m for m in r.json()}
+        except Exception as e:
+            print('models: ', safe_error(e))
         for name, v in voices().items():
             vid = v['providers']['elevenlabs']['voice_id']
             try:
@@ -96,22 +118,41 @@ def check(client=None) -> int:
                 d = r.json() if status == 200 else {}
             except Exception as e:  # network or decode failure: rejected, reason reduced
                 rows.append({'character': name, 'voice_id': vid, 'eligible': False, 'reason': safe_error(e)}); continue
+            el = v['providers']['elevenlabs']
             ok = status == 200 and d.get('voice_id', vid) == vid
             row = {'character': name, 'voice_id': vid, 'http': status, 'eligible': ok}
+            bad = model_problems(models.get(el['model']), el['settings'])
+            if ok and bad:
+                ok = False; row['eligible'] = False; row['reason'] = 'model/settings: ' + ', '.join(bad)
             if ok:
                 row.update({'name': d.get('name'), 'category': d.get('category'),
                             'labels': {k: (d.get('labels') or {}).get(k) for k in LABEL_KEYS if (d.get('labels') or {}).get(k)}})
-            else:
+            elif 'reason' not in row:
                 row['reason'] = f'HTTP {status}' if status != 200 else 'voice id mismatch'
             rows.append(row)
-    doc = {'kind': 'account eligibility (GET /v1/voices/{id}); not a synthesis result',
-           'voices_json_sha256': sha256_file(VOICES), 'rows': rows}
+    used = {v['providers']['elevenlabs']['model'] for v in voices().values()}
+    doc = {'kind': 'account eligibility (GET /v1/voices/{id}) and model capability (GET /v1/models); not a synthesis result',
+           'voices_json_sha256': sha256_file(VOICES), 'rows': rows,
+           'models': {m: {k: (models.get(m) or {}).get(k) for k in ('can_do_text_to_speech', 'can_use_style', 'can_use_speaker_boost',
+                                                                   'max_characters_request_free_user', 'max_characters_request_subscribed_user')}
+                      for m in used}}
     OUT.mkdir(parents=True, exist_ok=True)
     ELIGIBILITY.write_text(json.dumps(doc, indent=1) + '\n')
     eligible = [r['character'] for r in rows if r['eligible']]
     print(json.dumps(rows, indent=1))
     print('eligible:', eligible or 'NONE')
     return 0 if eligible else 3
+
+
+def model_problems(model: dict | None, settings: dict) -> list:
+    """Settings the provider's own model flags say are unsupported (fail closed when the model is unknown)."""
+    if not model:
+        return ['model not in /v1/models']
+    out = []
+    if not model.get('can_do_text_to_speech'): out.append('no text-to-speech')
+    if 'style' in settings and not model.get('can_use_style'): out.append('style unsupported')
+    if 'use_speaker_boost' in settings and not model.get('can_use_speaker_boost'): out.append('speaker boost unsupported')
+    return out
 
 
 def eligible_characters() -> list:
@@ -202,6 +243,7 @@ def main(argv=None) -> int:
     ap.add_argument('cmd', choices=['check', 'audition', 'lesson'])
     ap.add_argument('--voice', choices=sorted(voices()))
     a = ap.parse_args(argv)
+    load_amf_key()
     if a.cmd == 'lesson' and not a.voice:
         ap.error('lesson needs --voice')
     try:

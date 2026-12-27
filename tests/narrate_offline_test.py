@@ -9,6 +9,7 @@ APP = Path(__file__).resolve().parents[1]
 TMP = Path(tempfile.mkdtemp(prefix='narrate-offline-'))
 os.environ['AMF_NARRATION_OUT'] = str(TMP / 'out')
 os.environ['AMF_NARRATION_CACHE'] = str(TMP / 'cache')
+os.environ['AMF_ELEVENLABS_ENV'] = str(TMP / 'no-such.env')
 spec = importlib.util.spec_from_file_location('narrate', APP / 'docs/piano-rediscovery/tools/narrate.py')
 N = importlib.util.module_from_spec(spec); spec.loader.exec_module(N)  # type: ignore[union-attr]
 VOICES = N.voices()
@@ -26,7 +27,11 @@ class Client:
     def __init__(self, table): self.table, self.calls = table, []
     def __enter__(self): return self
     def __exit__(self, *a): return False
+    MODELS = [{'model_id': 'eleven_v4', 'can_do_text_to_speech': True, 'can_use_style': False, 'can_use_speaker_boost': False}]
+
     def get(self, url, headers=None):
+        if url.endswith('/v1/models'):
+            return Resp(200, self.MODELS)
         vid = url.rsplit('/', 1)[1]; self.calls.append(vid)
         st = self.table.get(vid, 404)
         return Resp(st, {'voice_id': vid, 'name': 'X', 'category': 'premade', 'labels': {'accent': 'british'},
@@ -119,6 +124,28 @@ class Gates(unittest.TestCase):
         self.assertEqual(N.audition(mod=a), 4)
         txt = (N.OUT / 'auditions' / 'auditions.json').read_text()
         self.assertNotIn('SENSITIVE-BODY', txt); self.assertIn('HTTP 401', txt)
+
+    def test_unsupported_settings_rejected_by_model_flags(self):
+        import copy
+        doc = json.loads(N.VOICES.read_text()); doc2 = copy.deepcopy(doc)
+        doc2['characters']['amf_eldrin']['providers']['elevenlabs']['settings']['style'] = 0.1
+        alt = TMP / 'voices-style.json'; alt.write_text(json.dumps(doc2))
+        old = N.VOICES; N.VOICES = alt
+        try:
+            self.assertEqual(N.check(client=Client({ELDRIN: 200})), 3)
+            row = [r for r in json.loads(N.ELIGIBILITY.read_text())['rows'] if r['character'] == 'amf_eldrin'][0]
+            self.assertIn('style unsupported', row['reason'])
+        finally:
+            N.VOICES = old
+
+    def test_key_read_only_from_amf_env_file(self):
+        del os.environ['ELEVENLABS_API_KEY']
+        envf = TMP / 'amf.env'; envf.write_text('# made by onboard\nOTHER=1\nELEVENLABS_API_KEY=offline-file-key\n')
+        old = N.AMF_ENV; N.AMF_ENV = envf
+        try:
+            N.load_amf_key(); self.assertEqual(os.environ.get('ELEVENLABS_API_KEY'), 'offline-file-key'); self.assertNotIn('OTHER', os.environ)
+        finally:
+            N.AMF_ENV = old
 
     def test_lesson_voice_choices_and_gate(self):
         with self.assertRaises(SystemExit): N.main(['lesson', '--voice', 'eldrin'])   # must use the configured key

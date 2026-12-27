@@ -1,4 +1,4 @@
-# PR-P02V — film quality upgrade: status receipt (skill qualified; blocked only on ElevenLabs access)
+# PR-P02V — film quality upgrade: status receipt (skill qualified; ElevenLabs onboarding awaits one owner step)
 
 **Request:** slk-C0CEW04C30V-1798325187.244749. **Spec:** AMF `56edb8100a03b57489216499597d739ec64421d8`, `video-quality-upgrade.md`.
 **App base:** `0db6d9bc5db0c85529f5ee0b9a6c7fba1f4afe24` (independently reviewed). **Not deployed;** live remains `048386f`.
@@ -53,32 +53,35 @@ The Drive connector refuses files over 10 MB, so the owner uploaded the purchase
 
 **Look selected:** **25 Cream Steps** (calm, warm cream paper, one caption block of the said words, one white card per idea). The story map for the lesson in the skill's own method is [P02V-STORY-MAP.md](P02V-STORY-MAP.md). Whiteboard Scribe was reviewed and not chosen (ad-style pen and pills).
 
-### 2. ElevenLabs credential is not available to this session
+### 2. ElevenLabs — official onboarding prepared; waiting on one owner step (slk-…1798339506.795959)
 
-- The existing integration is the QCR Route A adapter (`apps/api/src/animation/elevenlabs_adapter.py`). It reads `ELEVENLABS_API_KEY` from the process environment only.
-- **The variable is not set in this session** (`narrate.py check` → `ELEVENLABS_API_KEY present: False`).
-- A search for where the key is stored was **refused by the session's permission classifier (Unauthorized Access)**. I did not retry it or work around it, and no credential was read or printed.
+**Official CLI, verified:**
+- `@elevenlabs/cli` **1.21.0**: MIT, `github.com/elevenlabs/cli`, published by ElevenLabs staff, integrity `sha512-D46+bIWc…CvnQ==`.
+- Platform binary `@elevenlabs/cli-linux-x64` 1.21.0: integrity `sha512-JLS2qkNY…j5BA==`, binary SHA-256 `601ed266…dbee1aa`.
+- No lifecycle scripts. Installed with `--ignore-scripts --save-exact` in the isolated `~/amf-work/vendor-inbox/elevenlabs-cli/tool/`. There is no global install and no SDK.
 
-**Owner action — run directly in the AMF host's own trusted terminal (not inside Claude), with `ELEVENLABS_API_KEY` already provided by your normal secure method (do not source a broad env file):**
+**Onboarding:**
+- `elevenlabs onboard init --env-path ./.env --no-browser` was run in the AMF-only folder `~/amf-work/vendor-inbox/elevenlabs-amf/` (mode 700, outside every repo; the CLI wrote a 600 `.env` template and a `.gitignore`).
+- The CLI detected a headless server ("A browser can't reach this machine … the approval page can't hand a key to it"). Its instruction is that **the owner adds a key by hand**, never through chat.
+- I have not opened the `.env` file (CLI rule), and no key has been created or seen.
 
-```
-cd ~/amf-work/amf-piano
-PY=~/queen-city-redline/apps/api/.venv/bin/python
-$PY -I docs/piano-rediscovery/tools/narrate.py check      # account eligibility only; exits 3 if no voice is eligible
-$PY -I docs/piano-rediscovery/tools/narrate.py audition   # synthesizes only the voices check marked eligible
-```
+**Owner step (exact, safe):**
+1. In the existing ElevenLabs account, open <https://elevenlabs.io/app/api/api-keys?quickstart=true> and create a key named `AMF Piano Rediscovery`.
+2. If the form offers restrictions: **Text to Speech: Access**, **Voices: Read** (and **Models: Read** if listed), everything else off, and a **credit limit of 2,000**.
+3. In your own terminal on the AMF host (not in chat or Slack), run `nano ~/amf-work/vendor-inbox/elevenlabs-amf/.env` and paste the key after `ELEVENLABS_API_KEY=`, then save.
+4. Reply "key added".
 
-Then tell me it ran. I read `docs/piano-rediscovery/evidence-p02v/voice-eligibility.json` and `auditions/` for selection; the key never passes through this conversation.
+**Then I run, in order:**
+1. `elevenlabs onboard check --env-path ~/amf-work/vendor-inbox/elevenlabs-amf/.env`, the CLI's own key check.
+2. `narrate.py check`, which covers account eligibility and the `/v1/models` capability flags.
+3. `narrate.py audition` with the eligible British voices only.
 
-**Narration gate (updated after the independent readback, slk-…1798326080.875549):**
-- `--voice` accepts only the configured keys (`amf_eldrin`, `amf_british_instructor`, `amf_encouraging_professor`), and the doc examples match.
-- `check` fails closed: exit 3 when no voice returns HTTP 200 with a matching id.
-- `audition` and `lesson` refuse to run without an eligibility file made from the current `voices.json`, and never call the provider for a rejected voice.
-- Account eligibility (`check`) and actual synthesis (`audition`) are recorded separately.
-- Each clip is validated before acceptance: provider, voice id, model, text, audio size, duration, and an un-normalised alignment that matches the text, is ordered, and stays inside the clip. Its SHA-256 is recorded.
-- Errors keep only the exception type and HTTP status; provider bodies are never logged.
-- Verified offline with mocks (`tests/narrate_offline_test.py`, **10/10**): a positive case, rejected voices, none eligible, a missing key, a missing or stale eligibility file, wrong voice/provider/alignment/duration, and a provider error body containing a marker (not logged).
-- There was no live provider call or credential probing.
+`narrate.py` reads **only** the `ELEVENLABS_API_KEY` line of that file into its own process; the value is never printed, logged or committed.
+
+**Model settings:**
+- QCR's evidence (CP3-EL1 2026-10-18; CP-LAB-01 L7) shows `eleven_v4` reports `can_use_style` and `can_use_speaker_boost` false, so `style` and `use_speaker_boost` are removed from the AMF voice map.
+- `speed` is unverified on v4, so it is omitted (provider default).
+- `check` now re-reads `/v1/models` and marks a voice ineligible if its settings use a capability the model flags as unsupported. This is offline-tested; the narration tests are now **12/12**.
 
 **Expected spend:** 3 audition clips of the spec's comparison sentence, about 210 credits (3 × 157 characters, pre-flight estimate; the response header is authoritative). The full lesson narration after a voice is chosen is 11 lines, 1,595 characters, about 700 credits.
 
