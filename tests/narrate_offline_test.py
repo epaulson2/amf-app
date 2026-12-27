@@ -69,7 +69,7 @@ class Gates(unittest.TestCase):
         doc = json.loads(N.ELIGIBILITY.read_text())
         rows = {r['character']: r for r in doc['rows']}
         self.assertTrue(rows['amf_eldrin']['eligible'])
-        self.assertFalse(rows['amf_british_instructor']['eligible']); self.assertEqual(rows['amf_british_instructor']['reason'], 'HTTP 404')
+        self.assertFalse(rows['amf_millie']['eligible']); self.assertEqual(rows['amf_millie']['reason'], 'HTTP 404')
         self.assertIn('not a synthesis result', doc['kind'])
         self.assertNotIn('SENSITIVE-BODY', N.ELIGIBILITY.read_text())
         self.assertNotIn(FAKE_KEY, N.ELIGIBILITY.read_text())
@@ -93,7 +93,7 @@ class Gates(unittest.TestCase):
         self.assertEqual(a.calls, ['amf_eldrin'])
         res = {r['character']: r for r in json.loads((N.OUT / 'auditions' / 'auditions.json').read_text())['results']}
         self.assertEqual(res['amf_eldrin']['synthesis'], 'ok'); self.assertEqual(len(res['amf_eldrin']['sha256']), 64)
-        self.assertTrue(res['amf_british_instructor']['synthesis'].startswith('not attempted'))
+        self.assertTrue(res['amf_millie']['synthesis'].startswith('not attempted'))
 
     def test_audition_none_eligible_no_calls(self):
         N.check(client=Client({}))
@@ -150,7 +150,7 @@ class Gates(unittest.TestCase):
     def test_lesson_voice_choices_and_gate(self):
         with self.assertRaises(SystemExit): N.main(['lesson', '--voice', 'eldrin'])   # must use the configured key
         N.check(client=Client({ELDRIN: 200}))
-        self.assertEqual(N.main(['lesson', '--voice', 'amf_british_instructor']), 5)   # rejected by check → STOP
+        self.assertEqual(N.main(['lesson', '--voice', 'amf_millie']), 5)   # rejected by check → STOP
 
 
 if __name__ == '__main__':

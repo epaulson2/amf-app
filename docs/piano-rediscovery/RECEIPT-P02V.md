@@ -1,4 +1,4 @@
-# PR-P02V — film quality upgrade: status receipt (skill qualified; ElevenLabs onboarding awaits one owner step)
+# PR-P02V — film quality upgrade: status receipt (skill qualified; key verified; voices must be added to My Voices)
 
 **Request:** slk-C0CEW04C30V-1798325187.244749. **Spec:** AMF `56edb8100a03b57489216499597d739ec64421d8`, `video-quality-upgrade.md`.
 **App base:** `0db6d9bc5db0c85529f5ee0b9a6c7fba1f4afe24` (independently reviewed). **Not deployed;** live remains `048386f`.
@@ -82,6 +82,33 @@ The Drive connector refuses files over 10 MB, so the owner uploaded the purchase
 - QCR's evidence (CP3-EL1 2026-10-18; CP-LAB-01 L7) shows `eleven_v4` reports `can_use_style` and `can_use_speaker_boost` false, so `style` and `use_speaker_boost` are removed from the AMF voice map.
 - `speed` is unverified on v4, so it is omitted (provider default).
 - `check` now re-reads `/v1/models` and marks a voice ineligible if its settings use a capability the model flags as unsupported. This is offline-tested; the narration tests are now **12/12**.
+
+### 3. Voice eligibility — run 1 result and the one owner step left (slk-…1798341662.042029)
+
+**Key and model, verified with the restricted AMF key** (never shown):
+- `elevenlabs onboard check`: the key is present and accepted, `api_key_source: env_file` (the AMF onboarding folder).
+- `GET /v1/models`: `eleven_v4` gives `can_do_text_to_speech` true, `can_use_style` false and `can_use_speaker_boost` false. This matches the QCR evidence; the AMF settings are stability 0.55 and similarity 0.75 only.
+
+**`narrate.py check` exited 3: no voice is eligible**, so **nothing was synthesized and no credits were spent**. Evidence: [voice-eligibility-run1-library-ids-not-in-account.json](evidence-p02v/voice-eligibility-run1-library-ids-not-in-account.json).
+- **Cause:** all three spec IDs return HTTP 400 `voice_not_found` from `GET /v1/voices/{id}`. Only the short error code was read, never the body.
+- The key works for `GET /v2/voices` and `/v1/user/subscription`. Library voices are usable only after they are added to the account's **My Voices**, and that is a voice-slot change the spec reserves for the owner. The restricted key cannot do it in any case.
+
+**Read-only shared-library lookup:**
+- **Eldrin — Crisp British Baritone** (`6WwXjDDEMyNmFG95zycZ`) exists: high_quality, British, male, middle-aged, rate 1.0, **notice period 4,015 days (durable)**.
+- The Encouraging British Instructor (`y7jXK18JWYxOg3VGWWms`) is **not found**. The "Encouraging Professor" match is an American voice (Dean).
+- The account's own British voices are George, Alice, Daniel and Lily. All are **default voices retiring 2026-12-31**, so they are not used.
+
+**Audition set (durable, British, middle-aged educators; pinned in [voices.json](../../lib/piano-rediscovery/narration/voices.json)):**
+- Eldrin, `6WwXjDDEMyNmFG95zycZ`, male;
+- **Millie — Warm, Clear and British**, `Nk0iUG137ZABNEQYgAMl`, female, notice 730 days;
+- **Kate — Calm, instructional English woman**, `LmBeiuCEOHOsilCkLod0`, female, notice 730 days.
+
+**Owner step (in the ElevenLabs web app; no key or terminal needed):**
+1. Open Voices, then **Voice Library**, and search each name above.
+2. Choose **Add to my voices** for *Eldrin — Crisp British Baritone*, *Millie — Warm, Clear and British* and *Kate — Calm, instructional English woman*. This uses 3 voice slots; no subscription change is needed.
+3. Reply "voices added". I then re-run `check` and audition only the voices that pass.
+
+If you prefer different voices, add them instead and name them; I'll update `voices.json`. To stay within slots, Eldrin plus one female voice is enough for a two-voice audition.
 
 **Expected spend:** 3 audition clips of the spec's comparison sentence, about 210 credits (3 × 157 characters, pre-flight estimate; the response header is authoritative). The full lesson narration after a voice is chosen is 11 lines, 1,595 characters, about 700 credits.
 

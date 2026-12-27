@@ -1,0 +1,36 @@
+{
+ "kind": "account eligibility (GET /v1/voices/{id}) and model capability (GET /v1/models); not a synthesis result",
+ "voices_json_sha256": "710b1bd3ba21a2add1b3088e54387e8997ca19d1f440efb0587ce2c2a9bddf39",
+ "rows": [
+  {
+   "character": "amf_eldrin",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "http": 400,
+   "eligible": false,
+   "reason": "HTTP 400"
+  },
+  {
+   "character": "amf_british_instructor",
+   "voice_id": "y7jXK18JWYxOg3VGWWms",
+   "http": 400,
+   "eligible": false,
+   "reason": "HTTP 400"
+  },
+  {
+   "character": "amf_encouraging_professor",
+   "voice_id": "qoPBgWlgf9gsRT5IE7m7",
+   "http": 400,
+   "eligible": false,
+   "reason": "HTTP 400"
+  }
+ ],
+ "models": {
+  "eleven_v4": {
+   "can_do_text_to_speech": true,
+   "can_use_style": false,
+   "can_use_speaker_boost": false,
+   "max_characters_request_free_user": 100000,
+   "max_characters_request_subscribed_user": 100000
+  }
+ }
+}

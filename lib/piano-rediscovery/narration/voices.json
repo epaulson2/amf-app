@@ -2,7 +2,7 @@
  "note": "AMF-only narration character map for the QCR Route A adapter (QCR_PROVIDER_VOICES format). Voice ids are configuration, not secrets. Candidates from AMF video-quality-upgrade.md @56edb81; not account-qualified until `narrate.py check` passes.",
  "characters": {
   "amf_eldrin": {
-   "label": "Eldrin \u2014 Crisp British Baritone (Infinity; George replacement)",
+   "label": "Eldrin — Crisp British Baritone (Infinity; George replacement; library notice period 4015 days)",
    "audition": true,
    "providers": {
     "elevenlabs": {
@@ -15,12 +15,12 @@
     }
    }
   },
-  "amf_british_instructor": {
-   "label": "The Encouraging British Instructor (female, eLearning)",
+  "amf_millie": {
+   "label": "Millie — Warm, Clear and British (female, middle-aged; library notice period 730 days)",
    "audition": true,
    "providers": {
     "elevenlabs": {
-     "voice_id": "y7jXK18JWYxOg3VGWWms",
+     "voice_id": "Nk0iUG137ZABNEQYgAMl",
      "model": "eleven_v4",
      "settings": {
       "stability": 0.55,
@@ -29,12 +29,12 @@
     }
    }
   },
-  "amf_encouraging_professor": {
-   "label": "The Encouraging Professor (male, slight British)",
+  "amf_kate": {
+   "label": "Kate — Calm, instructional English woman (female, middle-aged; library notice period 730 days)",
    "audition": true,
    "providers": {
     "elevenlabs": {
-     "voice_id": "qoPBgWlgf9gsRT5IE7m7",
+     "voice_id": "LmBeiuCEOHOsilCkLod0",
      "model": "eleven_v4",
      "settings": {
       "stability": 0.55,
@@ -44,5 +44,6 @@
    }
   }
  },
- "settings_note": "eleven_v4: style and use_speaker_boost are not supported (provider flags can_use_style/can_use_speaker_boost false; QCR CP3-EL1 2026-10-18 and CP-LAB-01 L7), so they are omitted. speed is unverified on v4 and omitted (provider default). narrate.py check re-reads /v1/models and refuses settings the model does not support."
+ "settings_note": "eleven_v4: style and use_speaker_boost are not supported (provider flags can_use_style/can_use_speaker_boost false; QCR CP3-EL1 2026-10-18 and CP-LAB-01 L7), so they are omitted. speed is unverified on v4 and omitted (provider default). narrate.py check re-reads /v1/models and refuses settings the model does not support.",
+ "candidate_history": "Run 1 (2026-12-26): the spec's three library IDs returned voice_not_found from GET /v1/voices/{id} because they are not in the account's My Voices. The Encouraging British Instructor (y7jXK18JWYxOg3VGWWms) is not found in the shared library; the Encouraging Professor match is American (Dean). Replacements chosen read-only from the shared library: British, middle-aged, educational, notice period >= 730 days. The account's own British voices (George, Alice, Daniel, Lily) are default voices retiring 2026-12-31 and are not used."
 }
