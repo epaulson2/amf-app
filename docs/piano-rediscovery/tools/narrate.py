@@ -1,34 +1,66 @@
 """AMF Piano Rediscovery narration through the existing QCR ElevenLabs Route A integration — isolated for AMF.
 
-    python docs/piano-rediscovery/tools/narrate.py check
-    python docs/piano-rediscovery/tools/narrate.py audition
-    python docs/piano-rediscovery/tools/narrate.py lesson --voice eldrin
+Run in the AMF host's own trusted shell (not inside Claude), with ELEVENLABS_API_KEY already provisioned by your
+normal secure method, using a Python that has httpx (the QCR api venv):
 
-Run with a Python that has httpx (e.g. the QCR api venv) and with ELEVENLABS_API_KEY already present in the
-environment. This tool never reads, prints or stores the credential; it only checks whether it is set.
+    PY=~/queen-city-redline/apps/api/.venv/bin/python
+    $PY -I docs/piano-rediscovery/tools/narrate.py check                        # account eligibility only, no synthesis
+    $PY -I docs/piano-rediscovery/tools/narrate.py audition                     # eligible candidates only
+    $PY -I docs/piano-rediscovery/tools/narrate.py lesson --voice amf_eldrin    # after choosing a voice
+
+`--voice` accepts only the characters configured in lib/piano-rediscovery/narration/voices.json
+(amf_eldrin, amf_british_instructor, amf_encouraging_professor). This tool never reads, prints or stores the
+credential; it only checks whether it is set.
+
+Gates (fail closed):
+* `check` asks the provider whether each configured voice is usable by the account (GET /v1/voices/{id}) and
+  writes voice-eligibility.json. It exits 3 if no voice is eligible. Only the HTTP status and a few catalogue
+  fields (name, category, accent/gender/age labels) are kept; provider response bodies are never logged.
+* `audition` and `lesson` refuse to run without a voice-eligibility.json made from the current voices.json, and
+  never synthesize a candidate that check rejected. Account eligibility (check) and actual synthesis (audition)
+  are recorded separately.
+* Every synthesized clip is validated before it is accepted: provider "elevenlabs", the requested voice id and
+  model, a non-empty MP3 whose SHA-256 is recorded, and a character alignment that covers the text and stays
+  inside the clip's duration. Errors are reduced to the exception type and HTTP status.
 
 Isolation (as the QCR adapter supports, without changing QCR):
 * QCR's `apps/api/src/animation/elevenlabs_adapter.py` is loaded read-only by path, unmodified.
 * QCR_NARRATION_CACHE points at an AMF-only cache (~/.cache/amf/narration/piano-rediscovery, 0700), so the QCR
   narration cache and manifest are never touched.
-* QCR_PROVIDER_VOICES points at AMF's own voice map (lib/piano-rediscovery/narration/voices.json) with AMF-only
-  character names, so the Torque/Quinn mapping is never used or changed.
-* Every clip uses Route A `with-timestamps`: the alignment comes from the actual ElevenLabs master and is stored
-  with the clip's SHA-256. Captions and film timing are derived only from that.
-* No voice is added to the account, cloned or modified; voices not already usable by the account are reported
-  as ineligible.
+* QCR_PROVIDER_VOICES points at AMF's own voice map with AMF-only character names, so the Torque/Quinn mapping is
+  never used or changed. No voice is added to the account, cloned or modified.
 """
-import argparse, asyncio, hashlib, importlib.util, json, os, shutil, sys
+import argparse, asyncio, hashlib, importlib.util, json, os, re, shutil, sys
 from pathlib import Path
 
 APP = Path(__file__).resolve().parents[3]
-QCR_ADAPTER = Path.home() / 'queen-city-redline/apps/api/src/animation/elevenlabs_adapter.py'
-VOICES = APP / 'lib/piano-rediscovery/narration/voices.json'
+QCR_ADAPTER = Path(os.environ.get('AMF_QCR_ADAPTER', Path.home() / 'queen-city-redline/apps/api/src/animation/elevenlabs_adapter.py'))
+VOICES = Path(os.environ.get('AMF_NARRATION_VOICES', APP / 'lib/piano-rediscovery/narration/voices.json'))
 SCRIPT = APP / 'lib/piano-rediscovery/narration/script.json'
 CACHE = Path(os.environ.get('AMF_NARRATION_CACHE', Path.home() / '.cache/amf/narration/piano-rediscovery'))
-OUT = APP / 'docs/piano-rediscovery/evidence-p02v'
+OUT = Path(os.environ.get('AMF_NARRATION_OUT', APP / 'docs/piano-rediscovery/evidence-p02v'))
+ELIGIBILITY = OUT / 'voice-eligibility.json'
 AUDITION_TEXT = ("Keep your left hand steady. Now choose C, E, or G with your right hand. Listen to the musical phrase. "
                  "When you're ready, return to your familiar pattern.")
+LABEL_KEYS = ('accent', 'gender', 'age', 'language', 'use_case', 'descriptive')
+
+
+class GateError(RuntimeError):
+    pass
+
+
+def sha256_file(p: Path) -> str:
+    return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+
+
+def voices() -> dict:
+    return json.loads(VOICES.read_text())['characters']
+
+
+def safe_error(e: Exception) -> str:
+    """Exception type and HTTP status only — never a provider response body."""
+    m = re.search(r'HTTP (\d{3})', str(e))
+    return f'{type(e).__name__}' + (f' (HTTP {m.group(1)})' if m else '')
 
 
 def adapter():
@@ -36,82 +68,147 @@ def adapter():
     os.environ['QCR_NARRATION_CACHE'] = str(CACHE)       # AMF-only cache; never QCR's
     os.environ['QCR_PROVIDER_VOICES'] = str(VOICES)      # AMF-only character map; Torque/Quinn untouched
     spec = importlib.util.spec_from_file_location('amf_elevenlabs_route_a', QCR_ADAPTER)
+    if spec is None or spec.loader is None:
+        raise GateError(f'cannot load the QCR adapter at {QCR_ADAPTER}')
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
-    assert Path(mod.CACHE_DIR) == CACHE, 'adapter did not take the AMF cache'
+    if Path(mod.CACHE_DIR) != CACHE:
+        raise GateError('adapter did not take the AMF cache')
     return mod
 
 
-def voices():
-    return json.loads(VOICES.read_text())['characters']
-
-
-def check():
-    import httpx
+# ---- check: account eligibility (no synthesis) ----------------------------------------------------------------
+def check(client=None) -> int:
     key = os.environ.get('ELEVENLABS_API_KEY')
     print('ELEVENLABS_API_KEY present:', bool(key))
     if not key:
         return 2
+    if client is None:
+        import httpx
+        client = httpx.Client(timeout=30)
     rows = []
-    with httpx.Client(timeout=30) as c:
+    with client as c:
         for name, v in voices().items():
             vid = v['providers']['elevenlabs']['voice_id']
-            r = c.get(f'https://api.elevenlabs.io/v1/voices/{vid}', headers={'xi-api-key': key})
-            row = {'character': name, 'voice_id': vid, 'http': r.status_code}
-            if r.status_code == 200:
-                d = r.json()
-                row.update({'name': d.get('name'), 'category': d.get('category'), 'labels': d.get('labels'),
-                            'available_for_tiers': d.get('available_for_tiers'), 'is_owner': d.get('is_owner')})
+            try:
+                r = c.get(f'https://api.elevenlabs.io/v1/voices/{vid}', headers={'xi-api-key': key})
+                status = r.status_code
+                d = r.json() if status == 200 else {}
+            except Exception as e:  # network or decode failure: rejected, reason reduced
+                rows.append({'character': name, 'voice_id': vid, 'eligible': False, 'reason': safe_error(e)}); continue
+            ok = status == 200 and d.get('voice_id', vid) == vid
+            row = {'character': name, 'voice_id': vid, 'http': status, 'eligible': ok}
+            if ok:
+                row.update({'name': d.get('name'), 'category': d.get('category'),
+                            'labels': {k: (d.get('labels') or {}).get(k) for k in LABEL_KEYS if (d.get('labels') or {}).get(k)}})
+            else:
+                row['reason'] = f'HTTP {status}' if status != 200 else 'voice id mismatch'
             rows.append(row)
+    doc = {'kind': 'account eligibility (GET /v1/voices/{id}); not a synthesis result',
+           'voices_json_sha256': sha256_file(VOICES), 'rows': rows}
+    OUT.mkdir(parents=True, exist_ok=True)
+    ELIGIBILITY.write_text(json.dumps(doc, indent=1) + '\n')
+    eligible = [r['character'] for r in rows if r['eligible']]
     print(json.dumps(rows, indent=1))
-    (OUT / 'voice-eligibility.json').parent.mkdir(parents=True, exist_ok=True)
-    (OUT / 'voice-eligibility.json').write_text(json.dumps(rows, indent=1) + '\n')
-    return 0
+    print('eligible:', eligible or 'NONE')
+    return 0 if eligible else 3
 
 
-async def _say(mod, text, character, settings, model):
-    rec = await mod.synthesize_with_alignment(text, character=character, model=model, settings=settings)
-    data = Path(rec['path']).read_bytes()
-    rec['sha256'] = hashlib.sha256(data).hexdigest()
-    return rec
+def eligible_characters() -> list:
+    if not ELIGIBILITY.exists():
+        raise GateError('no voice-eligibility.json: run `narrate.py check` first')
+    doc = json.loads(ELIGIBILITY.read_text())
+    if doc.get('voices_json_sha256') != sha256_file(VOICES):
+        raise GateError('voice-eligibility.json was made from a different voices.json: run `check` again')
+    names = [r['character'] for r in doc['rows'] if r.get('eligible') is True]
+    if not names:
+        raise GateError('no eligible voice in voice-eligibility.json: nothing will be synthesized')
+    return names
 
 
-def audition():
-    mod = adapter()
+# ---- validation of an actual synthesis ------------------------------------------------------------------------
+def validate(rec: dict, *, text: str, voice_id: str, model: str) -> dict:
+    p = Path(rec.get('path', ''))
+    problems = []
+    if rec.get('provider') != 'elevenlabs': problems.append('provider')
+    if rec.get('voice_id') != voice_id: problems.append('voice_id')
+    if rec.get('model') != model: problems.append('model')
+    if rec.get('text') != text: problems.append('text')
+    if not p.is_file() or p.stat().st_size < 1000: problems.append('audio file')
+    dur = rec.get('duration_s')
+    if not dur or dur <= 0: problems.append('duration')
+    al = rec.get('alignment') or {}
+    chars = al.get('characters') or []
+    starts = al.get('start_ms') or []   # Route A `_alignment_ms` format, milliseconds
+    ends = al.get('end_ms') or []
+    if al.get('source') != 'alignment': problems.append('alignment source (un-normalised block required)')
+    if not chars or ''.join(chars).strip() != text.strip(): problems.append('alignment text')
+    if not (len(chars) == len(starts) == len(ends)): problems.append('alignment length')
+    elif any(b < a for a, b in zip(starts, starts[1:])) or any(e < s for s, e in zip(starts, ends)): problems.append('alignment order')
+    elif dur and ends and ends[-1] / 1000 > dur + 0.25: problems.append('alignment beyond audio')
+    if problems:
+        raise GateError('synthesis evidence failed: ' + ', '.join(problems))
+    return {**rec, 'sha256': sha256_file(p)}
+
+
+async def _say(mod, text, character, el):
+    rec = await mod.synthesize_with_alignment(text, character=character, model=el['model'], settings=el['settings'])
+    return validate(rec, text=text, voice_id=el['voice_id'], model=el['model'])
+
+
+KEEP = ('character', 'voice_id', 'model', 'settings', 'duration_s', 'credits_charged', 'request_id', 'sha256', 'reused')
+
+
+def audition(mod=None) -> int:
+    names = eligible_characters()                         # fail closed before any provider call
+    mod = mod or adapter()
     out = OUT / 'auditions'; out.mkdir(parents=True, exist_ok=True)
     results = []
     for name, v in voices().items():
         if not v.get('audition'):
             continue
         el = v['providers']['elevenlabs']
+        if name not in names:
+            results.append({'character': name, 'voice_id': el['voice_id'], 'synthesis': 'not attempted (check: not eligible)'}); continue
         try:
-            rec = asyncio.run(_say(mod, AUDITION_TEXT, name, el['settings'], el['model']))
-        except Exception as e:  # report ineligible voices honestly; never substitute another provider
-            results.append({'character': name, 'voice_id': el['voice_id'], 'error': str(e)[:200]}); continue
+            rec = asyncio.run(_say(mod, AUDITION_TEXT, name, el))
+        except Exception as e:
+            results.append({'character': name, 'voice_id': el['voice_id'], 'synthesis': 'failed', 'reason': safe_error(e)}); continue
         dst = out / f'audition-{name}.mp3'
         shutil.copy(rec['path'], dst)
-        results.append({k: rec.get(k) for k in ('character', 'voice_id', 'model', 'settings', 'duration_s', 'credits_charged',
-                                               'request_id', 'sha256', 'reused')} | {'file': str(dst.relative_to(APP))})
+        results.append({k: rec.get(k) for k in KEEP} | {'character': name, 'synthesis': 'ok', 'file': str(dst)})
     (out / 'auditions.json').write_text(json.dumps({'text': AUDITION_TEXT, 'results': results}, indent=1) + '\n')
     print(json.dumps(results, indent=1))
+    return 0 if any(r.get('synthesis') == 'ok' for r in results) else 4
 
 
-def lesson(voice):
-    mod = adapter()
+def lesson(voice: str, mod=None) -> int:
+    if voice not in eligible_characters():
+        raise GateError(f'{voice} is not eligible in voice-eligibility.json')
+    mod = mod or adapter()
     el = voices()[voice]['providers']['elevenlabs']
     script = json.loads(SCRIPT.read_text())
     recs = []
     for line in script['lines']:
-        rec = asyncio.run(_say(mod, line['text'], voice, el['settings'], el['model']))
-        recs.append({'id': line['id'], **{k: rec.get(k) for k in ('path', 'voice_id', 'model', 'settings', 'duration_s',
-                     'credits_charged', 'request_id', 'sha256', 'alignment', 'reused')}})
+        rec = asyncio.run(_say(mod, line['text'], voice, el))
+        recs.append({'id': line['id'], **{k: rec.get(k) for k in KEEP + ('path', 'alignment')}})
     (CACHE / 'pr-01-l01-lesson.json').write_text(json.dumps({'voice': voice, 'lines': recs}, indent=1) + '\n')
     print(sum(r['duration_s'] or 0 for r in recs), 's narration;', sum(r['credits_charged'] or 0 for r in recs), 'credits')
+    return 0
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument('cmd', choices=['check', 'audition', 'lesson'])
+    ap.add_argument('--voice', choices=sorted(voices()))
+    a = ap.parse_args(argv)
+    if a.cmd == 'lesson' and not a.voice:
+        ap.error('lesson needs --voice')
+    try:
+        return {'check': check, 'audition': audition, 'lesson': lambda: lesson(a.voice)}[a.cmd]()
+    except GateError as e:
+        print('STOP:', e); return 5
 
 
 if __name__ == '__main__':
-    ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['check', 'audition', 'lesson'])
-    ap.add_argument('--voice')
-    a = ap.parse_args()
-    sys.exit({'check': check, 'audition': lambda: audition(), 'lesson': lambda: lesson(a.voice)}[a.cmd]() or 0)
+    sys.exit(main())
