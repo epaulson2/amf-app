@@ -29,7 +29,7 @@ export default function PianoRediscoveryTrack() {
             <ul>
               <li><strong>Learning</strong> — the textbook: each week’s chapter text explains what an idea is, why it matters and how to hear it, followed by the complete lesson with engraved scores you can play back.</li>
               <li><strong>Practice</strong> — the exercise pages at the piano, printable for the music stand (one spread per week, two in the fuller weeks).</li>
-              <li><strong>Watch</strong> — Lesson 1 has an optional short video with the same scores, captions and a transcript. Later lessons have no video yet.</li>
+              <li><strong>Watch</strong> — two program films open the track: Film 1, <em>Welcome to Piano Rediscovery</em> (on the Program Overview), then Film 2, <em>The music you know, the music you can make</em> (on the Program Introduction). Lesson 1 also has an optional short video. Each has captions and a transcript; later lessons have no video yet.</li>
             </ul>
             <p>No sign-in, timer, recording or score is needed. Choose your own tempo, take pauses, and simplify whenever it helps. Printed Beethoven bars come from the public-domain first edition (Vienna: Gio. Cappi e Comp., 1802); every other example is an original AMF study.</p>
           </HubBody>

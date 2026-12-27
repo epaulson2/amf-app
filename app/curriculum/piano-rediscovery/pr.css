@@ -50,6 +50,11 @@
 .pr-root .pr-lesson-card__t { margin: 2px 0 6px; font-family: Georgia, serif; font-size: 22px; font-weight: 700; }
 
 /* Video */
+.pr-root .pr-filmorder { margin: 6px 0 18px; padding-left: 22px; }
+.pr-root .pr-filmorder li { margin: 4px 0; }
+.pr-root .pr-filmorder__n { font-weight: 700; color: var(--cg-ink-2); }
+.pr-root .pr-film { margin: 8px 0 28px; }
+.pr-root .pr-film__nav { margin: 10px 0 0; font-size: 15px; }
 .pr-root .pr-video__player { display: block; width: 100%; max-width: 860px; height: auto; border-radius: 10px; border: 1px solid var(--cg-rule); background: #f6f1e7; }
 .pr-root .pr-video__meta { font-size: 15px; margin: 8px 0; }
 .pr-root .pr-transcript { max-width: 74ch; border: 1px solid var(--cg-rule); border-radius: 10px; background: var(--cg-card); padding: 8px 14px; }

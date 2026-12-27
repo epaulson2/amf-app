@@ -7,6 +7,7 @@ import Link from 'next/link'
 import type { ReactNode } from 'react'
 import { Content, Crumbs, DocBlocks, Frame, Masthead, Md, Pager, Stream, headingsOf } from './Month1'
 import { FigureAt } from './Figures'
+import { FilmBlock, FilmOrder } from './Film'
 import {
   PROGRAM, R, ROADMAP, chapterFrame, chapterLearning, chapterTitle, intro, lessonDoc, lessonTitle, overviewDoc, practiceDoc,
   practiceTitle, sprintReview, LESSONS, type Block, type LessonNo,
@@ -145,11 +146,12 @@ export function ProgramDocPage({ which }: { which: 'intro' | 'overview' }) {
   return (
     <>
       <Masthead current={path} />
-      <Frame current={path} onPage={which === 'overview' ? [{ id: 'roadmap', label: 'Roadmap and status' }, ...toc] : toc}>
+      <Frame current={path} onPage={[{ id: 'film', label: which === 'overview' ? 'Film 1: Welcome to Piano Rediscovery' : 'Film 2: The music you know' }, ...(which === 'overview' ? [{ id: 'roadmap', label: 'Roadmap and status' }] : []), ...toc]}>
         <Crumbs trail={[{ label: PROGRAM, href: R.hub }, { label: which === 'intro' ? 'Introduction' : 'Program Overview' }]} />
         <Content className="cg-learning">
           <p className="cg-kicker">{`${PROGRAM} · Track 01 · ${which === 'intro' ? 'Program Introduction' : 'Program Overview'}`}</p>
           <h1>{which === 'intro' ? `${d.title} — ${d.subtitle ?? ''}`.replace(/ — $/, '') : d.title}</h1>
+          <FilmBlock film={which === 'overview' ? 'welcome' : 'musicYouKnow'} />
           {which === 'overview' && <RoadmapTable />}
           <DocBlocks blocks={blocks} from={d.file} />
           <Pager current={path} />
@@ -186,6 +188,8 @@ export function HubBody({ children }: { children?: ReactNode }) {
   return (
     <>
       <h2 id="start" className="cg-h cg-h2">Start here</h2>
+      <p><strong>Watch first</strong> — two short program films, in this order, then read the Introduction and the Overview:</p>
+      <FilmOrder />
       <div className="pr-weeks">
         <div className="pr-lesson-card">
           <p className="pr-lesson-card__k">Program Introduction</p>
