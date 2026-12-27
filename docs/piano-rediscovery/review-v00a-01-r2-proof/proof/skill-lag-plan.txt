@@ -1,0 +1,40 @@
+25 Cream Steps: landing plan (late = landed - word start; judged landings must be within +/-0.12 s)
+
+time    late    word                 what
+  1.85  -0.05  #0 Welcome           CC cue
+  1.90  +0.00  #0 Welcome           programme kicker
+  2.76  +0.00  #2 Piano             title: Piano Rediscovery
+  4.80  -0.05  #4 If                CC cue
+  7.75  +0.00  #15 written,         the score as written (1802)
+  8.50  -0.05  #16 you              CC cue
+ 10.17  +0.00  #21 foundation.      rule under the title (foundation)
+ 11.22  -0.05  #22 Over             CC cue
+ 15.03  -0.05  #32 and              CC cue
+ 16.13  +0.00  #36 make             promise: from reading music to making music
+ 19.56  -0.05  #43 Most             CC cue
+ 21.88  +0.00  #49 leave            Home: m. 1 written in
+ 23.32  +0.00  #53 explore          Explore: the new bar written in
+ 24.89  -0.05  #57 and              CC cue
+ 26.19  +0.00  #61 back.            Return: m. 2, moved on
+ 27.43  +0.00  #64 show             as-written row steps back
+ 45.48  -0.05  #69 We'll            CC cue
+ 48.06  -0.05  #75 Listen           CC cue
+ 48.11  +0.00  #75 Listen           pulse rail: four equal slots
+ 49.62  +0.00  #80 note,            keyboard: the low note's home
+ 52.20  -0.05  #83 Don't            CC cue
+ 57.29  -0.05  #94 you              CC cue
+ 57.98  +0.00  #97 expect           the four pulses, once, before any sound
+
+scenes [type, first word, in]: [[1,0],[2,43],[4,69]]
+caption blocks [first word, last word, lines]: [[0,3,1],[4,15,2],[16,21,1],[22,31,2],[32,42,2],[43,56,2],[57,68,2],[69,74,2],[75,82,2],[83,93,2],[94,100,1]]
+
+holds (last word on screen before its line leaves, min 0.5 s): shortest 0.65 s
+  CC cue #15 "written," 0.78 s
+  CC cue #31 "experience" 0.73 s
+  CC cue #56 "idea," 0.65 s
+  CC cue #74 "simple." 0.70 s
+
+landings judged: 23  max |late|: 0.050 s  (limit 0.12)  PASS
+caption words that wait for a hold: 0 (none)
+TRUE max late, every caption word and landing included: 0.050 s (limit 0.3 for waiting fillers, 0.12 for everything else)
+sound cues: 0 in 79 s (one per Infinity s), closest pair Infinity s

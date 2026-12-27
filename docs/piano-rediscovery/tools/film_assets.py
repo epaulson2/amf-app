@@ -104,6 +104,32 @@ def manifest_score(path: str, sid: str) -> dict:
     return s
 
 
+def voice_bars(abc: str, voice: str) -> list:
+    line = next(l for l in abc.split('\n') if l.startswith(f'[V:{voice}]'))
+    return [b.strip() for b in line.split('] ', 1)[1].replace('|]', '').split('|') if b.strip()]
+
+
+def combine(src: dict, spec: dict) -> dict:
+    """An AMF study written out from source voices, bar for bar (e.g. the E02 upper voice over the E01 Model A low C).
+    spec = {"RH": ["E02", [0, 1]], "LH": ["E01", [0, 0]], "title": "..."}: each voice line is the listed bars of that
+    score's own voice line, verbatim. Meter, key and tempo must agree; nothing is re-typed or invented."""
+    parts = {v: src[spec[v][0]] for v in ('RH', 'LH')}
+    for k in ('meter', 'key', 'tempo_quarter_bpm'):
+        assert parts['RH'][k] == parts['LH'][k], f'combine: {k} differs'
+    n = {len(spec[v][1]) for v in ('RH', 'LH')}
+    assert len(n) == 1, 'combine: voices need the same number of bars'
+    lines = []
+    for line in parts['RH']['abc'].split('\n'):
+        if line.startswith('T:') and spec.get('title'):
+            line = 'T:' + spec['title']
+        for v in ('RH', 'LH'):
+            if line.startswith(f'[V:{v}]'):
+                bars = voice_bars(parts[v]['abc'], v)
+                line = f"[V:{v}] {' | '.join(bars[i] for i in spec[v][1])} |]"
+        lines.append(line)
+    return dict(parts['RH'], abc='\n'.join(lines), events_per_bar={'rh': [[]] * n.pop()})
+
+
 def main(plan_path: str, out_dir: str):
     plan = json.loads(Path(plan_path).read_text())
     # per-plan spacing (PR-01-V00A-01 asks for room to breathe between scenes); defaults are the P02V values
@@ -128,7 +154,12 @@ def main(plan_path: str, out_dir: str):
                 t += d + GAP_AFTER_SPEECH
             else:
                 sid, (a, z) = cue['play']['score'], cue['play']['bars']
-                s = dict(manifest_score(cue['play']['manifest'], sid) if cue['play'].get('manifest') else BM.SCORES[sid])
+                if cue['play'].get('combine'):   # an AMF study written out from source voices (see combine)
+                    spec = cue['play']['combine']
+                    s = combine({v[0]: (manifest_score(cue['play']['manifest'], v[0]) if cue['play'].get('manifest') else BM.SCORES[v[0]])
+                                 for v in (spec['RH'], spec['LH'])}, spec)
+                else:
+                    s = dict(manifest_score(cue['play']['manifest'], sid) if cue['play'].get('manifest') else BM.SCORES[sid])
                 if cue['play'].get('pick'):   # only these bars, in order (e.g. the original bars around an insert)
                     s['abc'] = bar_pick(s['abc'], cue['play']['pick']); s['events_per_bar'] = {'rh': [[]] * len(cue['play']['pick'])}
                 rounds = cue['play'].get('rounds', 1)

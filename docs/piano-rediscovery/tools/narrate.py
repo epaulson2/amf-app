@@ -6,6 +6,7 @@ with AMF_ELEVENLABS_ENV). Use a Python that has httpx (the QCR api venv):
 
     PY=~/queen-city-redline/apps/api/.venv/bin/python
     $PY -I docs/piano-rediscovery/tools/narrate.py check                        # account eligibility only, no synthesis
+    $PY -I docs/piano-rediscovery/tools/narrate.py quota                        # credits used/limit, no synthesis
     $PY -I docs/piano-rediscovery/tools/narrate.py audition                     # eligible candidates only
     $PY -I docs/piano-rediscovery/tools/narrate.py lesson --voice amf_eldrin    # after choosing a voice
 
@@ -91,6 +92,28 @@ def adapter():
     if Path(mod.CACHE_DIR) != CACHE:
         raise GateError('adapter did not take the AMF cache')
     return mod
+
+
+# ---- quota: character credits used/limit (no synthesis; only the two counts and the reset time are kept) -------
+def quota(client=None) -> int:
+    key = os.environ.get('ELEVENLABS_API_KEY')
+    if not key:
+        print('ELEVENLABS_API_KEY present: False'); return 2
+    if client is None:
+        import httpx
+        client = httpx.Client(timeout=30)
+    with client as c:
+        try:
+            r = c.get('https://api.elevenlabs.io/v1/user/subscription', headers={'xi-api-key': key})
+        except Exception as e:
+            print('quota:', safe_error(e)); return 6
+        if r.status_code != 200:
+            print('quota: HTTP', r.status_code); return 6
+        d = r.json()
+    used, limit = d.get('character_count'), d.get('character_limit')
+    print(json.dumps({'used': used, 'limit': limit, 'remaining': (limit - used) if isinstance(used, int) and isinstance(limit, int) else None,
+                      'next_reset_unix': d.get('next_character_count_reset_unix')}))
+    return 0
 
 
 # ---- check: account eligibility (no synthesis) ----------------------------------------------------------------
@@ -240,7 +263,7 @@ def lesson(voice: str, mod=None, script_path: Path = SCRIPT, record: str = 'pr-0
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['check', 'audition', 'lesson'])
+    ap.add_argument('cmd', choices=['check', 'quota', 'audition', 'lesson'])
     ap.add_argument('--voice', choices=sorted(voices()))
     ap.add_argument('--script', default=str(SCRIPT), help='narration script JSON (default: the Lesson 1 film)')
     ap.add_argument('--record', default='pr-01-l01-lesson.json', help='record file name in the AMF narration cache')
@@ -249,7 +272,7 @@ def main(argv=None) -> int:
     if a.cmd == 'lesson' and not a.voice:
         ap.error('lesson needs --voice')
     try:
-        return {'check': check, 'audition': audition, 'lesson': lambda: lesson(a.voice, script_path=Path(a.script), record=a.record)}[a.cmd]()
+        return {'check': check, 'quota': quota, 'audition': audition, 'lesson': lambda: lesson(a.voice, script_path=Path(a.script), record=a.record)}[a.cmd]()
     except GateError as e:
         print('STOP:', e); return 5
 

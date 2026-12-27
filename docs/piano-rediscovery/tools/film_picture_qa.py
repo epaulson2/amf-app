@@ -4,7 +4,8 @@
 
 For every scored piano onset t (timeline.json): the content area (above the caption band) changes between the frame
 just before t and the frame just after it (a highlight lands on the attack), and does NOT change between two frames
-inside the same quarter note (t+0.30 vs t+0.65: no drift or decorative motion during listening). Also writes one frame
+inside the same note-to-note gap (t+0.30 vs t+0.65 for quarter notes; for shorter gaps, e.g. Beethoven's triplets, the
+same probes scaled to the gap: t+0.3g vs t+0.8g): no drift or decorative motion during listening. Also writes one frame
 at the first beat of every repeat round (repeat-count evidence) and a 1 fps contact strip of each listening window.
 """
 import json, subprocess, sys
@@ -21,9 +22,10 @@ def diff(a, b):
 tl = json.load(open(tlp)); rep = {'film': film, 'windows': []}; ok = True
 for w in [x for x in tl['timeline'] if x['kind'] == 'music']:
     on = sorted(set(round(o, 3) for o in w['onsets'])); rows = []
-    for t in on:
+    for k, t in enumerate(on):
+        g = (on[k + 1] if k + 1 < len(on) else w['end']) - t   # time to the next attack (or the written end)
         before, after = frame(t - 0.045), frame(t + 0.045)
-        mid1, mid2 = frame(t + 0.30), frame(t + 0.65)
+        mid1, mid2 = frame(t + min(0.30, 0.3 * g)), frame(t + min(0.65, 0.8 * g))
         rows.append({'t': t, 'change_at_attack_px': diff(before, after), 'change_mid_note_px': diff(mid1, mid2)})
     a_ok = all(r['change_at_attack_px'] > 40 for r in rows); m_ok = all(r['change_mid_note_px'] <= 40 for r in rows)
     ok &= a_ok and m_ok

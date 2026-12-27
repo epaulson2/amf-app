@@ -1,0 +1,23 @@
+{
+ "film": "PR-01-V00A-01 revision 02 pacing proof",
+ "source": "AMF cc06cbb596c66b95021bb9ae223f06c599f2cf0c PR-01-V00A-01-REVISION-02-SCRIPT-AND-VISUAL-LOCK.md, verbatim",
+ "lines": [
+  {
+   "id": "r2-s1",
+   "scene": 1,
+   "text": "Welcome to Piano Rediscovery. If you've spent years learning to play music as it is written, you already have a wonderful foundation. Over the next three months, we'll build on that experience and discover how to make music a little more your own."
+  },
+  {
+   "id": "r2-s2b",
+   "scene": 2,
+   "note": "last two sentences of scene 2",
+   "text": "Most excitingly, we'll learn how to leave a written passage, explore a new idea, and find our way back. Let me show you what that means."
+  }
+ ],
+ "reused": [
+  {
+   "id": "s2-n1",
+   "from": "lib/piano-rediscovery/narration/v00a-01-script.json (approved V00A-01 narration, exact cached clip, no new synthesis)"
+  }
+ ]
+}

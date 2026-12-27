@@ -1,0 +1,47 @@
+{
+ "voice": "amf_eldrin_mv2",
+ "new_lines": [
+  {
+   "id": "r2-s1",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 16.849,
+   "credits_charged": 109,
+   "request_id": "vkLFWpvnV5bjLjJRpn1n",
+   "sha256": "0e049182e99d1bd36621e06cd55a1c83413c64c28888297b68f4cf0d163a739d"
+  },
+  {
+   "id": "r2-s2b",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 9.561,
+   "credits_charged": 60,
+   "request_id": "xgPZGXOdddCzZJ8G6V0i",
+   "sha256": "e8590742f8baf37ba6170e6d9fbfb8d716da2caaf89f008558b31a929d809509"
+  }
+ ],
+ "credits_new": 169,
+ "reused": [
+  {
+   "id": "s2-n1",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": null,
+   "duration_s": 14.446,
+   "credits_charged": 84,
+   "request_id": "1Z67unMcpGA9EaTlnIQf",
+   "sha256": "53a3dbc06db271eaf2f6fb218387d8f4d16c176fa3512cb0bf2a3b0b8d03d0ee",
+   "credits_charged_now": 0,
+   "note": "exact approved V00A-01 clip from the AMF cache, no new synthesis"
+  }
+ ],
+ "account_counter_after": "provider counter read 1,756 before and immediately after (lags); expected about 1,925 of the 2,000-credit project budget"
+}

@@ -1,0 +1,480 @@
+{
+ "DUR": 79,
+ "sfxDropped": [],
+ "scenes": [
+  [
+   1,
+   0
+  ],
+  [
+   2,
+   43
+  ],
+  [
+   4,
+   69
+  ]
+ ],
+ "holds": [
+  {
+   "what": "CC cue",
+   "w": 3,
+   "word": "Rediscovery.",
+   "h": 1.43
+  },
+  {
+   "what": "CC cue",
+   "w": 15,
+   "word": "written,",
+   "h": 0.78
+  },
+  {
+   "what": "CC cue",
+   "w": 21,
+   "word": "foundation.",
+   "h": 1.08
+  },
+  {
+   "what": "CC cue",
+   "w": 31,
+   "word": "experience",
+   "h": 0.73
+  },
+  {
+   "what": "CC cue",
+   "w": 42,
+   "word": "own.",
+   "h": 1.62
+  },
+  {
+   "what": "CC cue",
+   "w": 56,
+   "word": "idea,",
+   "h": 0.65
+  },
+  {
+   "what": "CC cue",
+   "w": 68,
+   "word": "means.",
+   "h": 1.75
+  },
+  {
+   "what": "CC cue",
+   "w": 74,
+   "word": "simple.",
+   "h": 0.7
+  },
+  {
+   "what": "CC cue",
+   "w": 82,
+   "word": "quietly.",
+   "h": 1.07
+  },
+  {
+   "what": "CC cue",
+   "w": 93,
+   "word": "sounds,",
+   "h": 0.83
+  },
+  {
+   "what": "CC cue",
+   "w": 100,
+   "word": "one.",
+   "h": 1.51
+  }
+ ],
+ "holdFail": [],
+ "holdMin": 0.5,
+ "tokens": {
+  "ink": "#192333",
+  "copper": "#B47752",
+  "paper": "#F9F5ED"
+ },
+ "warn": [],
+ "lands": [
+  {
+   "what": "CC cue",
+   "w": 0,
+   "word": "Welcome",
+   "t": 1.85,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "programme kicker",
+   "w": 0,
+   "word": "Welcome",
+   "t": 1.9,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "title: Piano Rediscovery",
+   "w": 2,
+   "word": "Piano",
+   "t": 2.759,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 4,
+   "word": "If",
+   "t": 4.799,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "the score as written (1802)",
+   "w": 15,
+   "word": "written,",
+   "t": 7.751,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 16,
+   "word": "you",
+   "t": 8.503,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "rule under the title (foundation)",
+   "w": 21,
+   "word": "foundation.",
+   "t": 10.166,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 22,
+   "word": "Over",
+   "t": 11.219,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 32,
+   "word": "and",
+   "t": 15.027,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "promise: from reading music to making music",
+   "w": 36,
+   "word": "make",
+   "t": 16.134,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 43,
+   "word": "Most",
+   "t": 19.561,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "Home: m. 1 written in",
+   "w": 49,
+   "word": "leave",
+   "t": 21.875,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "Explore: the new bar written in",
+   "w": 53,
+   "word": "explore",
+   "t": 23.315,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 57,
+   "word": "and",
+   "t": 24.89,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "Return: m. 2, moved on",
+   "w": 61,
+   "word": "back.",
+   "t": 26.194,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "as-written row steps back",
+   "w": 64,
+   "word": "show",
+   "t": 27.425,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 69,
+   "word": "We'll",
+   "t": 45.481,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 75,
+   "word": "Listen",
+   "t": 48.058,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "pulse rail: four equal slots",
+   "w": 75,
+   "word": "Listen",
+   "t": 48.108,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "keyboard: the low note's home",
+   "w": 80,
+   "word": "note,",
+   "t": 49.618,
+   "late": 0,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 83,
+   "word": "Don't",
+   "t": 52.203,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "CC cue",
+   "w": 94,
+   "word": "you",
+   "t": 57.288,
+   "late": -0.05,
+   "follow": false
+  },
+  {
+   "what": "the four pulses, once, before any sound",
+   "w": 97,
+   "word": "expect",
+   "t": 57.977,
+   "late": 0,
+   "follow": false
+  }
+ ],
+ "maxLate": 0.05,
+ "lateMax": 0.12,
+ "lines": [
+  [
+   0,
+   3,
+   1
+  ],
+  [
+   4,
+   15,
+   2
+  ],
+  [
+   16,
+   21,
+   1
+  ],
+  [
+   22,
+   31,
+   2
+  ],
+  [
+   32,
+   42,
+   2
+  ],
+  [
+   43,
+   56,
+   2
+  ],
+  [
+   57,
+   68,
+   2
+  ],
+  [
+   69,
+   74,
+   2
+  ],
+  [
+   75,
+   82,
+   2
+  ],
+  [
+   83,
+   93,
+   2
+  ],
+  [
+   94,
+   100,
+   1
+  ]
+ ],
+ "waits": [],
+ "waitMax": 0.3,
+ "trueMaxLate": 0.05,
+ "cc": [
+  {
+   "start": 1.85,
+   "end": 4.799,
+   "lines": [
+    "Welcome to Piano Rediscovery."
+   ]
+  },
+  {
+   "start": 4.799,
+   "end": 8.503,
+   "lines": [
+    "If you've spent years learning",
+    "to play music as it is written,"
+   ]
+  },
+  {
+   "start": 8.503,
+   "end": 11.219,
+   "lines": [
+    "you already have a wonderful foundation."
+   ]
+  },
+  {
+   "start": 11.219,
+   "end": 15.027,
+   "lines": [
+    "Over the next three months,",
+    "we'll build on that experience"
+   ]
+  },
+  {
+   "start": 15.027,
+   "end": 19.561,
+   "lines": [
+    "and discover how to make",
+    "music a little more your own."
+   ]
+  },
+  {
+   "start": 19.561,
+   "end": 24.89,
+   "lines": [
+    "Most excitingly, we'll learn how to leave",
+    "a written passage, explore a new idea,"
+   ]
+  },
+  {
+   "start": 24.89,
+   "end": 30.031,
+   "lines": [
+    "and find our way back.",
+    "Let me show you what that means."
+   ]
+  },
+  {
+   "start": 45.481,
+   "end": 48.058,
+   "lines": [
+    "We'll start with something",
+    "surprisingly simple."
+   ]
+  },
+  {
+   "start": 48.058,
+   "end": 52.203,
+   "lines": [
+    "Listen to this one low note,",
+    "repeated quietly."
+   ]
+  },
+  {
+   "start": 52.203,
+   "end": 57.288,
+   "lines": [
+    "Don't worry about playing yet.",
+    "Notice how, after a few sounds,"
+   ]
+  },
+  {
+   "start": 57.288,
+   "end": 60.827,
+   "lines": [
+    "you begin to expect the next one."
+   ]
+  }
+ ],
+ "camera": [
+  [
+   0.25,
+   19.06,
+   1.025
+  ],
+  [
+   19.41,
+   19.41,
+   1
+  ],
+  [
+   27.38,
+   28.98,
+   1.04
+  ],
+  [
+   43.78,
+   43.78,
+   1
+  ],
+  [
+   45.38,
+   47.91,
+   1.02
+  ]
+ ],
+ "music": [
+  {
+   "score": "E03",
+   "bars": [
+    0,
+    3
+   ],
+   "t0": 30.1314,
+   "dur": 12,
+   "rounds": 1,
+   "notes": 31
+  },
+  {
+   "score": "E01",
+   "bars": [
+    0,
+    1
+   ],
+   "t0": 60.9278,
+   "dur": 4,
+   "rounds": 4,
+   "notes": 4
+  }
+ ]
+}

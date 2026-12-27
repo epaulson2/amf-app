@@ -1,0 +1,53 @@
+{
+ "film": "/home/elderle/amf-work/vendor-inbox/ryan-collins/work/amf-v00a01-r2p/evidence/pr-01-v00a-01-r2-proof-review.mp4",
+ "duration_s": 79.019,
+ "corr_with_assembled_mix": 0.9999,
+ "best_lag_samples": 0,
+ "windows": [
+  {
+   "score": "E03",
+   "bars": [
+    0,
+    3
+   ],
+   "rounds": 1,
+   "start": 30.131,
+   "end": 42.131,
+   "music_s": 12.0,
+   "tail_to_next_speech_s": 3.4,
+   "expected_onsets": 26,
+   "detected_onsets": 24,
+   "max_onset_error_ms": 330.0,
+   "extra_onsets": [
+    30.381,
+    30.726,
+    38.396,
+    38.671
+   ],
+   "tail_db_drop": -120.1,
+   "pass": false
+  },
+  {
+   "score": "E01",
+   "bars": [
+    0,
+    1
+   ],
+   "rounds": 4,
+   "start": 60.928,
+   "end": 76.928,
+   "music_s": 16.0,
+   "tail_to_next_speech_s": 2.091,
+   "expected_onsets": 16,
+   "detected_onsets": 16,
+   "max_onset_error_ms": 5.0,
+   "extra_onsets": [],
+   "tail_db_drop": -214.4,
+   "pass": true
+  }
+ ],
+ "speech_music_overlap": false,
+ "integrated_lufs": "-21.8",
+ "true_peak_dbfs": "-3.0",
+ "pass": false
+}
