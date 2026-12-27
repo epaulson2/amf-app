@@ -1,0 +1,124 @@
+{
+ "eleven_v4": {
+  "words": 28,
+  "speech_s": 12.0,
+  "wpm": 140,
+  "pauses_over_150ms": [
+   [
+    "your",
+    0.16
+   ],
+   [
+    "steady.",
+    0.32
+   ],
+   [
+    "choose",
+    0.16
+   ],
+   [
+    "C,",
+    0.16
+   ],
+   [
+    "or",
+    0.24
+   ],
+   [
+    "G",
+    0.16
+   ],
+   [
+    "musical",
+    0.16
+   ],
+   [
+    "ready,",
+    0.24
+   ],
+   [
+    "your",
+    0.16
+   ]
+  ],
+  "integrated_LUFS": "-23.6",
+  "true_peak_dBFS": "-5.5",
+  "C_E_G_word_ms": [
+   [
+    "C,",
+    3360.0,
+    3840.0
+   ],
+   [
+    "E,",
+    4000.0,
+    4360.0
+   ],
+   [
+    "G",
+    4720.0,
+    5040.0
+   ]
+  ],
+  "alignment_source": "alignment",
+  "lead_ms": 0.0,
+  "file_dur": 11.964
+ },
+ "eleven_multilingual_v2": {
+  "words": 28,
+  "speech_s": 11.98,
+  "wpm": 140,
+  "pauses_over_150ms": [
+   [
+    "steady.",
+    0.17
+   ],
+   [
+    "C,",
+    0.17
+   ],
+   [
+    "G",
+    0.33
+   ],
+   [
+    "hand.",
+    0.17
+   ],
+   [
+    "phrase.",
+    0.33
+   ],
+   [
+    "ready,",
+    0.28
+   ],
+   [
+    "familiar",
+    0.15
+   ]
+  ],
+  "integrated_LUFS": "-23.4",
+  "true_peak_dBFS": "-4.2",
+  "C_E_G_word_ms": [
+   [
+    "C,",
+    2577.0,
+    3077.0
+   ],
+   [
+    "E,",
+    3251.0,
+    3669.0
+   ],
+   [
+    "G",
+    4052.0,
+    4296.0
+   ]
+  ],
+  "alignment_source": "alignment",
+  "lead_ms": 0.0,
+  "file_dur": 12.016
+ }
+}

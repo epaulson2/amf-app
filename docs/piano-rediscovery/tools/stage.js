@@ -80,5 +80,30 @@
     return { pcm: btoa(bin), notes, barWholes: L, secondsPerWhole: spw }
   }
 
-  window.STAGE = { staticSvg, scene, state, music }
+  // Film export (PR-P02V): the canonical engraving with every sounding note tagged by its own written on/off time (seconds
+  // from the segment start, from abcjs's parse of the manifest ABC) and its hand, plus the note list for the keyboard.
+  function exportScore(abc, meter, a, z, qpm, staffwidth, bars) {
+    const host = document.getElementById('static'); host.innerHTML = ''
+    const visual = ABCJS.renderAbc(host, abc, { staffwidth, add_classes: true, paddingleft: 4, paddingright: 4, paddingtop: 4, paddingbottom: 4, format: { stretchlast: true } })[0]
+    const L = PR.barWholes(meter), spw = PR.secondsPerWhole(qpm)
+    const items = PR.timedItems(visual, meter, bars)
+    let k = 0
+    for (const it of items) {
+      if (it.rest || it.start < a * L - 1e-6 || it.start >= z * L - 1e-6) continue
+      const on = (it.start - a * L) * spw, off = (Math.min(it.end, z * L) - a * L) * spw
+      for (const e of it.els) { e.setAttribute('data-on', on.toFixed(4)); e.setAttribute('data-off', off.toFixed(4)); e.setAttribute('data-n', String(k)) }
+      k++
+    }
+    const edges = [...host.querySelectorAll('.abcjs-bar.abcjs-l0.abcjs-v0')].map(b => { const r = b.getBBox(); return +(r.x + r.width).toFixed(1) })
+    const firsts = [...host.querySelectorAll('.abcjs-note.abcjs-m0, .abcjs-rest.abcjs-m0')].map(e => e.getBBox().x)
+    const start0 = firsts.length ? +(Math.min(...firsts) - 14).toFixed(1) : 0
+    const svg = host.querySelector('svg')
+    const w = parseFloat(svg.getAttribute('width')), h = parseFloat(svg.getAttribute('height'))
+    svg.setAttribute('xmlns', 'http://www.w3.org/2000/svg'); svg.setAttribute('viewBox', `0 0 ${w} ${h}`)
+    svg.removeAttribute('style'); svg.querySelectorAll('title').forEach(t => t.remove())
+    const notes = PR.timed(PR.barRange(PR.notesOf(ABCJS.parseOnly(abc)[0]), meter, a, z), qpm)
+    return { svg: new XMLSerializer().serializeToString(svg), width: w, height: h, tagged: k, barEdges: edges, start0, notes }
+  }
+
+  window.STAGE = { staticSvg, scene, state, music, exportScore }
 })()

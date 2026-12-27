@@ -1,0 +1,62 @@
+{
+ "note": "Hashes of the purchased skill files actually used (private, not committed) and of the private AMF adaptation; no proprietary content is in this repo.",
+ "pack_files": {
+  "skill": {
+   "path": "Viral-Explainer-Pack/VIRAL-EXPLAINER.md",
+   "sha256": "81370cc7c1a4b1ff048e02618c05fc7e93f19815b1164fa0a66dc0f2e581d806"
+  },
+  "version": {
+   "path": "Viral-Explainer-Pack/VERSION.txt",
+   "sha256": "b54ea73a45b9efb8f7e081de33ed260f0ff431904c75f94b52a36f8f44b4feb3"
+  },
+  "build_rules": {
+   "path": "Viral-Explainer-Pack/engine/BUILD.md",
+   "sha256": "2ecb1f5805f8e0d6873629c4b66d9fe491a708174b1a6c40ea8068e5d2e5cd8a"
+  },
+  "interaction": {
+   "path": "Viral-Explainer-Pack/engine/INTERACTION.md",
+   "sha256": "95752d776764cd696dc8d43254bd52c10ca508ab1ba6693d8f8678caf7ea8538"
+  },
+  "motion_check": {
+   "path": "Viral-Explainer-Pack/engine/motion.py",
+   "sha256": "c2ea85298d5b4453ddecfd98832de21511a44fdc964ddd9b5564f56565603586"
+  },
+  "look": {
+   "path": "Bonus-Looks-Pack/looks/25-cream-steps/LOOK.md",
+   "sha256": "8910036f36af72cf227988b2364367e28f41741dd47689f82b287ae0d8f75c95"
+  },
+  "look_template": {
+   "path": "Bonus-Looks-Pack/looks/25-cream-steps/ref/template.tpl",
+   "sha256": "8b8d56b82bcddc72877e34085a36b8e694a0fca0160bcb01fdd53a6e8f1beebf"
+  },
+  "look_build_sh": {
+   "path": "Bonus-Looks-Pack/looks/25-cream-steps/ref/build.sh",
+   "sha256": "3c34bc56e6fc4d4923c69dc783fb70f01d8712ef0d4809cb4dbe6cd31f020a44"
+  },
+  "look_build_js": {
+   "path": "Bonus-Looks-Pack/looks/25-cream-steps/ref/build.js",
+   "sha256": "5be94d03da4de678ae3abdc42f33a2ec8df33d5d9b2c37a7a2ccc8f655376bd7"
+  },
+  "look_cues_js": {
+   "path": "Bonus-Looks-Pack/looks/25-cream-steps/ref/cues.js",
+   "sha256": "af524207f3a5bb77010060f19955abfb3a45f179d4e8c1f0ea98c4ca7ecf40d0"
+  }
+ },
+ "private_adaptation": {
+  "template.tpl": "2c3e6bcb16fd2c0b863797e6147a9f26dba9a3ec14f44cafffe6e262c702da6c",
+  "build.sh": "2586407a281f5c29427388b896f7019c86652bb60ef7fbc01b9b2742b8e61282",
+  "build.js": "366621bf3f0180a16f867de263dacc6acbc44f8f0825220280f79471f744628f",
+  "cues.js": "0c0df623512cd62d681a1915945d6e5e5df7ffc22adbe6856c6b068ecade7b92"
+ },
+ "adaptations": [
+  "16:9 \"169\" format (1920x1080): width placeholders, LAY/caption zones, blob x scale, FORMATS switch in build.sh/build.js/cues.js",
+  "cues.js: HyperFrames puppeteer-core from the isolated install (HF_PUPPETEER); --no-sandbox for the local page check (HF_NO_SANDBOX=1, AppArmor userns)",
+  "template: loads assets/music.js (canonical AMF score export); DUR also covers the last piano example + END",
+  "STORY part 0 (grows only): AMF objects - keyboard, playMusic (note on/off from the export), loop (score hero with role tabs and bar bands on real bar edges); colour jobs clay=choice, go=home/return, slate=foundation",
+  "STORY parts 1-2: AMF words and scenes"
+ ],
+ "toolchain": {
+  "hyperframes": "0.9.104 (isolated, --ignore-scripts)",
+  "chrome_headless_shell": "158.0.8127.88 (HyperFrames managed)"
+ }
+}

@@ -1,4 +1,4 @@
-# PR-P02V — film quality upgrade: status receipt (skill qualified; key verified; voices must be added to My Voices)
+# PR-P02V — film quality upgrade: status receipt (Eldrin auditioned; E05 sequence built with the purchased skill; narrator choice on hold)
 
 **Request:** slk-C0CEW04C30V-1798325187.244749. **Spec:** AMF `56edb8100a03b57489216499597d739ec64421d8`, `video-quality-upgrade.md`.
 **App base:** `0db6d9bc5db0c85529f5ee0b9a6c7fba1f4afe24` (independently reviewed). **Not deployed;** live remains `048386f`.
@@ -109,6 +109,52 @@ The Drive connector refuses files over 10 MB, so the owner uploaded the purchase
 3. Reply "voices added". I then re-run `check` and audition only the voices that pass.
 
 If you prefer different voices, add them instead and name them; I'll update `voices.json`. To stay within slots, Eldrin plus one female voice is enough for a two-voice audition.
+
+### 4. Eldrin audition and the representative E05 sequence (slk-…1798342843.676139)
+
+**Eligibility (re-run, account plus model flags):**
+- `amf_eldrin` (eleven_v4) and `amf_eldrin_mv2` (eleven_multilingual_v2) are **eligible**.
+- Millie is **on hold** (custom rate of $0.25 per 1,000 charged credits): `audition: false`, never synthesized. Kate is not added.
+- Eldrin's own record: `category: professional`, `sharing.rate 1.0`, no fiat rate, no financial rewards (so no custom charge), notice period 4,015 days.
+- Its `high_quality_base_model_ids` are multilingual_v2, turbo_v2_5, flash_v2_5, turbo_v2 and flash_v2. **eleven_v4 is not listed**, so both models were auditioned on the identical spec sentence.
+- Account: Creator tier, 162 characters used before the auditions.
+
+**Auditions** (same text, stability 0.55 and similarity 0.75 only; style and speaker boost removed per the model flags; speed default). Files are in [evidence-p02v/auditions/](evidence-p02v/auditions/):
+
+| Clip | Model | Length | Credits | Request id | SHA-256 | Pace | Pauses over 150 ms (from the alignment) | Loudness / true peak |
+|---|---|---|---|---|---|---|---|---|
+| [audition-amf_eldrin.mp3](evidence-p02v/auditions/audition-amf_eldrin.mp3) | eleven_v4 | 11.96 s | 67 | `nGXOadcPlpv271EGITMD` | `d411d7b8…c6b787` | 140 wpm | 9, several mid-phrase ("your", "choose", "musical") | −23.6 LUFS / −5.5 dBFS |
+| [audition-amf_eldrin_mv2.mp3](evidence-p02v/auditions/audition-amf_eldrin_mv2.mp3) | eleven_multilingual_v2 | 12.02 s | 67 | `wxUC5r09xd2IictEyATy` | `253d45e5…616eea` | 140 wpm | 7, at sentence and phrase ends ("steady.", "hand.", "phrase.", "ready,") | −23.4 LUFS / −4.2 dBFS |
+
+- Total spend: **134 credits**, well within the 2,000 ceiling.
+- Both alignments are the un-normalised block and pass the gate (text match, order, inside the clip). C, E and G are each aligned as separate words: v4 0.48/0.36/0.32 s, mv2 0.50/0.42/0.24 s.
+- Measurements: [audition-metrics.json](evidence-p02v/auditions/audition-metrics.json).
+- **Technical lean:** Eldrin on **eleven_multilingual_v2**. It is one of the voice's own high-quality models, and its pauses fall where the punctuation is. **Final narrator choice and the full lesson narration are on hold**, as instructed, until the second candidate is confirmed, and need a human listening check.
+
+**Representative E05 sequence:** the actual purchased skill (Cream Steps #25, private 16:9 copy). Files are in [evidence-p02v/e05-preview/](evidence-p02v/e05-preview/).
+- **Inputs** ([film_assets.py](tools/film_assets.py), [plan.json](evidence-p02v/e05-preview/plan.json), [timeline.json](evidence-p02v/e05-preview/timeline.json)):
+  - The paid Eldrin mv2 audition sentence **stands in** for the held narration. Its words and times come from the ElevenLabs alignment, offset on the timeline.
+  - Then the canonical E05 bars 1–5 at ♩ = 60 from `synth.ts`, with no overlap (speech 0.30–12.28 s, music 12.98–32.98 s).
+  - All 29 E05 notes are tagged in the abcjs engraving with their written on/off times.
+- **Build** (the skill's own `build.sh` → `cues.js`):
+  - `lag check PASS` (max |late| 0.03 s) ([skill-lag-plan.txt](evidence-p02v/e05-preview/skill-lag-plan.txt));
+  - `hyperframes check` passes with 0 errors;
+  - `hyperframes render` gives 1920×1080 H.264/AAC, 34.3 s;
+  - the skill's `motion.py --calm` **PASS** (longest action gap 0.33 s) ([motion-check.txt](evidence-p02v/e05-preview/motion-check.txt)).
+- **What moves and why** (one musical event at a time):
+  - five role tabs (home icon green, explore icon clay) and tinted bands sit on the real abcjs bar edges;
+  - each bar's band lights on its downbeat, and Home rings green on each return;
+  - every sounding note lights on the score for its exact written length: right hand in clay on Explore bars and green on Home bars, the left-hand foundation in slate;
+  - the matching keys light on the keyboard;
+  - on the narration words, the foundation pulses ("left hand", "steady"), C5/E5/G5 keys glow ("C", "E", "G"), the Explore bars lift ("right hand") and the Home bars answer ("return", "familiar").
+- **Inspected:**
+  - the [1 fps contact sheet](evidence-p02v/e05-preview/contact-sheet-1fps.jpg);
+  - full-size frames [4.6 s "choose"](evidence-p02v/e05-preview/frame-04.6s-choose.png) and [18.5 s, bar 2 beat 2](evidence-p02v/e05-preview/frame-18.5s-bar2.png). At 18.5 s, RH C5 (half note, bars 2.1–2.2) is clay and LH C4 is slate, with keys C4 and C5 lit, matching the canonical events.
+- **Watch the preview:** [e05-preview-169-review.mp4](evidence-p02v/e05-preview/e05-preview-169-review.mp4). This review copy is re-encoded at crf 24, 5.1 MB, SHA-256 `6166f9cf…aa462`. It is a **preview only**, with stand-in narration.
+- **Kept from the first attempt:** the first build had a small, left-aligned score because abcjs does not stretch the last line. The fix is `stretchlast` plus an exact bar-1 start, with the score as the full-width hero at about 11 px staff spacing.
+- **To carry into the full film:** clear the last caption block when a piano example starts (it currently stays up for the 20 s loop).
+
+**Skill execution record:** [skill-execution-record.json](evidence-p02v/skill-execution-record.json) holds the SHA-256 of each purchased file used, the private adaptation hashes and the list of adaptations. No proprietary file is in this repo.
 
 **Expected spend:** 3 audition clips of the spec's comparison sentence, about 210 credits (3 × 157 characters, pre-flight estimate; the response header is authoritative). The full lesson narration after a voice is chosen is 11 lines, 1,595 characters, about 700 credits.
 

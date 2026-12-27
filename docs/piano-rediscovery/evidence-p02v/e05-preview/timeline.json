@@ -1,0 +1,87 @@
+{
+ "plan": {
+  "note": "Representative E05 preview: the paid Eldrin (eleven_multilingual_v2) audition sentence stands in for the held lesson narration; the music is canonical E05 bars 1-5.",
+  "cues": [
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "Keep your left hand steady. Now choose C, E, or G with your right hand. Listen to the musical phrase. When you're ready, return to your familiar pattern."
+    }
+   },
+   {
+    "play": {
+     "score": "E05",
+     "bars": [
+      0,
+      5
+     ]
+    }
+   }
+  ]
+ },
+ "timeline": [
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 0.3,
+   "end": 12.282,
+   "sha256": "253d45e572e94c2563bea794b36b50fa760922b591827578cd2574a522616eea",
+   "request_id": "wxUC5r09xd2IictEyATy",
+   "text": "Keep your left hand steady. Now choose C, E, or G with your right hand. Listen to the musical phrase. When you're ready, return to your familiar pattern."
+  },
+  {
+   "kind": "music",
+   "score": "E05",
+   "bars": [
+    1,
+    5
+   ],
+   "start": 12.982,
+   "end": 32.981,
+   "onsets": [
+    12.9815,
+    12.9815,
+    13.9815,
+    14.9815,
+    14.9815,
+    15.9815,
+    16.9815,
+    16.9815,
+    17.9815,
+    18.9815,
+    18.9815,
+    19.9815,
+    20.9815,
+    20.9815,
+    21.9815,
+    22.9815,
+    22.9815,
+    23.9815,
+    24.9815,
+    24.9815,
+    25.9815,
+    26.9815,
+    27.9815,
+    28.9815,
+    28.9815,
+    29.9815,
+    30.9815,
+    30.9815,
+    31.9815
+   ]
+  }
+ ],
+ "duration_s": 34.581,
+ "music_gain": 1.069,
+ "peak_before_limit": 0.614,
+ "vo_wav_sha256": "b76e06676a4315867acb133ca603b436cbc330a6a9646db15363b7179b4a99f3",
+ "words": 28,
+ "tagged_notes": {
+  "E05": 29
+ },
+ "notes": {
+  "E05": 29
+ }
+}

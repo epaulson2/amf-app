@@ -1,0 +1,5 @@
+{"note": "Representative E05 preview: the paid Eldrin (eleven_multilingual_v2) audition sentence stands in for the held lesson narration; the music is canonical E05 bars 1-5.",
+ "cues": [
+  {"say": {"voice": "amf_eldrin_mv2", "text": "Keep your left hand steady. Now choose C, E, or G with your right hand. Listen to the musical phrase. When you're ready, return to your familiar pattern."}},
+  {"play": {"score": "E05", "bars": [0, 5]}}
+ ]}

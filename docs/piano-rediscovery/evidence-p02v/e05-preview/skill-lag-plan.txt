@@ -1,0 +1,55 @@
+25 Cream Steps: landing plan (late = landed - word start; judged landings must be within +/-0.12 s)
+
+time    late    word                 what
+  0.27  -0.03  #0 Keep              caption word
+  0.30  +0.00  #0 Keep              object: loop
+  0.58  -0.03  #1 your              caption word
+  0.76  -0.03  #2 left              caption word
+  0.79  +0.00  #2 left              foundation pulses
+  1.00  -0.03  #3 hand              caption word
+  1.37  -0.03  #4 steady.           caption word
+  1.40  +0.00  #4 steady.           foundation pulses
+  2.10  -0.03  #5 Now               caption word
+  2.44  -0.03  #6 choose            caption word
+  2.85  -0.03  #7 C,                caption word
+  2.88  +0.00  #7 C,                key 72
+  3.52  -0.03  #8 E,                caption word
+  3.55  +0.00  #8 E,                key 76
+  4.05  -0.03  #9 or                caption word
+  4.32  -0.03  #10 G                caption word
+  4.35  +0.00  #10 G                key 79
+  4.89  -0.03  #11 with             caption word
+  5.12  -0.03  #12 your             caption word
+  5.33  -0.03  #13 right            caption word
+  5.36  +0.00  #13 right            Explore bars lift
+  5.62  -0.03  #14 hand.            caption word
+  6.23  -0.03  #15 Listen           caption word
+  6.68  -0.03  #16 to               caption word
+  6.82  -0.03  #17 the              caption word
+  6.95  -0.03  #18 musical          caption word
+  7.50  -0.03  #19 phrase.          caption word
+  8.41  -0.03  #20 When             caption word
+  8.66  -0.03  #21 you're           caption word
+  8.92  -0.03  #22 ready,           caption word
+  9.63  -0.03  #23 return           caption word
+  9.66  +0.00  #23 return           Home bars answer
+ 10.23  -0.03  #24 to               caption word
+ 10.39  -0.03  #25 your             caption word
+ 10.65  -0.03  #26 familiar         caption word
+ 10.68  +0.00  #26 familiar         Home bars answer
+ 11.39  -0.03  #27 pattern.         caption word
+
+scenes [type, first word, in]: [["card",0,0]]
+caption blocks [first word, last word, lines]: [[0,4,1],[5,14,1],[15,19,1],[20,27,2]]
+
+holds (last word on screen before its line leaves, min 0.5 s): shortest 0.60 s
+  caption block #4 "steady." 0.73 s
+  caption block #14 "hand." 0.60 s
+
+warnings:
+  brand: accent words in captions use #B24926 (darker than #C2502A) to reach 4.5:1 on the paper
+
+landings judged: 37  max |late|: 0.030 s  (limit 0.12)  PASS
+caption words that wait for a hold: 0 (none)
+TRUE max late, every caption word and landing included: 0.000 s (limit 0.3 for waiting fillers, 0.12 for everything else)
+sound cues: 1 in 34.3 s (one per 34.30 s), closest pair Infinity s

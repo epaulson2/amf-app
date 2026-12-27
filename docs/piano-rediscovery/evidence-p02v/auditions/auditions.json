@@ -1,0 +1,37 @@
+{
+ "text": "Keep your left hand steady. Now choose C, E, or G with your right hand. Listen to the musical phrase. When you're ready, return to your familiar pattern.",
+ "results": [
+  {
+   "character": "amf_eldrin",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 11.964,
+   "credits_charged": 67,
+   "request_id": "nGXOadcPlpv271EGITMD",
+   "sha256": "d411d7b8daf5f933ae4035f80608577ce5b0ee10d42da4102af4dd2900c6b787",
+   "reused": false,
+   "synthesis": "ok",
+   "file": "/home/elderle/amf-work/amf-piano/docs/piano-rediscovery/evidence-p02v/auditions/audition-amf_eldrin.mp3"
+  },
+  {
+   "character": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 12.016,
+   "credits_charged": 67,
+   "request_id": "wxUC5r09xd2IictEyATy",
+   "sha256": "253d45e572e94c2563bea794b36b50fa760922b591827578cd2574a522616eea",
+   "reused": false,
+   "synthesis": "ok",
+   "file": "/home/elderle/amf-work/amf-piano/docs/piano-rediscovery/evidence-p02v/auditions/audition-amf_eldrin_mv2.mp3"
+  }
+ ]
+}

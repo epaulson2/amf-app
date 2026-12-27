@@ -93,7 +93,10 @@ class Gates(unittest.TestCase):
         self.assertEqual(a.calls, ['amf_eldrin'])
         res = {r['character']: r for r in json.loads((N.OUT / 'auditions' / 'auditions.json').read_text())['results']}
         self.assertEqual(res['amf_eldrin']['synthesis'], 'ok'); self.assertEqual(len(res['amf_eldrin']['sha256']), 64)
-        self.assertTrue(res['amf_millie']['synthesis'].startswith('not attempted'))
+        # same voice on a model the (fake) catalogue does not list: rejected by check, never synthesized
+        self.assertTrue(res['amf_eldrin_mv2']['synthesis'].startswith('not attempted'))
+        # held voices (audition: false, e.g. a custom-rate voice) are never synthesized or listed
+        self.assertNotIn('amf_millie', res); self.assertNotIn('amf_kate', res)
 
     def test_audition_none_eligible_no_calls(self):
         N.check(client=Client({}))
