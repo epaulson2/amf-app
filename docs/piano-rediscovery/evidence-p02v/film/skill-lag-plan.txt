@@ -1,0 +1,366 @@
+25 Cream Steps: landing plan (late = landed - word start; judged landings must be within +/-0.12 s)
+
+time    late    word                 what
+  0.27  -0.03  #0 You               caption word
+  0.30  +0.00  #0 You               object: score
+  0.53  -0.03  #1 already           caption word
+  0.93  -0.03  #2 know              caption word
+  1.28  -0.03  #3 how               caption word
+  1.44  -0.03  #4 to                caption word
+  1.62  -0.03  #5 read              caption word
+  1.65  +0.00  #5 read              score pulses
+  1.99  -0.03  #6 music.            caption word
+  3.02  -0.03  #7 Today,            caption word
+  3.78  -0.03  #8 let's             caption word
+  4.10  -0.03  #9 use               caption word
+  4.36  -0.03  #10 a                caption word
+  4.46  -0.03  #11 written          caption word
+  4.49  +0.00  #11 written          foundation steps back
+  4.88  -0.03  #12 phrase           caption word
+  5.39  -0.03  #13 as               caption word
+  5.55  -0.03  #14 a                caption word
+  5.66  -0.03  #15 place            caption word
+  6.03  -0.03  #16 to               caption word
+  6.19  -0.03  #17 begin,           caption word
+  6.95  -0.03  #18 not              caption word
+  7.19  -0.03  #19 a                caption word
+  7.31  -0.03  #20 limit            caption word
+  7.71  -0.03  #21 on               caption word
+  7.88  -0.03  #22 what             caption word
+  8.10  -0.03  #23 you              caption word
+  8.22  -0.03  #24 can              caption word
+  8.44  -0.03  #25 play.            caption word
+  9.44  -0.03  #26 We               caption word
+  9.62  -0.03  #27 will             caption word
+  9.81  -0.03  #28 make             caption word
+ 10.07  -0.03  #29 one              caption word
+ 10.51  -0.03  #30 small            caption word
+ 11.08  -0.03  #31 musical          caption word
+ 11.65  -0.03  #32 choice,          caption word
+ 11.68  +0.00  #32 choice,          Explore bars lift
+ 12.28  -0.03  #33 then             caption word
+ 12.73  -0.03  #34 find             caption word
+ 13.12  -0.03  #35 our              caption word
+ 13.33  -0.03  #36 way              caption word
+ 13.64  -0.03  #37 home.            caption word
+ 13.68  +0.00  #37 home.            Home bars answer
+ 14.89  -0.03  #38 A                caption word
+ 14.92  +0.00  #38 A                object: score
+ 15.09  -0.03  #39 pulse            caption word
+ 15.12  +0.00  #39 pulse            foundation pulses
+ 15.60  -0.03  #40 is               caption word
+ 15.77  -0.03  #41 a                caption word
+ 15.88  -0.03  #42 steady           caption word
+ 16.40  -0.03  #43 beat.            caption word
+ 17.36  -0.03  #44 An               caption word
+ 17.61  -0.03  #45 ostinato         caption word
+ 17.64  +0.00  #45 ostinato         foundation pulses
+ 18.50  -0.03  #46 is               caption word
+ 18.66  -0.03  #47 a                caption word
+ 18.78  -0.03  #48 short            caption word
+ 19.16  -0.03  #49 pattern          caption word
+ 19.64  -0.03  #50 that             caption word
+ 19.82  -0.03  #51 repeats.         caption word
+ 20.68  -0.03  #52 First,           caption word
+ 21.45  -0.03  #53 hear             caption word
+ 21.91  -0.03  #54 four             caption word
+ 22.41  -0.03  #55 steady           caption word
+ 23.04  -0.03  #56 C                caption word
+ 23.07  +0.00  #56 C                key 48
+ 23.49  -0.03  #57 notes.           caption word
+ 30.07  -0.03  #58 Now              caption word
+ 30.34  -0.03  #59 the              caption word
+ 30.48  -0.03  #60 same             caption word
+ 30.85  -0.03  #61 pulse,           caption word
+ 30.88  +0.00  #61 pulse,           foundation pulses
+ 31.67  -0.03  #62 a                caption word
+ 31.82  -0.03  #63 little           caption word
+ 32.16  -0.03  #64 more             caption word
+ 32.47  -0.03  #65 movement.        caption word
+ 32.50  +0.00  #65 movement.        foundation pulses
+ 33.41  -0.03  #66 Use              caption word
+ 33.76  -0.03  #67 only             caption word
+ 34.05  -0.03  #68 the              caption word
+ 34.21  -0.03  #69 single           caption word
+ 34.78  -0.03  #70 C                caption word
+ 35.43  -0.03  #71 if               caption word
+ 35.63  -0.03  #72 this             caption word
+ 35.86  -0.03  #73 is               caption word
+ 36.04  -0.03  #74 more             caption word
+ 36.31  -0.03  #75 comfortable.     caption word
+ 43.11  -0.03  #76 Our              caption word
+ 43.14  +0.00  #76 Our              object: score
+ 43.36  -0.03  #77 C-major          caption word
+ 43.98  -0.03  #78 chord            caption word
+ 44.30  -0.03  #79 tones            caption word
+ 44.70  -0.03  #80 are              caption word
+ 44.83  -0.03  #81 C,               caption word
+ 44.86  +0.00  #81 C,               key 72
+ 45.38  -0.03  #82 E                caption word
+ 45.41  +0.00  #82 E                key 76
+ 45.77  -0.03  #83 and              caption word
+ 45.98  -0.03  #84 G.               caption word
+ 46.01  +0.00  #84 G.               key 79
+ 46.93  -0.03  #85 Listen           caption word
+ 47.28  -0.03  #86 to               caption word
+ 47.40  -0.03  #87 the              caption word
+ 47.52  -0.03  #88 same             caption word
+ 47.85  -0.03  #89 left             caption word
+ 48.13  -0.03  #90 hand             caption word
+ 48.48  -0.03  #91 with             caption word
+ 48.65  -0.03  #92 a                caption word
+ 48.74  -0.03  #93 different        caption word
+ 48.77  +0.00  #93 different        Explore bars lift
+ 49.16  -0.03  #94 upper            caption word
+ 49.50  -0.03  #95 note.            caption word
+ 50.25  -0.03  #96 Only             caption word
+ 50.69  -0.03  #97 that             caption word
+ 51.02  -0.03  #98 note             caption word
+ 51.45  -0.03  #99 changes.         caption word
+ 62.20  -0.03  #100 Which           caption word
+ 62.56  -0.03  #101 sound           caption word
+ 63.00  -0.03  #102 do              caption word
+ 63.22  -0.03  #103 you             caption word
+ 63.49  -0.03  #104 prefer?         caption word
+ 63.52  +0.00  #104 prefer?         Explore bars lift
+ 64.31  -0.03  #105 Try             caption word
+ 64.64  -0.03  #106 one             caption word
+ 64.81  -0.03  #107 yourself,       caption word
+ 65.32  -0.03  #108 or              caption word
+ 65.57  -0.03  #109 leave           caption word
+ 65.92  -0.03  #110 space.          caption word
+ 65.95  +0.00  #110 space.          score pulses
+ 67.30  -0.03  #111 The             caption word
+ 67.33  +0.00  #111 The             object: score
+ 67.50  -0.03  #112 first           caption word
+ 67.78  -0.03  #113 phrase          caption word
+ 68.11  -0.03  #114 begins          caption word
+ 68.14  +0.00  #114 begins          Home bars answer
+ 68.52  -0.03  #115 on              caption word
+ 68.77  -0.03  #116 C               caption word
+ 69.34  -0.03  #117 and             caption word
+ 69.61  -0.03  #118 ends            caption word
+ 70.11  -0.03  #119 on              caption word
+ 70.47  -0.03  #120 E.              caption word
+ 70.50  +0.00  #120 E.              key 76
+ 71.32  -0.03  #121 The             caption word
+ 71.49  -0.03  #122 next            caption word
+ 71.85  -0.03  #123 begins          caption word
+ 72.40  -0.03  #124 the             caption word
+ 72.53  -0.03  #125 same            caption word
+ 72.83  -0.03  #126 way             caption word
+ 73.19  -0.03  #127 but             caption word
+ 73.43  -0.03  #128 ends            caption word
+ 73.92  -0.03  #129 on              caption word
+ 74.23  -0.03  #130 G.              caption word
+ 74.26  +0.00  #130 G.              key 79
+ 75.16  -0.03  #131 That            caption word
+ 75.39  -0.03  #132 is              caption word
+ 75.51  -0.03  #133 a               caption word
+ 75.58  -0.03  #134 variation.      caption word
+ 75.61  +0.00  #134 variation.      Explore bars lift
+ 76.51  -0.03  #135 You             caption word
+ 76.68  -0.03  #136 have            caption word
+ 76.84  -0.03  #137 kept            caption word
+ 77.12  -0.03  #138 enough          caption word
+ 77.38  -0.03  #139 of              caption word
+ 77.47  -0.03  #140 the             caption word
+ 77.62  -0.03  #141 idea            caption word
+ 78.03  -0.03  #142 to              caption word
+ 78.20  -0.03  #143 recognize       caption word
+ 78.23  +0.00  #143 recognize       Home bars answer
+ 78.83  -0.03  #144 it.             caption word
+ 89.08  -0.03  #145 Home            caption word
+ 89.11  +0.00  #145 Home            object: score
+ 89.11  +0.00  #145 Home            Home bars answer
+ 89.56  -0.03  #146 is              caption word
+ 89.73  -0.03  #147 the             caption word
+ 89.86  -0.03  #148 part            caption word
+ 90.26  -0.03  #149 we              caption word
+ 90.50  -0.03  #150 know.           caption word
+ 91.53  -0.03  #151 Explore         caption word
+ 91.56  +0.00  #151 Explore         Explore bars lift
+ 92.30  -0.03  #152 is              caption word
+ 92.46  -0.03  #153 a               caption word
+ 92.58  -0.03  #154 small           caption word
+ 93.07  -0.03  #155 space           caption word
+ 93.63  -0.03  #156 to              caption word
+ 93.84  -0.03  #157 choose.         caption word
+ 95.02  -0.03  #158 Return          caption word
+ 95.05  +0.00  #158 Return          Home bars answer
+ 95.89  -0.03  #159 is              caption word
+ 96.12  -0.03  #160 where           caption word
+ 96.36  -0.03  #161 we              caption word
+ 96.55  -0.03  #162 recognize       caption word
+ 97.27  -0.03  #163 the             caption word
+ 97.43  -0.03  #164 original        caption word
+ 98.19  -0.03  #165 again.          caption word
+ 99.51  -0.03  #166 In              caption word
+ 99.69  -0.03  #167 this            caption word
+ 99.94  -0.03  #168 example,        caption word
+100.84  -0.03  #169 one             caption word
+101.19  -0.03  #170 visit           caption word
+101.73  -0.03  #171 changes         caption word
+102.29  -0.03  #172 an              caption word
+102.43  -0.03  #173 ending;         caption word
+102.46  +0.00  #173 ending;         Explore bars lift
+103.14  -0.03  #174 the             caption word
+103.33  -0.03  #175 next            caption word
+104.02  -0.03  #176 leaves          caption word
+104.50  -0.03  #177 the             caption word
+104.68  -0.03  #178 ending          caption word
+105.28  -0.03  #179 quiet.          caption word
+106.26  -0.03  #180 Listen          caption word
+106.75  -0.03  #181 to              caption word
+106.90  -0.03  #182 the             caption word
+107.05  -0.03  #183 entire          caption word
+107.83  -0.03  #184 musical         caption word
+108.63  -0.03  #185 loop.           caption word
+108.66  +0.00  #185 loop.           score pulses
+131.13  -0.03  #186 Now             caption word
+131.47  -0.03  #187 pause           caption word
+132.13  -0.03  #188 and             caption word
+132.36  -0.03  #189 replace         caption word
+132.39  +0.00  #189 replace         Explore bars lift
+132.78  -0.03  #190 one             caption word
+132.93  -0.03  #191 of              caption word
+133.02  -0.03  #192 those           caption word
+133.26  -0.03  #193 choices         caption word
+133.79  -0.03  #194 with            caption word
+134.00  -0.03  #195 one             caption word
+134.18  -0.03  #196 of              caption word
+134.30  -0.03  #197 your            caption word
+134.60  -0.03  #198 own.            caption word
+135.33  -0.03  #199 You             caption word
+135.50  -0.03  #200 can             caption word
+135.70  -0.03  #201 stop            caption word
+136.07  -0.03  #202 briefly         caption word
+136.54  -0.03  #203 and             caption word
+136.71  -0.03  #204 find            caption word
+137.01  -0.03  #205 the             caption word
+137.15  -0.03  #206 start           caption word
+137.61  -0.03  #207 of              caption word
+137.77  -0.03  #208 Home            caption word
+137.80  +0.00  #208 Home            Home bars answer
+138.12  -0.03  #209 again.          caption word
+138.88  -0.03  #210 The             caption word
+139.09  -0.03  #211 goal            caption word
+139.85  -0.03  #212 is              caption word
+140.18  -0.03  #213 musical         caption word
+140.89  -0.03  #214 choice,         caption word
+141.52  -0.03  #215 not             caption word
+141.87  -0.03  #216 a               caption word
+142.02  -0.03  #217 perfect         caption word
+142.61  -0.03  #218 performance.    caption word
+144.21  -0.03  #219 Beethoven       caption word
+144.24  +0.00  #219 Beethoven       object: score
+144.24  +0.00  #219 Beethoven       score pulses
+144.98  -0.03  #220 establishes     caption word
+145.66  -0.03  #221 a               caption word
+145.77  -0.03  #222 musical         caption word
+146.29  -0.03  #223 atmosphere      caption word
+147.09  -0.03  #224 at              caption word
+147.29  -0.03  #225 the             caption word
+147.44  -0.03  #226 very            caption word
+147.77  -0.03  #227 start           caption word
+148.25  -0.03  #228 of              caption word
+148.38  -0.03  #229 the             caption word
+148.51  -0.03  #230 Moonlight       caption word
+149.03  -0.03  #231 Sonata:         caption word
+150.15  -0.03  #232 a               caption word
+150.32  -0.03  #233 sustained       caption word
+150.35  +0.00  #233 sustained       key 37
+151.19  -0.03  #234 lower           caption word
+151.63  -0.03  #235 C-sharp         caption word
+152.42  -0.03  #236 octave          caption word
+152.45  +0.00  #236 octave          foundation pulses
+153.18  -0.03  #237 and             caption word
+153.43  -0.03  #238 a               caption word
+153.54  -0.03  #239 repeating       caption word
+153.57  +0.00  #239 repeating       key 61
+154.29  -0.03  #240 C-sharp-minor   caption word
+155.73  -0.03  #241 figure.         caption word
+156.97  -0.03  #242 This            caption word
+157.25  -0.03  #243 is              caption word
+157.43  -0.03  #244 more            caption word
+157.68  -0.03  #245 intricate       caption word
+158.23  -0.03  #246 than            caption word
+158.44  -0.03  #247 the             caption word
+158.56  -0.03  #248 pattern         caption word
+158.96  -0.03  #249 we              caption word
+159.18  -0.03  #250 used,           caption word
+159.91  -0.03  #251 but             caption word
+160.12  -0.03  #252 the             caption word
+160.24  -0.03  #253 principle       caption word
+160.87  -0.03  #254 is              caption word
+161.12  -0.03  #255 similar.        caption word
+162.07  -0.03  #256 A               caption word
+162.22  -0.03  #257 familiar        caption word
+162.78  -0.03  #258 foundation      caption word
+162.81  +0.00  #258 foundation      foundation pulses
+163.44  -0.03  #259 makes           caption word
+163.74  -0.03  #260 room            caption word
+164.09  -0.03  #261 for             caption word
+164.30  -0.03  #262 more            caption word
+164.71  -0.03  #263 music.          caption word
+171.33  -0.03  #264 You             caption word
+171.54  -0.03  #265 don't           caption word
+171.71  -0.03  #266 need            caption word
+171.89  -0.03  #267 to              caption word
+172.00  -0.03  #268 master          caption word
+172.43  -0.03  #269 this            caption word
+172.64  -0.03  #270 original        caption word
+173.14  -0.03  #271 texture         caption word
+173.17  +0.00  #271 texture         score pulses
+173.63  -0.03  #272 today.          caption word
+174.85  -0.03  #273 Try             caption word
+174.88  +0.00  #273 Try             object: page
+175.21  -0.03  #274 one             caption word
+175.58  -0.03  #275 small           caption word
+176.04  -0.03  #276 loop            caption word
+176.07  +0.00  #276 loop            workbook E05 ringed
+176.36  -0.03  #277 at              caption word
+176.49  -0.03  #278 your            caption word
+176.68  -0.03  #279 own             caption word
+176.96  -0.03  #280 pace.           caption word
+177.48  -0.03  #281 What            caption word
+177.68  -0.03  #282 did             caption word
+177.83  -0.03  #283 you             caption word
+177.97  -0.03  #284 choose?         caption word
+178.00  +0.00  #284 choose?         page pulses
+178.40  -0.03  #285 What            caption word
+178.56  -0.03  #286 did             caption word
+178.73  -0.03  #287 you             caption word
+178.90  -0.03  #288 hear?           caption word
+178.93  +0.00  #288 hear?           page pulses
+179.48  -0.03  #289 What            caption word
+179.67  -0.03  #290 would           caption word
+179.84  -0.03  #291 you             caption word
+179.97  -0.03  #292 try             caption word
+180.32  -0.03  #293 next?           caption word
+180.99  -0.03  #294 Finish          caption word
+181.45  -0.03  #295 with            caption word
+181.64  -0.03  #296 something       caption word
+182.03  -0.03  #297 you             caption word
+182.20  -0.03  #298 enjoyed.        caption word
+182.23  +0.00  #298 enjoyed.        page pulses
+
+scenes [type, first word, in]: [["card",0,0],["card",38,14.78],["card",76,43],["card",111,67.19],["card",145,88.97],["card",219,144.1],["card",273,174.74]]
+caption blocks [first word, last word, lines]: [[0,6,1],[7,17,2],[18,25,1],[26,37,2],[38,43,1],[44,51,1],[52,57,1],[58,65,1],[66,75,2],[76,84,1],[85,95,2],[96,99,1],[100,104,1],[105,110,1],[111,120,1],[121,130,1],[131,134,1],[135,144,2],[145,150,1],[151,157,1],[158,165,2],[166,179,2],[180,185,1],[186,198,2],[199,209,2],[210,218,2],[219,231,2],[232,241,2],[242,255,2],[256,263,2],[264,272,2],[273,280,1],[281,288,2],[289,293,1],[294,298,1]]
+
+holds (last word on screen before its line leaves, min 0.5 s): shortest 0.52 s
+  caption block #17 "begin," 0.75 s
+  caption block #95 "note." 0.76 s
+  caption block #198 "own." 0.73 s
+  caption block #209 "again." 0.77 s
+  caption block #280 "pace." 0.52 s
+  caption block #288 "hear?" 0.58 s
+  caption block #293 "next?" 0.67 s
+
+warnings:
+  brand: accent words in captions use #B24926 (darker than #C2502A) to reach 4.5:1 on the paper
+
+landings judged: 343  max |late|: 0.030 s  (limit 0.12)  PASS
+caption words that wait for a hold: 0 (none)
+TRUE max late, every caption word and landing included: 0.000 s (limit 0.3 for waiting fillers, 0.12 for everything else)
+sound cues: 7 in 184.5 s (one per 26.36 s), closest pair 14.62 s

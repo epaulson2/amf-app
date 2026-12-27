@@ -10,7 +10,7 @@ with AMF_ELEVENLABS_ENV). Use a Python that has httpx (the QCR api venv):
     $PY -I docs/piano-rediscovery/tools/narrate.py lesson --voice amf_eldrin    # after choosing a voice
 
 `--voice` accepts only the characters configured in lib/piano-rediscovery/narration/voices.json
-(amf_eldrin, amf_eldrin_mv2, amf_millie, amf_kate). This tool never reads, prints or stores the
+(amf_eldrin_mv2 = the selected narrator, amf_eldrin). This tool never reads, prints or stores the
 credential; it only checks whether it is set.
 
 Gates (fail closed):

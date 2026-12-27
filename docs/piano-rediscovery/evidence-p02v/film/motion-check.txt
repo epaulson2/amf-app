@@ -1,0 +1,4 @@
+still frames 8% (calm look: no limit)
+longest still 0.40 s at 183.6 s (calm look: no limit)
+longest action gap 1.60 s at 182.4 s (target 1.8 s or less)
+PASS

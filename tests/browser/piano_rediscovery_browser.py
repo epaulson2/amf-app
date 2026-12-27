@@ -185,7 +185,8 @@ with sync_playwright() as p:
         const ended = v.ended; await seekTo(0); await v.play(); await new Promise(r => setTimeout(r, 600)); const replay = v.currentTime; v.pause();
         return { advanced, active, mid, duration: v.duration, ended, replay, cues: tr.cues ? tr.cues.length : -1, w: v.videoWidth, h: v.videoHeight, err: v.error && v.error.code } }""", [(t0 + t1) / 2])
     check('film plays (currentTime advances)', film['advanced'] > 0.5, json.dumps(film)[:300])
-    check('film decodes at 1280x720 without media error', film['w'] == 1280 and film['h'] == 720 and film['err'] is None)
+    vs = [x for x in json.loads(Path('lib/piano-rediscovery/media.json').read_text())['video']['streams'] if x['type'] == 'video'][0]
+    check(f"film decodes at {vs['width']}x{vs['height']} without media error", film['w'] == vs['width'] and film['h'] == vs['height'] and film['err'] is None, f"{film['w']}x{film['h']} err={film['err']}")
     check('film seek mid-way', abs(film['mid'] - film['duration'] / 2) < 0.6)
     check('film reaches end and replays', film['ended'] and film['replay'] > 0.2)
     check('captions loaded (all VTT cues)', film['cues'] == len(cues), f"{film['cues']} vs {len(cues)}")

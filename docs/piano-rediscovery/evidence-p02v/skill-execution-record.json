@@ -43,7 +43,7 @@
   }
  },
  "private_adaptation": {
-  "template.tpl": "2c3e6bcb16fd2c0b863797e6147a9f26dba9a3ec14f44cafffe6e262c702da6c",
+  "template.tpl": "36842ed935c12cea5257b17de57b6e0859e4e30aa710187e9cabba44b8ebba16",
   "build.sh": "2586407a281f5c29427388b896f7019c86652bb60ef7fbc01b9b2742b8e61282",
   "build.js": "366621bf3f0180a16f867de263dacc6acbc44f8f0825220280f79471f744628f",
   "cues.js": "0c0df623512cd62d681a1915945d6e5e5df7ffc22adbe6856c6b068ecade7b92"
@@ -52,11 +52,15 @@
   "16:9 \"169\" format (1920x1080): width placeholders, LAY/caption zones, blob x scale, FORMATS switch in build.sh/build.js/cues.js",
   "cues.js: HyperFrames puppeteer-core from the isolated install (HF_PUPPETEER); --no-sandbox for the local page check (HF_NO_SANDBOX=1, AppArmor userns)",
   "template: loads assets/music.js (canonical AMF score export); DUR also covers the last piano example + END",
-  "STORY part 0 (grows only): AMF objects - keyboard, playMusic (note on/off from the export), loop (score hero with role tabs and bar bands on real bar edges); colour jobs clay=choice, go=home/return, slate=foundation",
-  "STORY parts 1-2: AMF words and scenes"
+  "STORY part 0 (grows only): AMF objects - keyboard (C2-C6), schedule (note on/off from each segment export, matched by document order), score (canonical engraving hero, role tabs and bar bands on real bar edges, Beethoven plate with provenance line), page (workbook end card, generated-media label, closing pulse); colour jobs clay=choice, go=home/return, slate=foundation",
+  "STORY parts 1-2: AMF words and scenes",
+  "engine: a piano example clears the current caption block (its words belong to the narration before it)"
  ],
  "toolchain": {
   "hyperframes": "0.9.104 (isolated, --ignore-scripts)",
   "chrome_headless_shell": "158.0.8127.88 (HyperFrames managed)"
+ },
+ "final_film": {
+  "skill_render_sha256": "f0beab245e3aefda8e0e69ec8cf80c19e64fd27c087c4293a11e8956fed3eca0"
  }
 }

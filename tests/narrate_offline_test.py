@@ -10,6 +10,14 @@ TMP = Path(tempfile.mkdtemp(prefix='narrate-offline-'))
 os.environ['AMF_NARRATION_OUT'] = str(TMP / 'out')
 os.environ['AMF_NARRATION_CACHE'] = str(TMP / 'cache')
 os.environ['AMF_ELEVENLABS_ENV'] = str(TMP / 'no-such.env')
+# A fixed fixture voice map (not the live casting): two auditionable entries on the same voice (v4 and multilingual_v2)
+# and one held voice, so the gates are tested independently of the current selection.
+_S = {'stability': 0.55, 'similarity_boost': 0.75}
+(TMP / 'voices.json').write_text(json.dumps({'characters': {
+    'amf_eldrin': {'audition': True, 'providers': {'elevenlabs': {'voice_id': '6WwXjDDEMyNmFG95zycZ', 'model': 'eleven_v4', 'settings': _S}}},
+    'amf_eldrin_mv2': {'audition': True, 'providers': {'elevenlabs': {'voice_id': '6WwXjDDEMyNmFG95zycZ', 'model': 'eleven_multilingual_v2', 'settings': _S}}},
+    'amf_millie': {'audition': False, 'hold': 'custom rate', 'providers': {'elevenlabs': {'voice_id': 'Nk0iUG137ZABNEQYgAMl', 'model': 'eleven_v4', 'settings': _S}}}}}))
+os.environ['AMF_NARRATION_VOICES'] = str(TMP / 'voices.json')
 spec = importlib.util.spec_from_file_location('narrate', APP / 'docs/piano-rediscovery/tools/narrate.py')
 N = importlib.util.module_from_spec(spec); spec.loader.exec_module(N)  # type: ignore[union-attr]
 VOICES = N.voices()
@@ -96,7 +104,7 @@ class Gates(unittest.TestCase):
         # same voice on a model the (fake) catalogue does not list: rejected by check, never synthesized
         self.assertTrue(res['amf_eldrin_mv2']['synthesis'].startswith('not attempted'))
         # held voices (audition: false, e.g. a custom-rate voice) are never synthesized or listed
-        self.assertNotIn('amf_millie', res); self.assertNotIn('amf_kate', res)
+        self.assertNotIn('amf_millie', res)
 
     def test_audition_none_eligible_no_calls(self):
         N.check(client=Client({}))

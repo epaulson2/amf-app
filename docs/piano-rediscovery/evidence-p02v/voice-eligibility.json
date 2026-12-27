@@ -1,23 +1,7 @@
 {
  "kind": "account eligibility (GET /v1/voices/{id}) and model capability (GET /v1/models); not a synthesis result",
- "voices_json_sha256": "5c974d002c1f069ccd4e83e2aa07ca7b6eb0633c47cf2e50cf6a74b697d31243",
+ "voices_json_sha256": "4947e1f5f1d6e44b3be47e2f2ab789f86a94d06a906821dfae2f4f4a67eedf2e",
  "rows": [
-  {
-   "character": "amf_eldrin",
-   "voice_id": "6WwXjDDEMyNmFG95zycZ",
-   "http": 200,
-   "eligible": true,
-   "name": "Eldrin - Crisp British Baritone",
-   "category": "professional",
-   "labels": {
-    "accent": "british",
-    "gender": "male",
-    "age": "middle_aged",
-    "language": "en",
-    "use_case": "narrative_story",
-    "descriptive": "raspy"
-   }
-  },
   {
    "character": "amf_eldrin_mv2",
    "voice_id": "6WwXjDDEMyNmFG95zycZ",
@@ -35,18 +19,20 @@
    }
   },
   {
-   "character": "amf_millie",
-   "voice_id": "Nk0iUG137ZABNEQYgAMl",
-   "http": 400,
-   "eligible": false,
-   "reason": "HTTP 400"
-  },
-  {
-   "character": "amf_kate",
-   "voice_id": "LmBeiuCEOHOsilCkLod0",
-   "http": 400,
-   "eligible": false,
-   "reason": "HTTP 400"
+   "character": "amf_eldrin",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "http": 200,
+   "eligible": true,
+   "name": "Eldrin - Crisp British Baritone",
+   "category": "professional",
+   "labels": {
+    "accent": "british",
+    "gender": "male",
+    "age": "middle_aged",
+    "language": "en",
+    "use_case": "narrative_story",
+    "descriptive": "raspy"
+   }
   }
  ],
  "models": {

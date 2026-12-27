@@ -1,0 +1,317 @@
+{
+ "line_first": {
+  "s1-n1": 0,
+  "s2-n1": 38,
+  "s2-n2": 58,
+  "s3-n1": 76,
+  "s3-n2": 100,
+  "s4-n1": 111,
+  "s5-n1": 145,
+  "s5-n2": 186,
+  "s6-n1": 219,
+  "s6-n2": 264,
+  "s7-n1": 273
+ },
+ "keys": [
+  32,
+  45,
+  65,
+  78,
+  104,
+  134,
+  151,
+  214,
+  223,
+  271,
+  276
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "obj": "score",
+   "objo": {
+    "show": 3,
+    "roles": [
+     "home",
+     "explore"
+    ],
+    "keys": false
+   },
+   "at": 0,
+   "acts": [
+    [
+     "pulse",
+     5
+    ],
+    [
+     "dim",
+     11
+    ],
+    [
+     "choose",
+     32
+    ],
+    [
+     "home",
+     37
+    ]
+   ]
+  },
+  {
+   "type": "card",
+   "obj": "score",
+   "objo": {
+    "segs": [
+     0,
+     1
+    ],
+    "roles": [
+     "foundation",
+     "foundation"
+    ]
+   },
+   "at": 38,
+   "acts": [
+    [
+     "lh",
+     39
+    ],
+    [
+     "lh",
+     45
+    ],
+    [
+     "key",
+     56,
+     {
+      "pitch": 48,
+      "col": "#3E5A78"
+     }
+    ],
+    [
+     "lh",
+     61
+    ],
+    [
+     "lh",
+     65
+    ]
+   ]
+  },
+  {
+   "type": "card",
+   "obj": "score",
+   "objo": {
+    "segs": [
+     2
+    ],
+    "roles": [
+     "explore",
+     "explore"
+    ]
+   },
+   "at": 76,
+   "acts": [
+    [
+     "key",
+     81,
+     {
+      "pitch": 72
+     }
+    ],
+    [
+     "key",
+     82,
+     {
+      "pitch": 76
+     }
+    ],
+    [
+     "key",
+     84,
+     {
+      "pitch": 79
+     }
+    ],
+    [
+     "choose",
+     93
+    ],
+    [
+     "choose",
+     104
+    ],
+    [
+     "pulse",
+     110
+    ]
+   ]
+  },
+  {
+   "type": "card",
+   "obj": "score",
+   "objo": {
+    "segs": [
+     3
+    ],
+    "roles": [
+     "home",
+     "explore"
+    ]
+   },
+   "at": 111,
+   "acts": [
+    [
+     "home",
+     114
+    ],
+    [
+     "key",
+     120,
+     {
+      "pitch": 76,
+      "col": "#3B7650"
+     }
+    ],
+    [
+     "key",
+     130,
+     {
+      "pitch": 79
+     }
+    ],
+    [
+     "choose",
+     134
+    ],
+    [
+     "home",
+     143
+    ]
+   ]
+  },
+  {
+   "type": "card",
+   "obj": "score",
+   "objo": {
+    "segs": [
+     4
+    ],
+    "roles": [
+     "home",
+     "explore",
+     "home",
+     "explore",
+     "home"
+    ]
+   },
+   "at": 145,
+   "acts": [
+    [
+     "home",
+     145
+    ],
+    [
+     "choose",
+     151
+    ],
+    [
+     "home",
+     158
+    ],
+    [
+     "choose",
+     173
+    ],
+    [
+     "pulse",
+     185
+    ],
+    [
+     "choose",
+     189
+    ],
+    [
+     "home",
+     208
+    ]
+   ]
+  },
+  {
+   "type": "card",
+   "obj": "score",
+   "objo": {
+    "segs": [
+     5
+    ],
+    "roles": [
+     "foundation"
+    ],
+    "plate": true
+   },
+   "at": 219,
+   "acts": [
+    [
+     "pulse",
+     219
+    ],
+    [
+     "key",
+     233,
+     {
+      "pitch": 37,
+      "col": "#3E5A78"
+     }
+    ],
+    [
+     "lh",
+     236
+    ],
+    [
+     "key",
+     239,
+     {
+      "pitch": 61,
+      "col": "#3E5A78"
+     }
+    ],
+    [
+     "lh",
+     258
+    ],
+    [
+     "pulse",
+     271
+    ]
+   ]
+  },
+  {
+   "type": "card",
+   "obj": "page",
+   "objo": {
+    "left": 0,
+    "right": 4
+   },
+   "at": 273,
+   "end": true,
+   "acts": [
+    [
+     "ring",
+     276
+    ],
+    [
+     "pulse",
+     284
+    ],
+    [
+     "pulse",
+     288
+    ],
+    [
+     "pulse",
+     298
+    ]
+   ]
+  }
+ ]
+}

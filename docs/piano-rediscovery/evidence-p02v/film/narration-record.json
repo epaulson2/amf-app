@@ -1,0 +1,187 @@
+{
+ "voice": "Eldrin — Crisp British Baritone",
+ "voice_id": "6WwXjDDEMyNmFG95zycZ",
+ "model": "eleven_multilingual_v2",
+ "route": "QCR Route A adapter (read-only), AMF-isolated cache and voice map, with-timestamps",
+ "total_seconds": 122.46,
+ "total_credits": 701,
+ "audition_credits": 134,
+ "lines": [
+  {
+   "id": "s1-n1",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 14.158,
+   "credits_charged": 82,
+   "request_id": "aSBu9BfpqS6Ym2gL6vOD",
+   "sha256": "8e9801a684fceaf017c54b7bf289f0ee032649acbed0b68e641e753d7a01d174",
+   "reused": false,
+   "alignment_source": "alignment",
+   "alignment_chars": 187
+  },
+  {
+   "id": "s2-n1",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 9.43,
+   "credits_charged": 45,
+   "request_id": "WYveLtBNUMGZpdO45EZE",
+   "sha256": "a449760bbef4eed90e6a5e85e114775a8738ef2d59f51223c875c94f7ff8ebfc",
+   "reused": false,
+   "alignment_source": "alignment",
+   "alignment_chars": 103
+  },
+  {
+   "id": "s2-n2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 7.288,
+   "credits_charged": 41,
+   "request_id": "LBjmMAalOJc9fxAajFxh",
+   "sha256": "27c27fe04b5f51be2e3c39aa0c55d0349133e006ce5bdbb734884f89b35569ff",
+   "reused": false,
+   "alignment_source": "alignment",
+   "alignment_chars": 94
+  },
+  {
+   "id": "s3-n1",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 9.326,
+   "credits_charged": 53,
+   "request_id": "sh05CYDhYF7S0bEAnhTz",
+   "sha256": "a48df5db17eaa6d26cc08564280fb6b2e4d601788494f25bad6831e25c5c8fd5",
+   "reused": false,
+   "alignment_source": "alignment",
+   "alignment_chars": 121
+  },
+  {
+   "id": "s3-n2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 4.624,
+   "credits_charged": 26,
+   "request_id": "g10OXwItrtzTiL3S9B0e",
+   "sha256": "1a327e4b7b5bb25055c86a22e06a278e19bfd80cd3d80c95346f68a248bc5b21",
+   "reused": false,
+   "alignment_source": "alignment",
+   "alignment_chars": 60
+  },
+  {
+   "id": "s4-n1",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 12.016,
+   "credits_charged": 70,
+   "request_id": "fWYgZGMJl8ymbqHG8vFz",
+   "sha256": "3cc52a5c0a3bdb59a46778348031cc66938796e0a2bcf3d715e3439384773953",
+   "reused": false,
+   "alignment_source": "alignment",
+   "alignment_chars": 158
+  },
+  {
+   "id": "s5-n1",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 20.297,
+   "credits_charged": 99,
+   "request_id": "6S4zShOVop80fvj67Ayo",
+   "sha256": "2dd994dfda2bd952595e4b1742f136720fdaa295376bd4f38e4e87cd7e968554",
+   "reused": false,
+   "alignment_source": "alignment",
+   "alignment_chars": 225
+  },
+  {
+   "id": "s5-n2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 12.617,
+   "credits_charged": 77,
+   "request_id": "kIBRj56ZOoPJszbZ8jAv",
+   "sha256": "99e82f61b3c3957b9b6fd94b236be0a04ba39cb3d24cf5e4ce861d65125fc7dc",
+   "reused": false,
+   "alignment_source": "alignment",
+   "alignment_chars": 174
+  },
+  {
+   "id": "s6-n1",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 21.342,
+   "credits_charged": 125,
+   "request_id": "O8VVfE9z8J2ZCHFaVzfC",
+   "sha256": "540d92877ca9310d227922be4836ed5847ad1629c75fcce48bc6043479d8d7b4",
+   "reused": false,
+   "alignment_source": "alignment",
+   "alignment_chars": 284
+  },
+  {
+   "id": "s6-n2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 3.056,
+   "credits_charged": 23,
+   "request_id": "Ypqm0xmfAq2l8fnHydcU",
+   "sha256": "ce19ed77fa2abae728df8dd76c1aa07fc7e98038d6ac143a894ddb128ec22df3",
+   "reused": false,
+   "alignment_source": "alignment",
+   "alignment_chars": 53
+  },
+  {
+   "id": "s7-n1",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.75
+   },
+   "duration_s": 8.307,
+   "credits_charged": 60,
+   "request_id": "ag1KgSMnWD1tDgduZc8a",
+   "sha256": "11be05c9eeb08de4637ca55e30e4ec6a46e693b0dc974adf6ed88d369760bfe8",
+   "reused": false,
+   "alignment_source": "alignment",
+   "alignment_chars": 136
+  }
+ ]
+}

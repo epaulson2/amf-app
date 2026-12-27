@@ -1,0 +1,431 @@
+{
+ "plan": {
+  "note": "PR-01-L01 instructional film: production-contract scene order; narration Eldrin (eleven_multilingual_v2), canonical original exercises and the 1802 Cappi first-edition m. 1.",
+  "cues": [
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "You already know how to read music. Today, let's use a written phrase as a place to begin, not a limit on what you can play. We will make one small musical choice, then find our way home."
+    },
+    "scene": 1
+   },
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "A pulse is a steady beat. An ostinato is a short pattern that repeats. First, hear four steady C notes."
+    },
+    "scene": 2
+   },
+   {
+    "play": {
+     "score": "E01",
+     "bars": [
+      0,
+      1
+     ]
+    },
+    "scene": 2
+   },
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "Now the same pulse, a little more movement. Use only the single C if this is more comfortable."
+    },
+    "scene": 2
+   },
+   {
+    "play": {
+     "score": "E01",
+     "bars": [
+      1,
+      2
+     ]
+    },
+    "scene": 2
+   },
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "Our C-major chord tones are C, E and G. Listen to the same left hand with a different upper note. Only that note changes."
+    },
+    "scene": 3
+   },
+   {
+    "play": {
+     "score": "E02",
+     "bars": [
+      0,
+      2
+     ]
+    },
+    "scene": 3
+   },
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "Which sound do you prefer? Try one yourself, or leave space."
+    },
+    "scene": 3
+   },
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "The first phrase begins on C and ends on E. The next begins the same way but ends on G. That is a variation. You have kept enough of the idea to recognize it."
+    },
+    "scene": 4
+   },
+   {
+    "play": {
+     "score": "E03",
+     "bars": [
+      0,
+      2
+     ]
+    },
+    "scene": 4
+   },
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "Home is the part we know. Explore is a small space to choose. Return is where we recognize the original again. In this example, one visit changes an ending; the next leaves the ending quiet. Listen to the entire musical loop."
+    },
+    "scene": 5
+   },
+   {
+    "play": {
+     "score": "E05",
+     "bars": [
+      0,
+      5
+     ]
+    },
+    "scene": 5
+   },
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "Now pause and replace one of those choices with one of your own. You can stop briefly and find the start of Home again. The goal is musical choice, not a perfect performance."
+    },
+    "scene": 5
+   },
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "Beethoven establishes a musical atmosphere at the very start of the Moonlight Sonata: a sustained lower C-sharp octave and a repeating C-sharp-minor figure. This is more intricate than the pattern we used, but the principle is similar. A familiar foundation makes room for more music."
+    },
+    "scene": 6
+   },
+   {
+    "play": {
+     "score": "REF01",
+     "bars": [
+      0,
+      1
+     ]
+    },
+    "scene": 6
+   },
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "You don't need to master this original texture today."
+    },
+    "scene": 6
+   },
+   {
+    "say": {
+     "voice": "amf_eldrin_mv2",
+     "text": "Try one small loop at your own pace. What did you choose? What did you hear? What would you try next? Finish with something you enjoyed."
+    },
+    "scene": 7
+   }
+  ]
+ },
+ "timeline": [
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 0.3,
+   "end": 14.418,
+   "sha256": "8e9801a684fceaf017c54b7bf289f0ee032649acbed0b68e641e753d7a01d174",
+   "request_id": "aSBu9BfpqS6Ym2gL6vOD",
+   "text": "You already know how to read music. Today, let's use a written phrase as a place to begin, not a limit on what you can play. We will make one small musical choice, then find our way home."
+  },
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 14.918,
+   "end": 24.299,
+   "sha256": "a449760bbef4eed90e6a5e85e114775a8738ef2d59f51223c875c94f7ff8ebfc",
+   "request_id": "WYveLtBNUMGZpdO45EZE",
+   "text": "A pulse is a steady beat. An ostinato is a short pattern that repeats. First, hear four steady C notes."
+  },
+  {
+   "kind": "music",
+   "score": "E01",
+   "bars": [
+    1,
+    1
+   ],
+   "start": 24.999,
+   "end": 28.999,
+   "onsets": [
+    24.9986,
+    25.9986,
+    26.9986,
+    27.9986
+   ]
+  },
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 30.099,
+   "end": 37.343,
+   "sha256": "27c27fe04b5f51be2e3c39aa0c55d0349133e006ce5bdbb734884f89b35569ff",
+   "request_id": "LBjmMAalOJc9fxAajFxh",
+   "text": "Now the same pulse, a little more movement. Use only the single C if this is more comfortable."
+  },
+  {
+   "kind": "music",
+   "score": "E01",
+   "bars": [
+    2,
+    2
+   ],
+   "start": 38.043,
+   "end": 42.043,
+   "onsets": [
+    38.0433,
+    39.0433,
+    40.0433,
+    41.0433
+   ]
+  },
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 43.143,
+   "end": 52.431,
+   "sha256": "a48df5db17eaa6d26cc08564280fb6b2e4d601788494f25bad6831e25c5c8fd5",
+   "request_id": "sh05CYDhYF7S0bEAnhTz",
+   "text": "Our C-major chord tones are C, E and G. Listen to the same left hand with a different upper note. Only that note changes."
+  },
+  {
+   "kind": "music",
+   "score": "E02",
+   "bars": [
+    1,
+    2
+   ],
+   "start": 53.131,
+   "end": 61.131,
+   "onsets": [
+    53.1313,
+    53.1313,
+    54.1313,
+    55.1313,
+    56.1313,
+    57.1313,
+    57.1313,
+    58.1313,
+    59.1313,
+    60.1313
+   ]
+  },
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 62.231,
+   "end": 66.829,
+   "sha256": "1a327e4b7b5bb25055c86a22e06a278e19bfd80cd3d80c95346f68a248bc5b21",
+   "request_id": "g10OXwItrtzTiL3S9B0e",
+   "text": "Which sound do you prefer? Try one yourself, or leave space."
+  },
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 67.329,
+   "end": 79.31,
+   "sha256": "3cc52a5c0a3bdb59a46778348031cc66938796e0a2bcf3d715e3439384773953",
+   "request_id": "fWYgZGMJl8ymbqHG8vFz",
+   "text": "The first phrase begins on C and ends on E. The next begins the same way but ends on G. That is a variation. You have kept enough of the idea to recognize it."
+  },
+  {
+   "kind": "music",
+   "score": "E03",
+   "bars": [
+    1,
+    2
+   ],
+   "start": 80.01,
+   "end": 88.01,
+   "onsets": [
+    80.0103,
+    80.0103,
+    81.0103,
+    82.0103,
+    82.0103,
+    83.0103,
+    84.0103,
+    84.0103,
+    85.0103,
+    86.0103,
+    86.0103,
+    87.0103
+   ]
+  },
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 89.11,
+   "end": 109.358,
+   "sha256": "2dd994dfda2bd952595e4b1742f136720fdaa295376bd4f38e4e87cd7e968554",
+   "request_id": "6S4zShOVop80fvj67Ayo",
+   "text": "Home is the part we know. Explore is a small space to choose. Return is where we recognize the original again. In this example, one visit changes an ending; the next leaves the ending quiet. Listen to the entire musical loop."
+  },
+  {
+   "kind": "music",
+   "score": "E05",
+   "bars": [
+    1,
+    5
+   ],
+   "start": 110.058,
+   "end": 130.058,
+   "onsets": [
+    110.0581,
+    110.0581,
+    111.0581,
+    112.0581,
+    112.0581,
+    113.0581,
+    114.0581,
+    114.0581,
+    115.0581,
+    116.0581,
+    116.0581,
+    117.0581,
+    118.0581,
+    118.0581,
+    119.0581,
+    120.0581,
+    120.0581,
+    121.0581,
+    122.0581,
+    122.0581,
+    123.0581,
+    124.0581,
+    125.0581,
+    126.0581,
+    126.0581,
+    127.0581,
+    128.0581,
+    128.0581,
+    129.0581
+   ]
+  },
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 131.158,
+   "end": 143.743,
+   "sha256": "99e82f61b3c3957b9b6fd94b236be0a04ba39cb3d24cf5e4ce861d65125fc7dc",
+   "request_id": "kIBRj56ZOoPJszbZ8jAv",
+   "text": "Now pause and replace one of those choices with one of your own. You can stop briefly and find the start of Home again. The goal is musical choice, not a perfect performance."
+  },
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 144.243,
+   "end": 165.559,
+   "sha256": "540d92877ca9310d227922be4836ed5847ad1629c75fcce48bc6043479d8d7b4",
+   "request_id": "O8VVfE9z8J2ZCHFaVzfC",
+   "text": "Beethoven establishes a musical atmosphere at the very start of the Moonlight Sonata: a sustained lower C-sharp octave and a repeating C-sharp-minor figure. This is more intricate than the pattern we used, but the principle is similar. A familiar foundation makes room for more music."
+  },
+  {
+   "kind": "music",
+   "score": "REF01",
+   "bars": [
+    1,
+    1
+   ],
+   "start": 166.259,
+   "end": 170.259,
+   "onsets": [
+    166.2593,
+    166.2593,
+    166.2593,
+    166.5926,
+    166.926,
+    167.2593,
+    167.5926,
+    167.926,
+    168.2593,
+    168.5926,
+    168.926,
+    169.2593,
+    169.5926,
+    169.926
+   ]
+  },
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 171.359,
+   "end": 174.378,
+   "sha256": "ce19ed77fa2abae728df8dd76c1aa07fc7e98038d6ac143a894ddb128ec22df3",
+   "request_id": "Ypqm0xmfAq2l8fnHydcU",
+   "text": "You don't need to master this original texture today."
+  },
+  {
+   "kind": "speech",
+   "voice": "amf_eldrin_mv2",
+   "voice_id": "6WwXjDDEMyNmFG95zycZ",
+   "model": "eleven_multilingual_v2",
+   "start": 174.878,
+   "end": 183.144,
+   "sha256": "11be05c9eeb08de4637ca55e30e4ec6a46e693b0dc974adf6ed88d369760bfe8",
+   "request_id": "ag1KgSMnWD1tDgduZc8a",
+   "text": "Try one small loop at your own pace. What did you choose? What did you hear? What would you try next? Finish with something you enjoyed."
+  }
+ ],
+ "duration_s": 184.144,
+ "music_gain": 1.016,
+ "peak_before_limit": 0.746,
+ "vo_wav_sha256": "9e8b69e4c2fcede2eddf304ac6de46e17d025f872016087853dacca2814c21e9",
+ "words": 299,
+ "tagged_notes": {
+  "E01": 4,
+  "E02": 10,
+  "E03": 12,
+  "E05": 29,
+  "REF01": 13
+ },
+ "notes": {
+  "E01": 4,
+  "E02": 10,
+  "E03": 12,
+  "E05": 29,
+  "REF01": 14
+ }
+}

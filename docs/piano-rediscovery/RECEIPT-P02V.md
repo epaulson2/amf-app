@@ -1,4 +1,4 @@
-# PR-P02V — film quality upgrade: status receipt (Eldrin auditioned; E05 sequence built with the purchased skill; narrator choice on hold)
+# PR-P02V — film quality upgrade: status receipt (COMPLETE candidate: Eldrin narration, purchased Cream Steps film, native integration)
 
 **Request:** slk-C0CEW04C30V-1798325187.244749. **Spec:** AMF `56edb8100a03b57489216499597d739ec64421d8`, `video-quality-upgrade.md`.
 **App base:** `0db6d9bc5db0c85529f5ee0b9a6c7fba1f4afe24` (independently reviewed). **Not deployed;** live remains `048386f`.
@@ -155,6 +155,82 @@ If you prefer different voices, add them instead and name them; I'll update `voi
 - **To carry into the full film:** clear the last caption block when a piano example starts (it currently stays up for the 20 s loop).
 
 **Skill execution record:** [skill-execution-record.json](evidence-p02v/skill-execution-record.json) holds the SHA-256 of each purchased file used, the private adaptation hashes and the list of adaptations. No proprietary file is in this repo.
+
+### 5. FINAL — the instructional film, built with the purchased skill and integrated natively (slk-…1798343945.594659)
+
+**Narrator (owner decision): Eldrin — Crisp British Baritone** (`6WwXjDDEMyNmFG95zycZ`) on **`eleven_multilingual_v2`**.
+- Settings: stability 0.55, similarity 0.75. Speed is the provider default; style and speaker boost are not used.
+- This is the sole narrator, pinned in [voices.json](../../lib/piano-rediscovery/narration/voices.json) with a continuity rule.
+- Millie and Kate were skipped entirely; no voice slot was added beyond Eldrin.
+- **11 lines** were synthesized with timestamps through the AMF-isolated Route A: 122.46 s of narration for **701 credits**, plus 134 for the auditions, **835 in total**, within the 2,000 ceiling.
+- Each line has a request id, SHA-256 and an un-normalised alignment that passed the gate: [narration-record.json](evidence-p02v/film/narration-record.json).
+
+**Film:** purchased **Viral Explainer Pack 0.4 / Cream Steps #25**, private 16:9 copy, HyperFrames 0.9.104.
+- **Inputs:** [film_assets.py](tools/film_assets.py) from [plan.json](evidence-p02v/film/plan.json), giving [timeline.json](evidence-p02v/film/timeline.json).
+  - Contract scene order: 11 narration lines and 6 canonical examples (E01 bars 1 and 2 separately, E02, E03, E05, and REF01 from the 1802 Cappi first edition, m. 1).
+  - **Speech and music never overlap**, with 0.7 s before and 1.1 s after each example.
+  - 299 caption words come only from the ElevenLabs alignments. All canonical notes are tagged in the abcjs engravings (E01 4+4, E02 10, E03 12, E05 29, and REF01 13 elements for 14 notes, the C♯ octave being one chord element).
+- **Story:** the word indices were generated from the real `words.js`; see [story-indices.json](evidence-p02v/film/story-indices.json).
+- **Seven scenes, following the [story map](P02V-STORY-MAP.md):**
+
+| # | Scene | What it shows |
+|---|---|---|
+| 1 | Permission to explore | E03 written phrase: the foundation steps back, the choice lifts, home answers |
+| 2 | Pulse | E01 with the left hand in slate, each beat on staff and keys |
+| 3 | Three notes | E02, with the C/E/G keys glowing on their words |
+| 4 | Variation | E03: home green, the changed ending clay |
+| 5 | The loop | the E05 route on the real bar edges; Home rings green on return |
+| 6 | Beethoven | a distinct plate with the provenance line, the sustained C♯ octave under the triplet figure |
+| 7 | Your turn | the workbook spread end card with the generated-media label |
+
+- **Captions:** the caption band clears when each piano example starts. This fixes the stand-in preview finding.
+- **Skill gates on the final build:**
+  - `lag check PASS` (max |late| 0.03 s) ([skill-lag-plan.txt](evidence-p02v/film/skill-lag-plan.txt));
+  - `hyperframes check` 0 errors ([hyperframes-check.txt](evidence-p02v/film/hyperframes-check.txt));
+  - `motion.py --calm` **PASS**, longest action gap 1.60 s ([motion-check.txt](evidence-p02v/film/motion-check.txt)). The first render failed with a 2.03 s end-hold gap; fixed with the look's single closing pulse at DUR − 0.5 s.
+- **Inspected:**
+  - a [1 fps contact sheet](evidence-p02v/film/contact-sheet-1fps.jpg) and [12 frames from the published MP4](evidence-p02v/film/frames/);
+  - each frame checked against the canonical events, for example 26.5 s E01 beat 2 C3, 57 s E02 RH C5 over LH C4, 121 s E05 bar 3 return E5 green with its tab ringed, and 168.2 s REF01 3rd triplet E4 over the C♯ octave.
+- **Web encode:**
+  - Settings are chosen so that a finished highlight leaves **no colour ghost**: crf 24, tune animation, aq-mode 3. crf 28 and stillimage encodes left faint blue on finished notes and were rejected after a pixel comparison.
+  - Score-region PSNR: 46.5 dB average, 41.0 dB minimum.
+
+**Published media** (`public/piano-rediscovery/pr-01-l01/`, via [film_publish.py](tools/film_publish.py)):
+
+| File | Facts | SHA-256 |
+|---|---|---|
+| `PR-01-L01-video.mp4` | 184.51 s (3:05), H.264 1920×1080 at 30 fps, AAC 160k, embedded English `mov_text`, +faststart, 19.7 MB, −21.5 LUFS, true peak −2.5 dBFS | `85b6876dc89db6c39c2b724fc0aff5761392f58ea01132dd9d0506422455cbe4` |
+| `PR-01-L01-video.en.vtt` | 27 cues: dialogue from the ElevenLabs alignment plus 6 bracketed piano descriptions | `882c62194148052a28bac92a1a8d633d548b0a29837d09f60c27c5484aff8d8b` |
+| `PR-01-L01-video-poster.png` | frame at 121 s (the E05 loop) | `a2aba3f65073e1b0616dfe1d84c708f6782fd31d0bc64fc60c98d32a38cd48a2` |
+| skill render (private master) | HyperFrames output before the web encode | `f0beab245e3aefda8e0e69ec8cf80c19e64fd27c087c4293a11e8956fed3eca0` |
+
+The rough proof film (`19424754…`) is preserved for evidence in the history at `0db6d9b`, and is no longer served.
+
+**Native integration (Learn page):**
+- The same player: no autoplay, `preload=none`, poster, MP4 download, WebVTT link and a 17-item transcript (11 speech, 6 music).
+- **Spoken words are open-captioned in the picture**, so the CC track (dialogue plus music descriptions) is offered but not on by default; the page says so.
+- The provenance note reads: "AI-generated voice (ElevenLabs) … piano examples are synthesized from the lesson's scores … no recorded performance and no filmed hands".
+- The textbook, workbook, scores and Practice page are unchanged.
+
+**Verification of this candidate** (local production build staged exactly as `deploy/release.sh` stages it):
+
+| Check | Result |
+|---|---|
+| `tsc` / ESLint / `next build` | clean / clean / OK (same 2 pre-existing Turbopack warnings) |
+| Unit (`piano-rediscovery`, `thirds-chain`, `cgts`) | **67/67**, including the new video hashes, streams, duration, speech/music non-overlap and every heard onset recomputed from the ABC |
+| Offline narration gate | **12/12** (now on a fixed fixture voice map) |
+| Piano browser suite | **360/360**. The film plays in Chromium, decodes at 1920×1080 with no media error, seeks mid-way, plays to the end and replays; 27/27 VTT cues load and the cue shown at its time matches the dialogue; no autoplay; captions track present; plus every earlier page, score, print, no-JS, anchor and privacy check |
+| Thirds-Chain | **625/625** |
+| CGTS | inventory **64/64** (failures `[]`), walkthrough PASS. The 256-run CGTS browser evidence at `0db6d9b` is reused: no CGTS file changed since. |
+
+**Privacy and proprietary boundary:**
+- No learner data.
+- No purchased files: template, scripts, fonts, GSAP and pack text stay in `~/amf-work/vendor-inbox/` (700, untracked). Only rendered output, AMF tools and hashes are committed. See [skill-execution-record.json](evidence-p02v/skill-execution-record.json).
+- The key stays in the AMF onboarding `.env` (600). It was never printed or committed.
+
+**Not done / still owner-side:**
+- No deployment. Deployment follows your independent verification, then the established process.
+- Pending human checks: listening to the narration, a physical keyboard check and a printed workbook proof.
 
 **Expected spend:** 3 audition clips of the spec's comparison sentence, about 210 credits (3 × 157 characters, pre-flight estimate; the response header is authoritative). The full lesson narration after a voice is chosen is 11 lines, 1,595 characters, about 700 credits.
 

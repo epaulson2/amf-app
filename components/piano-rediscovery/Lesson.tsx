@@ -183,17 +183,17 @@ export function VideoBlock({ id = 'video' }: { id?: string }) {
   return (
     <section className="pr-video" aria-labelledby={`${id}-h`} id={id}>
       <h2 id={`${id}-h`} className="cg-h cg-h2">Watch: Lesson 1 in {mmss(v.duration_s)}</h2>
-      <p>A short demonstration of the lesson&apos;s ideas with the same scores. The text and the practice pages are complete without it.</p>
-      <video className="pr-video__player" controls preload="none" poster={MEDIA.poster} width={1280} height={720} playsInline>
+      <p>The lesson&apos;s ideas in about three minutes, with the same scores: each note lights on the staff and the keyboard as it sounds. The text and the practice pages are complete without it.</p>
+      <video className="pr-video__player" controls preload="none" poster={MEDIA.poster} width={1920} height={1080} playsInline>
         <source src={MEDIA.mp4} type="video/mp4" />
-        <track kind="captions" src={MEDIA.vtt} srcLang="en" label="English" default />
+        <track kind="captions" src={MEDIA.vtt} srcLang="en" label="English (with music descriptions)" />
         Your browser cannot play this video. <a href={MEDIA.mp4}>Download the MP4</a>.
       </video>
       <p className="pr-video__meta">
         <a href={MEDIA.mp4} download>{`Download the video (MP4, ${mmss(v.duration_s)}, ${(v.bytes / 1e6).toFixed(1)} MB)`}</a>
         <span aria-hidden="true"> · </span><a href={MEDIA.vtt} download>Captions (WebVTT)</a>
       </p>
-      <p className="cg-note">The narration is a clearly synthesized computer voice used as a placeholder until a recorded human narration is approved. The piano examples are synthesized from the lesson&apos;s scores; there is no recorded performance and no filmed hands.</p>
+      <p className="cg-note">Every spoken word appears on screen as it is said; turn on captions (CC) to add descriptions of the piano examples. The narration is an AI-generated voice (ElevenLabs). The piano examples are synthesized from the lesson&apos;s scores: there is no recorded performance and no filmed hands.</p>
       <details className="pr-transcript">
         <summary>Read the video transcript</summary>
         <ol>

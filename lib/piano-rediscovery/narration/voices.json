@@ -1,22 +1,8 @@
 {
  "note": "AMF-only narration character map for the QCR Route A adapter (QCR_PROVIDER_VOICES format). Voice ids are configuration, not secrets. Candidates from AMF video-quality-upgrade.md @56edb81; not account-qualified until `narrate.py check` passes.",
  "characters": {
-  "amf_eldrin": {
-   "label": "Eldrin — Crisp British Baritone (Infinity; George replacement; library notice period 4015 days)",
-   "audition": true,
-   "providers": {
-    "elevenlabs": {
-     "voice_id": "6WwXjDDEMyNmFG95zycZ",
-     "model": "eleven_v4",
-     "settings": {
-      "stability": 0.55,
-      "similarity_boost": 0.75
-     }
-    }
-   }
-  },
   "amf_eldrin_mv2": {
-   "label": "Eldrin — Crisp British Baritone on eleven_multilingual_v2 (listed in the voice's high_quality_base_model_ids; eleven_v4 is not)",
+   "label": "Eldrin — Crisp British Baritone on eleven_multilingual_v2 (SELECTED sole narrator, owner decision slk-…1798343945.594659)",
    "audition": true,
    "providers": {
     "elevenlabs": {
@@ -27,14 +13,15 @@
       "similarity_boost": 0.75
      }
     }
-   }
+   },
+   "selected": true
   },
-  "amf_millie": {
-   "label": "Millie — Warm, Clear and British (female, middle-aged; library notice period 730 days)",
+  "amf_eldrin": {
+   "label": "Eldrin — Crisp British Baritone (Infinity; George replacement; library notice period 4015 days)",
    "audition": false,
    "providers": {
     "elevenlabs": {
-     "voice_id": "Nk0iUG137ZABNEQYgAMl",
+     "voice_id": "6WwXjDDEMyNmFG95zycZ",
      "model": "eleven_v4",
      "settings": {
       "stability": 0.55,
@@ -42,24 +29,21 @@
      }
     }
    },
-   "hold": "On hold (2026-12-26): this library voice carries a custom rate ($0.25 per 1,000 charged credits). It must not be added or synthesized without the owner's specific approval."
-  },
-  "amf_kate": {
-   "label": "Kate — Calm, instructional English woman (female, middle-aged; library notice period 730 days)",
-   "audition": false,
-   "providers": {
-    "elevenlabs": {
-     "voice_id": "LmBeiuCEOHOsilCkLod0",
-     "model": "eleven_v4",
-     "settings": {
-      "stability": 0.55,
-      "similarity_boost": 0.75
-     }
-    }
-   },
-   "hold": "Not added to My Voices; no further voices may be added without approval."
+   "note": "Auditioned on eleven_v4 (not the voice's high-quality model); not selected."
   }
  },
  "settings_note": "eleven_v4: style and use_speaker_boost are not supported (provider flags can_use_style/can_use_speaker_boost false; QCR CP3-EL1 2026-10-18 and CP-LAB-01 L7), so they are omitted. speed is unverified on v4 and omitted (provider default). narrate.py check re-reads /v1/models and refuses settings the model does not support.",
- "candidate_history": "Run 1 (2026-12-26): the spec's three library IDs returned voice_not_found from GET /v1/voices/{id} because they are not in the account's My Voices. The Encouraging British Instructor (y7jXK18JWYxOg3VGWWms) is not found in the shared library; the Encouraging Professor match is American (Dean). Replacements chosen read-only from the shared library: British, middle-aged, educational, notice period >= 730 days. The account's own British voices (George, Alice, Daniel, Lily) are default voices retiring 2026-12-31 and are not used."
+ "candidate_history": "Run 1 (2026-12-26): the spec's three library IDs returned voice_not_found from GET /v1/voices/{id} because they are not in the account's My Voices. The Encouraging British Instructor (y7jXK18JWYxOg3VGWWms) is not found in the shared library; the Encouraging Professor match is American (Dean). Replacements chosen read-only from the shared library: British, middle-aged, educational, notice period >= 730 days. The account's own British voices (George, Alice, Daniel, Lily) are default voices retiring 2026-12-31 and are not used.",
+ "selection": {
+  "narrator": "amf_eldrin_mv2",
+  "voice_id": "6WwXjDDEMyNmFG95zycZ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.75
+  },
+  "decided": "2026-12-26 by owner after audition (evidence-p02v/auditions)",
+  "continuity": "Library voice with a 4015-day notice period; if ever withdrawn, re-audition a durable British educator on the same sentence and re-narrate the whole lesson, never mix voices within a lesson.",
+  "not_used": "Millie (custom rate) and Kate skipped entirely by owner decision; never added or synthesized."
+ }
 }
