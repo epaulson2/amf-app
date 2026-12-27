@@ -12,7 +12,7 @@
 - File ID: `1O_ghg_LpE4KzicYF43kSEm_18sXgqf2V`
 - Size: 7,105,762 bytes
 - MD5: `649e0d46bc4d9d4030eb47440ac46047`
-- SHA-256: `d7ae42b0…f229f0b`... see [light-copy-identity.txt](film/light-copy-identity.txt)
+- SHA-256: `d7ae42b0b72fbc80bc54f4307aa198ca46b33f81cc1fceee264d3c99d1b0b261` ([light-copy-identity.txt](film/light-copy-identity.txt))
 
 The copy downloaded back from Drive is identical, decodes the full 237.4 s, and only the owner has access.
 
