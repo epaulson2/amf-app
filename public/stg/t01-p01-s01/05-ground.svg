@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 316" role="img" aria-labelledby="title desc">
+<title id="title">Two-bar flexible loop reference</title>
+<desc id="desc">Original guitar tablature and aligned duration grid. 4/4 at 60. Each count cell is an eighth. Filled label is attack, colored bar length is hold, blank is rest. Parts are separately playable.</desc>
+<rect width="100%" height="100%" fill="#faf9f6"/>
+<style>text{font-family:Arial,sans-serif;fill:#23303d}.small{font-size:12px}.count{font-size:13px;fill:#506075}.axis{stroke:#aeb8bf;stroke-width:1}.beat{stroke:#ced7dd;stroke-width:1}.sub{stroke:#dfe4e6;stroke-width:0.7;stroke-dasharray:2 4}.bar{stroke:#708399;stroke-width:1.8}.hold{opacity:.88}</style>
+<text x="24.00" y="30.00" font-size="21" font-weight="bold">Two-bar flexible loop reference</text>
+<text x="24.00" y="54.00" font-size="14">4/4 • ♩ = 60 • sounding pitch at each attack • guitar tab, not a staff</text>
+<text x="24.00" y="76.00" class="small">Each half-beat column = 0.5 s; colored length shows intended sustain; empty space = rest.</text>
+<text x="18.00" y="131.00" font-size="12" font-weight="bold">Anchor</text>
+<text x="111.00" y="146.00" class="small">e 1</text>
+<line x1="161.00" y1="142.00" x2="970.00" y2="142.00" class="axis"/>
+<text x="111.00" y="157.00" class="small">B 2</text>
+<line x1="161.00" y1="153.00" x2="970.00" y2="153.00" class="axis"/>
+<text x="111.00" y="168.00" class="small">G 3</text>
+<line x1="161.00" y1="164.00" x2="970.00" y2="164.00" class="axis"/>
+<text x="111.00" y="179.00" class="small">D 4</text>
+<line x1="161.00" y1="175.00" x2="970.00" y2="175.00" class="axis"/>
+<text x="111.00" y="190.00" class="small">A 5</text>
+<line x1="161.00" y1="186.00" x2="970.00" y2="186.00" class="axis"/>
+<text x="111.00" y="201.00" class="small">E 6</text>
+<line x1="161.00" y1="197.00" x2="970.00" y2="197.00" class="axis"/>
+<line x1="161.00" y1="138.00" x2="161.00" y2="227.00" class="bar"/>
+<text x="186.28" y="112.00" class="count" text-anchor="middle">1</text>
+<text x="186.28" y="94.00" class="small" text-anchor="middle" font-weight="bold">Bar 1</text>
+<line x1="211.56" y1="138.00" x2="211.56" y2="227.00" class="sub"/>
+<text x="236.84" y="112.00" class="count" text-anchor="middle">&amp;</text>
+<line x1="262.12" y1="138.00" x2="262.12" y2="227.00" class="beat"/>
+<text x="287.41" y="112.00" class="count" text-anchor="middle">2</text>
+<line x1="312.69" y1="138.00" x2="312.69" y2="227.00" class="sub"/>
+<text x="337.97" y="112.00" class="count" text-anchor="middle">&amp;</text>
+<line x1="363.25" y1="138.00" x2="363.25" y2="227.00" class="beat"/>
+<text x="388.53" y="112.00" class="count" text-anchor="middle">3</text>
+<line x1="413.81" y1="138.00" x2="413.81" y2="227.00" class="sub"/>
+<text x="439.09" y="112.00" class="count" text-anchor="middle">&amp;</text>
+<line x1="464.38" y1="138.00" x2="464.38" y2="227.00" class="beat"/>
+<text x="489.66" y="112.00" class="count" text-anchor="middle">4</text>
+<line x1="514.94" y1="138.00" x2="514.94" y2="227.00" class="sub"/>
+<text x="540.22" y="112.00" class="count" text-anchor="middle">&amp;</text>
+<line x1="565.50" y1="138.00" x2="565.50" y2="227.00" class="bar"/>
+<text x="590.78" y="112.00" class="count" text-anchor="middle">1</text>
+<text x="590.78" y="94.00" class="small" text-anchor="middle" font-weight="bold">Bar 2</text>
+<line x1="616.06" y1="138.00" x2="616.06" y2="227.00" class="sub"/>
+<text x="641.34" y="112.00" class="count" text-anchor="middle">&amp;</text>
+<line x1="666.62" y1="138.00" x2="666.62" y2="227.00" class="beat"/>
+<text x="691.91" y="112.00" class="count" text-anchor="middle">2</text>
+<line x1="717.19" y1="138.00" x2="717.19" y2="227.00" class="sub"/>
+<text x="742.47" y="112.00" class="count" text-anchor="middle">&amp;</text>
+<line x1="767.75" y1="138.00" x2="767.75" y2="227.00" class="beat"/>
+<text x="793.03" y="112.00" class="count" text-anchor="middle">3</text>
+<line x1="818.31" y1="138.00" x2="818.31" y2="227.00" class="sub"/>
+<text x="843.59" y="112.00" class="count" text-anchor="middle">&amp;</text>
+<line x1="868.88" y1="138.00" x2="868.88" y2="227.00" class="beat"/>
+<text x="894.16" y="112.00" class="count" text-anchor="middle">4</text>
+<line x1="919.44" y1="138.00" x2="919.44" y2="227.00" class="sub"/>
+<text x="944.72" y="112.00" class="count" text-anchor="middle">&amp;</text>
+<line x1="970.00" y1="138.00" x2="970.00" y2="227.00" class="bar"/>
+<rect x="162.00" y="193.00" width="149.69" height="8" rx="3" fill="#467aa8" class="hold"/>
+<rect x="162.00" y="190.00" width="17" height="14" rx="2" fill="white" stroke="#467aa8"/>
+<text x="170.50" y="201.00" font-size="10" font-weight="bold" text-anchor="middle">0</text>
+<rect x="364.25" y="182.00" width="99.12" height="8" rx="3" fill="#467aa8" class="hold"/>
+<rect x="364.25" y="179.00" width="17" height="14" rx="2" fill="white" stroke="#467aa8"/>
+<text x="372.75" y="190.00" font-size="10" font-weight="bold" text-anchor="middle">2</text>
+<rect x="566.50" y="193.00" width="200.25" height="8" rx="3" fill="#467aa8" class="hold"/>
+<rect x="566.50" y="190.00" width="17" height="14" rx="2" fill="white" stroke="#467aa8"/>
+<text x="575.00" y="201.00" font-size="10" font-weight="bold" text-anchor="middle">0</text>
+<rect x="768.75" y="193.00" width="48.56" height="8" rx="3" fill="#467aa8" class="hold"/>
+<rect x="768.75" y="190.00" width="17" height="14" rx="2" fill="white" stroke="#467aa8"/>
+<text x="777.25" y="201.00" font-size="10" font-weight="bold" text-anchor="middle">0</text>
+<text x="162.00" y="222.00" font-size="9">E2 · 1.5q</text>
+<text x="364.25" y="222.00" font-size="9">B2 · 1q</text>
+<text x="566.50" y="222.00" font-size="9">E2 · 2q</text>
+<text x="768.75" y="222.00" font-size="9">E2 · 0.5q</text>
+<line x1="18" y1="272" x2="982" y2="272" stroke="#dadeda"/>
+<text x="24.00" y="307.00" class="small">Original STG study • q = quarter-beat duration • tied continuation shown ↔ • guitar comfort and device behavior untested.</text>
+</svg>

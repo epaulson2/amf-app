@@ -82,6 +82,26 @@ function CgtsTile() {
   )
 }
 
+function StgTile() {
+  return (
+    <div className="rounded-2xl border bg-white p-6 sm:p-8 mb-12 shadow-sm" style={{ borderColor: '#d8c7ad' }}>
+      <p className="text-xs font-semibold uppercase tracking-widest mb-2" style={{ color: '#874620' }}>New track · STG</p>
+      <h2 className="text-2xl font-bold mb-2" style={{ color: '#192333', fontFamily: 'Georgia, serif' }}>Symphonic Trance Guitar</h2>
+      <p className="text-slate-600 text-sm mb-5">Original guitar-led music at 60 BPM: a recognizable idea, a stable reference, a second voice and a deliberate journey, for the electric guitar. Track 01, Phase 01, Sprint 01 is available now — fourteen paired Learning and Practice lessons with original studies, ending with the First Light miniature; later sprints are planned.</p>
+      <div className="flex flex-wrap gap-3">
+        <Link
+          href="/curriculum/symphonic-trance-guitar"
+          className="inline-flex items-center gap-2 px-5 py-3 rounded-lg font-semibold text-sm transition-all hover:opacity-90"
+          style={{ backgroundColor: '#192333', color: '#fff' }}
+        >
+          Explore the track →
+        </Link>
+        <Link href="/curriculum/symphonic-trance-guitar/track-01/phase-01/sprint-01" className="inline-flex items-center px-4 py-3 rounded-lg font-semibold text-sm border" style={{ borderColor: '#192333', color: '#192333' }}>Sprint 01</Link>
+      </div>
+    </div>
+  )
+}
+
 function ThirdsChainTile() {
   return (
     <div className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 mb-12 shadow-sm">
@@ -161,6 +181,7 @@ export default async function CurriculumPage() {
         <Semester1Hero />
         <AjourneTile />
         <CgtsTile />
+        <StgTile />
         <ThirdsChainTile />
         <PianoRediscoveryTile />
 

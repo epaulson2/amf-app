@@ -1,0 +1,2084 @@
+{
+  "schema": "STG original event score v1",
+  "tempoUnit": "quarter",
+  "durUnits": "quarter beats",
+  "positions": "bar and beat 1-based; .5 = &; sounding MIDI",
+  "scores": [
+    {
+      "id": "01-invitation",
+      "title": "Invitation — original two-bar phrase",
+      "bars": 2,
+      "tempo": 60,
+      "meter": "4/4",
+      "key": "E minor",
+      "tuning": [
+        40,
+        45,
+        50,
+        55,
+        59,
+        64
+      ],
+      "parts": [
+        {
+          "name": "Upper",
+          "events": [
+            {
+              "bar": 1,
+              "beat": 1,
+              "dur": 2,
+              "string": 1,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 64
+            },
+            {
+              "bar": 1,
+              "beat": 3,
+              "dur": 1,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 2,
+              "beat": 1,
+              "dur": 1,
+              "string": 3,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 55
+            },
+            {
+              "bar": 2,
+              "beat": 2,
+              "dur": 1,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 2,
+              "beat": 3,
+              "dur": 2,
+              "string": 1,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 64
+            }
+          ]
+        }
+      ],
+      "notes": "Every written duration is the intended hold then release, not measured acoustic sustain. Alter final E4 to one beat in separate trial."
+    },
+    {
+      "id": "02-count",
+      "title": "Pulse, division and silence",
+      "bars": 4,
+      "tempo": 60,
+      "meter": "4/4",
+      "key": "E minor",
+      "tuning": [
+        40,
+        45,
+        50,
+        55,
+        59,
+        64
+      ],
+      "parts": [
+        {
+          "name": "Rhythm on E2",
+          "events": [
+            {
+              "bar": 1,
+              "beat": 1,
+              "dur": 1,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 1,
+              "beat": 2,
+              "dur": 0.5,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 1,
+              "beat": 2.5,
+              "dur": 0.5,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 1,
+              "beat": 3,
+              "dur": 1.5,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 2,
+              "beat": 1,
+              "dur": 2,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 2,
+              "beat": 3,
+              "dur": 0.5,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 2,
+              "beat": 4,
+              "dur": 1,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 3,
+              "beat": 1,
+              "dur": 0.5,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 3,
+              "beat": 1.5,
+              "dur": 0.5,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 3,
+              "beat": 2,
+              "dur": 1,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 3,
+              "beat": 3,
+              "dur": 1,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 3,
+              "beat": 4,
+              "dur": 0.5,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 3,
+              "beat": 4.5,
+              "dur": 1,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 4,
+              "beat": 2,
+              "dur": 1,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 4,
+              "beat": 3,
+              "dur": 0.5,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            }
+          ]
+        }
+      ],
+      "notes": "A tie across bar 3–4 holds the beat 4& attack until beat 1& of bar 4 (no reattack at bar 4 beat 1). Bar 4 includes intended silence."
+    },
+    {
+      "id": "03-voice",
+      "title": "Pitch, string and note endings",
+      "bars": 4,
+      "tempo": 60,
+      "meter": "4/4",
+      "key": "E minor",
+      "tuning": [
+        40,
+        45,
+        50,
+        55,
+        59,
+        64
+      ],
+      "parts": [
+        {
+          "name": "Single voice",
+          "events": [
+            {
+              "bar": 1,
+              "beat": 1,
+              "dur": 2,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 1,
+              "beat": 3,
+              "dur": 1,
+              "string": 1,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 64
+            },
+            {
+              "bar": 2,
+              "beat": 1,
+              "dur": 1,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 2,
+              "beat": 3,
+              "dur": 1,
+              "string": 3,
+              "fret": 4,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 3,
+              "beat": 1,
+              "dur": 2,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 3,
+              "beat": 3,
+              "dur": 1,
+              "string": 3,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 55
+            },
+            {
+              "bar": 4,
+              "beat": 1,
+              "dur": 0.5,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 4,
+              "beat": 3,
+              "dur": 0.5,
+              "string": 3,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 55
+            }
+          ]
+        }
+      ],
+      "notes": "Bar 1 compares E2/E4; bar 2 exact B3 on open second string and third string fret 4; bars 3–4 same two pitches/onsets, different duration. Same pitch across strings may differ in tension/timbre. No taps required."
+    },
+    {
+      "id": "04-landmarks",
+      "title": "Em, C/E, C and return — isolated harmony laboratory",
+      "bars": 4,
+      "tempo": 60,
+      "meter": "4/4",
+      "key": "E minor",
+      "tuning": [
+        40,
+        45,
+        50,
+        55,
+        59,
+        64
+      ],
+      "parts": [
+        {
+          "name": "Chord tones",
+          "events": [
+            {
+              "bar": 1,
+              "beat": 1,
+              "dur": 2,
+              "string": 4,
+              "fret": 2,
+              "hand": "p/i/m or separately",
+              "vel": 76,
+              "midi": 52
+            },
+            {
+              "bar": 1,
+              "beat": 1,
+              "dur": 2,
+              "string": 3,
+              "fret": 0,
+              "hand": "p/i/m or separately",
+              "vel": 76,
+              "midi": 55
+            },
+            {
+              "bar": 1,
+              "beat": 1,
+              "dur": 2,
+              "string": 2,
+              "fret": 0,
+              "hand": "p/i/m or separately",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 2,
+              "beat": 1,
+              "dur": 2,
+              "string": 4,
+              "fret": 2,
+              "hand": "p/i/m or separately",
+              "vel": 76,
+              "midi": 52
+            },
+            {
+              "bar": 2,
+              "beat": 1,
+              "dur": 2,
+              "string": 3,
+              "fret": 0,
+              "hand": "p/i/m or separately",
+              "vel": 76,
+              "midi": 55
+            },
+            {
+              "bar": 2,
+              "beat": 1,
+              "dur": 2,
+              "string": 2,
+              "fret": 1,
+              "hand": "p/i/m or separately",
+              "vel": 76,
+              "midi": 60
+            },
+            {
+              "bar": 3,
+              "beat": 1,
+              "dur": 2,
+              "string": 5,
+              "fret": 3,
+              "hand": "p/i/m or separately",
+              "vel": 76,
+              "midi": 48
+            },
+            {
+              "bar": 3,
+              "beat": 1,
+              "dur": 2,
+              "string": 4,
+              "fret": 2,
+              "hand": "p/i/m or separately",
+              "vel": 76,
+              "midi": 52
+            },
+            {
+              "bar": 3,
+              "beat": 1,
+              "dur": 2,
+              "string": 3,
+              "fret": 0,
+              "hand": "p/i/m or separately",
+              "vel": 76,
+              "midi": 55
+            },
+            {
+              "bar": 4,
+              "beat": 1,
+              "dur": 2,
+              "string": 4,
+              "fret": 2,
+              "hand": "p/i/m or separately",
+              "vel": 76,
+              "midi": 52
+            },
+            {
+              "bar": 4,
+              "beat": 1,
+              "dur": 2,
+              "string": 3,
+              "fret": 0,
+              "hand": "p/i/m or separately",
+              "vel": 76,
+              "midi": 55
+            },
+            {
+              "bar": 4,
+              "beat": 1,
+              "dur": 2,
+              "string": 2,
+              "fret": 0,
+              "hand": "p/i/m or separately",
+              "vel": 76,
+              "midi": 59
+            }
+          ]
+        }
+      ],
+      "notes": "These are spaced isolated educational chords, not a loop bed. Bar 2 fixed E3/G3, B3 moves to C4; C/E bass remains E. Bar 3 C3 becomes bass. Hear separately or pluck individually; do not require grip."
+    },
+    {
+      "id": "05-ground",
+      "title": "Two-bar flexible loop reference",
+      "bars": 2,
+      "tempo": 60,
+      "meter": "4/4",
+      "key": "E minor",
+      "tuning": [
+        40,
+        45,
+        50,
+        55,
+        59,
+        64
+      ],
+      "parts": [
+        {
+          "name": "Anchor",
+          "events": [
+            {
+              "bar": 1,
+              "beat": 1,
+              "dur": 1.5,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 1,
+              "beat": 3,
+              "dur": 1,
+              "string": 5,
+              "fret": 2,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 47
+            },
+            {
+              "bar": 2,
+              "beat": 1,
+              "dur": 2,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 2,
+              "beat": 3,
+              "dur": 0.5,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            }
+          ]
+        }
+      ],
+      "notes": "Planned 8-second cycle at 60. Beat 4 both bars silent; playback-first disposition, no reliance on auto quantization or independent stems. Repeat manually if no verified device."
+    },
+    {
+      "id": "06-dialogue",
+      "title": "Anchor and answering voice",
+      "bars": 2,
+      "tempo": 60,
+      "meter": "4/4",
+      "key": "E minor",
+      "tuning": [
+        40,
+        45,
+        50,
+        55,
+        59,
+        64
+      ],
+      "parts": [
+        {
+          "name": "Anchor",
+          "events": [
+            {
+              "bar": 1,
+              "beat": 1,
+              "dur": 1.5,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 1,
+              "beat": 3,
+              "dur": 1,
+              "string": 5,
+              "fret": 2,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 47
+            },
+            {
+              "bar": 2,
+              "beat": 1,
+              "dur": 2,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 2,
+              "beat": 3,
+              "dur": 0.5,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            }
+          ]
+        },
+        {
+          "name": "Living answer",
+          "events": [
+            {
+              "bar": 1,
+              "beat": 2,
+              "dur": 1,
+              "string": 3,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 55
+            },
+            {
+              "bar": 1,
+              "beat": 4,
+              "dur": 0.5,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 2,
+              "beat": 2,
+              "dur": 1,
+              "string": 1,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 64
+            },
+            {
+              "bar": 2,
+              "beat": 4,
+              "dur": 0.5,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            }
+          ]
+        }
+      ],
+      "notes": "Listen to each part alone then together; optional composite reference plus live answer. No obligation to play both physically at once."
+    },
+    {
+      "id": "07-small-journey",
+      "title": "Week 1: invitation and breath",
+      "bars": 4,
+      "tempo": 60,
+      "meter": "4/4",
+      "key": "E minor",
+      "tuning": [
+        40,
+        45,
+        50,
+        55,
+        59,
+        64
+      ],
+      "parts": [
+        {
+          "name": "Anchor",
+          "events": [
+            {
+              "bar": 1,
+              "beat": 1,
+              "dur": 1.5,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 1,
+              "beat": 3,
+              "dur": 1,
+              "string": 5,
+              "fret": 2,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 47
+            },
+            {
+              "bar": 2,
+              "beat": 1,
+              "dur": 2,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 2,
+              "beat": 3,
+              "dur": 0.5,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 3,
+              "beat": 1,
+              "dur": 1.5,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 3,
+              "beat": 3,
+              "dur": 1,
+              "string": 5,
+              "fret": 2,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 47
+            },
+            {
+              "bar": 4,
+              "beat": 1,
+              "dur": 2,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 4,
+              "beat": 3,
+              "dur": 0.5,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            }
+          ]
+        },
+        {
+          "name": "Answer",
+          "events": [
+            {
+              "bar": 2,
+              "beat": 2,
+              "dur": 1,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 2,
+              "beat": 4,
+              "dur": 0.5,
+              "string": 3,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 55
+            },
+            {
+              "bar": 3,
+              "beat": 2,
+              "dur": 0.5,
+              "string": 1,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 64
+            },
+            {
+              "bar": 3,
+              "beat": 4,
+              "dur": 0.5,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 4,
+              "beat": 2,
+              "dur": 1,
+              "string": 3,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 55
+            },
+            {
+              "bar": 4,
+              "beat": 3.5,
+              "dur": 1,
+              "string": 1,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 64
+            }
+          ]
+        }
+      ],
+      "notes": "4-bar teaching model: invite → answer → altered answer → release. Anchor remains the same. Last answer releases before boundary; final count then stop if safe, or play separate take."
+    },
+    {
+      "id": "08-direction",
+      "title": "Two directions of Em and C",
+      "bars": 4,
+      "tempo": 60,
+      "meter": "4/4",
+      "key": "E minor",
+      "tuning": [
+        40,
+        45,
+        50,
+        55,
+        59,
+        64
+      ],
+      "parts": [
+        {
+          "name": "Harmony",
+          "events": [
+            {
+              "bar": 1,
+              "beat": 1,
+              "dur": 2,
+              "string": 4,
+              "fret": 2,
+              "hand": "p/i/m or separately",
+              "vel": 76,
+              "midi": 52
+            },
+            {
+              "bar": 1,
+              "beat": 1,
+              "dur": 2,
+              "string": 3,
+              "fret": 0,
+              "hand": "p/i/m or separately",
+              "vel": 76,
+              "midi": 55
+            },
+            {
+              "bar": 1,
+              "beat": 1,
+              "dur": 2,
+              "string": 2,
+              "fret": 0,
+              "hand": "p/i/m or separately",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 2,
+              "beat": 1,
+              "dur": 2,
+              "string": 5,
+              "fret": 3,
+              "hand": "p/i/m or separately",
+              "vel": 76,
+              "midi": 48
+            },
+            {
+              "bar": 2,
+              "beat": 1,
+              "dur": 2,
+              "string": 4,
+              "fret": 2,
+              "hand": "p/i/m or separately",
+              "vel": 76,
+              "midi": 52
+            },
+            {
+              "bar": 2,
+              "beat": 1,
+              "dur": 2,
+              "string": 3,
+              "fret": 0,
+              "hand": "p/i/m or separately",
+              "vel": 76,
+              "midi": 55
+            },
+            {
+              "bar": 3,
+              "beat": 1,
+              "dur": 2,
+              "string": 5,
+              "fret": 3,
+              "hand": "p/i/m or separately",
+              "vel": 76,
+              "midi": 48
+            },
+            {
+              "bar": 3,
+              "beat": 1,
+              "dur": 2,
+              "string": 4,
+              "fret": 2,
+              "hand": "p/i/m or separately",
+              "vel": 76,
+              "midi": 52
+            },
+            {
+              "bar": 3,
+              "beat": 1,
+              "dur": 2,
+              "string": 3,
+              "fret": 0,
+              "hand": "p/i/m or separately",
+              "vel": 76,
+              "midi": 55
+            },
+            {
+              "bar": 4,
+              "beat": 1,
+              "dur": 2,
+              "string": 4,
+              "fret": 2,
+              "hand": "p/i/m or separately",
+              "vel": 76,
+              "midi": 52
+            },
+            {
+              "bar": 4,
+              "beat": 1,
+              "dur": 2,
+              "string": 3,
+              "fret": 0,
+              "hand": "p/i/m or separately",
+              "vel": 76,
+              "midi": 55
+            },
+            {
+              "bar": 4,
+              "beat": 1,
+              "dur": 2,
+              "string": 2,
+              "fret": 0,
+              "hand": "p/i/m or separately",
+              "vel": 76,
+              "midi": 59
+            }
+          ]
+        }
+      ],
+      "notes": "Bars 1–2 Em→C; 3–4 C→Em. Matched duration/attack/level. Two isolated educational chord-pair hearings, not a protected progression. B3→C3 is a register change in this realization; fixed E3/G3 experiment in 04."
+    },
+    {
+      "id": "09-cells",
+      "title": "Two-beat A/B relatives and transfer",
+      "bars": 3,
+      "tempo": 60,
+      "meter": "4/4",
+      "key": "E minor",
+      "tuning": [
+        40,
+        45,
+        50,
+        55,
+        59,
+        64
+      ],
+      "parts": [
+        {
+          "name": "One-note cells",
+          "events": [
+            {
+              "bar": 1,
+              "beat": 1,
+              "dur": 1,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 1,
+              "beat": 2,
+              "dur": 1,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 1,
+              "beat": 3,
+              "dur": 1,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 1,
+              "beat": 4,
+              "dur": 0.5,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 1,
+              "beat": 4.5,
+              "dur": 0.5,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 2,
+              "beat": 1,
+              "dur": 0.5,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 2,
+              "beat": 1.5,
+              "dur": 0.5,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 2,
+              "beat": 2,
+              "dur": 1,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 2,
+              "beat": 3,
+              "dur": 0.5,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 2,
+              "beat": 3.5,
+              "dur": 0.5,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 2,
+              "beat": 4,
+              "dur": 0.5,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 2,
+              "beat": 4.5,
+              "dur": 0.5,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 3,
+              "beat": 1,
+              "dur": 1,
+              "string": 3,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 55
+            },
+            {
+              "bar": 3,
+              "beat": 2,
+              "dur": 0.5,
+              "string": 3,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 55
+            },
+            {
+              "bar": 3,
+              "beat": 2.5,
+              "dur": 0.5,
+              "string": 3,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 55
+            },
+            {
+              "bar": 3,
+              "beat": 3,
+              "dur": 0.5,
+              "string": 3,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 55
+            },
+            {
+              "bar": 3,
+              "beat": 3.5,
+              "dur": 0.5,
+              "string": 3,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 55
+            },
+            {
+              "bar": 3,
+              "beat": 4,
+              "dur": 1,
+              "string": 3,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 55
+            }
+          ]
+        }
+      ],
+      "notes": "Bars 1–2 AA AB BA BB; bar 3 AB BA in a changed pitch (G3), read before answer key."
+    },
+    {
+      "id": "10-groups",
+      "title": "R0 and R1 — group starts on a single pitch",
+      "bars": 4,
+      "tempo": 60,
+      "meter": "4/4",
+      "key": "E minor",
+      "tuning": [
+        40,
+        45,
+        50,
+        55,
+        59,
+        64
+      ],
+      "parts": [
+        {
+          "name": "Group starts",
+          "events": [
+            {
+              "bar": 1,
+              "beat": 1,
+              "dur": 0.5,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 1,
+              "beat": 2,
+              "dur": 0.5,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 1,
+              "beat": 4,
+              "dur": 0.5,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 2,
+              "beat": 1,
+              "dur": 0.5,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 2,
+              "beat": 2.5,
+              "dur": 0.5,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 2,
+              "beat": 4,
+              "dur": 0.5,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 3,
+              "beat": 1,
+              "dur": 1,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 3,
+              "beat": 2,
+              "dur": 2,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 3,
+              "beat": 4,
+              "dur": 1,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 4,
+              "beat": 1,
+              "dur": 1.5,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 4,
+              "beat": 2.5,
+              "dur": 1.5,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 4,
+              "beat": 4,
+              "dur": 1,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            }
+          ]
+        }
+      ],
+      "notes": "R0 and R1 are CGTS groupings, not copied CGTS score: one repeated B3 only. Bars 1–2 sparse, bars 3–4 held-to-next attack; same starts for each grouping, stop/silence distinction. Underlying pulse 4/4."
+    },
+    {
+      "id": "11-character",
+      "title": "Same pitches and onsets, two note-ending treatments",
+      "bars": 2,
+      "tempo": 60,
+      "meter": "4/4",
+      "key": "E minor",
+      "tuning": [
+        40,
+        45,
+        50,
+        55,
+        59,
+        64
+      ],
+      "parts": [
+        {
+          "name": "Upper",
+          "events": [
+            {
+              "bar": 1,
+              "beat": 1,
+              "dur": 1.5,
+              "string": 3,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 55
+            },
+            {
+              "bar": 1,
+              "beat": 3,
+              "dur": 1,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 1,
+              "beat": 4,
+              "dur": 0.5,
+              "string": 1,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 64
+            },
+            {
+              "bar": 2,
+              "beat": 1,
+              "dur": 0.5,
+              "string": 3,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 55
+            },
+            {
+              "bar": 2,
+              "beat": 3,
+              "dur": 0.5,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 2,
+              "beat": 4,
+              "dur": 0.5,
+              "string": 1,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 64
+            }
+          ]
+        }
+      ],
+      "notes": "Bars share pitches, onset positions and nominal attack velocity; durations differ. Audio idealized and not proof of emotional outcome."
+    },
+    {
+      "id": "12-keep",
+      "title": "Same ground, two living alternatives",
+      "bars": 4,
+      "tempo": 60,
+      "meter": "4/4",
+      "key": "E minor",
+      "tuning": [
+        40,
+        45,
+        50,
+        55,
+        59,
+        64
+      ],
+      "parts": [
+        {
+          "name": "Anchor",
+          "events": [
+            {
+              "bar": 1,
+              "beat": 1,
+              "dur": 1.5,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 1,
+              "beat": 3,
+              "dur": 1,
+              "string": 5,
+              "fret": 2,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 47
+            },
+            {
+              "bar": 2,
+              "beat": 1,
+              "dur": 2,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 2,
+              "beat": 3,
+              "dur": 0.5,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 3,
+              "beat": 1,
+              "dur": 1.5,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 3,
+              "beat": 3,
+              "dur": 1,
+              "string": 5,
+              "fret": 2,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 47
+            },
+            {
+              "bar": 4,
+              "beat": 1,
+              "dur": 2,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 4,
+              "beat": 3,
+              "dur": 0.5,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            }
+          ]
+        },
+        {
+          "name": "Live alternative A then B",
+          "events": [
+            {
+              "bar": 1,
+              "beat": 2,
+              "dur": 0.5,
+              "string": 3,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 55
+            },
+            {
+              "bar": 1,
+              "beat": 4,
+              "dur": 0.5,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 2,
+              "beat": 2,
+              "dur": 1,
+              "string": 3,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 55
+            },
+            {
+              "bar": 2,
+              "beat": 4,
+              "dur": 0.5,
+              "string": 1,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 64
+            },
+            {
+              "bar": 3,
+              "beat": 2,
+              "dur": 0.5,
+              "string": 1,
+              "fret": 2,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 66
+            },
+            {
+              "bar": 3,
+              "beat": 4,
+              "dur": 0.5,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 4,
+              "beat": 2,
+              "dur": 1,
+              "string": 1,
+              "fret": 2,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 66
+            },
+            {
+              "bar": 4,
+              "beat": 4,
+              "dur": 0.5,
+              "string": 1,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 64
+            }
+          ]
+        }
+      ],
+      "notes": "A uses G3 (minor-third color); B uses F♯4 (ninth/second color without third here). Alternatives played live on separate repeats, never stack accidentally. Some contact and melodic positions differ beyond pitch; treat as musical A/B not controlled causal emotion proof."
+    },
+    {
+      "id": "13-seed",
+      "title": "Seed, answer, fragment, return",
+      "bars": 4,
+      "tempo": 60,
+      "meter": "4/4",
+      "key": "E minor",
+      "tuning": [
+        40,
+        45,
+        50,
+        55,
+        59,
+        64
+      ],
+      "parts": [
+        {
+          "name": "Melodic resource",
+          "events": [
+            {
+              "bar": 1,
+              "beat": 1,
+              "dur": 1,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 1,
+              "beat": 2.5,
+              "dur": 0.5,
+              "string": 3,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 55
+            },
+            {
+              "bar": 1,
+              "beat": 4,
+              "dur": 0.5,
+              "string": 1,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 64
+            },
+            {
+              "bar": 2,
+              "beat": 1,
+              "dur": 1,
+              "string": 3,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 55
+            },
+            {
+              "bar": 2,
+              "beat": 2.5,
+              "dur": 0.5,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 2,
+              "beat": 4,
+              "dur": 0.5,
+              "string": 1,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 64
+            },
+            {
+              "bar": 3,
+              "beat": 1,
+              "dur": 1,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 3,
+              "beat": 2.5,
+              "dur": 0.5,
+              "string": 3,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 55
+            },
+            {
+              "bar": 4,
+              "beat": 1,
+              "dur": 1,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 4,
+              "beat": 2.5,
+              "dur": 0.5,
+              "string": 3,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 55
+            },
+            {
+              "bar": 4,
+              "beat": 4,
+              "dur": 0.5,
+              "string": 1,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 64
+            }
+          ]
+        }
+      ],
+      "notes": "One original seed, related answer with two pitches swapped, fragment that withholds final event, recognizable return. Deliberate quiet after each short ending."
+    },
+    {
+      "id": "14-first-light",
+      "title": "First Light — eight-bar illustrative original model",
+      "bars": 8,
+      "tempo": 60,
+      "meter": "4/4",
+      "key": "E minor",
+      "tuning": [
+        40,
+        45,
+        50,
+        55,
+        59,
+        64
+      ],
+      "parts": [
+        {
+          "name": "Recorded reference or manually repeated",
+          "events": [
+            {
+              "bar": 1,
+              "beat": 1,
+              "dur": 1.5,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 1,
+              "beat": 3,
+              "dur": 1,
+              "string": 5,
+              "fret": 2,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 47
+            },
+            {
+              "bar": 2,
+              "beat": 1,
+              "dur": 2,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 2,
+              "beat": 3,
+              "dur": 0.5,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 3,
+              "beat": 1,
+              "dur": 1.5,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 3,
+              "beat": 3,
+              "dur": 1,
+              "string": 5,
+              "fret": 2,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 47
+            },
+            {
+              "bar": 4,
+              "beat": 1,
+              "dur": 2,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 4,
+              "beat": 3,
+              "dur": 0.5,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 5,
+              "beat": 1,
+              "dur": 1.5,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 5,
+              "beat": 3,
+              "dur": 1,
+              "string": 5,
+              "fret": 2,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 47
+            },
+            {
+              "bar": 6,
+              "beat": 1,
+              "dur": 2,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 6,
+              "beat": 3,
+              "dur": 0.5,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 7,
+              "beat": 1,
+              "dur": 1.5,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 7,
+              "beat": 3,
+              "dur": 1,
+              "string": 5,
+              "fret": 2,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 47
+            },
+            {
+              "bar": 8,
+              "beat": 1,
+              "dur": 2,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            },
+            {
+              "bar": 8,
+              "beat": 3,
+              "dur": 0.5,
+              "string": 6,
+              "fret": 0,
+              "hand": "p or pick",
+              "vel": 76,
+              "midi": 40
+            }
+          ]
+        },
+        {
+          "name": "Living upper voice",
+          "events": [
+            {
+              "bar": 3,
+              "beat": 1,
+              "dur": 1,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 3,
+              "beat": 2.5,
+              "dur": 0.5,
+              "string": 3,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 55
+            },
+            {
+              "bar": 3,
+              "beat": 4,
+              "dur": 0.5,
+              "string": 1,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 64
+            },
+            {
+              "bar": 4,
+              "beat": 1,
+              "dur": 1,
+              "string": 3,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 55
+            },
+            {
+              "bar": 4,
+              "beat": 2.5,
+              "dur": 0.5,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 4,
+              "beat": 4,
+              "dur": 0.5,
+              "string": 1,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 64
+            },
+            {
+              "bar": 5,
+              "beat": 2,
+              "dur": 0.5,
+              "string": 2,
+              "fret": 1,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 60
+            },
+            {
+              "bar": 5,
+              "beat": 4,
+              "dur": 0.5,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 6,
+              "beat": 2,
+              "dur": 1,
+              "string": 1,
+              "fret": 2,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 66
+            },
+            {
+              "bar": 6,
+              "beat": 4,
+              "dur": 0.5,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 7,
+              "beat": 1,
+              "dur": 1,
+              "string": 2,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 59
+            },
+            {
+              "bar": 7,
+              "beat": 2.5,
+              "dur": 0.5,
+              "string": 3,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 55
+            },
+            {
+              "bar": 7,
+              "beat": 4,
+              "dur": 0.5,
+              "string": 1,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 64
+            },
+            {
+              "bar": 8,
+              "beat": 2,
+              "dur": 1,
+              "string": 3,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 55
+            },
+            {
+              "bar": 8,
+              "beat": 3.5,
+              "dur": 1,
+              "string": 1,
+              "fret": 0,
+              "hand": "i/m or pick",
+              "vel": 76,
+              "midi": 64
+            }
+          ]
+        }
+      ],
+      "notes": "At 60: 4 two-bar cycles (32 s). Bars 1–2 invite/establish; 3–4 introduce seed and answer; 5–6 transform via C4 then F♯4 and changed activity; 7–8 return and release. C4 and B2 never overlap by written duration; C4 heard over E2 (not necessarily C chord). No selective undo/track mute; stop on verified boundary or produce as separate manual/recorded take. Original model for user's own composition, not required final score."
+    }
+  ]
+}

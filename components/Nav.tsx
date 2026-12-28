@@ -10,6 +10,7 @@ const OFF_CLS = 'text-[#4a2f4d] hover:text-[#6d326e] hover:bg-[#6d326e]/[0.07]'
 const FOCUS = 'focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-[#e5a764]'
 const AJOURNE = '/curriculum/soundscape-path'
 const CGTS = '/curriculum/classical-guitar-trance'
+const STG = '/curriculum/symphonic-trance-guitar'
 type NavLink = { href: string; label: string; match?: (p: string) => boolean }
 
 const PRIMARY: NavLink[] = [
@@ -19,7 +20,7 @@ const PRIMARY: NavLink[] = [
   { href: '/audio',            label: 'Audio Lab' },
   { href: '/arranger',         label: 'Arranger' },
   { href: '/curriculum/soundscape-path', label: 'Ajourné', match: p => p.startsWith(AJOURNE) },
-  { href: '/curriculum',       label: 'Curriculum', match: p => p.startsWith('/curriculum') && !p.startsWith(AJOURNE) && !p.startsWith(CGTS) },
+  { href: '/curriculum',       label: 'Curriculum', match: p => p.startsWith('/curriculum') && !p.startsWith(AJOURNE) && !p.startsWith(CGTS) && !p.startsWith(STG) },
 ]
 
 const MORE: NavLink[] = [
@@ -30,6 +31,7 @@ const MORE: NavLink[] = [
   { href: '/pedagogy',    label: 'Pedagogy' },
   { href: '/technology',  label: 'Technology' },
   { href: CGTS,           label: 'Guitar Trance (CGTS)' },
+  { href: STG,            label: 'Symphonic Trance Guitar (STG)' },
 ]
 
 export default function Nav() {
@@ -98,7 +100,7 @@ export default function Nav() {
                 <>
                   <div className="fixed inset-0 z-10" onClick={() => setMoreOpen(false)} />
                   <div
-                    className="absolute right-0 top-full mt-1 w-44 rounded-xl border shadow-xl z-20 overflow-hidden py-1"
+                    className="absolute right-0 top-full mt-1 w-64 rounded-xl border shadow-xl z-20 overflow-hidden py-1"
                     style={{ background: '#fffaf3', borderColor: '#e6dccb', boxShadow: '0 10px 28px rgba(62,34,65,0.16)' }}
                   >
                     {MORE.map(link => (

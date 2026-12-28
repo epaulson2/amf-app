@@ -1,0 +1,520 @@
+{
+ "repository": "epaulson2/AMF",
+ "commit": "19a95c1463e42e635dd6427292e825aa647f637f",
+ "path": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01",
+ "note": "Byte-identical snapshots of the owner-authorized STG Track 01 Sprint 01 source (28 lesson pages, sprint overview, both indexes, scorebook, authorship record, track master) and its 60 original assets. The build fails if any vendored page differs from its recorded hash.",
+ "pages": [
+  {
+   "file": "authoring-and-verification.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/authoring-and-verification.md",
+   "sha256": "564af620250bd19f88e8dc17ee69ca64d293fbd6216563a0224bc83a06d650f2"
+  },
+  {
+   "file": "learning-index.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/learning-index.md",
+   "sha256": "ed12b9d909eba87477daf5dcb351ad1c200a7e1b34c461a7f7c0c4a2b5df2849"
+  },
+  {
+   "file": "lesson-01-learning.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/lesson-01-learning.md",
+   "sha256": "434a1007b8514438e4f232e4471144e79d2d44ad84a8774c0e8ddcf45b45f09f"
+  },
+  {
+   "file": "lesson-01-practice.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/lesson-01-practice.md",
+   "sha256": "befc351445c15ae951b094a0880fc945984be7af72f399f894044c1c2c034b46"
+  },
+  {
+   "file": "lesson-02-learning.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/lesson-02-learning.md",
+   "sha256": "331cd8ae1c3c269ca898c2543fdfa2edf955877c993aa4b1340aaacd2a54684a"
+  },
+  {
+   "file": "lesson-02-practice.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/lesson-02-practice.md",
+   "sha256": "7bb60b490d50222d73cdcf38b8ce40a90413c5309c84a514075d61071636bc46"
+  },
+  {
+   "file": "lesson-03-learning.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/lesson-03-learning.md",
+   "sha256": "bddd5f7da2ef8df592e2d12b60a79528a92268032bb9b34ae67a1f97bb9a2f19"
+  },
+  {
+   "file": "lesson-03-practice.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/lesson-03-practice.md",
+   "sha256": "158e61667b7d99f19ff443331ec99cd50ffd1940376c0f285895bcc06b15cd27"
+  },
+  {
+   "file": "lesson-04-learning.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/lesson-04-learning.md",
+   "sha256": "82a3d3cf87bfc5ad61a2f86ef2895931ad07ea813fd3f6d2900df0993fd85abd"
+  },
+  {
+   "file": "lesson-04-practice.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/lesson-04-practice.md",
+   "sha256": "98527a2354ef3d5302031efd1415a0455ac1a086fb26d561047e050ad6bfa544"
+  },
+  {
+   "file": "lesson-05-learning.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/lesson-05-learning.md",
+   "sha256": "a52ffb0ff51d4a98ab6114a1c4752bed80115cc01c8d130856458fac266076bc"
+  },
+  {
+   "file": "lesson-05-practice.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/lesson-05-practice.md",
+   "sha256": "a37b1983a317aecfb013d99a636aef6b2cff7fd87a0d656d845ea08da0589e11"
+  },
+  {
+   "file": "lesson-06-learning.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/lesson-06-learning.md",
+   "sha256": "6767f07c13dd57db400153aa49f67858cd75730a181a8ad0885ffa36a84a68aa"
+  },
+  {
+   "file": "lesson-06-practice.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/lesson-06-practice.md",
+   "sha256": "2742bd5ccf5ae404b09ef4306251d98944611f2254d061fc89fc291393ea8add"
+  },
+  {
+   "file": "lesson-07-learning.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/lesson-07-learning.md",
+   "sha256": "35d9060f0570036747eb8d262b5e4e433ba5fdd8edecf9910cb11bcb41108977"
+  },
+  {
+   "file": "lesson-07-practice.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/lesson-07-practice.md",
+   "sha256": "959e229227bb4a26e7f8bce8c8aabccdb0117e7ba698f26f8f16d79754b04cec"
+  },
+  {
+   "file": "lesson-08-learning.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/lesson-08-learning.md",
+   "sha256": "0e4065143cc63cf7fefc10f05b55926aa266b2ed7479a4032a10a28149b1588a"
+  },
+  {
+   "file": "lesson-08-practice.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/lesson-08-practice.md",
+   "sha256": "59e6132da2cd7df39c4e2dc45a50951e54a19cbcfea0cca9c0eaac6aad3b4ca3"
+  },
+  {
+   "file": "lesson-09-learning.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/lesson-09-learning.md",
+   "sha256": "77a8f4091652d1a2e8f0d760557e8a72892ac5ca470fb0e85ca2979ac357bbf4"
+  },
+  {
+   "file": "lesson-09-practice.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/lesson-09-practice.md",
+   "sha256": "500499a7e56754bf13d850f44969156f1bfa50578823620b9b6ce34286c80157"
+  },
+  {
+   "file": "lesson-10-learning.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/lesson-10-learning.md",
+   "sha256": "a873fa3f5cf4c63eb0c98cb945461d3b1c35882a0c684ce3d566986abf9287ac"
+  },
+  {
+   "file": "lesson-10-practice.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/lesson-10-practice.md",
+   "sha256": "5122887097e558d7109e0f6c58cb062f8d4007e56298e8f6d2aab4f2110647f0"
+  },
+  {
+   "file": "lesson-11-learning.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/lesson-11-learning.md",
+   "sha256": "4c7b71698a7b4b717fd165ea3f76634fc054d32eadb117b299bb97763be11ed9"
+  },
+  {
+   "file": "lesson-11-practice.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/lesson-11-practice.md",
+   "sha256": "16d3c27836d40a40fecb3967efa3260c44261b901c147e2c65fa8d1974e357ea"
+  },
+  {
+   "file": "lesson-12-learning.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/lesson-12-learning.md",
+   "sha256": "d87c509eafae348908ba4a9149c82179dcb68e328fb14473ec8e30557c1a30c0"
+  },
+  {
+   "file": "lesson-12-practice.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/lesson-12-practice.md",
+   "sha256": "81acd0d76cd47a71dec05937aaf852a75930050aba2b66f2cc7f52711b77cd57"
+  },
+  {
+   "file": "lesson-13-learning.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/lesson-13-learning.md",
+   "sha256": "ea6198a22499514f2252ccd78bb38c47b7dceaa2cbae6d3da0e905fea306ac67"
+  },
+  {
+   "file": "lesson-13-practice.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/lesson-13-practice.md",
+   "sha256": "980cf1d9a53886f9ef4fc48859ef3b5dfa15dbe83fe06e3b480c16cb561badb5"
+  },
+  {
+   "file": "lesson-14-learning.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/lesson-14-learning.md",
+   "sha256": "1dfe77368ca27a47a83b43a3082aed38fefa7240b5136b7afdd050b59452e785"
+  },
+  {
+   "file": "lesson-14-practice.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/lesson-14-practice.md",
+   "sha256": "6872499891c6318c5984be7eb94a83a328fb4aae99d5f998c185fdc517fa9a5a"
+  },
+  {
+   "file": "master-curriculum.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/master-curriculum.md",
+   "sha256": "9a5d73234269e6004359a61d174c5fa9f2b24e1a711733f67200c72b90e5ca2e"
+  },
+  {
+   "file": "overview.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/overview.md",
+   "sha256": "4df7cf7a3ad8628b1b9edf9c81ee9277d6ce0985f5580d984ffda278421eb3ea"
+  },
+  {
+   "file": "practice-index.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/practice-index.md",
+   "sha256": "726eb5b0e6dc6b5c1fc4c0f26c3d90bc5f27c515d444a8fc3f5af37a6099333b"
+  },
+  {
+   "file": "scorebook.md",
+   "source": "04-curriculum/symphonic-trance-guitar/curriculum/t01/phase-01/sprint-01/scorebook.md",
+   "sha256": "776f1a7978d4a040a93fb3270e877f5fe312438b485eb8b2404f16636ed28160"
+  }
+ ],
+ "assets": [
+  {
+   "file": "01-invitation.mp3",
+   "bytes": 66289,
+   "sha256": "cd0a6cd972b1aaaa0510b0ff4cdd85ab7284a3a05f1cca02e5fe1794ad6a0acc"
+  },
+  {
+   "file": "01-invitation.musicxml",
+   "bytes": 3190,
+   "sha256": "7a39491da6c06d891760cd3254800ee8fa0a518f9fe7b5eaa3e131834d7e268f"
+  },
+  {
+   "file": "01-invitation.svg",
+   "bytes": 6345,
+   "sha256": "43501cc239d2d1ec920eb3828082e77bac91bdf940121aee33e7c1183be439e4",
+   "width": 1000,
+   "height": 316
+  },
+  {
+   "file": "02-count.mp3",
+   "bytes": 130237,
+   "sha256": "aaf499750e15b2269f44dda00329e9ae73745f1aed482c01ab742b4204093708"
+  },
+  {
+   "file": "02-count.musicxml",
+   "bytes": 7569,
+   "sha256": "f87c8a2e82cca1dd48e554d979486bd46389eae0268ed68d422f9e938733f630"
+  },
+  {
+   "file": "02-count.svg",
+   "bytes": 13055,
+   "sha256": "9998228557659b3b260ce2e31af903fa2a1e539480ed9c3843ea27f07f6b3c00",
+   "width": 1000,
+   "height": 497
+  },
+  {
+   "file": "03-voice.mp3",
+   "bytes": 130237,
+   "sha256": "961f220675901211c4699279cef9fa6048c88d0f968b3fbe18496882ab39e64b"
+  },
+  {
+   "file": "03-voice.musicxml",
+   "bytes": 4973,
+   "sha256": "b0368d08f9033c0c17f87eb68e60820f5ddcf157f676a856fd182ceaa17ece89"
+  },
+  {
+   "file": "03-voice.svg",
+   "bytes": 10739,
+   "sha256": "a9798891c68eeeba1d499b1fc15fc1461cb1fc966754089591091e35c61e2c2f",
+   "width": 1000,
+   "height": 497
+  },
+  {
+   "file": "04-landmarks.mp3",
+   "bytes": 130237,
+   "sha256": "08f316a78c1bb4e0c1cc27b61d04c80879eb4c40a7faa3ed7b1c21d8077705c8"
+  },
+  {
+   "file": "04-landmarks.musicxml",
+   "bytes": 6181,
+   "sha256": "ea12086cf8a8d1d33c1fbbe3b6ff9464c7178115b6fe13eeff29f44dd8be0a1a"
+  },
+  {
+   "file": "04-landmarks.svg",
+   "bytes": 11669,
+   "sha256": "387ece851e1c2e9d78d559dc329bc9d2e579f1ece5ebd9872bb99a391ee79c35",
+   "width": 1000,
+   "height": 497
+  },
+  {
+   "file": "05-ground.mp3",
+   "bytes": 66289,
+   "sha256": "024dfcebc328a46f64f3c8dbe7046bf9a41a6308ffcca01ec91016658c0e448d"
+  },
+  {
+   "file": "05-ground.musicxml",
+   "bytes": 3132,
+   "sha256": "a766192fbf6a5a93195d27c43e95c500ebb2b952242023d74ea6b7dfdf4cae7d"
+  },
+  {
+   "file": "05-ground.svg",
+   "bytes": 6006,
+   "sha256": "ed0b2d97d96f8e32b2d8061251b2bef510aaa9c8ab3ee5111b183a1358129aee",
+   "width": 1000,
+   "height": 316
+  },
+  {
+   "file": "06-dialogue-part-1.mp3",
+   "bytes": 66289,
+   "sha256": "024dfcebc328a46f64f3c8dbe7046bf9a41a6308ffcca01ec91016658c0e448d"
+  },
+  {
+   "file": "06-dialogue-part-2.mp3",
+   "bytes": 66289,
+   "sha256": "d1241b707ee3b89bcd7affb3d3b4c3ed3b9442d6dd9d0013ae4858a2393ff11b"
+  },
+  {
+   "file": "06-dialogue.mp3",
+   "bytes": 66289,
+   "sha256": "50ddd8d6271d2b5c7fd916ed168f9b719f413c946e64f175f7f4d4eeb74ca152"
+  },
+  {
+   "file": "06-dialogue.musicxml",
+   "bytes": 6309,
+   "sha256": "7b548cbfd65c143045ce4692f4dc378f72a9e92a3606565c6ed9bc2a3b07f1aa"
+  },
+  {
+   "file": "06-dialogue.svg",
+   "bytes": 9296,
+   "sha256": "d692fb8717c9c8e4f9dc08cbd0b8a711cbc391edee71c160d92f5ca28dca3b8b",
+   "width": 1000,
+   "height": 433
+  },
+  {
+   "file": "07-small-journey-part-1.mp3",
+   "bytes": 130237,
+   "sha256": "031cb11ec78dddd9e5df3efdfea7de9859bff2cafb76a51eff3d667afa87dd6f"
+  },
+  {
+   "file": "07-small-journey-part-2.mp3",
+   "bytes": 130237,
+   "sha256": "9f11bc92083c222ddbb52f8776f1a64539bd9968a3bf48f5baf9c84a2fe008f0"
+  },
+  {
+   "file": "07-small-journey.mp3",
+   "bytes": 130237,
+   "sha256": "50a3958b1ac2382c4d23f9b9565527e76707bc79505cfb5e95d458a6a854394c"
+  },
+  {
+   "file": "07-small-journey.musicxml",
+   "bytes": 9464,
+   "sha256": "3648a5e9345f5f71fa1d50b887c558cfea7875038cecdbcd0b787925b311dfb4"
+  },
+  {
+   "file": "07-small-journey.svg",
+   "bytes": 16655,
+   "sha256": "24c2e778657327727b79bec2578b87cb24e70fb25e41b6ac6dcd1bd7e7233142",
+   "width": 1000,
+   "height": 731
+  },
+  {
+   "file": "08-direction.mp3",
+   "bytes": 130237,
+   "sha256": "cad41eb71508a5ebef048921da225d77f002f531b303739057756a81f287eb87"
+  },
+  {
+   "file": "08-direction.musicxml",
+   "bytes": 6150,
+   "sha256": "ccfd95b4fdcebc3e7e1f5126677cb2b5fdf6fba4e1c7c250879620ad7bbf4261"
+  },
+  {
+   "file": "08-direction.svg",
+   "bytes": 11607,
+   "sha256": "fa3753221b397a2677d32ee85e3e5b39ab3602de6cb4b73ad031959800f9c78e",
+   "width": 1000,
+   "height": 497
+  },
+  {
+   "file": "09-cells.mp3",
+   "bytes": 98263,
+   "sha256": "bedf0b59d7dfb1cf99a8346894c903f9137bb615347d3fd19b0f1c6bb52342ab"
+  },
+  {
+   "file": "09-cells.musicxml",
+   "bytes": 7560,
+   "sha256": "e80798419fb11bb35a1560af6bb44b33f0cd0c724d792e1cf805d8e99767408f"
+  },
+  {
+   "file": "09-cells.svg",
+   "bytes": 12837,
+   "sha256": "110f3dff4a1126deff00488b3669dcb11f8d8f81c24839ddd6d8b42b4baf9484",
+   "width": 1000,
+   "height": 497
+  },
+  {
+   "file": "10-groups.mp3",
+   "bytes": 130237,
+   "sha256": "c198811971a1fbfd2429de2be6ea82a0131698a72c336a7b63723914ff04e482"
+  },
+  {
+   "file": "10-groups.musicxml",
+   "bytes": 6371,
+   "sha256": "0a2eec3e2dfae990840058c34ba0070e07c6fc8516f0ac5fdf1424aa0e68b1a1"
+  },
+  {
+   "file": "10-groups.svg",
+   "bytes": 12100,
+   "sha256": "c439b5e350f1625b7c304f7d760744733142e61b501826c499e0285a64580d7f",
+   "width": 1000,
+   "height": 497
+  },
+  {
+   "file": "11-character.mp3",
+   "bytes": 66289,
+   "sha256": "9ffe1f79b2759ba031c766ddec4c2402b591a068bb59872bce195d26e0544427"
+  },
+  {
+   "file": "11-character.musicxml",
+   "bytes": 4092,
+   "sha256": "7a341b5186636a1f998cb93289691cf2c8c7a4759e31507ab5ff0b65392b7b86"
+  },
+  {
+   "file": "11-character.svg",
+   "bytes": 6710,
+   "sha256": "6877c2c986888182f0075cc37eadf0b7fea86abece39f4cd10ddb042e221b3b1",
+   "width": 1000,
+   "height": 316
+  },
+  {
+   "file": "12-keep-part-1.mp3",
+   "bytes": 130237,
+   "sha256": "031cb11ec78dddd9e5df3efdfea7de9859bff2cafb76a51eff3d667afa87dd6f"
+  },
+  {
+   "file": "12-keep-part-2.mp3",
+   "bytes": 130237,
+   "sha256": "9cca2a0e2df598d74d704d08e65a81465d4ced086e609f5c77b887be469560aa"
+  },
+  {
+   "file": "12-keep.mp3",
+   "bytes": 130237,
+   "sha256": "96e56433492265a9aa4f5422d903491b5895c1c0672899c002953b0fd99630b8"
+  },
+  {
+   "file": "12-keep.musicxml",
+   "bytes": 10503,
+   "sha256": "142ba590080d8699eac434868de6f889327f29bfca3dfe313428c91ad9a8d374"
+  },
+  {
+   "file": "12-keep.svg",
+   "bytes": 17355,
+   "sha256": "cc9b40194ce52242255059f1c88b29c36d7bdf19d4a7bf3aba41b244e548c493",
+   "width": 1000,
+   "height": 731
+  },
+  {
+   "file": "13-seed.mp3",
+   "bytes": 130237,
+   "sha256": "6bce65a94b2becb2e0bb6947af222792d22a56d8fa36f23ede6d4918ed2bb2a0"
+  },
+  {
+   "file": "13-seed.musicxml",
+   "bytes": 6610,
+   "sha256": "635ec904adb848394b67030759ad0d8ce383ae91e35f195282c3110ebc507b71"
+  },
+  {
+   "file": "13-seed.svg",
+   "bytes": 11745,
+   "sha256": "3a4cd6dd9f1ef56c1bb90a93e1f202a74eb120ac3c370305e24fd20ded1d0052",
+   "width": 1000,
+   "height": 497
+  },
+  {
+   "file": "14-first-light-part-1.mp3",
+   "bytes": 258132,
+   "sha256": "2164d201e667ec81be08f2765486bb1cc32cef9cf61627fb908923384d031a4d"
+  },
+  {
+   "file": "14-first-light-part-2.mp3",
+   "bytes": 258132,
+   "sha256": "cca1177d858e64057c45acd9285d03d71e662125c2ef4564216b46613c448b19"
+  },
+  {
+   "file": "14-first-light.mp3",
+   "bytes": 258132,
+   "sha256": "13a4a8007036b6e0343843b1fa485af16f5cbb2cdf476540931aa5922a42f563"
+  },
+  {
+   "file": "14-first-light.musicxml",
+   "bytes": 17815,
+   "sha256": "8849f219c871f0ddda7d471bc7d8525ff3c6ba3e7a4f2349b69981b69f147169"
+  },
+  {
+   "file": "14-first-light.svg",
+   "bytes": 33330,
+   "sha256": "79affb553e9327f8b05371c92c9954f6528d76b5f2e94caa69bdc5727020bd95",
+   "width": 1000,
+   "height": 1327
+  },
+  {
+   "file": "audio-manifest.json",
+   "bytes": 4072,
+   "sha256": "dc7d2d0108b0367ed6a0b3a0827472a11789b656734ae5ef8e8f11ac4f6b4f28"
+  },
+  {
+   "file": "concept-commitment.svg",
+   "bytes": 2234,
+   "sha256": "1187c217a2b6974a25300ffb11e593bc95e35bea082b22672969bedcdc00467e",
+   "width": 900,
+   "height": 342
+  },
+  {
+   "file": "concept-first-light-form.svg",
+   "bytes": 2894,
+   "sha256": "82f4d97f77274adbb7ddc2229b64e2590aaeffaa79000984b27e4d0340f67c9e",
+   "width": 900,
+   "height": 296
+  },
+  {
+   "file": "concept-group-starts.svg",
+   "bytes": 3054,
+   "sha256": "561e2ba7745572f20411a91bf6a4dd3274a978ab29d403d20896a4ab6850bd26",
+   "width": 900,
+   "height": 322
+  },
+  {
+   "file": "concept-lap-map.svg",
+   "bytes": 3235,
+   "sha256": "665a927c66e1f4af8623d0cec9ddc5a1fb179243489f4d7a0550555a8d009d56",
+   "width": 900,
+   "height": 260
+  },
+  {
+   "file": "concept-note-values.svg",
+   "bytes": 3735,
+   "sha256": "06cb34215be7eaae1e653a4b3af4a92ac138225be865fac8710fda90ee93fba8",
+   "width": 900,
+   "height": 370
+  },
+  {
+   "file": "concept-root-bass.svg",
+   "bytes": 3030,
+   "sha256": "67042c9cf95dd00b47e0977b6914f0740a779c538ba3e63f75ef358bf0a7f162",
+   "width": 900,
+   "height": 308
+  },
+  {
+   "file": "concepts.py",
+   "bytes": 7712,
+   "sha256": "aa8170eb116def748b5af35707029700affc7132a6e8e3c8690c4824410a5ca3"
+  },
+  {
+   "file": "render.py",
+   "bytes": 13289,
+   "sha256": "ccf5191c00ea7fe7635f9abb2cbf16b4c70a5c2156940c414b4282a2e0e9eb71"
+  },
+  {
+   "file": "study-scorebook.json",
+   "bytes": 50636,
+   "sha256": "f342144b3b1c82e7f618b5121e8ec7a832a1ad1508d4f89621fb0eec84a9efe2"
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+  "description": "Deterministic illustrative plucked-note rendering of the original score data. Not actual AL/guitar performance. Reference timing and same written velocities; playback may differ from real guitar; no recorded model or copied music.",
+  "files": [
+    {
+      "file": "01-invitation.mp3",
+      "study": "01-invitation",
+      "parts": [
+        "Upper"
+      ],
+      "duration_seconds_ideal_grid": 8
+    },
+    {
+      "file": "02-count.mp3",
+      "study": "02-count",
+      "parts": [
+        "Rhythm on E2"
+      ],
+      "duration_seconds_ideal_grid": 16
+    },
+    {
+      "file": "03-voice.mp3",
+      "study": "03-voice",
+      "parts": [
+        "Single voice"
+      ],
+      "duration_seconds_ideal_grid": 16
+    },
+    {
+      "file": "04-landmarks.mp3",
+      "study": "04-landmarks",
+      "parts": [
+        "Chord tones"
+      ],
+      "duration_seconds_ideal_grid": 16
+    },
+    {
+      "file": "05-ground.mp3",
+      "study": "05-ground",
+      "parts": [
+        "Anchor"
+      ],
+      "duration_seconds_ideal_grid": 8
+    },
+    {
+      "file": "06-dialogue.mp3",
+      "study": "06-dialogue",
+      "parts": [
+        "Anchor",
+        "Living answer"
+      ],
+      "duration_seconds_ideal_grid": 8
+    },
+    {
+      "file": "06-dialogue-part-1.mp3",
+      "study": "06-dialogue",
+      "parts": [
+        "Anchor"
+      ],
+      "duration_seconds_ideal_grid": 8
+    },
+    {
+      "file": "06-dialogue-part-2.mp3",
+      "study": "06-dialogue",
+      "parts": [
+        "Living answer"
+      ],
+      "duration_seconds_ideal_grid": 8
+    },
+    {
+      "file": "07-small-journey.mp3",
+      "study": "07-small-journey",
+      "parts": [
+        "Anchor",
+        "Answer"
+      ],
+      "duration_seconds_ideal_grid": 16
+    },
+    {
+      "file": "07-small-journey-part-1.mp3",
+      "study": "07-small-journey",
+      "parts": [
+        "Anchor"
+      ],
+      "duration_seconds_ideal_grid": 16
+    },
+    {
+      "file": "07-small-journey-part-2.mp3",
+      "study": "07-small-journey",
+      "parts": [
+        "Answer"
+      ],
+      "duration_seconds_ideal_grid": 16
+    },
+    {
+      "file": "08-direction.mp3",
+      "study": "08-direction",
+      "parts": [
+        "Harmony"
+      ],
+      "duration_seconds_ideal_grid": 16
+    },
+    {
+      "file": "09-cells.mp3",
+      "study": "09-cells",
+      "parts": [
+        "One-note cells"
+      ],
+      "duration_seconds_ideal_grid": 12
+    },
+    {
+      "file": "10-groups.mp3",
+      "study": "10-groups",
+      "parts": [
+        "Group starts"
+      ],
+      "duration_seconds_ideal_grid": 16
+    },
+    {
+      "file": "11-character.mp3",
+      "study": "11-character",
+      "parts": [
+        "Upper"
+      ],
+      "duration_seconds_ideal_grid": 8
+    },
+    {
+      "file": "12-keep.mp3",
+      "study": "12-keep",
+      "parts": [
+        "Anchor",
+        "Live alternative A then B"
+      ],
+      "duration_seconds_ideal_grid": 16
+    },
+    {
+      "file": "12-keep-part-1.mp3",
+      "study": "12-keep",
+      "parts": [
+        "Anchor"
+      ],
+      "duration_seconds_ideal_grid": 16
+    },
+    {
+      "file": "12-keep-part-2.mp3",
+      "study": "12-keep",
+      "parts": [
+        "Live alternative A then B"
+      ],
+      "duration_seconds_ideal_grid": 16
+    },
+    {
+      "file": "13-seed.mp3",
+      "study": "13-seed",
+      "parts": [
+        "Melodic resource"
+      ],
+      "duration_seconds_ideal_grid": 16
+    },
+    {
+      "file": "14-first-light.mp3",
+      "study": "14-first-light",
+      "parts": [
+        "Recorded reference or manually repeated",
+        "Living upper voice"
+      ],
+      "duration_seconds_ideal_grid": 32
+    },
+    {
+      "file": "14-first-light-part-1.mp3",
+      "study": "14-first-light",
+      "parts": [
+        "Recorded reference or manually repeated"
+      ],
+      "duration_seconds_ideal_grid": 32
+    },
+    {
+      "file": "14-first-light-part-2.mp3",
+      "study": "14-first-light",
+      "parts": [
+        "Living upper voice"
+      ],
+      "duration_seconds_ideal_grid": 32
+    }
+  ]
+}

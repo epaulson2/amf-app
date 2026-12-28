@@ -1,0 +1,15 @@
+/* Symphonic Trance Guitar — additions to the shared CGTS channel styles (cgts.css), scoped under .stg-root. */
+.stg-root .stg-listen { max-width: 900px; }
+.stg-root .stg-listen__list { list-style: none; margin: 8px 0 0; padding: 0 !important; display: grid; gap: 10px; }
+.stg-root .stg-listen__list li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 4px 12px; }
+.stg-root .stg-listen__label { grid-column: 1 / -1; font-weight: 600; font-size: 15.5px; }
+.stg-root .stg-listen audio { width: 100%; min-width: 0; height: 44px; }
+.stg-root .stg-listen__file { font-size: 14px; white-space: nowrap; }
+.stg-root .stg-listen__grid { margin: 6px 0 12px; }
+/* TAB/duration grids: legible on desktop, horizontally scrollable at a readable minimum width on phones. */
+.stg-root .stg-fig--grid .cg-inline-fig__media { max-width: 860px; }
+.stg-root .stg-fig--concept .cg-inline-fig__media { max-width: 760px; }
+@media (max-width: 620px) {
+  .stg-root .stg-fig--grid .cg-inline-fig__media img, .stg-root .stg-listen__grid .cg-lfig__media img { min-width: 640px; }
+}
+@media print { .stg-root .stg-listen__list { display: none; } }
