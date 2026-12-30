@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { BASE, chapters, days, isLearningPublished, LEARN, learnHref, PRACTICE, practiceHref, SPRINT, TRACK } from '@/lib/cgts/registry'
+import { FLIPBOOK_HREF } from '@/lib/cgts2/flipbook'
 import { SectionSpy } from './SectionSpy'
 
 export type Crumb = { label: string; href?: string }
@@ -30,6 +31,8 @@ export function Masthead({ current }: { current?: MastKey }) {
                 <Link href={l.href} aria-current={current === l.key ? 'page' : undefined}>{l.label}</Link>
               </li>
             ))}
+            {/* Static reader mounted outside the Next.js page tree: a plain anchor, not a client-side Link. */}
+            <li><a href={FLIPBOOK_HREF}>Chapter 1 books (2.0)</a></li>
           </ul>
         </nav>
       </div>

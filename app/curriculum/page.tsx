@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { getMarkdownContent } from '@/lib/content'
 import MarkdownContent from '@/components/MarkdownContent'
+import { FLIPBOOK_HREF } from '@/lib/cgts2/flipbook'
 
 function Semester1Hero() {
   return (
@@ -71,13 +72,17 @@ function CgtsTile() {
       <p className="text-xs font-semibold uppercase tracking-widest mb-2" style={{ color: '#874620' }}>New channel · CGTS</p>
       <h2 className="text-2xl font-bold mb-2" style={{ color: '#192333', fontFamily: 'Georgia, serif' }}>Classical Guitar Trance Studies</h2>
       <p className="text-slate-600 text-sm mb-5">Create music that can live inside a repeating pattern — and change without losing its identity. Illustrated daily lessons for the nylon-string guitar: Track 01, Phase 01, Sprint 01 (fourteen days) is available now; later sprints are planned.</p>
-      <Link
-        href="/curriculum/classical-guitar-trance"
-        className="inline-flex items-center gap-2 px-5 py-3 rounded-lg font-semibold text-sm transition-all hover:opacity-90"
-        style={{ backgroundColor: '#192333', color: '#fff' }}
-      >
-        Explore the channel →
-      </Link>
+      <div className="flex flex-wrap gap-3">
+        <Link
+          href="/curriculum/classical-guitar-trance"
+          className="inline-flex items-center gap-2 px-5 py-3 rounded-lg font-semibold text-sm transition-all hover:opacity-90"
+          style={{ backgroundColor: '#192333', color: '#fff' }}
+        >
+          Explore the channel →
+        </Link>
+        <a href={FLIPBOOK_HREF} className="inline-flex items-center px-4 py-3 rounded-lg font-semibold text-sm border" style={{ borderColor: '#192333', color: '#192333' }}>CGTS 2.0 · Chapter 1 books</a>
+      </div>
+      <p className="text-slate-600 text-sm mt-4">Classical Guitar Trance Studies 2.0, Chapter 1 — Establish a Musical World: the Textbook, the Creative Workbook and the optional Deeper Exploration.</p>
     </div>
   )
 }

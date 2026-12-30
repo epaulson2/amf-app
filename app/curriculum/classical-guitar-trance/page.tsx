@@ -3,6 +3,7 @@ import { Breadcrumbs, Content, Masthead } from '@/components/cgts/Shell'
 import { FigureView } from '@/components/cgts/Figure'
 import { BASE, CHANNEL_NAME, SPRINT, TRACK } from '@/lib/cgts/registry'
 import { metaFor } from '@/lib/cgts/meta'
+import { FLIPBOOK_BOOKS, FLIPBOOK_HREF, flipbookBookHref } from '@/lib/cgts2/flipbook'
 
 export const dynamic = 'force-static'
 export const metadata = metaFor(BASE)
@@ -89,6 +90,26 @@ export default function CgtsLanding() {
             <Link className="cg-btn" href={`${BASE}/how-to-study`}>How to study</Link>
             <Link className="cg-btn" href={`${BASE}/journey`}>The six-month journey</Link>
           </div>
+
+          <h2 className="cg-h cg-h2" id="chapter-01-books">Classical Guitar Trance Studies 2.0 · Chapter 1 books</h2>
+          <p>
+            <strong>Chapter 1 — Establish a Musical World.</strong> Read the textbook, work in the creative workbook, or
+            explore the optional deeper material: three page-turning books with matching lessons, contents, search,
+            bookmarks and zoom, plus the exact PDF and a text edition of each.
+          </p>
+          <div className="cg-entry">
+            {FLIPBOOK_BOOKS.map(b => (
+              <div className="cg-entry__card" key={b.id}>
+                <p className="cg-entry__k">{`${b.part} · ${b.role} · ${b.pages} pages`}</p>
+                <p className="cg-entry__t"><a href={flipbookBookHref(b.id)}>{b.title}</a></p>
+                <p>{b.description}</p>
+              </div>
+            ))}
+          </div>
+          <div className="cg-actions">
+            <a className="cg-btn cg-btn--primary" href={FLIPBOOK_HREF}>Open Chapter 1 books →</a>
+          </div>
+
           <p className="cg-note">
             Already oriented? Go straight to <Link href={`${SPRINT}/learn/lesson-01`}>Learning · Lesson 1</Link> or <Link href={`${SPRINT}/practice/lesson-01`}>Practice 1</Link> of Sprint 01. The exercises are original music
             checked on paper; proposed fingerings and durations have not yet been confirmed by physical play-testing, so
