@@ -2,15 +2,13 @@ import { createReadStream } from 'node:fs'
 import { stat } from 'node:fs/promises'
 import path from 'node:path'
 import { Readable } from 'node:stream'
-import { FLIPBOOK_BUILD, FLIPBOOK_HREF, FLIPBOOK_PREFIX, FLIPBOOK_PREVIOUS_BUILD } from '@/lib/cgts2/flipbook'
+import { FLIPBOOK_BUILD, FLIPBOOK_EARLIER_BUILDS, FLIPBOOK_HREF, FLIPBOOK_PREFIX } from '@/lib/cgts2/flipbook'
 
 export const dynamic = 'force-dynamic'
 
 // Installed read-only by the host (see lib/cgts2/flipbook.ts); the override exists for local previews only.
 const CONTENT = process.env.AMF_CGTS2_CH01_CONTENT ?? '/srv/amf-site/content/cgts2-chapter-01'
 const FLIPBOOK_ROOT = process.env.AMF_CGTS2_CH01_DIR ?? path.join(/*turbopackIgnore: true*/ CONTENT, FLIPBOOK_BUILD)
-const PREVIOUS_ROOT = path.join(/*turbopackIgnore: true*/ CONTENT, FLIPBOOK_PREVIOUS_BUILD)
-const PREVIOUS_HREF = `${FLIPBOOK_PREFIX}/previous/index.html`
 
 const TYPES: Record<string, string> = {
   '.html': 'text/html; charset=utf-8',
@@ -30,10 +28,11 @@ function notFound() {
 
 async function serve(request: Request, segments: string[] | undefined, head: boolean) {
   let base = FLIPBOOK_ROOT
-  if (segments?.[0] === 'previous') {
-    segments = segments.slice(1)
-    if (segments.length === 0) return new Response(null, { status: 308, headers: { Location: PREVIOUS_HREF } })
-    base = PREVIOUS_ROOT
+  const earlier = segments?.[0] && Object.hasOwn(FLIPBOOK_EARLIER_BUILDS, segments[0]) ? segments[0] : null
+  if (earlier) {
+    segments = segments!.slice(1)
+    if (segments.length === 0) return new Response(null, { status: 308, headers: { Location: `${FLIPBOOK_PREFIX}/${earlier}/index.html` } })
+    base = path.join(/*turbopackIgnore: true*/ CONTENT, FLIPBOOK_EARLIER_BUILDS[earlier])
   }
   // Relative Location: behind the reverse proxy request.url carries the internal host.
   if (!segments || segments.length === 0) return new Response(null, { status: 308, headers: { Location: FLIPBOOK_HREF } })
